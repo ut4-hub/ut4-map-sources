@@ -19,6 +19,16 @@
 - Author's own note: *"i added some stones on fort because editor map didnt have
   it ... i played both maps. everything seems to be okay."*
 
+## ⚠️ Built-data lives at `/Game/58` (cook gotcha)
+This map's internal MapBuildData reference is hardcoded to `/Game/58/FR-Fort5_BuiltData`
+(the author saved it from a `58/` content folder). When cooking you MUST place
+`FR-Fort5_BuiltData.uasset` at `Content/58/`, NOT beside the umap — otherwise the cooker
+reports *"dependency on /Game/58/FR-Fort5_BuiltData which does not exist"* and ships the
+map **with no baked lighting**. The umap itself can sit in a scanned map path
+(`RestrictedAssets/Maps/Community/`) so it appears in the menu. A future in-editor resave
+would relocate the built data to a normal sibling and remove this gotcha.
+
 ## Ship status
-Preserved as source here. Not yet folded into the official cook — pending an editor
-verify-load + rename pass, then a recook.
+Preserved as source here + cooked into a Mac test pak (`FR-Fort5-MacNoEditor.pak`,
+umap from Community/ + built data from /Game/58). Not yet in the official shipped cook —
+pending an editor verify-load + optional rename pass.

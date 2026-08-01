@@ -18,6 +18,12 @@
   convert."* → **still flagged for a verify-load pass** before cooking (a blueprint
   error is present; confirm it doesn't crash the 5.8 editor/runtime).
 
+## ⚠️ Built-data lives at `/Game/58` (cook gotcha)
+Same as FR-Fort v0.2: the map references `/Game/58/CTF-EyeofRa58_BuiltData` (and the
+preview `/Game/58/eyeofra_shot`) internally. Place `CTF-EyeofRa58_BuiltData.uasset` +
+`eyeofra_shot.uasset` at `Content/58/` when cooking, or the map ships unlit / previewless.
+
 ## Ship status
-Preserved as source here. **Verify-load required** (author flagged a blueprint
-error + "needs more testing") before folding into the official cook.
+Preserved as source here + cooked into a Mac test pak (`CTF-EyeofRa58-MacNoEditor.pak`).
+**Verify-load still required** (author flagged a blueprint error + "needs more testing")
+before folding into the official shipped cook.
