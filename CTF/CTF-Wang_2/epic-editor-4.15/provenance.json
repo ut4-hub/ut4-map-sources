@@ -1,0 +1,18 @@
+{
+  "map": "CTF-Wang_2",
+  "gametype": "CTF",
+  "origin": "Epic UT4 editor content tree (uncooked 4.15 editor source; never shipped in the retail pak)",
+  "recovery": "none needed - pristine uncooked source copied verbatim from the editor tree",
+  "tree_paths": {
+    "CTF-Wang_2.umap": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/OnHold/CTF-Wang_2.umap"
+  },
+  "sha256": {
+    "CTF-Wang_2.umap": "bdfacf9ba32a0f414d6f133b54fecb74909f2ab6ef5a0f9c3370d2d1f8af21dd"
+  },
+  "caveats": [
+    "NO _BuiltData companion exists anywhere in the editor tree -> lighting was never baked; needs a lighting build (or dynamic-light fixup) before it ships or it renders unlit/preview.",
+    "Dangling reference to /Game/EpicInternal/Lea/DM-Lea/Textures/GeneralMetal/Lea_general_metal_spec - EpicInternal/ is retail-pak-only and absent from the editor tree; expect a missing-texture warning or recover that texture from the retail pak via the 4.15 bridge.",
+    "String reference to predecessor /Game/RestrictedAssets/Maps/WIP/CTF-Wang which does not exist in the tree (likely a stale soft reference)."
+  ],
+  "notes": "Cook from /Game/RestrictedAssets/Maps/WIP/OnHold/. Also references StarterContent/Props/SM_GlassWindow and RestrictedAssets/Materials/M_Glass_Inst (both present in the editor tree). Awaiting the batch UE5.8 bake + lighting build."
+}

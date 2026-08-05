@@ -1,0 +1,17 @@
+{
+  "map": "DM-ASDF",
+  "gametype": "DM",
+  "origin": "Epic UT4 editor content tree (uncooked 4.15 editor source; never shipped in the retail pak)",
+  "recovery": "none needed - pristine uncooked source copied verbatim from the editor tree",
+  "tree_paths": {
+    "DM-ASDF.umap": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-ASDF.umap",
+    "DM-ASDF_BuiltData.uasset": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-ASDF_BuiltData.uasset",
+    "shot_ASDF.uasset": "UnrealTournament/Content/RestrictedAssets/Maps/LevelShots/shot_ASDF.uasset"
+  },
+  "sha256": {
+    "DM-ASDF.umap": "64f9adf73ab7eea6c8ec9049a6d57106936ec0405de8920d43a6d0dda29aa41b",
+    "DM-ASDF_BuiltData.uasset": "59a0d5b9519822438d71337ca39d0b6786e8abcb3eed09dc7bfdb006abf25a80",
+    "shot_ASDF.uasset": "c660e004791cecba3018a7845ead370f7c440eddba7b54f8f30b764933aa229d"
+  },
+  "notes": "Cook from /Game/RestrictedAssets/Maps/WIP/ (keep the WIP path or the _BuiltData reference breaks -> unlit). shot_ASDF stages at Maps/LevelShots/. All other referenced assets are shared editor-tree content. Baked lighting present. Awaiting the batch UE5.8 bake."
+}

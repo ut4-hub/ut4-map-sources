@@ -40,15 +40,15 @@ Binary assets (`.umap`, `.uasset`, meshes, textures) are tracked with **Git LFS*
 
 _Authoritative tracker of **every known UT4 map** and its UE 5.8 port status. Last updated **2026-08-05**._
 
-Legend: ✅ ported to UE 5.8 (cooked into the shipped clients or a released map pak) · ⬜ to-do
+Legend: ✅ ported to UE 5.8 (cooked into the shipped clients or a released map pak) · 📦 source secured in this repo, awaiting the batch 5.8 bake · ⬜ to-do
 
-| Bucket | ✅ Done | ⬜ To-do | Total |
-|---|---:|---:|---:|
-| Epic (retail + editor tree) | 46 | 11 | 57 |
-| Community — this repo | 2 | 0 | 2 |
-| Community — stevelois.com (not also on UTCC) | 0 | 27 | 27 |
-| Community — UTCC (utcustomcontent.com) | 0 | 1290 | 1290 |
-| **Total** | **48** | **1328** | **1376** |
+| Bucket | ✅ Done | 📦 In repo | ⬜ To-do | Total |
+|---|---:|---:|---:|---:|
+| Epic (retail + editor tree) | 46 | 4 | 7 | 57 |
+| Community — this repo | 2 | 0 | 0 | 2 |
+| Community — stevelois.com (not also on UTCC) | 0 | 0 | 27 | 27 |
+| Community — UTCC (utcustomcontent.com) | 0 | 0 | 1290 | 1290 |
+| **Total** | **48** | **4** | **1324** | **1376** |
 
 Source-availability classes (drives how a port is done):
 
@@ -110,14 +110,18 @@ Enumerated from the retail `UnrealTournament-MacNoEditor.pak` (4.15) plus the UT
 | TUT-PickupTraining | TUT | Tutorial | ✅ |
 | TUT-WeaponTraining | TUT | Tutorial | ✅ |
 
-### Uncooked source in the editor tree, not yet cooked — easy to-do
+### Uncooked source in the editor tree — source archived here, awaiting batch 5.8 bake
+
+Source (`.umap` + `_BuiltData` + level shot, with `provenance.json`) is committed in this repo under
+`Deathmatch/<Map>/epic-editor-4.15/` and `CTF/<Map>/epic-editor-4.15/`. They flip to ✅ when the
+batch UE 5.8 bake cooks them into a shipped client.
 
 | Map | Gametype | Group | Source | Status |
 |---|---|---|---|---|
-| CTF-Wang_2 | CTF | OnHold | uncooked-source | ⬜ |
-| DM-ASDF | DM | WIP | uncooked-source | ⬜ |
-| DM-MorbiasTest | DM | OnHold | uncooked-source | ⬜ |
-| DM-NickTest1 | DM | WIP | uncooked-source | ⬜ |
+| CTF-Wang_2 | CTF | OnHold | uncooked-source | 📦 — no `_BuiltData` (lighting never baked) + one dangling `EpicInternal/Lea` texture ref; see its `provenance.json` |
+| DM-ASDF | DM | WIP | uncooked-source | 📦 |
+| DM-MorbiasTest | DM | OnHold | uncooked-source | 📦 |
+| DM-NickTest1 | DM | WIP | uncooked-source | 📦 |
 
 ### Retail-only EpicInternal maps — cooked-4.15-only, need the bridge
 
