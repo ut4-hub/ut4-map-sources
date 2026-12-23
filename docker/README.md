@@ -10,10 +10,10 @@ here on 2026-12-23 so the recipes are versioned with the map sources.
 
 | Directory | Local tag | Registry tag | Used for |
 |---|---|---|---|
-| `ue58-build/` | `ue56-build:latest` | `ghcr.io/itpick/ue56-build:5.8` | **Compile.** UBT / `Build.sh` for the editor, client, and server (toolchain, SDL, Vulkan, X11 dev libs). The tag still says `ue56` for historical reasons; scripts and workflows reference that name, so it was left as is. |
+| `ue58-build/` | `ue56-build:latest` | `ghcr.io/ut4-hub/ue56-build:5.8` | **Compile.** UBT / `Build.sh` for the editor, client, and server (toolchain, SDL, Vulkan, X11 dev libs). The tag still says `ue56` for historical reasons; scripts and workflows reference that name, so it was left as is. |
 | `ue58-cook/` | `ue58-cook:latest` | (none) | **Cook.** `ue58-build` + the CEF/Slate runtime libs the editor-cmd needs to start headless for `-run=Cook`. |
 | `ue58-editor/` | `ut4-mapport-editor:latest` | (none) | **Headless editor runtime** for the map converter (python commandlets, ticking editor, Lightmass, cook, UnrealPak) with lavapipe software Vulkan. Mirrors `docker/Dockerfile.editor` in [ut4-map-converter](https://github.com/itpick/ut4-map-converter) (commit `5be0820`, branch `fidelity-v4`). That repo is its canonical home, so keep the two in sync. |
-| `ut4-arc-runner/` | `ut4-arc-runner:5.8` | `ghcr.io/itpick/ut4-arc-runner:5.8` | **CI runner image** = `ue58-build` + the GitHub Actions runner. This was the image for the ARC runner `ut4-builder` on the old Talos cluster. Today `ut4-builder` is a plain self-hosted runner on picknode-02, so this image is only needed if CI goes back to Kubernetes. |
+| `ut4-arc-runner/` | `ut4-arc-runner:5.8` | `ghcr.io/ut4-hub/ut4-arc-runner:5.8` | **CI runner image** = `ue58-build` + the GitHub Actions runner. This was the image for the ARC runner `ut4-builder` on the old Talos cluster. Today `ut4-builder` is a plain self-hosted runner on picknode-02, so this image is only needed if CI goes back to Kubernetes. |
 
 ## Build
 
