@@ -1,0 +1,123 @@
+{
+  "name": "M_TitanBoulders",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/Pebbles/M_TitanBoulders",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/Pebbles/Boulders_M.Boulders_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/Pebbles/Boulders_N.Boulders_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TitanBoulders",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0"
+      },
+      "DitheredLODTransition": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 480,
+      "EditorY": 112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TitanBoulders:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Rocks/Pebbles/M_TitanBoulders.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TitanBoulders:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Rocks/Pebbles/M_TitanBoulders.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TitanBoulders:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Rocks/Pebbles/M_TitanBoulders.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TitanBoulders:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Rocks/Pebbles/M_TitanBoulders.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TitanBoulders:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Rocks/Pebbles/M_TitanBoulders.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "A85A9E21-4CF7326A-DBBD4397-D9078AF6"
+    }
+  }
+}

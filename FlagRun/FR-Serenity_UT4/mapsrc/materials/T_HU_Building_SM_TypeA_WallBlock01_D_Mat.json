@@ -1,0 +1,101 @@
+{
+  "name": "T_HU_Building_SM_TypeA_WallBlock01_D_Mat",
+  "target": "/Game/Converted/CTF-Serenity-UT3/T_HU_Building_SM_TypeA_WallBlock01_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-Serenity-UT3/T_HU_Building_SM_TypeA_WallBlock01_D.T_HU_Building_SM_TypeA_WallBlock01_D",
+    "/Game/Converted/CTF-Serenity-UT3/T_HU_Building_SM_TypeA_WallBlock01_N.T_HU_Building_SM_TypeA_WallBlock01_N",
+    "/Game/madandy/Textures/GameBasics_Normals_02.GameBasics_Normals_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_HU_Building_SM_TypeA_WallBlock01_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_HU_Building_SM_TypeA_WallBlock01_D_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_HU_Building_SM_TypeA_WallBlock01_D_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_HU_Building_SM_TypeA_WallBlock01_D_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_HU_Building_SM_TypeA_WallBlock01_D_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_HU_Building_SM_TypeA_WallBlock01_D_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_HU_Building_SM_TypeA_WallBlock01_D_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DD04478C-44BCC70B-6FFCB087-51070AF6"
+    }
+  }
+}

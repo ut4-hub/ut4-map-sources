@@ -1,0 +1,118 @@
+{
+  "name": "wall_copper",
+  "target": "/Game/tidu/FR-Poundhouse/wall_copper",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Greeble01_M.T_Liandri_Greeble01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Greeble01_N.T_Liandri_Greeble01_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_City_Patina_Metal_1_D.T_Infil1_City_Patina_Metal_1_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "wall_copper",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 96,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wall_copper:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/wall_copper.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wall_copper:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/wall_copper.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wall_copper:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/wall_copper.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D9AEE1F4-4035EFA1-432090B5-BC50C1F4"
+    }
+  }
+}

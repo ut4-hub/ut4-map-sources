@@ -1,0 +1,91 @@
+{
+  "name": "M_LI_Walltrim_Black",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_LI_Walltrim_Black",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_LI_WallTrim_M.T_LI_WallTrim_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_LI_WallTrim_N.T_LI_WallTrim_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LI_Walltrim_Black",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_LI_CenterPiece2_Inst_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_LI_CenterPiece2_Inst_Inst"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetallicPaint1",
+          "ParameterValue": 0.911504,
+          "ExpressionGUID": "13E8D1EE-4041C88D-B5515ABD-8D0701A4"
+        },
+        {
+          "ParameterName": "RoughnessPaint1",
+          "ParameterValue": 0.488893,
+          "ExpressionGUID": "D9AEEBCB-453A81A1-9D28EDBF-9C31CB0A"
+        },
+        {
+          "ParameterName": "ScalePaint1",
+          "ParameterValue": 1.698131,
+          "ExpressionGUID": "FD167B3F-41C107A0-FA4A4097-00D4BDB1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LI_WallTrim_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_LI_WallTrim_M"
+          },
+          "ExpressionGUID": "8221A347-40B3722A-F8317DBE-9283679D"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LI_WallTrim_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_LI_WallTrim_N"
+          },
+          "ExpressionGUID": "EAB07B61-4A9788AE-3E2B90B3-F8E65D3E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color2Paint1",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "ED4955DD-48F32D4C-03330485-739730D3"
+        },
+        {
+          "ParameterName": "ColorPaint1",
+          "ParameterValue": {
+            "R": 0.03,
+            "G": 0.03,
+            "B": 0.03,
+            "A": 1.0,
+            "Hex": "303030"
+          },
+          "ExpressionGUID": "B6085533-4222BD7B-919BD18B-C53A505B"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

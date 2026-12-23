@@ -1,0 +1,59 @@
+{
+  "name": "M_Metal_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Metal_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Metal_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Metal'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Metal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 0.088496,
+          "ExpressionGUID": "7894697F-4B6FF1FC-0054268D-FB5AFA96"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.318584,
+          "ExpressionGUID": "5934A655-4BC86DF0-54B6F69C-FEB170A1"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7DF29306-421B42B0-456F2DBE-24FADC06"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.803397,
+            "B": 0.539565,
+            "A": 1.0,
+            "Hex": "FFE8C2"
+          },
+          "ExpressionGUID": "80E01DCF-4AC7DEB4-6F1629B9-593A6053"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

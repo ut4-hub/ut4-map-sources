@@ -1,0 +1,100 @@
+{
+  "name": "M_SecurityScanner_Ring",
+  "target": "/Game/RestrictedAssets/Proto/Overlord/M_SecurityScanner_Ring",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient_02.TeamDeco_Gradient_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SecurityScanner_Ring",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SecurityScanner_Ring:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityScanner_Ring.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SecurityScanner_Ring:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityScanner_Ring.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SecurityScanner_Ring:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityScanner_Ring.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SecurityScanner_Ring:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityScanner_Ring.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SecurityScanner_Ring:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_SecurityScanner_Ring.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "StateId": "0ACCD000-48CD68E2-60D365B5-3900B226"
+    }
+  }
+}

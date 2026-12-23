@@ -1,0 +1,93 @@
+{
+  "name": "walltrim_01_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Texture/T_Concrete_Dirty.T_Concrete_Dirty",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_normals.walltrim_01_normals",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_occlusion.walltrim_01_occlusion"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "walltrim_01_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'walltrim_01_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'walltrim_01_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'walltrim_01_mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'walltrim_01_mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'walltrim_01_mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/walltrim/walltrim_01_mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EDB7DE36-4D7E2478-A1BCC7A3-E7EB9EEF"
+    }
+  }
+}

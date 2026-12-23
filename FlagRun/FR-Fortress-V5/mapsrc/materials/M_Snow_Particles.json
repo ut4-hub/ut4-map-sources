@@ -1,0 +1,106 @@
+{
+  "name": "M_Snow_Particles",
+  "target": "/Game/Polar/Materials/Particle_Materials/M_Snow_particles",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Polar/Textures/T_Masks_01.T_Masks_01",
+    "/Game/Polar/Textures/T_Masks_02.T_Masks_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Snow_Particles",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 864,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_Particles:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Particle_Materials/M_Snow_particles.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_Particles:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Particle_Materials/M_Snow_particles.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "499A61E1-4E3C7EB2-C7CAB4A0-0E7C2ECD"
+    }
+  }
+}

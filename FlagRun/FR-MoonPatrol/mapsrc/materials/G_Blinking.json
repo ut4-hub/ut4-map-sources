@@ -1,0 +1,53 @@
+{
+  "name": "G_Blinking",
+  "target": "/Game/GSC/Materials/G_Blinking",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "G_Blinking",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'G_Blinking:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/G_Blinking.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'G_Blinking:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/G_Blinking.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0B1188FB-4F558304-406AF399-D6FA2C13"
+    }
+  }
+}

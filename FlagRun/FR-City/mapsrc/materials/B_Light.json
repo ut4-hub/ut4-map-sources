@@ -1,0 +1,60 @@
+{
+  "name": "B_Light",
+  "target": "/Game/GSC/Materials/B_Light",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "B_Light",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 320,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'B_Light:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/B_Light.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'B_Light:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/B_Light.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'B_Light:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/B_Light.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BF406081-4C0C4EAF-6B352499-990269B4"
+    }
+  }
+}

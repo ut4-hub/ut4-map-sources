@@ -1,0 +1,242 @@
+{
+  "name": "M_Glass_Refract",
+  "target": "/Game/tidu/M_Glass_Refract",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n",
+    "/Game/RestrictedAssets/Weapons/GrenadeLauncher/Textures/general_metal_spec.general_metal_spec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass_Refract",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass_Refract:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/M_Glass_Refract.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass_Refract:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/M_Glass_Refract.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass_Refract:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/M_Glass_Refract.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Glass_Refract:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/M_Glass_Refract.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass_Refract:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/M_Glass_Refract.4"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7C6D80EA-4415D1AF-60EF398E-DAF91BC4"
+    }
+  }
+}

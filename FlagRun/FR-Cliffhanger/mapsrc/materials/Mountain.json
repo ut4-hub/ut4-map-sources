@@ -1,0 +1,145 @@
+{
+  "name": "Mountain",
+  "target": "/Game/RestrictedAssets/Sand/Materials/Mountain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Lichen_A.T_Rock_Lichen_A",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Textures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mountain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mountain:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Sand/Materials/Mountain.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mountain:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Sand/Materials/Mountain.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mountain:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Sand/Materials/Mountain.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mountain:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Sand/Materials/Mountain.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mountain:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Sand/Materials/Mountain.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mountain:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Sand/Materials/Mountain.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4E3E0EEA-4E7B9AEE-71ACE99A-B396E286"
+    }
+  }
+}

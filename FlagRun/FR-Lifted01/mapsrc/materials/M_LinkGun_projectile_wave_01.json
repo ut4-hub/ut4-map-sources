@@ -1,0 +1,177 @@
+{
+  "name": "M_LinkGun_projectile_wave_01",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Ramp_Radial_Soft.T_Ramp_Radial_Soft",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_shock_nebula_01.T_shock_nebula_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Tilling_Distortion_Map_01_n.T_Tilling_Distortion_Map_01_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LinkGun_projectile_wave_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_48",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_49",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 3840,
+      "EditorY": -416,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LinkGun_projectile_wave_01:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_projectile_wave_01:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LinkGun_projectile_wave_01:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_projectile_wave_01:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_projectile_wave_01:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_projectile_wave_01:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_LinkGun_projectile_wave_01:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LinkGun_projectile_wave_01:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_LinkGun_projectile_wave_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "21C19F2B-4369E786-82888B9A-825C701A",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradient"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FD55A854-4F2107A0-B60D00B8-0BC825F4"
+    }
+  }
+}

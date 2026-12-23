@@ -1,0 +1,119 @@
+{
+  "name": "M_Rock",
+  "target": "/Game/StarterContent/Props/Materials/M_Rock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Detail_Rocky_N.T_Detail_Rocky_N",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_D.T_Rock_Basalt_D",
+    "/Game/StarterContent/Textures/T_RockMesh_M.T_RockMesh_M",
+    "/Game/StarterContent/Textures/T_RockMesh_N.T_RockMesh_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Rock.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rock:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Rock.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Rock.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Rock.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Rock.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rock:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Rock.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "2C1F3E23-4CB69503-8A6F3D9D-A501E7CA"
+    }
+  }
+}

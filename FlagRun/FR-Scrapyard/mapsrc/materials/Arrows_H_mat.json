@@ -1,0 +1,70 @@
+{
+  "name": "Arrows_H_mat",
+  "target": "/Game/GSC/Materials/Arrows_H_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient_03.TeamDeco_Gradient_03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Arrows_H_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": -112,
+      "EditorY": -80,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Arrows_H_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Arrows_H_mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Arrows_H_mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Arrows_H_mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "280E71EF-42E1C353-2269529A-5B7B1E16"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "M_Distance_Sand",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Distance_Sand",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_SandDunes_D.T_SandDunes_D",
+    "/Game/VehiculeGame/Assets/Texture/T_Water_01_N.T_Water_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Distance_Sand",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Distance_Sand:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Distance_Sand.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Distance_Sand:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Distance_Sand.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Distance_Sand:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Distance_Sand.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Distance_Sand:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Distance_Sand.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Distance_Sand:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Distance_Sand.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Distance_Sand:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Distance_Sand.6"
+        }
+      ],
+      "StateId": "AEED7BAF-4D63F0A3-C2265385-B7104877"
+    }
+  }
+}

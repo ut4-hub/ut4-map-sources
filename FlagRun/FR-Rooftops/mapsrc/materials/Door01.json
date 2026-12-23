@@ -1,0 +1,61 @@
+{
+  "name": "Door01",
+  "target": "/Game/Maps/DM-Bairro/Materials/Door01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bairro/Textures/Door01/Doo01albedo.Doo01albedo",
+    "/Game/Maps/DM-Bairro/Textures/Door01/Doo01AO.Doo01AO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Door01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Door01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/Materials/Door01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Door01:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/Materials/Door01.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CBC5DFE8-42D4F980-0DA2DBA1-B3B11EC1"
+    }
+  }
+}

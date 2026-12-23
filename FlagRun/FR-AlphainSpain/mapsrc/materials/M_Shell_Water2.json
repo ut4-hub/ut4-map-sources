@@ -1,0 +1,275 @@
+{
+  "name": "M_Shell_Water2",
+  "target": "/Game/Materials/M_Shell_Water2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Water2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Water"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "EditorX": 2736,
+      "EditorY": 416,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water2:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water2:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Shell_Water2.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0D0D91E3-4B10A71C-9D6AA895-E97189D4"
+    }
+  }
+}

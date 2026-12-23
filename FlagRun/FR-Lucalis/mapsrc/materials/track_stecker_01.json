@@ -1,0 +1,87 @@
+{
+  "name": "track_stecker_01",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/decals/track_stecker_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decals/adset_mask.adset_mask",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decals/stecker_01.stecker_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "track_stecker_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'track_stecker_01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decals/track_stecker_01.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'track_stecker_01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decals/track_stecker_01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'track_stecker_01:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decals/track_stecker_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'track_stecker_01:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decals/track_stecker_01.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6D946212-41AD3314-8C3EEC8E-B4D15A7B"
+    }
+  }
+}

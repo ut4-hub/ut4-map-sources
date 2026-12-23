@@ -1,0 +1,87 @@
+{
+  "name": "M_BerserkGPUSparks2",
+  "target": "/Game/tidu/Lifted/ExplodingBarrelAssets/M_BerserkGPUSparks2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Pickups/Berserk/Materials/T_FlameStreak.T_FlameStreak"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BerserkGPUSparks2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "EditorX": 240,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BerserkGPUSparks2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/ExplodingBarrelAssets/M_BerserkGPUSparks2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "C9D89290-43B4D47C-023E0B88-8F9A63D4"
+    }
+  }
+}

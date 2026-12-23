@@ -1,0 +1,142 @@
+{
+  "name": "M_Brick_Hewn_Stone",
+  "target": "/Game/StarterContent/Materials/M_Brick_Hewn_Stone",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Brick_Hewn_Stone_D.T_Brick_Hewn_Stone_D",
+    "/Game/StarterContent/Textures/T_Brick_Hewn_Stone_M.T_Brick_Hewn_Stone_M",
+    "/Game/StarterContent/Textures/T_Brick_Hewn_Stone_N.T_Brick_Hewn_Stone_N",
+    "/Game/StarterContent/Textures/T_Detail_Rocky_N.T_Detail_Rocky_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Brick_Hewn_Stone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": 480,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Hewn_Stone:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Hewn_Stone.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "18A7578F-499FEADE-8431F7BB-95F0E7EB"
+    }
+  }
+}

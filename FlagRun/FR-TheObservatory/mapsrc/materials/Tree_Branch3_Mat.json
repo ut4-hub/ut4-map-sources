@@ -1,0 +1,126 @@
+{
+  "name": "Tree_Branch3_Mat",
+  "target": "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Tree_Branch3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Textures/Tree_Branch1.Tree_Branch1",
+    "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Textures/Tree_Branch1_nmp.Tree_Branch1_nmp"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tree_Branch3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_56",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_56",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_56",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "OpacityMaskClipValue": 0.6,
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_56",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tree_Branch3_Mat:MaterialExpressionTextureSample_56'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Tree_Branch3_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tree_Branch3_Mat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Tree_Branch3_Mat.1"
+        }
+      ],
+      "StateId": "BD3293E1-4289EBBD-40DFF0A2-22FE1962"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Decal_RK_Puddle4",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/Decal_RK_Puddle4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/D_Puddle_Mask.D_Puddle_Mask",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Mask_Floor_Puddle2_RK.T_Mask_Floor_Puddle2_RK"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_RK_Puddle4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_RK_Puddle_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/Decal_RK_Puddle_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Contrast",
+          "ParameterValue": 6.145727,
+          "ExpressionGUID": "C50B272C-4B6D823D-5F5332BD-1BDEAC9E"
+        },
+        {
+          "ParameterName": "Main Transparency",
+          "ParameterValue": 0.999014,
+          "ExpressionGUID": "88BBC46A-4BFFF03B-F7474087-F018A519"
+        },
+        {
+          "ParameterName": "Mask Contrast",
+          "ParameterValue": 4.35816,
+          "ExpressionGUID": "983EE91D-467ECE68-5C659BA8-9B71949D"
+        },
+        {
+          "ParameterName": "Mask Transparency",
+          "ParameterValue": 0.751024,
+          "ExpressionGUID": "74E6EA93-426990DF-BCE494A9-EC600CF5"
+        },
+        {
+          "ParameterName": "Rough",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "B84593A2-41D8B1F4-35D97AA1-682A912D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Detail Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mask_Floor_Puddle2_RK'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Mask_Floor_Puddle2_RK"
+          },
+          "ExpressionGUID": "5E73B0C2-421C9DA2-307F968F-7BE83BE7"
+        },
+        {
+          "ParameterName": "Main Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'D_Puddle_Mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/D_Puddle_Mask"
+          },
+          "ExpressionGUID": "AD876D04-4AB5EABF-E49FCBBC-166F6208"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.02325,
+            "G": 0.025,
+            "B": 0.024067,
+            "A": 1.0,
+            "Hex": "2A2B2B"
+          },
+          "ExpressionGUID": "A15CCC53-417F2511-760A7986-F58660B8"
+        }
+      ]
+    }
+  }
+}

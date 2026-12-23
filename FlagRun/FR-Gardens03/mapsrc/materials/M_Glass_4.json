@@ -1,0 +1,133 @@
+{
+  "name": "M_Glass_4",
+  "target": "/Game/tidu/Gardens/M_Glass_4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/GrenadeLauncher/Textures/general_metal_spec.general_metal_spec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass_4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass_4:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Gardens/M_Glass_4.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_4:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Gardens/M_Glass_4.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_4:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Gardens/M_Glass_4.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass_4:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Gardens/M_Glass_4.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "30A6E45A-42B49EEA-DE4E3187-1C0E546E"
+    }
+  }
+}

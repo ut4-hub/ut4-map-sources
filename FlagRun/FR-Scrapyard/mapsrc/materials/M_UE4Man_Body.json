@@ -1,0 +1,243 @@
+{
+  "name": "M_UE4Man_Body",
+  "target": "/Game/Mannequin/Character/Materials/M_UE4Man_Body",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mannequin/Character/Textures/UE4_Mannequin__normals.UE4_Mannequin__normals",
+    "/Game/Mannequin/Character/Textures/UE4_Mannequin_MAT_MASKA.UE4_Mannequin_MAT_MASKA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_UE4Man_Body",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Masked",
+      "MaterialDecalResponse": "MDR_None",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 992,
+      "EditorY": 1440,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UE4Man_Body:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_UE4Man_Body:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_UE4Man_Body:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_UE4Man_Body:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UE4Man_Body:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8EDB22FA-46340DE8-3359609B-697BC94E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_NormalBlend'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_NormalBlend"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8FF8C122-41F10604-91248989-192D4060",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_GlossyBlack_Latex_UE4'",
+            "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/MaterialLayers/ML_GlossyBlack_Latex_UE4.2"
+          }
+        },
+        {
+          "StateId": "604D479F-4D5086A9-AAD7BBB0-B1E15D43",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_SoftMetal_UE4'",
+            "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/MaterialLayers/ML_SoftMetal_UE4.2"
+          }
+        },
+        {
+          "StateId": "0D0B5921-4472090A-638D51B4-8C188EFF",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Plastic_Shiny_Beige'",
+            "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/MaterialLayers/ML_Plastic_Shiny_Beige.0"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "32901BA5-4911C4EA-46D19997-AD91498D",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Plastic_Shiny_Beige_LOGO'",
+            "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/MaterialLayers/ML_Plastic_Shiny_Beige_LOGO.1"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "E12B4331-4E53067B-8E8E8194-54F52C13"
+    }
+  }
+}

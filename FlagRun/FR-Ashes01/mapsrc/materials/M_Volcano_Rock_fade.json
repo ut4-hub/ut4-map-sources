@@ -1,0 +1,158 @@
+{
+  "name": "M_Volcano_Rock_fade",
+  "target": "/Game/tidu/volcano/M_Volcano_Rock_fade",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_pebbles.shell_pebbles",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_rock_mask.shell_rock_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Volcano_Rock_fade",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "EditorX": -752,
+      "EditorY": -80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Volcano_Rock_fade:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Volcano_Rock_fade:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Volcano_Rock_fade:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Volcano_Rock_fade:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Volcano_Rock_fade:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Volcano_Rock_fade:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Volcano_Rock_fade:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Volcano_Rock_fade:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Volcano_Rock_fade:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Volcano_Rock_fade:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Volcano_Rock_fade:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Volcano_Rock_fade:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/volcano/M_Volcano_Rock_fade.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "388DD327-470DA3C9-260346B3-D09DB09C"
+    }
+  }
+}

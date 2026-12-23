@@ -1,0 +1,88 @@
+{
+  "name": "mm_decoPattern_02_1",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/mm_decoPattern_02_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/oldCutyPattern2.oldCutyPattern2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_decoPattern_02_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": -16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'mm_decoPattern_02_1:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/mm_decoPattern_02_1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_decoPattern_02_1:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/mm_decoPattern_02_1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'mm_decoPattern_02_1:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/mm_decoPattern_02_1.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'mm_decoPattern_02_1:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/mm_decoPattern_02_1.4"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B065F75C-4FC872E8-5550DCAD-A65A77AE"
+    }
+  }
+}

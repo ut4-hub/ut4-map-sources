@@ -1,0 +1,128 @@
+{
+  "name": "M_BlowingRibbon",
+  "target": "/Game/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Textures/Noise/T_TilingNoise16.T_TilingNoise16"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BlowingRibbon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithBeamTrails": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BlowingRibbon:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingRibbon:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingRibbon:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingRibbon:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BlowingRibbon:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BlowingRibbon:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingRibbon:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingRibbon:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingRibbon:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_BlowingRibbon:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Windblown/Materials/M_BlowingRibbon.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1DE30DB6-49B3E862-6480F389-87EAE758"
+    }
+  }
+}

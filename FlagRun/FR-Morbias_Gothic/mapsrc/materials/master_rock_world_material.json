@@ -1,0 +1,822 @@
+{
+  "name": "master_rock_world_material",
+  "target": "/Game/ProceduralNaturePack/Materials/master_rock_world_material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ProceduralNaturePack/Textures/clouds.clouds",
+    "/Game/ProceduralNaturePack/Textures/moss_bsm.moss_bsm",
+    "/Game/ProceduralNaturePack/Textures/moss_nrm.moss_nrm",
+    "/Game/ProceduralNaturePack/Textures/moss_rgm.moss_rgm",
+    "/Game/ProceduralNaturePack/Textures/rock-a_ao.rock-a_ao",
+    "/Game/ProceduralNaturePack/Textures/rock-a_bsm.rock-a_bsm",
+    "/Game/ProceduralNaturePack/Textures/rock-a_nrm.rock-a_nrm",
+    "/Game/ProceduralNaturePack/Textures/rock-a_plx.rock-a_plx",
+    "/Game/ProceduralNaturePack/Textures/rock-a_rgm.rock-a_rgm",
+    "/Game/ProceduralNaturePack/Textures/rock_tiling_bsm-2.rock_tiling_bsm-2",
+    "/Game/ProceduralNaturePack/Textures/rock_tiling_nrm-2.rock_tiling_nrm-2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "master_rock_world_material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 4336,
+      "EditorY": -192,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.30"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.62"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.64"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_rock_world_material:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.49"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_rock_world_material:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_rock_world_material:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_rock_world_material:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'master_rock_world_material:MaterialExpressionTextureObjectParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'master_rock_world_material:MaterialExpressionTextureObjectParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'master_rock_world_material:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'master_rock_world_material:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'master_rock_world_material:MaterialExpressionTextureObject_5'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.40"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.32"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_rock_world_material:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.59"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'master_rock_world_material:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.60"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_rock_world_material:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'master_rock_world_material:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_rock_world_material:MaterialExpressionStaticSwitchParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_rock_world_material:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/ProceduralNaturePack/Materials/master_rock_world_material.16"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BDE9D409-422FE20E-2113E293-7EB6B2FE"
+    }
+  }
+}

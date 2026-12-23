@@ -1,0 +1,119 @@
+{
+  "name": "M_Fence01",
+  "target": "/Game/scifi_kitbash/materials/M_Fence01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/scifi_kitbash/textures/T_Fence01_AO.T_Fence01_AO",
+    "/Game/scifi_kitbash/textures/T_Fence01_BC.T_Fence01_BC",
+    "/Game/scifi_kitbash/textures/T_Fence01_N.T_Fence01_N",
+    "/Game/scifi_kitbash/textures/T_Fence01_R.T_Fence01_R",
+    "/Game/scifi_kitbash/textures/T_Fence_M.T_Fence_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fence01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fence01:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Fence01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fence01:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Fence01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fence01:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Fence01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fence01:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Fence01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fence01:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Fence01.5"
+        }
+      ],
+      "StateId": "7080D15E-40703D3B-5F8C819D-B8215057"
+    }
+  }
+}

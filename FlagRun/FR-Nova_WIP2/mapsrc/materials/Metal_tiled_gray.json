@@ -1,0 +1,163 @@
+{
+  "name": "Metal_tiled_gray",
+  "target": "/Game/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_Wall_02_D.T_FFA_Wall_02_D",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_Wall_02_M.T_FFA_Wall_02_M",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_Wall_02_N.T_FFA_Wall_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_tiled_gray",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_51",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_74",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_25",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_80'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_81'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_tiled_gray:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_tiled_gray:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_tiled_gray:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_gray:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_tiled_gray:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal_tiled_gray.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AA8A9CBE-439D9A37-74EC8C87-12CD1714"
+    }
+  }
+}

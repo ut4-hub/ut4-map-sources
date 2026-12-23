@@ -1,0 +1,105 @@
+{
+  "name": "HW_RallyTrim",
+  "target": "/Game/tidu/FR_ForestRuins/HW_RallyTrim",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall02_Tiling_A.T_Chill_StoneWall02_Tiling_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_CastleStone_Trim01_A.T_CastleStone_Trim01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_CastleStone_Trim01_M.T_CastleStone_Trim01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_CastleStone_Trim01_N.T_CastleStone_Trim01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HW_RallyTrim",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_RallyTrim:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_RallyTrim.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_RallyTrim:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_RallyTrim.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_RallyTrim:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_RallyTrim.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_RallyTrim:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_RallyTrim.4"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0B03B47D-42F676B7-4C479889-2EA804DB"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "M_Rockstairs_Inst",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Rockstairs_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_RockStairs_N.T_RockStairs_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rockstairs_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Cliffs_Inst'",
+        "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs_Inst.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "maskBrightness",
+          "ParameterValue": 3.5,
+          "ExpressionGUID": "74D36F46-4C443404-FDD47393-678CB944"
+        },
+        {
+          "ParameterName": "maskContrast",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "AAB79B9A-4A7243E1-B2F5769A-4FDE005F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RockStairs_N'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_RockStairs_N.0"
+          },
+          "ExpressionGUID": "8CB12EA7-49904C26-61E7A694-FD33C473"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SandColor",
+          "ParameterValue": {
+            "R": 0.327587,
+            "G": 0.242062,
+            "B": 0.130649,
+            "A": 1.0,
+            "Hex": "9B8765"
+          },
+          "ExpressionGUID": "3C271CD8-48199441-0B34FF83-BDF44C9C"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

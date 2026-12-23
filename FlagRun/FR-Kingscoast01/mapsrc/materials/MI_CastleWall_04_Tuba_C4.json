@@ -1,0 +1,155 @@
+{
+  "name": "MI_CastleWall_04_Tuba_C4",
+  "target": "/Game/tidu/2026_Kingscoast/MI_CastleWall_04_Tuba_C4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_A.T_Castle_Stone_Floor05_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_H.T_Castle_Stone_Floor05_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_N.T_Castle_Stone_Floor05_N",
+    "/Game/RestrictedAssets/Environments/Tuba/Textures/Sand_02_N.Sand_02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CastleWall_04_Tuba_C4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_BridgeStone_MASTER_Tuba'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_BridgeStone_MASTER_Tuba"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "Plaster BlendSharpness",
+          "ParameterValue": 0.157215,
+          "ExpressionGUID": "A21CCC02-4FB1DCF2-866928A1-68914414"
+        },
+        {
+          "ParameterName": "Plaster Heightmap Strength",
+          "ParameterValue": 6.462551,
+          "ExpressionGUID": "CD1A7B74-48E09269-543BFC83-7E36FA85"
+        },
+        {
+          "ParameterName": "PlasterTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0C1C4EDF-4E7D7604-210A57AC-2271067C"
+        },
+        {
+          "ParameterName": "Sand BlendSharpness",
+          "ParameterValue": -2.828836,
+          "ExpressionGUID": "F3909CB8-4A941581-CA9B299E-F22176F9"
+        },
+        {
+          "ParameterName": "SandTiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "DCA81C0A-4B27D70B-55EA99AE-511FC926"
+        },
+        {
+          "ParameterName": "UV_Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D042C87A-46734DF7-200385A8-E84CFD33"
+        },
+        {
+          "ParameterName": "Stone01_RoughnessMax",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "F4226F9D-4F7CD136-8617C0B9-54D1C133"
+        },
+        {
+          "ParameterName": "Stone01_RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "6A65CE8D-4007CD49-8ACECFB1-26CD673B"
+        },
+        {
+          "ParameterName": "PlasterRoughnessMAX",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5AF5157D-4D8BA9D8-A5C564A9-4EA7479E"
+        },
+        {
+          "ParameterName": "PlasterRoughnessMin",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "A21FE4BE-41CD523E-57DB23B6-DBAEBC01"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_Floor05_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_A"
+          },
+          "ExpressionGUID": "D45C05A6-475B4C94-A88A5ABC-B2FC5D05"
+        },
+        {
+          "ParameterName": "HeightMap01",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_Floor05_H'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_H"
+          },
+          "ExpressionGUID": "7B81B192-48CF4BB2-AED950B8-3A8EF5A5"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Sand_02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Textures/Sand_02_N"
+          },
+          "ExpressionGUID": "05557FEC-403B7578-2EB63DBE-287E0E18"
+        },
+        {
+          "ParameterName": "NormalMap1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_Floor05_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor05_N"
+          },
+          "ExpressionGUID": "05557FEC-403B7578-2EB63DBE-287E0E18"
+        },
+        {
+          "ParameterName": "Plaster Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D"
+          },
+          "ExpressionGUID": "D45C05A6-475B4C94-A88A5ABC-B2FC5D05"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Stone01_Tint",
+          "ParameterValue": {
+            "R": 0.423767,
+            "G": 0.425,
+            "B": 0.371748,
+            "A": 1.0,
+            "Hex": "AEAFA4"
+          },
+          "ExpressionGUID": "72236FD5-448FFEFF-6BEE9D89-D43FFF95"
+        },
+        {
+          "ParameterName": "Plaster01_Tint",
+          "ParameterValue": {
+            "R": 0.605,
+            "G": 0.553291,
+            "B": 0.493075,
+            "A": 1.0,
+            "Hex": "CCC4BB"
+          },
+          "ExpressionGUID": "F8BDB1DD-4FB7D6D8-57C7BF80-3A9FCEA1"
+        }
+      ]
+    }
+  }
+}

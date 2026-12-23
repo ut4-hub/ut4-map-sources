@@ -1,0 +1,112 @@
+{
+  "name": "Rock6_Mat",
+  "target": "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Rock6_Mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Rock6_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_54"
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Rock6_Mat:MaterialExpressionMaterialFunctionCall_54'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Rock6_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Rock6_Mat:MaterialExpressionMaterialFunctionCall_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Rock6_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Rock6_Mat:MaterialExpressionScalarParameter_65'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Rock6_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Rock6_Mat:MaterialExpressionMaterialFunctionCall_55'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Rock6_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Rock6_Mat:MaterialExpressionMaterialFunctionCall_57'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Rock6_Mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "97BCBB78-40C72EB6-FBD0B3B7-067DC507",
+          "Function": {
+            "ObjectName": "MaterialFunction'Rock6'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Functions/Rock6.7"
+          }
+        },
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "BEE451F7-48960B6B-BB56C597-31413032",
+          "Function": {
+            "ObjectName": "MaterialFunction'Moss_rock'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Rocks/Materials/Functions/Moss_rock.3"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "419335AD-41C723B6-E35BBCA1-9710FC22"
+    }
+  }
+}

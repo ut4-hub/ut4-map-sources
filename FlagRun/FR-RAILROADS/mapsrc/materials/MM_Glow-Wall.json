@@ -1,0 +1,74 @@
+{
+  "name": "MM_Glow-Wall",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Projects2/Y2020A-Y2-DP-Production/UnrealTournament/Team4/Fleurkens_Jarno/Materials/MM_Glow-Wall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_Glow-Wall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "GlowScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5369670A-4D8708C3-4B67D7AD-3DB58A70"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.05,
+            "G": 0.05,
+            "B": 0.05,
+            "A": 1.0,
+            "Hex": "3F3F3F"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.187266,
+            "A": 1.0,
+            "Hex": "00FF78"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        },
+        {
+          "ParameterName": "ColorGlow",
+          "ParameterValue": {
+            "R": 0.575,
+            "G": 1.0,
+            "B": 0.68125,
+            "A": 1.0,
+            "Hex": "C8FFD8"
+          },
+          "ExpressionGUID": "9946220C-46EA89AD-A1F86C9F-F045F8E3"
+        }
+      ]
+    }
+  }
+}

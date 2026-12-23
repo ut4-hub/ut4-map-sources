@@ -1,0 +1,233 @@
+{
+  "name": "M_Shell_Water_ocean",
+  "target": "/Game/tidu/meltdown2/M_Shell_Water_ocean",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Water_ocean",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Water"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "EditorX": 2736,
+      "EditorY": 416,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_ocean:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_ocean:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_ocean:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_ocean:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_ocean:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_ocean:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water_ocean:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_ocean:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_ocean.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "39609051-4B0744D0-049797B6-66753CE8"
+    }
+  }
+}

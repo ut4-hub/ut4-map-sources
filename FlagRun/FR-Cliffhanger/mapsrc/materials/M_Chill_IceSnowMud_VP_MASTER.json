@@ -1,0 +1,281 @@
+{
+  "name": "M_Chill_IceSnowMud_VP_MASTER",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Cave_Ice_Noise_D.T_Cave_Ice_Noise_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_IceSnowMud_VP_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 5,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 11,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionScalarParameter_193'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionScalarParameter_194'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionScalarParameter_195'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionScalarParameter_196'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_IceSnowMud_VP_MASTER:MaterialExpressionMaterialFunctionCall_45'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_IceSnowMud_VP_MASTER.7"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7A4B2319-4F355B06-1A3DA782-F7E43C12",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Chill_CleanSnow_JM'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/MaterialLayers/ML_Chill_CleanSnow_JM"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "661406A7-49EC398E-BC4C0687-86876160",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Chill_DirtySnow_JM'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/MaterialLayers/ML_Chill_DirtySnow_JM"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "1F8FBD8D-4B19D769-E883E7A7-84B2F0EF",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Chill_Ice_JM'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/MaterialLayers/ML_Chill_Ice_JM.25"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CC2C841D-40D85E46-3EDCD289-1F7F363A"
+    }
+  }
+}

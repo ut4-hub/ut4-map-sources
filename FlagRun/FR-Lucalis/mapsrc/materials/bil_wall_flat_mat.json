@@ -1,0 +1,55 @@
+{
+  "name": "bil_wall_flat_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_flat_mat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/oldcity_wall_flat_normals.oldcity_wall_flat_normals",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/oldcity_wall_flat_occlusion.oldcity_wall_flat_occlusion"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bil_wall_flat_mat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bil_wall_01_master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "TilingU",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "07DF3730-4CB9A01D-3C85E1A5-6D6445F5"
+        },
+        {
+          "ParameterName": "TilingV",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "4F47E49E-4DA1AD52-7852BCA6-FC3F600F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'oldcity_wall_flat_occlusion'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/oldcity_wall_flat_occlusion.0"
+          },
+          "ExpressionGUID": "ED96CA39-4BE5EA2D-2FF58B9E-F63C629D"
+        },
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'oldcity_wall_flat_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/oldcity_wall_flat_normals.0"
+          },
+          "ExpressionGUID": "F86ECEBA-40D9C07C-3F9587AD-5D60DAAC"
+        }
+      ]
+    }
+  }
+}

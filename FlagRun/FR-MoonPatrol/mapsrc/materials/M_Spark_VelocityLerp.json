@@ -1,0 +1,134 @@
+{
+  "name": "M_Spark_VelocityLerp",
+  "target": "/Game/Effects/Materials/Sparks/M_Spark_VelocityLerp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Noise/T_TilingNoise12.T_TilingNoise12",
+    "/Game/Effects/Textures/Snow/T_Snow01_Packed.T_Snow01_Packed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Spark_VelocityLerp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Spark_VelocityLerp:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Sparks/M_Spark_VelocityLerp.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Spark_VelocityLerp:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Sparks/M_Spark_VelocityLerp.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Spark_VelocityLerp:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Sparks/M_Spark_VelocityLerp.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Spark_VelocityLerp:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Sparks/M_Spark_VelocityLerp.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Spark_VelocityLerp:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Sparks/M_Spark_VelocityLerp.4"
+        }
+      ],
+      "StateId": "18925C42-4D879142-524E3192-1BF9A8B2"
+    }
+  }
+}

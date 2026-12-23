@@ -1,0 +1,62 @@
+{
+  "name": "M_Metal",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Metal",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Metal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Metal:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Metal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Metal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Metal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Metal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Metal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Metal.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5EF002D0-44A507F5-BB3486A8-ED4F323B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Metal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/MF_Metal"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "100FA127-4BDD283F-05FBE59B-58C8DC62"
+    }
+  }
+}

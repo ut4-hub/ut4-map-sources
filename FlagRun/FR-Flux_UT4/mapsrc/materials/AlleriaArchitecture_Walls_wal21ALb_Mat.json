@@ -1,0 +1,107 @@
+{
+  "name": "AlleriaArchitecture_Walls_wal21ALb_Mat",
+  "target": "/Game/madandy/Materials/AlleriaArchitecture_Walls_wal21ALb_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/madandy/Textures/AlleriaArchitecture_Walls_wal21ALb.AlleriaArchitecture_Walls_wal21ALb",
+    "/Game/madandy/Textures/AlleriaArchitecture_Walls_wal21ALb_nrm01_2.AlleriaArchitecture_Walls_wal21ALb_nrm01_2",
+    "/Game/madandy/Textures/GamePlaceholders_BSP_T_HU_Base_BSP_Concrete01_N_4.GamePlaceholders_BSP_T_HU_Base_BSP_Concrete01_N_4"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlleriaArchitecture_Walls_wal21ALb_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AlleriaArchitecture_Walls_wal21ALb_Mat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/AlleriaArchitecture_Walls_wal21ALb_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Walls_wal21ALb_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/AlleriaArchitecture_Walls_wal21ALb_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Walls_wal21ALb_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/AlleriaArchitecture_Walls_wal21ALb_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AlleriaArchitecture_Walls_wal21ALb_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/AlleriaArchitecture_Walls_wal21ALb_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'AlleriaArchitecture_Walls_wal21ALb_Mat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/AlleriaArchitecture_Walls_wal21ALb_Mat.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D26CED84-4897BE76-4F188BAB-AE99B125"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "name": "fog_uv1",
+  "target": "/Game/tidu/FR-Poundhouse/fog_uv1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Smoke_SubUV.T_Smoke_SubUV",
+    "/Game/StarterContent/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "fog_uv1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 224,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'fog_uv1:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/fog_uv1.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fog_uv1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/fog_uv1.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "384841ED-4903D437-667CFC83-906A43CC"
+    }
+  }
+}

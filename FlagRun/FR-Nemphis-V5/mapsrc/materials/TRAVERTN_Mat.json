@@ -1,0 +1,66 @@
+{
+  "name": "TRAVERTN_Mat",
+  "target": "/Game/Assault/Assets/AS-Nemphis/Meshes/TRAVERTN_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assault/Assets/AS-Nemphis/Meshes/TRAVERTN.TRAVERTN",
+    "/Game/StarterContent/Textures/T_Metal_Gold_N.T_Metal_Gold_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TRAVERTN_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TRAVERTN_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Meshes/TRAVERTN_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TRAVERTN_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Meshes/TRAVERTN_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6E6A53C5-4C4E654B-BE1FA298-D58F3DEE"
+    }
+  }
+}

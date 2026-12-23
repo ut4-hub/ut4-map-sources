@@ -1,0 +1,147 @@
+{
+  "name": "rock_decal",
+  "target": "/Game/tidu/meltdown2/rock_decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_thickness.T_Crystal_thickness",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_rock_mask.shell_rock_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "rock_decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormal",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rock_decal:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/rock_decal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'rock_decal:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/rock_decal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'rock_decal:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/rock_decal.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'rock_decal:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/rock_decal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rock_decal:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/rock_decal.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rock_decal:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/rock_decal.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "017EC7B5-490D52BF-BBB68290-4D753B95"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "name": "M_Hose2_DKrk3",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp_D.T_Ramp_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Rubber_Hose_D.T_Rubber_Hose_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Rubber_hose_N.T_Rubber_hose_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Hose2_DKrk3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Rubber'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Rubber"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 1120,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Hose2_DKrk3:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Hose2_DKrk3:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Hose2_DKrk3:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Hose2_DKrk3:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Hose2_DKrk3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Hose2_DKrk3:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Hose2_DKrk3.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "47B9DB1A-4EF00282-EC2C9580-014C8E57"
+    }
+  }
+}

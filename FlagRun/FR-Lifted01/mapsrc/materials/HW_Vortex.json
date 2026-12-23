@@ -1,0 +1,104 @@
+{
+  "name": "HW_Vortex",
+  "target": "/Game/tidu/FR_ForestRuins/HW_Vortex",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Nick/T_BlobShadow.T_BlobShadow",
+    "/Game/RestrictedAssets/Environments/Space/Textures/DetailClouds.DetailClouds",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_shock_nebula_01.T_shock_nebula_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HW_Vortex",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_Vortex:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_Vortex.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_Vortex:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_Vortex.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HW_Vortex:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_Vortex.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HW_Vortex:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_Vortex.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW_Vortex:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_Vortex.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HW_Vortex:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/HW_Vortex.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CC990A77-400E48A6-8B251CB9-B9941F94"
+    }
+  }
+}

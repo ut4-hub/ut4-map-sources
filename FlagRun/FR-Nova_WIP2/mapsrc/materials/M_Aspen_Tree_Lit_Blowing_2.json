@@ -1,0 +1,326 @@
+{
+  "name": "M_Aspen_Tree_Lit_Blowing_2",
+  "target": "/Game/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SoulCity/Environment/Textures/Foliage/T_Foliage_Leaves_D.T_Foliage_Leaves_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Aspen_Tree_Lit_Blowing_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_36",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "TwoSided": true,
+      "NumCustomizedUVs": 3,
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "bFullyRough": true,
+      "EditorX": 320,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Aspen_Tree_Lit_Blowing_2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/Environment/Materials/Foliage/M_Aspen_Tree_Lit_Blowing_2.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B4ADC4F2-4D2EF0CA-0B552EBA-64A49F06"
+    }
+  }
+}

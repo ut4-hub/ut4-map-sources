@@ -1,0 +1,94 @@
+{
+  "name": "M_Shell_Anc_Floor_Snow_A",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Floor_Snow_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_CloudScape_01_Mask.T_CloudScape_01_Mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Anc_Floor_Snow_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Anc_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailMaskPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C5319A2C-4A8C42FA-D9E0E49A-54DB135B"
+        },
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 0.08,
+          "ExpressionGUID": "213A4064-440D96DB-66794F9A-241FC079"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CloudScape_01_Mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_CloudScape_01_Mask"
+          },
+          "ExpressionGUID": "C91E69C8-4890BA1A-AC4F81A8-EF11D771"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'shell_sci_floor_mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask"
+          },
+          "ExpressionGUID": "2B5DFFDD-41376949-FACAA093-FB8816A9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.1081,
+            "G": 0.115,
+            "B": 0.115,
+            "A": 1.0,
+            "Hex": "5C5F5F"
+          },
+          "ExpressionGUID": "17FD3EE6-42BD3009-C4656581-298AB201"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.265,
+            "G": 0.261698,
+            "B": 0.259074,
+            "A": 1.0,
+            "Hex": "8D8C8B"
+          },
+          "ExpressionGUID": "891D1481-4CE7CF46-93B8BF9B-FCFEE6C5"
+        },
+        {
+          "ParameterName": "Detail Color",
+          "ParameterValue": {
+            "R": 0.306091,
+            "G": 0.308318,
+            "B": 0.315,
+            "A": 1.0,
+            "Hex": "969798"
+          },
+          "ExpressionGUID": "F4E1CEBB-464BFD02-C0D7999E-8E50105C"
+        }
+      ]
+    }
+  }
+}

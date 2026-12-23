@@ -1,0 +1,581 @@
+{
+  "name": "M_Industrial_Metal_MASTER",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_01_M.T_Liandri_DoorA_01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_01_N.T_Liandri_DoorA_01_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N.T_Cream_Paint_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Industrial_Metal_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 4160,
+      "EditorY": -144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.48"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_70'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_71'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_72'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_73'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_74'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_75'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_76'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_78'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_79'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_80'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_81'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_82'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_83'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.57"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_84'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_85'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_86'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_88'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_90'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_91'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.45"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.40"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.67"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Metal_MASTER:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Metal_MASTER:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.55"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Metal_MASTER:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Metal_MASTER:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Metal_MASTER:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Metal_MASTER:MaterialExpressionTextureObjectParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Industrial_Metal_MASTER:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.59"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Metal_MASTER:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.62"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Metal_MASTER:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0B3EA328-4C1C6338-0F7FA1BF-B211BB12",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Grime_02'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/ML_Grime_02"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "47506E8D-427AF9CE-590AB1A6-32C73EDE",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Paint_MASTER'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/ML_Paint_MASTER"
+          }
+        },
+        {
+          "StateId": "A8B9AD1C-41583B8A-B27740B5-0DCE8BA3",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Grime_MASTER'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/ML_Grime_MASTER"
+          }
+        },
+        {
+          "StateId": "F72B7EAA-4C769DAD-18BE5AA5-346B9213",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Metal_MASTER'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/ML_Metal_MASTER"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "0586FDA7-4B9396C8-4F4E64AF-8987EA33"
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "name": "M_Liandri_Landscape_MASTER",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_D3.T_Landscape_Crater_D3",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_N3.T_Landscape_Crater_N3",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_N.T_Metal_03_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Liandri_Landscape_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Liandri_Landscape_MASTER:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Liandri_Landscape_MASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Liandri_Landscape_MASTER:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0ABD4716-4357F8BF-0E2AF6A3-6BBC94E0"
+    }
+  }
+}

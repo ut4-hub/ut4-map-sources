@@ -1,0 +1,153 @@
+{
+  "name": "M_Landscape",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Cave_Ice_Noise_D2.T_Cave_Ice_Noise_D2",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/Mud_2_N.Mud_2_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_D.T_ET_Dirt_Gravel_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_N.T_ET_Dirt_Gravel_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 384,
+      "EditorY": 192,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Ground/M_Landscape.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "E876FAAF-475C1B4A-F67B05B0-E37779AF"
+    }
+  }
+}

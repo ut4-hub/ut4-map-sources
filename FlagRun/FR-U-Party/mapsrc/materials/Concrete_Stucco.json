@@ -1,0 +1,114 @@
+{
+  "name": "Concrete_Stucco",
+  "target": "/Game/GSC/UTHats/Concrete_Stucco",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/UTHats/Nat_grid_bump.Nat_grid_bump",
+    "/Game/GSC/UTHats/Stucco.Stucco"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Concrete_Stucco",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Concrete_Stucco:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Concrete_Stucco:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_Stucco:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Concrete_Stucco:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Concrete_Stucco:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Concrete_Stucco:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Concrete_Stucco:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_Stucco:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Concrete_Stucco.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "87AF009B-47D312BF-DBB849A3-EF113E9C"
+    }
+  }
+}

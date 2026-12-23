@@ -1,0 +1,115 @@
+{
+  "name": "Rust_test",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Landscape/Rust_test",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineMaterials/FlatNormal.FlatNormal",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_N3.T_Landscape_Crater_N3",
+    "/Game/RestrictedAssets/Textures/T_Metal_Rust_D.T_Metal_Rust_D",
+    "/Game/RestrictedAssets/Textures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Rust_test",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Landscape_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "23382723-4184A70C-7BBA118E-AD4E3A67"
+        },
+        {
+          "ParameterName": "DetailNormalScale1",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "B41ADE4F-4CC75F6B-9F992BB5-1E6A0F9D"
+        },
+        {
+          "ParameterName": "Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DCA8AC76-4E1730B1-BB660983-8384DE4B"
+        },
+        {
+          "ParameterName": "RoughHi",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "2CF1D83A-407606B0-CB9B57BA-E25A73CB"
+        },
+        {
+          "ParameterName": "RoughLow",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "8F74820E-40E94667-9BA63A83-9D043966"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "9922DFF6-42A16C81-54591FB7-2CC9AD95"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "57916C05-430A61A2-AFE213BD-B829F517"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'FlatNormal'",
+            "ObjectPath": "/Engine/EngineMaterials/FlatNormal"
+          },
+          "ExpressionGUID": "1C63DA15-4592DE58-5C260B94-7758BA05"
+        },
+        {
+          "ParameterName": "Diff",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Rust_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Textures/T_Metal_Rust_D"
+          },
+          "ExpressionGUID": "6FFDC507-4439352C-0F4C50B5-54D4A47E"
+        },
+        {
+          "ParameterName": "MainNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Landscape_Crater_N3'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_N3.0"
+          },
+          "ExpressionGUID": "9C039DF2-419EE0F3-39398CAB-83C5B774"
+        },
+        {
+          "ParameterName": "Norm",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Rust_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Textures/T_Metal_Rust_N"
+          },
+          "ExpressionGUID": "C45287DB-49E2D7C9-4ADB4D95-2E6E4706"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B1A196E3-4E0C6794-965FFF8C-F168BA3D"
+        }
+      ]
+    }
+  }
+}

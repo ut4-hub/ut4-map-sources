@@ -1,0 +1,156 @@
+{
+  "name": "Metal_tiled_masked",
+  "target": "/Game/Materials/Metal_tiled_masked",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Textures/glass_2_mask.glass_2_mask",
+    "/Game/Textures/glass_2_nm.glass_2_nm",
+    "/Game/Textures/T_Fps_Vista_Wall_D.T_Fps_Vista_Wall_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_tiled_masked",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_86",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_87",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_88",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_93",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_masked:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_masked:MaterialExpressionTextureSample_93'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_tiled_masked:MaterialExpressionTextureSample_90'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_tiled_masked:MaterialExpressionVectorParameter_101'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_tiled_masked:MaterialExpressionVectorParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_tiled_masked:MaterialExpressionVectorParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_tiled_masked:MaterialExpressionVectorParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_tiled_masked:MaterialExpressionVectorParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Metal_tiled_masked.8"
+        }
+      ],
+      "StateId": "30B3A64C-444CCED3-EC734DBA-EDCACC36",
+      "LightmassSettings": {
+        "bCastShadowAsMasked": true
+      }
+    }
+  }
+}

@@ -147,6 +147,15 @@ that names those explicitly is more faithful and trivially convertible to glTF l
 | textures (decoded), landscape heights | material **graphs** (only parameters + compiled shaders exist) |
 | material / instance parameters | Blueprint **graphs** (component trees + defaults are in `other/`) |
 
+## Repository size
+
+Text stays in plain git (no LFS). The 124 FlagRun maps are ~700 MB of JSON in the
+work tree and **50 MiB packed**. `map.json` is deterministic (sorted keys, one object
+per line) so a re-export produces a small diff. A single level object over 400 kB
+(landscape proxies, foliage) already goes to the bundle (`level/bsp.json.gz`); if
+checkout size becomes a problem at the scale of the full catalog, per-actor bulk can
+move to the bundle the same way without changing the object model.
+
 ## Versioning
 
 `mapsrc_version` is an integer in every file. A re-export at higher fidelity replaces the

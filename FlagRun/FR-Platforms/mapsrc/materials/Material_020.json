@@ -1,0 +1,143 @@
+{
+  "name": "Material_020",
+  "target": "/Game/Bigmap/Material_020",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Bigmap/CityIntro99/Texture/city_Win-gren2.city_Win-gren2",
+    "/Game/Bigmap/CityIntro99/Texture/city_Win-gren3.city_Win-gren3",
+    "/Game/Bigmap/windows-dubina.windows-dubina",
+    "/Game/RestrictedAssets/Effects/FogSheet/cloudtile.cloudtile"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Material_020",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUseFullPrecision": true,
+      "bUseHQForwardReflections": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 2064,
+      "EditorY": 480,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_020:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/Material_020.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_020:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/Material_020.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_020:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/Material_020.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_020:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/Material_020.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Material_020:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/Material_020.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "851C829E-41113968-327164BE-9C4ADBDF"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "name": "M_Ground01_Master",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_M.T_Mud02_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Ground01_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Mud'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Mud"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_47",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ground01_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Ground01_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ground01_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ground01_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ground01_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ground01_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ground01_Master:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ground01_Master:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ground01_Master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ground01_Master:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ground01_Master:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ground01_Master:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ground01_Master:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ground01_Master:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ground01_Master:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_Ground01_Master.15"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E4263A46-47CCCE2A-F60E7C89-4490596A"
+    }
+  }
+}

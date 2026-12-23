@@ -1,0 +1,132 @@
+{
+  "name": "M_WaterFalls_New2",
+  "target": "/Game/tidu/Hornwood04/Materials/M_WaterFalls_New2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_TilingNoise03.T_TilingNoise03",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_01.T_FallingWater_01",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_02.T_FallingWater_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterFalls_New2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.751605,
+        "G": 1.0,
+        "B": 0.833986,
+        "A": 1.0,
+        "Hex": "E1FFEC"
+      },
+      "bUsedWithParticleSprites": true,
+      "EditorX": 512,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WaterFalls_New2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WaterFalls_New2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WaterFalls_New2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFalls_New2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WaterFalls_New2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WaterFalls_New2.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9126277A-46A2EA0C-B31AC09B-74B6F80B"
+    }
+  }
+}

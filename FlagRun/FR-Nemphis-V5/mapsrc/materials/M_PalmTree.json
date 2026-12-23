@@ -1,0 +1,615 @@
+{
+  "name": "M_PalmTree",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_PalmTree",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_BigNormal_N.T_BigNormal_N",
+    "/Game/VehiculeGame/Assets/Texture/T_PalmTree_D.T_PalmTree_D",
+    "/Game/VehiculeGame/Assets/Texture/T_PalmTree_M.T_PalmTree_M",
+    "/Game/VehiculeGame/Assets/Texture/T_PalmTree_N.T_PalmTree_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PalmTree",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_18",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_36",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bEnableResponsiveAA": true,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 256,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PalmTree:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PalmTree:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_PalmTree:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PalmTree:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.32"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PalmTree:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_PalmTree:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PalmTree:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PalmTree:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PalmTree:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PalmTree:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PalmTree:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PalmTree:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PalmTree:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_PalmTree.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D73419CC-45B5A856-12494BA7-507EFAA7",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_TreeData'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_TreeData.5"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "8189A4A8-40E739E1-E4FFE09C-1092124E",
+          "Function": {
+            "ObjectName": "MaterialFunction'AddComponents'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/AddComponents.0"
+          }
+        },
+        {
+          "StateId": "177BEF3D-4991CBB1-8250C889-7B22BF3F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SmoothThreshold'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SmoothThreshold.0"
+          }
+        },
+        {
+          "StateId": "9FCEC4B5-4A0932AC-4AE71EBC-EE6B2DDE",
+          "Function": {
+            "ObjectName": "MaterialFunction'TreeAnimationSines'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/PivotPainter/TreeAnimationSines.4"
+          }
+        },
+        {
+          "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine"
+          }
+        },
+        {
+          "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine"
+          }
+        },
+        {
+          "StateId": "D73419CC-45B5A856-12494BA7-507EFAA7",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_TreeData'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_TreeData.5"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "8189A4A8-40E739E1-E4FFE09C-1092124E",
+          "Function": {
+            "ObjectName": "MaterialFunction'AddComponents'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/AddComponents.0"
+          }
+        },
+        {
+          "StateId": "D73419CC-45B5A856-12494BA7-507EFAA7",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_TreeData'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_TreeData.5"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "8189A4A8-40E739E1-E4FFE09C-1092124E",
+          "Function": {
+            "ObjectName": "MaterialFunction'AddComponents'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/AddComponents.0"
+          }
+        },
+        {
+          "StateId": "D73419CC-45B5A856-12494BA7-507EFAA7",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_TreeData'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_TreeData.5"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "8189A4A8-40E739E1-E4FFE09C-1092124E",
+          "Function": {
+            "ObjectName": "MaterialFunction'AddComponents'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/AddComponents.0"
+          }
+        }
+      ],
+      "StateId": "230106BF-4CBE5A2E-85DCF6A6-8DB6647F"
+    }
+  }
+}

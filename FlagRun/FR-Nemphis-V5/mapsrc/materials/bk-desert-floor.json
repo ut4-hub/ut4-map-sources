@@ -1,0 +1,58 @@
+{
+  "name": "bk-desert-floor",
+  "target": "/Game/Assault/Assets/AS-Nemphis/Materials/bk-desert-floor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor04a_A.T_Castle_Stone_Floor04a_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor04a_N.T_Castle_Stone_Floor04a_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-desert-floor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Bridge_Tim_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_Bridge_Tim_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_Floor04a_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor04a_A"
+          },
+          "ExpressionGUID": "31DFB087-42192724-C329A4BE-63ED7186"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_Floor04a_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor04a_N"
+          },
+          "ExpressionGUID": "017078F9-4BEF4C56-922BABAE-62CBEEFC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.65,
+            "G": 0.437975,
+            "B": 0.209676,
+            "A": 1.0,
+            "Hex": "D3B17E"
+          },
+          "ExpressionGUID": "C3C7C987-4369EADC-906D86B2-37AD7765"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "M_ramp_plane_rk_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_ramp_plane_rk_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp_Plane_D.T_Ramp_Plane_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp_Plane_N.T_Ramp_Plane_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N.T_Metal_01_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ramp_plane_rk_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_ramp_plane_rk'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_ramp_plane_rk"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Roughness Strength",
+          "ParameterValue": 1.2852949,
+          "ExpressionGUID": "C2A4B3D1-4BC21708-61349B85-BC6FA9EF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "2nd Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D"
+          },
+          "ExpressionGUID": "11E109AC-41CC87B7-53900989-DBE7A6D3"
+        },
+        {
+          "ParameterName": "Detail Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N"
+          },
+          "ExpressionGUID": "DF3F4D8F-4763CE2D-B078D195-E6A37C95"
+        },
+        {
+          "ParameterName": "Main Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ramp_Plane_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp_Plane_D"
+          },
+          "ExpressionGUID": "1866F8FF-4701DF65-F650E1A2-F47FD79A"
+        },
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ramp_Plane_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp_Plane_N"
+          },
+          "ExpressionGUID": "91B5C4E0-4D9EA72C-C16B029C-C66DDB69"
+        },
+        {
+          "ParameterName": "Main Rough Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "327E4CDA-41AADA56-597DDDB0-46D582A3"
+        }
+      ]
+    }
+  }
+}

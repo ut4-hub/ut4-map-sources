@@ -1,0 +1,79 @@
+{
+  "name": "M_SplashDisc_Inst",
+  "target": "/Game/Effects/Materials/Water/M_SplashDisc_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Effects/Textures/Water/T_SplashDisc_N.T_SplashDisc_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SplashDisc_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MeshEmitWater_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ColorFresnelExponent",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "8B02FE0D-432C202C-77E4F8A1-5D3D4CA0"
+        },
+        {
+          "ParameterName": "CubeMapBrightness",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "55105E50-4F1C7CD8-72B323B4-4B4EE1D9"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "6C27E232-4EB44858-60FB1E9D-E46AA242"
+        },
+        {
+          "ParameterName": "RefractFresnelExponent",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "F39E8A41-4B81A76A-4B425B8A-54D1F55C"
+        },
+        {
+          "ParameterName": "RefractScale",
+          "ParameterValue": 1.581429,
+          "ExpressionGUID": "CF05CBC6-4BCC4EFA-35F596BB-11A653B2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SplashDisc_N'",
+            "ObjectPath": "UnrealTournament/Content/Effects/Textures/Water/T_SplashDisc_N.0"
+          },
+          "ExpressionGUID": "97F72D9B-41F18B9F-73C0D797-80BB0045"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 0.048673,
+            "G": 0.048673,
+            "B": 0.048673,
+            "A": 1.0,
+            "Hex": "3E3E3E"
+          },
+          "ExpressionGUID": "1EC21364-408AB1B8-CA406593-E7807BA7"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

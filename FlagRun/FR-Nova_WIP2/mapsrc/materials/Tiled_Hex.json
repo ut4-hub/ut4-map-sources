@@ -1,0 +1,157 @@
+{
+  "name": "Tiled_Hex",
+  "target": "/Game/CustomContent/Materials/Tiled_Hex",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ShooterDemoAssets/Environment/Textures/glass_2_mask.glass_2_mask",
+    "/Game/ShooterDemoAssets/Environment/Textures/glass_2_nm.glass_2_nm",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_ConcreteGroundPlane_01_N.T_FFA_ConcreteGroundPlane_01_N",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_Fps_Vista_Wall_D.T_Fps_Vista_Wall_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tiled_Hex",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiled_Hex:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiled_Hex:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiled_Hex:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiled_Hex:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiled_Hex:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiled_Hex:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tiled_Hex:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tiled_Hex:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tiled_Hex:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tiled_Hex:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Tiled_Hex.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "265F2681-447A6F1F-75DD7699-64879A60"
+    }
+  }
+}

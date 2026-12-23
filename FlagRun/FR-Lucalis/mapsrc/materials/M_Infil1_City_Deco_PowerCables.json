@@ -1,0 +1,198 @@
+{
+  "name": "M_Infil1_City_Deco_PowerCables",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Mesh/T_City_AboveGround_Railing_N.T_City_AboveGround_Railing_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Mesh/T_Infil1_City_Deco_Power_Box_D.T_Infil1_City_Deco_Power_Box_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Mesh/T_Infil1_City_Deco_Power_Box_N.T_Infil1_City_Deco_Power_Box_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_City_Deco_PowerCables",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 496,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Deco_PowerCables:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Deco_PowerCables:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Deco_PowerCables:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Deco_PowerCables:MaterialExpressionMaterialFunctionCall_123'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Deco_PowerCables:MaterialExpressionMaterialFunctionCall_97'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Deco_PowerCables:MaterialExpressionMaterialFunctionCall_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Deco_PowerCables:MaterialExpressionMaterialFunctionCall_126'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/M_Infil1_City_Deco_PowerCables.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "9072A412-4FACFC74-3D9841B4-C8310596",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Painted_03'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Painted_03.2"
+          }
+        },
+        {
+          "StateId": "3566DBFB-4EFA7867-14F0A69F-6FEE9E83",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Base_Light'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Base_Light.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "452F4716-4BDBC8E3-EADB3899-F5ABC459"
+    }
+  }
+}

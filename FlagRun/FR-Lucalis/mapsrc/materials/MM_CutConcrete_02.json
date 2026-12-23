@@ -1,0 +1,74 @@
+{
+  "name": "MM_CutConcrete_02",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MM_CutConcrete_02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_ConcreteSlab_500x250Broken_M.T_ConcreteSlab_500x250Broken_M",
+    "/Game/RestrictedAssets/Environments/Textures/Concrete/CutConcrete_N.CutConcrete_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_CutConcrete_02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteSlab_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/M_ConcreteSlab_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3AA7807D-454DA426-BF74EFA8-F9D0A278"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ConcreteSlab_500x250Broken_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_ConcreteSlab_500x250Broken_M.0"
+          },
+          "ExpressionGUID": "244BCA21-4441036F-0D37BE81-DFE1EFF1"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CutConcrete_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Concrete/CutConcrete_N.0"
+          },
+          "ExpressionGUID": "DB414C05-4233D0A0-D66298B1-320310F9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 1.5,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "C09C069E-448D3E9D-971D9498-E4D3F5D3"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.8,
+            "G": 0.79704,
+            "B": 0.792,
+            "A": 1.0,
+            "Hex": "E8E7E6"
+          },
+          "ExpressionGUID": "3CBE1345-48F43CD9-86505196-D9DD5726"
+        }
+      ]
+    }
+  }
+}

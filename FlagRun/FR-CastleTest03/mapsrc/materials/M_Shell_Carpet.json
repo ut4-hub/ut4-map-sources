@@ -1,0 +1,92 @@
+{
+  "name": "M_Shell_Carpet",
+  "target": "/Game/tidu/FR_CastleTest01/M_Shell_Carpet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Carpet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -544,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Carpet:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Carpet.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Carpet:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Carpet.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Carpet:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Carpet.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Carpet:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Carpet.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "93F3F688-49A68557-BF219E93-9095ED5C"
+    }
+  }
+}

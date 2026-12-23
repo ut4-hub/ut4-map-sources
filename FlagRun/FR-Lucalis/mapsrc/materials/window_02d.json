@@ -1,0 +1,114 @@
+{
+  "name": "window_02d",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/window_02d",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01c.T_RB_PlankMask_01c",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_Tile_WindowBars_02_N.T_Tile_WindowBars_02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/T_WindowParallax_details.T_WindowParallax_details"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "window_02d",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GlassGrid_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Clean Roughness",
+          "ParameterValue": 0.058178,
+          "ExpressionGUID": "FCE238E8-451913C0-BBD0DEB6-706E2500"
+        },
+        {
+          "ParameterName": "Dirty Roughness",
+          "ParameterValue": 0.073394,
+          "ExpressionGUID": "7501BA7C-4F35FD43-D51B7188-C27C6999"
+        },
+        {
+          "ParameterName": "Tile X",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F4E73755-4925EE26-E3EEB4B3-E1FAEEA8"
+        },
+        {
+          "ParameterName": "Tile Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A09E26EA-4B6AD55A-39446D89-26BC5317"
+        },
+        {
+          "ParameterName": "GlassBrightness",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "62F8E4FF-4BD757D8-F9FA5396-2CA053B0"
+        },
+        {
+          "ParameterName": "InteriorBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "9EF85AFB-4FB2A4A3-F7F22899-34D1D625"
+        },
+        {
+          "ParameterName": "Lightscale",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BAEC93A4-4F7C3F22-E4D4B780-435A7D99"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "GlowMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowParallax_details'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/T_WindowParallax_details.0"
+          },
+          "ExpressionGUID": "3FBA0E06-401BC8A1-8C85F09B-8B0D2DC1"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_WindowBars_02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_Tile_WindowBars_02_N.0"
+          },
+          "ExpressionGUID": "1F48F6DB-4F24ED30-48B8AB99-8F247F90"
+        },
+        {
+          "ParameterName": "Tile Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RB_PlankMask_01c'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01c.0"
+          },
+          "ExpressionGUID": "6CDF56F6-4CA90DD2-8200CFB3-11A6761B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Glass Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.755394,
+            "B": 0.505126,
+            "A": 1.0,
+            "Hex": "FFE2BD"
+          },
+          "ExpressionGUID": "F05E99C7-45CA00C7-5FB0079E-09AF9C87"
+        },
+        {
+          "ParameterName": "Metal Color",
+          "ParameterValue": {
+            "R": 3.436547,
+            "G": 3.359588,
+            "B": 3.350633,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "CAA5EC00-4EE84E1B-B83184AC-6D07C99C"
+        }
+      ]
+    }
+  }
+}

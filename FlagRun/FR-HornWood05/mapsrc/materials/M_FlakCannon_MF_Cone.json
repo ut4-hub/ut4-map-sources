@@ -1,0 +1,80 @@
+{
+  "name": "M_FlakCannon_MF_Cone",
+  "target": "/Game/RestrictedAssets/Weapons/LinkGun/Materials/M_FlakCannon_MF_Cone",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_EFX_Energy_Tile_2.T_EFX_Energy_Tile_2",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_FX_VehicleSpawnDist.T_FX_VehicleSpawnDist",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_WP_Bio_Splat_Splash_M.T_WP_Bio_Splat_Splash_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FlakCannon_MF_Cone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_25",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": -272,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon_MF_Cone:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/LinkGun/Materials/M_FlakCannon_MF_Cone.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon_MF_Cone:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/LinkGun/Materials/M_FlakCannon_MF_Cone.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon_MF_Cone:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/LinkGun/Materials/M_FlakCannon_MF_Cone.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "14EE54A8-4BC382E0-EC32398F-6AEF6DE0"
+    }
+  }
+}

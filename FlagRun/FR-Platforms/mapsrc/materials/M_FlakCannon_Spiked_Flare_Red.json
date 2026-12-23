@@ -1,0 +1,61 @@
+{
+  "name": "M_FlakCannon_Spiked_Flare_Red",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Materials/M_FlakCannon_Spiked_Flare_Red",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_EFX_Flare_Spiked_Red_01.T_EFX_Flare_Spiked_Red_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FlakCannon_Spiked_Flare_Red",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon_Spiked_Flare_Red:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Materials/M_FlakCannon_Spiked_Flare_Red.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "9240C6CA-4D74B91B-0E3C6F84-4DA7BD40"
+    }
+  }
+}

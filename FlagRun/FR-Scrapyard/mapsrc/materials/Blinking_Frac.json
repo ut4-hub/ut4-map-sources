@@ -1,0 +1,55 @@
+{
+  "name": "Blinking_Frac",
+  "target": "/Game/GSC/Materials/Blinking_Frac",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Blinking_Frac",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Blinking_Frac:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Blinking_Frac.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Blinking_Frac:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Blinking_Frac.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "87C7B094-484987A7-B1FCE9B9-3BC7F1D0"
+    }
+  }
+}

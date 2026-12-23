@@ -1,0 +1,144 @@
+{
+  "name": "T_Infil1_Metal_Dark_D_Mat",
+  "target": "/Game/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Dark_D.T_Infil1_Metal_Dark_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Dark_N.T_Infil1_Metal_Dark_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_02_D.T_Infil1_Metal_Rust_02_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_02_N.T_Infil1_Metal_Rust_02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_Blends_02_M.T_Infil1_Metal_Rust_Blends_02_M",
+    "/Game/tidu/Cold/ShippingContainer/container_ao.container_ao"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Infil1_Metal_Dark_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 960,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_Infil1_Metal_Dark_D_Mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Cold/ShippingContainer/T_Infil1_Metal_Dark_D_Mat.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2A61C77B-4642813A-A52C9997-3CF64D83",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_MatLayerBlend_BakedAO'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/MaterialLayers/MF_MatLayerBlend_BakedAO"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "8E51FDDD-4FA820CA-459444AB-2B1674F1"
+    }
+  }
+}

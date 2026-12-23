@@ -1,0 +1,76 @@
+{
+  "name": "GBG_GBJ_Liquid_PurpleGLow",
+  "target": "/Game/RestrictedAssets/mmGBGSet/texture/GBG_GBJ_Liquid_PurpleGLow",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "GBG_GBJ_Liquid_PurpleGLow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "ShadingModel": "MSM_ClearCoat",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21"
+      },
+      "EditorX": 752,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GBG_GBJ_Liquid_PurpleGLow:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_GBJ_Liquid_PurpleGLow.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FAD7E45-4AE25A09-8A87E395-D4436BC4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pickup_Sheen'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/MF_Pickup_Sheen"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "FF32A0C1-46F250EE-7FA3308B-075CA998"
+    }
+  }
+}

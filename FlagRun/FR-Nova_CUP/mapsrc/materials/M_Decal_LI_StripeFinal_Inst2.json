@@ -1,0 +1,63 @@
+{
+  "name": "M_Decal_LI_StripeFinal_Inst2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Decals/M_Decal_LI_StripeFinal_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Stripes_rkD.T_Stripes_rkD"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_LI_StripeFinal_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Decal_LI_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Decals/M_Decal_LI_Inst"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "2262BE04-4B8268B3-B5ABB785-B3461BDD"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BC5C5554-442F21C7-86AB2B82-5E76B8FD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DecalTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stripes_rkD'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Stripes_rkD"
+          },
+          "ExpressionGUID": "6EAB4104-4499F10C-07478D9C-7EA39B63"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.705,
+            "G": 0.284122,
+            "B": 0.085161,
+            "A": 1.0,
+            "Hex": "DB9152"
+          },
+          "ExpressionGUID": "49881FAF-4584B745-2BC44D80-259215B1"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

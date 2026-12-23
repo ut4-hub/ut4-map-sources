@@ -1,0 +1,92 @@
+{
+  "name": "M_Cave_WarSpoils_AxeMace",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/WarSpoils/M_Cave_WarSpoils_AxeMace",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/WarSpoils/T_Cave_WarSpoils_AxeMace_D.T_Cave_WarSpoils_AxeMace_D",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/WarSpoils/T_Cave_WarSpoils_AxeMace_N.T_Cave_WarSpoils_AxeMace_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/WarSpoils/T_Cave_WarSpoils_DamageTile_N.T_Cave_WarSpoils_DamageTile_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_WarSpoils_AxeMace",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_WarSpoils_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/WarSpoils/M_Cave_WarSpoils_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detailnormaldepth",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "2F7F2E81-4824CDE2-99411581-BBFB77BA"
+        },
+        {
+          "ParameterName": "Detailnormaltile",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "22413A8E-48CF2C20-8B74D58D-D964B435"
+        },
+        {
+          "ParameterName": "SpecPower",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "A3217493-4C023F6E-4E5AB2AD-8873FC2A"
+        },
+        {
+          "ParameterName": "SpecStrengthMod",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "A4DD4658-45AEB8DD-754EA3BD-6A27FBCB"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_WarSpoils_DamageTile_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/WarSpoils/T_Cave_WarSpoils_DamageTile_N.0"
+          },
+          "ExpressionGUID": "49D874B9-4F319A84-4EE67595-5380ABC1"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_WarSpoils_AxeMace_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/WarSpoils/T_Cave_WarSpoils_AxeMace_D.0"
+          },
+          "ExpressionGUID": "8D75D758-48F3FC81-A30F0684-219C8056"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_WarSpoils_AxeMace_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/WarSpoils/T_Cave_WarSpoils_AxeMace_N.0"
+          },
+          "ExpressionGUID": "C374484D-4A02E40E-260DE89F-166FEA75"
+        },
+        {
+          "ParameterName": "Normal2",
+          "ParameterValue": null,
+          "ExpressionGUID": "D8A34AC6-4D810003-83CFCC8F-EEED9985"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": null,
+          "ExpressionGUID": "ABBD2EE3-41BAF886-013064AF-B76ABE86"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MetalHue",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.5,
+            "A": 0.125,
+            "Hex": "1FBCBCBC"
+          },
+          "ExpressionGUID": "80AE1C36-439EE986-ACF9F295-FE901F7E"
+        }
+      ]
+    }
+  }
+}

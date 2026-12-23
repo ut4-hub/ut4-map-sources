@@ -1,0 +1,100 @@
+{
+  "name": "RallyActiveRing_Mat2",
+  "target": "/Game/tidu/2026_Kingscoast/RallyActiveRing_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient.TeamDeco_Gradient",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Patterns/T_Tiger.T_Tiger"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RallyActiveRing_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "MaterialDecalResponse": "MDR_None",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsesDistortion": true,
+      "EditorX": 576,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RallyActiveRing_Mat2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/RallyActiveRing_Mat2.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RallyActiveRing_Mat2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/RallyActiveRing_Mat2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RallyActiveRing_Mat2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/RallyActiveRing_Mat2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RallyActiveRing_Mat2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/RallyActiveRing_Mat2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8D9BF58B-4E77E12E-0E7489BE-F416B8AD"
+    }
+  }
+}

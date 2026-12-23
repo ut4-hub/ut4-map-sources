@@ -1,0 +1,54 @@
+{
+  "name": "Decal_exp_inst",
+  "target": "/Game/GSC/Materials/Decal_exp_inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/GSC/Materials/explosives.explosives"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_exp_inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_mat'",
+        "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'explosives'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/explosives.0"
+          },
+          "ExpressionGUID": "B1A5D90B-42BA3ADF-6DD34499-CB32DDEF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.525,
+            "G": 0.087406,
+            "B": 0.042,
+            "A": 1.0,
+            "Hex": "C0533A"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  }
+}

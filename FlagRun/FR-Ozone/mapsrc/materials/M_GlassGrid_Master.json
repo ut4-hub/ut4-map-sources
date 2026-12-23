@@ -1,0 +1,298 @@
+{
+  "name": "M_GlassGrid_Master",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/T_CrazylightMask_01.T_CrazylightMask_01",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01c.T_RB_PlankMask_01c",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_Tile_WindowBars_02_N.T_Tile_WindowBars_02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/T_WindowParallax_details.T_WindowParallax_details"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GlassGrid_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_41",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -157,
+      "EditorY": -491,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GlassGrid_Master:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_GlassGrid_Master:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassGrid_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassGrid_Master:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_GlassGrid_Master:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_GlassGrid_Master:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassGrid_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GlassGrid_Master:MaterialExpressionMaterialFunctionCall_112'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_GlassGrid_Master:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_GlassGrid_Master:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassGrid_Master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master.17"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8D020320-42DD47C0-B935FB94-0CD804E8",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Plank_and_Tile_Glass'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/ML_Plank_and_Tile_Glass.10"
+          }
+        },
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        },
+        {
+          "StateId": "A6BA16DE-44014A9A-0E883386-C054CCC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BumpoffsetWindows'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Functions/MF_BumpoffsetWindows.9"
+          }
+        },
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        },
+        {
+          "StateId": "E47E7D6B-466F913C-C1497584-EDB1DBD6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ComputeMipLevel'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ComputeMipLevel"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "678CBE1C-418B70F8-CD766DAB-479F3D13"
+    }
+  }
+}

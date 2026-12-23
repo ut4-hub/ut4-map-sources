@@ -1,0 +1,129 @@
+{
+  "name": "M_LinkProjectile_Core2",
+  "target": "/Game/Assault/Assets/AS-Nemphis/Materials/M_LinkProjectile_Core2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LinkProjectile_Core2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LinkProjectile_Core2:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Materials/M_LinkProjectile_Core2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LinkProjectile_Core2:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Materials/M_LinkProjectile_Core2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LinkProjectile_Core2:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Materials/M_LinkProjectile_Core2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LinkProjectile_Core2:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Materials/M_LinkProjectile_Core2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LinkProjectile_Core2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Assault/Assets/AS-Nemphis/Materials/M_LinkProjectile_Core2.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "29822115-4419DE9C-59AF4399-8FB1C177"
+    }
+  }
+}

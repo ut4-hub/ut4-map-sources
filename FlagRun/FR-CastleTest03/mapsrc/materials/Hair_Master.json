@@ -1,0 +1,334 @@
+{
+  "name": "Hair_Master",
+  "target": "/Game/tidu/ParagonHair/Hair_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/tidu/ParagonHair/Good64x64TilingNoiseHighFreq.Good64x64TilingNoiseHighFreq",
+    "/Game/tidu/ParagonHair/Greystone_Hair/T_FemaleHairSet02_Depth.T_FemaleHairSet02_Depth",
+    "/Game/tidu/ParagonHair/Greystone_Hair/T_FemaleHairSet02_ID.T_FemaleHairSet02_ID",
+    "/Game/tidu/ParagonHair/Greystone_Hair/T_FemaleHairSet02_Opacity.T_FemaleHairSet02_Opacity",
+    "/Game/tidu/ParagonHair/Greystone_Hair/T_FemaleHairSet02_Roots.T_FemaleHairSet02_Roots"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Hair_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Hair",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_0"
+      },
+      "TwoSided": true,
+      "DitherOpacityMask": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Hair_Master:MaterialExpressionQualitySwitch_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Hair_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Hair_Master:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Hair_Master:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Hair_Master:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.32"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Hair_Master:MaterialExpressionQualitySwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_Master:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_Master:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_Master:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_Master:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_Master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_Master:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_Master:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.35"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_Master:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_Master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Hair_Master:MaterialExpressionQualitySwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.9"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "5450A6FC-4760E7F8-A4C71BA2-DA29C5C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendHairColors'",
+            "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/BlendHairColors.2"
+          }
+        },
+        {
+          "StateId": "5450A6FC-4760E7F8-A4C71BA2-DA29C5C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendHairColors'",
+            "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/BlendHairColors.2"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "0570454E-4D1658BB-307AE7A8-16453E92"
+    }
+  }
+}

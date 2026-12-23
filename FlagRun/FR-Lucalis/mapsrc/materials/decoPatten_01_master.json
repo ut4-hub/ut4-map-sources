@@ -1,0 +1,137 @@
+{
+  "name": "decoPatten_01_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/oldCityPattern_01.oldCityPattern_01",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/oldCityPattern_01_normal.oldCityPattern_01_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "decoPatten_01_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decoPatten_01_master:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'decoPatten_01_master:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'decoPatten_01_master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'decoPatten_01_master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'decoPatten_01_master:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'decoPatten_01_master:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'decoPatten_01_master:MaterialExpressionStaticBoolParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'decoPatten_01_master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decoPatten_01_master:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPattern/decoPatten_01_master.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0F1B403F-482E5E7D-352783BB-EFF77934"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "name": "M_BlowingFlag2",
+  "target": "/Game/tidu/Hornwood04/Materials/M_BlowingFlag2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BlowingFlag2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_VolumetricPerVertexDirectional",
+      "bUsedWithBeamTrails": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -864,
+      "EditorY": 368,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BlowingFlag2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BlowingFlag2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingFlag2:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingFlag2:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingFlag2:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingFlag2:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BlowingFlag2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BlowingFlag2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BlowingFlag2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_BlowingFlag2.9"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "47D29F0E-43FE2E69-9CD788B9-85A86ABD"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "name": "M_Shell_Water_coolant_opaque2",
+  "target": "/Game/tidu/meltdown2/M_Shell_Water_coolant_opaque2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/T_Water_N.T_Water_N",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_R.T_Steel_Dirty_R",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Water_coolant_opaque2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Water"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 720,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_coolant_opaque2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_coolant_opaque2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_coolant_opaque2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_coolant_opaque2:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water_coolant_opaque2:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Shell_Water_coolant_opaque2:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water_coolant_opaque2:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water_coolant_opaque2:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Shell_Water_coolant_opaque2:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_coolant_opaque2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_Shell_Water_coolant_opaque2.9"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3DDFE666-448CEE21-0D5E2C80-A73B54E5"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "name": "T_WP_RedeemerLauncher_CYA_Mat",
+  "target": "/Game/PLME4/T_WP_RedeemerLauncher_CYA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Redeemer/Materials/T_RedeemerLauncher_AO.T_RedeemerLauncher_AO",
+    "/Game/RestrictedAssets/Weapons/Redeemer/Materials/T_RedeemerLauncher_D.T_RedeemerLauncher_D",
+    "/Game/RestrictedAssets/Weapons/Redeemer/Materials/T_RedeemerLauncher_S.T_RedeemerLauncher_S",
+    "/Game/RestrictedAssets/Weapons/Redeemer/Materials/T_WP_RedeemerLauncher_D.T_WP_RedeemerLauncher_D",
+    "/Game/RestrictedAssets/Weapons/Redeemer/Materials/T_WP_RedeemerLauncher_N.T_WP_RedeemerLauncher_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_WP_RedeemerLauncher_CYA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_18"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 928,
+      "EditorY": -80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'T_WP_RedeemerLauncher_CYA_Mat:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/T_WP_RedeemerLauncher_CYA_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        },
+        {
+          "StateId": "6FAD7E45-4AE25A09-8A87E395-D4436BC4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pickup_Sheen'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/MF_Pickup_Sheen"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "53CD3C79-43716EC0-546CDDA2-7399E1BB"
+    }
+  }
+}

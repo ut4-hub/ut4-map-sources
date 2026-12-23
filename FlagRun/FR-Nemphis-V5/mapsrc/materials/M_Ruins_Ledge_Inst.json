@@ -1,0 +1,86 @@
+{
+  "name": "M_Ruins_Ledge_Inst",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Ruins_Ledge_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_Throne_Exterior_Ledg_2.T_Throne_Exterior_Ledg_2",
+    "/Game/VehiculeGame/Assets/Texture/T_Throne_Exterior_Ledg_4.T_Throne_Exterior_Ledg_4"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ruins_Ledge_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ruins_Master'",
+        "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "34AE75EE-45F002AA-C2EE2581-1EE1542E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Exterior_Ledg_4'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_Throne_Exterior_Ledg_4.0"
+          },
+          "ExpressionGUID": "8448EB2F-412882F7-78313083-EE34493C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Exterior_Ledg_2'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_Throne_Exterior_Ledg_2.0"
+          },
+          "ExpressionGUID": "8512812A-4077653D-162079A1-81682ED4"
+        },
+        {
+          "ParameterName": "Painted normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Exterior_Ledg_2'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_Throne_Exterior_Ledg_2.0"
+          },
+          "ExpressionGUID": "3E9F569A-45F1B498-92EF6885-33313963"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Stone color dark",
+          "ParameterValue": {
+            "R": 0.105,
+            "G": 0.059748,
+            "B": 0.0147,
+            "A": 0.0,
+            "Hex": "5B4520"
+          },
+          "ExpressionGUID": "9A941817-41F1F428-EFB29CA6-BFB444DB"
+        },
+        {
+          "ParameterName": "Stone color light",
+          "ParameterValue": {
+            "R": 0.865,
+            "G": 0.689594,
+            "B": 0.596711,
+            "A": 0.0,
+            "Hex": "F0D9CB"
+          },
+          "ExpressionGUID": "16A4B434-449E3D1F-C31F609F-EFB7358E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

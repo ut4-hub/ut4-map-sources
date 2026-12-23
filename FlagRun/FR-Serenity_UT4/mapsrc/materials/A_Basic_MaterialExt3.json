@@ -1,0 +1,294 @@
+{
+  "name": "A_Basic_MaterialExt3",
+  "target": "/Game/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/DM-Fearless-UT3/NEC_Floors_SM_Materials_T_NEC_SM_Floors_Walkways_EM.NEC_Floors_SM_Materials_T_NEC_SM_Floors_Walkways_EM",
+    "/Game/Converted/DM-Fearless-UT3/NEC_Wires_SM_Materials_T_NEC_Wires_SM_Bulbpipe01_D.NEC_Wires_SM_Materials_T_NEC_Wires_SM_Bulbpipe01_D",
+    "/Game/Converted/DM-Fearless-UT3/NEC_Wires_SM_Materials_T_NEC_Wires_SM_Bulbpipe01_N.NEC_Wires_SM_Materials_T_NEC_Wires_SM_Bulbpipe01_N",
+    "/Game/Converted/DM-Fearless-UT3/NEC_Wires_SM_Materials_T_NEC_Wires_SM_Eyepipe01_A.NEC_Wires_SM_Materials_T_NEC_Wires_SM_Eyepipe01_A",
+    "/Game/madandy/Textures/GameBasics_Normals_2.GameBasics_Normals_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "A_Basic_MaterialExt3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 10,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 11,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 12,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 13,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -96,
+      "EditorY": 208,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_MaterialExt3:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_MaterialExt3:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_MaterialExt3:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_MaterialExt3:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_MaterialExt3:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_MaterialExt3:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_MaterialExt3.1"
+        },
+        null
+      ],
+      "StateId": "61A94F2C-4AA7350D-287D958C-5D0D3DD0"
+    }
+  }
+}

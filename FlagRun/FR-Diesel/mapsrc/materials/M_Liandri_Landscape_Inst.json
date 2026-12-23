@@ -1,0 +1,101 @@
+{
+  "name": "M_Liandri_Landscape_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineMaterials/FlatNormal.FlatNormal",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_D3.T_Landscape_Crater_D3",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_N3.T_Landscape_Crater_N3"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Landscape_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Landscape_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Landscape/M_Liandri_Landscape_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailNormalScale1",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "B41ADE4F-4CC75F6B-9F992BB5-1E6A0F9D"
+        },
+        {
+          "ParameterName": "RoughHi",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "2CF1D83A-407606B0-CB9B57BA-E25A73CB"
+        },
+        {
+          "ParameterName": "RoughLow",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "8F74820E-40E94667-9BA63A83-9D043966"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "9922DFF6-42A16C81-54591FB7-2CC9AD95"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.075,
+          "ExpressionGUID": "57916C05-430A61A2-AFE213BD-B829F517"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'FlatNormal'",
+            "ObjectPath": "/Engine/EngineMaterials/FlatNormal"
+          },
+          "ExpressionGUID": "1C63DA15-4592DE58-5C260B94-7758BA05"
+        },
+        {
+          "ParameterName": "Diff",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Landscape_Crater_D3'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_D3.0"
+          },
+          "ExpressionGUID": "6FFDC507-4439352C-0F4C50B5-54D4A47E"
+        },
+        {
+          "ParameterName": "MainNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Landscape_Crater_N3'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_N3.0"
+          },
+          "ExpressionGUID": "9C039DF2-419EE0F3-39398CAB-83C5B774"
+        },
+        {
+          "ParameterName": "Norm",
+          "ParameterValue": null,
+          "ExpressionGUID": "C45287DB-49E2D7C9-4ADB4D95-2E6E4706"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.28,
+            "G": 0.28,
+            "B": 0.28,
+            "A": 1.0,
+            "Hex": "909090"
+          },
+          "ExpressionGUID": "B1A196E3-4E0C6794-965FFF8C-F168BA3D"
+        }
+      ]
+    }
+  }
+}

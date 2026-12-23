@@ -1,0 +1,94 @@
+{
+  "name": "M_Shell_Anc_Floor_A2",
+  "target": "/Game/0pl/chopse/M_Shell_Anc_Floor_A2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/0pl/chopse/shell_sci_floor_mask2.shell_sci_floor_mask2",
+    "/Game/0pl/chopse/T_Metal_01_D_repurposed2.T_Metal_01_D_repurposed2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Anc_Floor_A2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Anc_Master_chopse'",
+        "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Shell_Anc_Master_chopse.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailMaskPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C5319A2C-4A8C42FA-D9E0E49A-54DB135B"
+        },
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 0.08,
+          "ExpressionGUID": "213A4064-440D96DB-66794F9A-241FC079"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_D_repurposed2'",
+            "ObjectPath": "UnrealTournament/Content/0pl/chopse/T_Metal_01_D_repurposed2.0"
+          },
+          "ExpressionGUID": "C91E69C8-4890BA1A-AC4F81A8-EF11D771"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'shell_sci_floor_mask2'",
+            "ObjectPath": "UnrealTournament/Content/0pl/chopse/shell_sci_floor_mask2.0"
+          },
+          "ExpressionGUID": "2B5DFFDD-41376949-FACAA093-FB8816A9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.045,
+            "G": 0.042,
+            "B": 0.04,
+            "A": 1.0,
+            "Hex": "3C3A38"
+          },
+          "ExpressionGUID": "17FD3EE6-42BD3009-C4656581-298AB201"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "891D1481-4CE7CF46-93B8BF9B-FCFEE6C5"
+        },
+        {
+          "ParameterName": "Detail Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "F4E1CEBB-464BFD02-C0D7999E-8E50105C"
+        }
+      ]
+    }
+  }
+}

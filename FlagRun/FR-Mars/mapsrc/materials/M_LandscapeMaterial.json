@@ -1,0 +1,146 @@
+{
+  "name": "M_LandscapeMaterial",
+  "target": "/Game/Mars/M_LandscapeMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mars/High.High",
+    "/Game/Mars/Low.Low",
+    "/Game/Mars/Rock1.Rock1",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Mud/T_Mars_Mud_A.T_Mars_Mud_A",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Mud/T_Mars_Mud_N.T_Mars_Mud_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_MarsSand_01_A.T_MarsSand_01_A",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_MarsSand_01_N.T_MarsSand_01_N",
+    "/Game/RestrictedAssets/MyContent/UE4Assets/WaterPlane/Environment/Textures/T_Rock_Basalt_D.T_Rock_Basalt_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LandscapeMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "EditorY": -512,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LandscapeMaterial:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LandscapeMaterial:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LandscapeMaterial:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mars/M_LandscapeMaterial.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B129AEA2-4719248A-22749398-FCD4F3EC"
+    }
+  }
+}

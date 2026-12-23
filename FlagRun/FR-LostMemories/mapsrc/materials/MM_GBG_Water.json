@@ -1,0 +1,84 @@
+{
+  "name": "MM_GBG_Water",
+  "target": "/Game/RestrictedAssets/mmGBGSet/texture/MM_GBG_Water",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_GBG_Water",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Deep Water Distance",
+          "ParameterValue": 500.0,
+          "ExpressionGUID": "E40F76A3-49BB64F8-E7308298-B3D5E6C3"
+        },
+        {
+          "ParameterName": "Depth Falloff Power",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "48EEBBEC-4E184458-5C8ECC87-832F8431"
+        },
+        {
+          "ParameterName": "EdgeDistance",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "F21CE252-47DCB1BD-9074B58B-559330FC"
+        },
+        {
+          "ParameterName": "EmissiveContribution",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "AA06218F-4F0D74C9-70015184-148C4C23"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DepthColor",
+          "ParameterValue": {
+            "R": 0.0231,
+            "G": 0.103621,
+            "B": 0.22,
+            "A": 1.0,
+            "Hex": "2A5A81"
+          },
+          "ExpressionGUID": "83CCD463-4DFFEE86-D7514CB3-0D6C0443"
+        },
+        {
+          "ParameterName": "SurfaceColorA",
+          "ParameterValue": {
+            "R": 0.09675,
+            "G": 0.286586,
+            "B": 0.43,
+            "A": 1.0,
+            "Hex": "5792AF"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "SurfaceColorB",
+          "ParameterValue": {
+            "R": 0.44745,
+            "G": 0.76488,
+            "B": 0.785,
+            "A": 1.0,
+            "Hex": "B3E3E6"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

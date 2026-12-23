@@ -1,0 +1,74 @@
+{
+  "name": "M_smoke_subUV3",
+  "target": "/Game/raster/Particles/Fireball/M_smoke_subUV3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Smoke_SubUV.T_Smoke_SubUV",
+    "/Game/StarterContent/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_smoke_subUV3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 2.0,
+      "TranslucentSelfShadowSecondOpacity": 1.0,
+      "TranslucentShadowStartOffset": 0.0,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'M_smoke_subUV3:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/M_smoke_subUV3.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_smoke_subUV3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/M_smoke_subUV3.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7E442CA7-45442E72-9508ED9A-1DA72095"
+    }
+  }
+}

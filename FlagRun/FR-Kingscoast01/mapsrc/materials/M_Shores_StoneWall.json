@@ -1,0 +1,327 @@
+{
+  "name": "M_Shores_StoneWall",
+  "target": "/Game/tidu/2026_Kingscoast/M_Shores_StoneWall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall01_C.T_Chill_StoneWall01_C",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall01_M.T_Chill_StoneWall01_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall01_N.T_Chill_StoneWall01_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall_HeightMask.T_Chill_StoneWall_HeightMask",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Environments/Tuba/Textures/Sand_02_N.Sand_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shores_StoneWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_25"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1328,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shores_StoneWall:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shores_StoneWall:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shores_StoneWall:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shores_StoneWall:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shores_StoneWall:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shores_StoneWall:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shores_StoneWall:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shores_StoneWall:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Shores_StoneWall.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DE738199-42AFCF49-E12413A1-D3BFFB07",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Functions/HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "DE738199-42AFCF49-E12413A1-D3BFFB07",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Functions/HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "5AF36DCA-48A0317C-1AEA64B6-B0381F43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LS_Sand_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_LS_Sand_01"
+          }
+        },
+        {
+          "StateId": "F2C6DB25-4E240C04-3ED877B0-D9C7E679",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WHInput'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WHInput"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "8433232C-42517FA8-71C049B1-220C05D4",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerpWithTwoHeightMaps'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F2C6DB25-4E240C04-3ED877B0-D9C7E679",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WHInput'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WHInput"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "708176F9-468E9F16-D1DE6787-F4FC36B8"
+    }
+  }
+}

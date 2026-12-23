@@ -1,0 +1,65 @@
+{
+  "name": "MI_Decal_Scratches01G",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/MI_Decal_Scratches01G",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Scratches01.T_Decal_Scratches01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_Scratches01G",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_RGB_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_RGB_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 1.25,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "3EBFECA2-46BDBE27-772DF991-65F7B4AE"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "DB024320-48397E5D-CEDA549C-D5E8AA8D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Scratches01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Scratches01"
+          },
+          "ExpressionGUID": "B1A5D90B-42BA3ADF-6DD34499-CB32DDEF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 0.2,
+            "B": 0.2,
+            "A": 1.0,
+            "Hex": "7C7C7C"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  }
+}

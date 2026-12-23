@@ -1,0 +1,57 @@
+{
+  "name": "M_Tut_Environment_Wall",
+  "target": "/Game/Frits180851_Content/Materials/M_Tut_Environment_Wall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_Environment_Wall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.14,
+            "B": 0.14,
+            "A": 1.0,
+            "Hex": "686868"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.26,
+            "G": 0.26,
+            "B": 0.26,
+            "A": 1.0,
+            "Hex": "8B8B8B"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  }
+}

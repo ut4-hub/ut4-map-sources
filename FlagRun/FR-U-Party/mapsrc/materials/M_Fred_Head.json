@@ -1,0 +1,191 @@
+{
+  "name": "M_Fred_Head",
+  "target": "/Game/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Fred_Head_D.T_Fred_Head_D",
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Malcolm_Head_N.T_Malcolm_Head_N",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_FX_VehicleSpawnPattern2_G.T_FX_VehicleSpawnPattern2_G"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fred_Head",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Flesh_Human'",
+        "ObjectPath": "/Game/RestrictedAssets/Proto/TempCharacter/Environment/PhysicalMaterials/PhysMat_Flesh_Human"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "ShadingModel": "MSM_SubsurfaceProfile",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1484,
+      "EditorY": -46,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fred_Head:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fred_Head:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fred_Head:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fred_Head:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fred_Head:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fred_Head:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fred_Head:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fred_Head:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fred_Head:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Materials/M_Fred_Head.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "04D36485-4220934F-A5C651A3-DEF9E969",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_GameplayCharacterFX'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MF_GameplayCharacterFX"
+          }
+        },
+        {
+          "StateId": "69FD2686-4775172C-92E45AB6-B0C89E09",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectLocalBounds'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalBounds"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "62DA9865-4653E449-3385F69C-97674F2E",
+          "Function": {
+            "ObjectName": "MaterialFunction'BoundingBoxBased_0-1_UVW'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "F0CCE134-41A97089-DA5649A2-082964D8",
+      "SubsurfaceProfile": {
+        "ObjectName": "SubsurfaceProfile'SS_Malcom02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Character/Malcom_New/Material_Layers/SS_Malcom02.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "MI_Tree_Stump_01",
+  "target": "/Game/KiteDemo/Environments/Trees/Tree_Stump_01/MI_Tree_Stump_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Trees/Tree_Stump_01/D_Tree_Stump_01_D_R.D_Tree_Stump_01_D_R",
+    "/Game/KiteDemo/Environments/Trees/Tree_Stump_01/D_Tree_Stump_01_N.D_Tree_Stump_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Tree_Stump_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Material/M_Photoscan_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "6EB9C16D-4785AA01-6E5AFE97-5D89FBD2"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "242D292A-4D533EF6-BD7B778D-AC5A4832"
+        },
+        {
+          "ParameterName": "MinSpec",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "55910847-4ADADFB0-0C6EF1AC-D2DDAA9E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'D_Tree_Stump_01_D_R'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/Tree_Stump_01/D_Tree_Stump_01_D_R.0"
+          },
+          "ExpressionGUID": "9345D1B9-46657E09-1C581190-D7E64356"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'D_Tree_Stump_01_N'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/Tree_Stump_01/D_Tree_Stump_01_N.0"
+          },
+          "ExpressionGUID": "2E44E827-45D12C60-8CA070B3-EEDFBB40"
+        }
+      ]
+    }
+  }
+}

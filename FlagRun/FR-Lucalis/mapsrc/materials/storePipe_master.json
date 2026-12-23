@@ -1,0 +1,132 @@
+{
+  "name": "storePipe_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01.T_Liandri_PipeB_M_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01.T_Liandri_PipeB_N_01",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_metralWall_03.mm_metralWall_03",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_metralWall_03_rough.mm_metralWall_03_rough"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "storePipe_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'storePipe_master:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'storePipe_master:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'storePipe_master:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'storePipe_master:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'storePipe_master:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'storePipe_master:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'storePipe_master:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'storePipe_master:MaterialExpressionStaticComponentMaskParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'storePipe_master:MaterialExpressionStaticComponentMaskParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'storePipe_master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/store/storeMaterials/storePipe_master.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "177BEF3D-4991CBB1-8250C889-7B22BF3F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SmoothThreshold'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SmoothThreshold.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6A9D2C8D-4C628EA5-8B0895B0-D0CBC4AA"
+    }
+  }
+}

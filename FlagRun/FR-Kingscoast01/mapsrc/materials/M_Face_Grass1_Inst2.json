@@ -1,0 +1,90 @@
+{
+  "name": "M_Face_Grass1_Inst2",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Foliage/Grass/Materials/M_Face_Grass1_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Foliage/Grass/Textures/T_Face_FieldGrass_01_D.T_Face_FieldGrass_01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Face_Grass1_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Grass_FaceMaster'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/FacingWorlds/Foliage/Grass/Materials/M_Grass_FaceMaster"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "StaticWPOHigh",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "84A09B65-4935BCFF-76276D9E-AB913EE5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Face_FieldGrass_01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/FacingWorlds/Foliage/Grass/Textures/T_Face_FieldGrass_01_D"
+          },
+          "ExpressionGUID": "8C21C9B9-4DBDB67E-A47E8580-81AE0755"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 0.365,
+            "G": 0.345643,
+            "B": 0.287572,
+            "A": 1.0,
+            "Hex": "A39F92"
+          },
+          "ExpressionGUID": "B1820CD4-456496FE-3E9F06A5-6CFBAE72"
+        },
+        {
+          "ParameterName": "WPOWaveAmounttXYZ",
+          "ParameterValue": {
+            "R": 0.9,
+            "G": 0.9,
+            "B": -0.5,
+            "A": 1.0,
+            "Hex": "F4F400"
+          },
+          "ExpressionGUID": "2EE13EE0-42993B1E-14259287-86ADADEE"
+        },
+        {
+          "ParameterName": "GrassDeadColor",
+          "ParameterValue": {
+            "R": 18.0,
+            "G": 16.205666,
+            "B": 9.850153,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "DCDA0F9D-437518F4-F5E0D699-A46E58A5"
+        },
+        {
+          "ParameterName": "GrassTipColor",
+          "ParameterValue": {
+            "R": 15.0,
+            "G": 12.616289,
+            "B": 9.629999,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F65333C3-46052DCE-FF9A6687-4D077BA9"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "ShadingModel": "MSM_Subsurface"
+      }
+    }
+  }
+}

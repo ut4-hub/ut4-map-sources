@@ -1,0 +1,59 @@
+{
+  "name": "graphite",
+  "target": "/Game/Bigmap/graphite",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Bigmap/graphite-diffuse.graphite-diffuse"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "graphite",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'graphite:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/graphite.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FF1D2C69-4721B35E-6DBE989C-562747EF"
+    }
+  }
+}

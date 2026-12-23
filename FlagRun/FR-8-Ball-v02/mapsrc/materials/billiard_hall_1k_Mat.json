@@ -1,0 +1,80 @@
+{
+  "name": "billiard_hall_1k_Mat",
+  "target": "/Game/maps/FR-8-Ball/billiard_hall_1k_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/maps/FR-8-Ball/billiard_hall_1k.billiard_hall_1k"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "billiard_hall_1k_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'billiard_hall_1k_Mat:MaterialExpressionTextureSampleParameterCube_2'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-8-Ball/billiard_hall_1k_Mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'billiard_hall_1k_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-8-Ball/billiard_hall_1k_Mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'billiard_hall_1k_Mat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-8-Ball/billiard_hall_1k_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9B8C81D7-439145EB-F951948C-2F21FE59"
+    }
+  }
+}

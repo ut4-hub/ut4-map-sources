@@ -1,0 +1,105 @@
+{
+  "name": "DecalMud_3",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecalMud_3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/Mud_3_H.Mud_3_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/Mud_3_N.Mud_3_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DecalMud_3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DecalRiver'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/M_DecalRiver"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Con",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "ACC40BCC-4AD1090E-EAAE97AD-BB381CEF"
+        },
+        {
+          "ParameterName": "HeightToAlpha",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CF70FF24-4EC6DD38-778B17B6-808582C5"
+        },
+        {
+          "ParameterName": "ScaleMudUV",
+          "ParameterValue": 0.402655,
+          "ExpressionGUID": "9FF51DBF-43EE9FB0-C003D695-B7260BF4"
+        },
+        {
+          "ParameterName": "ScaleWaterUV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "2149FFD5-4EDC509A-49B51F9A-F2A6B6B1"
+        },
+        {
+          "ParameterName": "StreamSpeed",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "517F86C6-4D066404-3DE47082-7829297A"
+        },
+        {
+          "ParameterName": "Tr",
+          "ParameterValue": 0.420354,
+          "ExpressionGUID": "34B44955-4947102F-10AC66B9-B4820F55"
+        },
+        {
+          "ParameterName": "TrAlpha",
+          "ParameterValue": 0.261062,
+          "ExpressionGUID": "7DDE49E2-4CAC508F-E78296A2-C99B4330"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Mud_3_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Ground/Mud_3_H.0"
+          },
+          "ExpressionGUID": "6699E4BD-4878D045-2955FF86-E71DBF20"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Mud_3_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Ground/Mud_3_N.0"
+          },
+          "ExpressionGUID": "1DDE0A2E-4C36D8C0-3ECC44AC-1A3EA78C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Edit_Tiled_UV_XY",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 5.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "B332B2D1-44700B2F-DD6F8CBC-D2D25DA1"
+        },
+        {
+          "ParameterName": "UV X Y",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "9787B44B-4DEB7658-EDBD8884-21D9F283"
+        }
+      ]
+    }
+  }
+}

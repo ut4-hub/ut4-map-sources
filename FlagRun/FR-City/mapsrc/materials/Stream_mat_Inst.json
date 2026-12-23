@@ -1,0 +1,54 @@
+{
+  "name": "Stream_mat_Inst",
+  "target": "/Game/GSC/Materials/Stream_mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient.Scoria_Gradient"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Stream_mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Stream_mat'",
+        "ObjectPath": "UnrealTournament/Content/GSC/Materials/Stream_mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Stream",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "563F1B22-4840ED68-09E0A4A4-D2C7A098"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Scoria_Gradient'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient"
+          },
+          "ExpressionGUID": "F13DC618-47744645-C31C1286-7871E671"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4B62FD6F-42424C60-98AAE39E-C11936BD"
+        }
+      ]
+    }
+  }
+}

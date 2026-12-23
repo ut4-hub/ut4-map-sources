@@ -1,0 +1,63 @@
+{
+  "name": "M_LF_Caustic",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_LF_Caustic",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Translocator/Textures/T_Caustics_2.T_Caustics_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LF_Caustic",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "EditorX": 208,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LF_Caustic:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_LF_Caustic.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LF_Caustic:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_LF_Caustic.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_LF_Caustic:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_LF_Caustic.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8840366E-42146C35-9D89A6B9-8D28B9DF"
+    }
+  }
+}

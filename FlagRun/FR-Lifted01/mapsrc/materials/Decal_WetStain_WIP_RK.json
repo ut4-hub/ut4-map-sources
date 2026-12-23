@@ -1,0 +1,238 @@
+{
+  "name": "Decal_WetStain_WIP_RK",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/D_Puddle_Mask.D_Puddle_Mask",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Mask_Floor_Puddle2_RK.T_Mask_Floor_Puddle2_RK",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain.T_Decal_Stain",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_D.T_Stain_Splatter_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_N.T_Stain_Splatter_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_WetStain_WIP_RK",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 80,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_WetStain_WIP_RK:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_WetStain_WIP_RK:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Decal_WetStain_WIP_RK:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Decal_WetStain_WIP_RK:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_WetStain_WIP_RK:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Decal_WetStain_WIP_RK:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WetStain_WIP_RK:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WetStain_WIP_RK:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_WetStain_WIP_RK:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WetStain_WIP_RK:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WetStain_WIP_RK:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Decal_WetStain_WIP_RK:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WetStain_WIP_RK:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_WetStain_WIP_RK:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_WetStain_WIP_RK:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_WetStain_WIP_RK:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_WetStain_WIP_RK:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Decal_WetStain_WIP_RK.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F4583280-476800DE-974D169C-10605265",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Difference'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Difference"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "36554C4F-4B8352BC-31EA0C89-7C1812E3"
+    }
+  }
+}

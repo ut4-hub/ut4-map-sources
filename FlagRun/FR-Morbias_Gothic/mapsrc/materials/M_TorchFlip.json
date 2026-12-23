@@ -1,0 +1,165 @@
+{
+  "name": "M_TorchFlip",
+  "target": "/Game/fireeffects/Materials/M_TorchFlip",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FireEffects/Textures/T_CandleMasks.T_CandleMasks",
+    "/Game/FireEffects/Textures/T_FireGradient.T_FireGradient",
+    "/Game/FireEffects/Textures/T_FrameClamp.T_FrameClamp",
+    "/Game/FireEffects/Textures/T_TilingFire.T_TilingFire",
+    "/Game/FireEffects/Textures/T_TorchFlip1.T_TorchFlip1",
+    "/Game/FireEffects/Textures/t_TorchMasks.t_TorchMasks"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TorchFlip",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 624,
+      "EditorY": 272,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_TorchFlip:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_TorchFlip:MaterialExpressionDynamicParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_TorchFlip:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchFlip:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_TorchFlip.8"
+        },
+        null,
+        null
+      ],
+      "StateId": "1881C830-47DE2955-EC210785-7F7799B6"
+    }
+  }
+}

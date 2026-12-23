@@ -1,0 +1,202 @@
+{
+  "name": "M_MeshEmitWater_MASTER2",
+  "target": "/Game/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_SplashDisc_A.T_SplashDisc_A",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_SplashDisc_N.T_SplashDisc_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MeshEmitWater_MASTER2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_93",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_26",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER2:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER2:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_MeshEmitWater_MASTER2:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER2:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MeshEmitWater_MASTER2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_MeshEmitWater_MASTER2.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "48A30A99-44D35AEE-1A25A794-E407E02A"
+    }
+  }
+}

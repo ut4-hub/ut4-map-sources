@@ -1,0 +1,88 @@
+{
+  "name": "MA_Basic_Material_Inst",
+  "target": "/Game/madandy/Materials/MA_Basic_Material_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Textures/T_Metal_Aluminum_D.T_Metal_Aluminum_D",
+    "/Game/Textures/T_Metal_Gold_N.T_Metal_Gold_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_Basic_Material_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MA_Basic_Material'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.316514,
+          "ExpressionGUID": "AB441A9E-4FD35499-361BC08D-2BA8184B"
+        },
+        {
+          "ParameterName": "Roughness min",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "26F09F53-498E395F-3DFB1FBD-207ABE8E"
+        },
+        {
+          "ParameterName": "TexScaleDiffuse",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "692547F1-478F2B6B-98DA2CBC-C36F66BB"
+        },
+        {
+          "ParameterName": "TexScaleNormal",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "1E7847C4-40CC8CA9-53C2E2AE-593F926A"
+        },
+        {
+          "ParameterName": "TexScaleVariation",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D411532C-47DD5D04-69369891-44A47A69"
+        },
+        {
+          "ParameterName": "Value Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D3FBDDF9-493E34DA-E2C6B29B-0983E33E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionNormals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gold_N'",
+            "ObjectPath": "UnrealTournament/Content/Textures/T_Metal_Gold_N.0"
+          },
+          "ExpressionGUID": "B9D81C0E-4DBB0948-77B39796-9E483820"
+        },
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_6",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Aluminum_D'",
+            "ObjectPath": "UnrealTournament/Content/Textures/T_Metal_Aluminum_D.0"
+          },
+          "ExpressionGUID": "E4A6E6D7-457110C4-378CE593-3EE64844"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Macro Contrast",
+          "ParameterValue": {
+            "R": 0.355778,
+            "G": 0.419019,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "A1ADBC"
+          },
+          "ExpressionGUID": "8E4708B2-4F71B4EB-BFC234BF-245415F4"
+        }
+      ]
+    }
+  }
+}

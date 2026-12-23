@@ -1,0 +1,125 @@
+{
+  "name": "M_Infil1_Yellow_Painted_Metal",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Yellow_Painted_Metal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_Blends_02_M.T_Infil1_Metal_Rust_Blends_02_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_Yellow_Painted_Metal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -112,
+      "EditorY": -80,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Yellow_Painted_Metal:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Yellow_Painted_Metal.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Yellow_Painted_Metal:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Yellow_Painted_Metal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Yellow_Painted_Metal:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Yellow_Painted_Metal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Yellow_Painted_Metal:MaterialExpressionMaterialFunctionCall_100'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Materials/M_Infil1_Yellow_Painted_Metal.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "99E9ED42-42F3E596-BD1A13BE-58B0CE1C",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Yellow_Painted_Metal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Yellow_Painted_Metal.2"
+          }
+        },
+        {
+          "StateId": "EF7663A0-4BB6BD43-71808390-CABCA79F",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Bronze_Dull'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Bronze_Dull.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "39377E72-4D71D6C7-E09CCB8A-1E4DFF43"
+    }
+  }
+}

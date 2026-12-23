@@ -1,0 +1,176 @@
+{
+  "name": "M_Infil1_Generic_Concrete_Sidewalk_Wet",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Sidewalk_M.T_Infil1_Concrete_Sidewalk_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_Generic_Concrete_Sidewalk_Wet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": 368,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionMaterialFunctionCall_100'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Generic_Concrete_Sidewalk_Wet:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/Material/M_Infil1_Generic_Concrete_Sidewalk_Wet.6"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8138FD16-4BBC1B41-E3216D88-95ABBA16",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Stain'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Stain"
+          }
+        },
+        {
+          "StateId": "67BCD8D0-41957E77-4A70ABB8-D45C34B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Brickwall_Grime'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/MaterialLayers/ML_Infil1_Brickwall_Grime.2"
+          }
+        },
+        {
+          "StateId": "A5A1DB07-4D9B0E2E-072B1E84-7D02E84B",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Concrete_Sidewalk'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Concrete/MaterialLayers/ML_Concrete_Sidewalk.2"
+          }
+        },
+        {
+          "StateId": "3CE063ED-4AD0BAD0-FDE40CB9-486F95B2",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_UNV_Wet01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/UNV/Wet/ML_UNV_Wet01.5"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5DE07936-42689E86-BE011494-5C65A002"
+    }
+  }
+}

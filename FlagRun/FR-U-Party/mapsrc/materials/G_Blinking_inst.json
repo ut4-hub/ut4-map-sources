@@ -1,0 +1,42 @@
+{
+  "name": "G_Blinking_inst",
+  "target": "/Game/GSC/Materials/G_Blinking_inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "G_Blinking_inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Blinking'",
+        "ObjectPath": "UnrealTournament/Content/GSC/Materials/Blinking.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BlinkSpeed",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "B0E58EDD-45F86B13-BB06A5AC-84BE95CE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 4.0,
+            "B": 0.45,
+            "A": 1.0,
+            "Hex": "6CFFB3"
+          },
+          "ExpressionGUID": "25ED1E0B-4D1C1C5D-F77ACF98-1B2226CF"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "name": "HW4_floor_mat2",
+  "target": "/Game/tidu/Hornwood04/Materials/HW4_floor_mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_A.T_Castle_Stone_01_A",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Metal_01_D_repurposed.T_Metal_01_D_repurposed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HW4_floor_mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_0"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 976,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HW4_floor_mat2:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HW4_floor_mat2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HW4_floor_mat2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HW4_floor_mat2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'HW4_floor_mat2:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HW4_floor_mat2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HW4_floor_mat2:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'HW4_floor_mat2:MaterialExpressionTextureObject_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'HW4_floor_mat2:MaterialExpressionTextureObject_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HW4_floor_mat2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HW4_floor_mat2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'HW4_floor_mat2:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HW4_floor_mat2:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/HW4_floor_mat2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "243EF86E-442BBA3A-83F66097-C336B9EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Ripples'",
+            "ObjectPath": "UnrealTournament/Content/tidu/Assets/MF_Ripples.10"
+          }
+        },
+        {
+          "StateId": "AB126D3E-46D0D8F7-A271B2BC-7BC932DA",
+          "Function": {
+            "ObjectName": "MaterialFunction'SmoothStep'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SmoothStep.0"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "C2437176-44BED576-50DDDB94-ADD6B6FA"
+    }
+  }
+}

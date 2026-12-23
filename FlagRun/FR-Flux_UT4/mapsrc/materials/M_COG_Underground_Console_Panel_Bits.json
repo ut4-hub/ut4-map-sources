@@ -1,0 +1,215 @@
+{
+  "name": "M_COG_Underground_Console_Panel_Bits",
+  "target": "/Game/Assets/Materials/M_COG_Underground_Console_Panel_Bits",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_COG_Underground_Console_Panel_Bits_M.T_COG_Underground_Console_Panel_Bits_M",
+    "/Game/Assets/Textures/T_COG_Underground_Console_Panel_Bits_N.T_COG_Underground_Console_Panel_Bits_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_COG_Underground_Console_Panel_Bits",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_39",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMaskClipValue": 1.0,
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_COG_Underground_Console_Panel_Bits:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_103'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_COG_Underground_Console_Panel_Bits:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_96'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Console_Panel_Bits:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Console_Panel_Bits.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "6616A7EB-47BC3CE3-4861C9B5-290E5F78",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Metal_Base_Light'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Metal_Base_Light.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "F17EC129-4A8A390F-18A813B6-3DD758E2",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_YellowMetal_Painted'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_YellowMetal_Painted.2"
+          }
+        },
+        {
+          "StateId": "6616A7EB-47BC3CE3-4861C9B5-290E5F78",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Metal_Base_Light'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Metal_Base_Light.2"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "C1742A8D-4A214821-E5C6FDB5-61C60839"
+    }
+  }
+}

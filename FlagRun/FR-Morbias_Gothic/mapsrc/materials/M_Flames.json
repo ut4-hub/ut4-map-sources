@@ -1,0 +1,166 @@
+{
+  "name": "M_Flames",
+  "target": "/Game/fireeffects/Materials/M_Flames",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FireEffects/Textures/T_CandleMasks.T_CandleMasks",
+    "/Game/FireEffects/Textures/T_FireGradient.T_FireGradient",
+    "/Game/FireEffects/Textures/T_FrameClamp.T_FrameClamp",
+    "/Game/FireEffects/Textures/T_TilingFire.T_TilingFire",
+    "/Game/FireEffects/Textures/T_TorchFire.T_TorchFire",
+    "/Game/FireEffects/Textures/t_TorchMasks.t_TorchMasks"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Flames",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Flames:MaterialExpressionDynamicParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Flames:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Flames:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flames:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/fireeffects/Materials/M_Flames.6"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "B4449704-4004378E-B74F5B94-9E3B40BC"
+    }
+  }
+}

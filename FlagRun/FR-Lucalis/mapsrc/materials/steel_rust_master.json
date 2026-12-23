@@ -1,0 +1,103 @@
+{
+  "name": "steel_rust_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/steel_rust_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/texture/T_MM_Mono_Paint.T_MM_Mono_Paint",
+    "/Game/RestrictedAssets/mmMeshes/texture/T_MM_Mono_Paint_normal.T_MM_Mono_Paint_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "steel_rust_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "EditorY": -528,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'steel_rust_master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/steel_rust_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'steel_rust_master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/steel_rust_master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'steel_rust_master:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/steel_rust_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'steel_rust_master:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/steel_rust_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'steel_rust_master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/steel_rust_master.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'steel_rust_master:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/steel_rust_master.6"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8890F0D3-403B9682-65BFB39A-815A64C4"
+    }
+  }
+}

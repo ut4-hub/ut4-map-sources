@@ -1,0 +1,121 @@
+{
+  "name": "bil_wall_01_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base.T_Tunnel_Base",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base_N.T_Tunnel_Base_N",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/oldcity_bil_window_01_normals.oldcity_bil_window_01_normals",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/oldcity_bil_window_01_occlusion.oldcity_bil_window_01_occlusion"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bil_wall_01_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bil_wall_01_master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'bil_wall_01_master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bil_wall_01_master:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'bil_wall_01_master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'bil_wall_01_master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'bil_wall_01_master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'bil_wall_01_master:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'bil_wall_01_master:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'bil_wall_01_master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'bil_wall_01_master:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_01_master.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "195680E2-49D14C5C-C163AD86-907C65E6"
+    }
+  }
+}

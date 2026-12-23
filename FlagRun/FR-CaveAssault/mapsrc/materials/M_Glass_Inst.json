@@ -1,0 +1,60 @@
+{
+  "name": "M_Glass_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Glass_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Glass'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.261062,
+          "ExpressionGUID": "F3B0EE70-4F13E11D-21185DA0-DDDB81A2"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9EC2E46D-45E05F04-F7C1A08D-E78AD5A3"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "CF655A33-4E7AD160-22145AA2-A56F645A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.004322,
+            "G": 0.013913,
+            "B": 0.02,
+            "A": 1.0,
+            "Hex": "0D1F26"
+          },
+          "ExpressionGUID": "44F56726-40ED7B4A-D824DAB6-7C8E19BD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": "M_TorchSkin_01",
+  "target": "/Game/RestrictedAssets/Materials/M_TorchSkin_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Patina_Metal_N.T_Patina_Metal_N",
+    "/Game/RestrictedAssets/Textures/T_Tiling_Roughness.T_Tiling_Roughness",
+    "/Game/RestrictedAssets/Textures/TorchSkin.TorchSkin"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TorchSkin_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchSkin_01:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Materials/M_TorchSkin_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchSkin_01:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Materials/M_TorchSkin_01.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchSkin_01:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Materials/M_TorchSkin_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F2437500-49B28FBF-B79356AD-D7D90D5F"
+    }
+  }
+}

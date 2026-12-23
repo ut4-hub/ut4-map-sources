@@ -1,0 +1,88 @@
+{
+  "name": "M_Tuba_MossTest_Hanging_01",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_MossTest_Hanging_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_A.T_Ground_Moss01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_N.T_Ground_Moss01_N",
+    "/Game/RestrictedAssets/Environments/Tuba/Textures/mosstest_alpha_01.mosstest_alpha_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tuba_MossTest_Hanging_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Tuba_MossTest_M'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_MossTest_M"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MossScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "755D1CBC-46D4F4E0-F79B2D8E-98918010"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'mosstest_alpha_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Textures/mosstest_alpha_01"
+          },
+          "ExpressionGUID": "75C27546-41E44DCE-505AFF81-F55AB00E"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground_Moss01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_A"
+          },
+          "ExpressionGUID": "E2CA102E-4F24706A-DD7CA9B7-80093448"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground_Moss01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_N.0"
+          },
+          "ExpressionGUID": "76830AAE-47C28669-04A72384-D6FEF8BE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0111E9FA-4DB1D3A4-EFED9591-0EB6B872"
+        },
+        {
+          "ParameterName": "TintB",
+          "ParameterValue": {
+            "R": -0.1,
+            "G": -0.1,
+            "B": -0.1,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "51E3958A-42334391-516B3AAB-77AAF5DE"
+        }
+      ]
+    }
+  }
+}

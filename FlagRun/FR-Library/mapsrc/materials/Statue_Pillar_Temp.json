@@ -1,0 +1,36 @@
+{
+  "name": "Statue_Pillar_Temp",
+  "target": "/Game/RestrictedAssets/Environments/Temple/Statue_Pillar_Temp",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Temple/Statue_Pillar_normals.Statue_Pillar_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Statue_Pillar_Temp",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'TEMP_ForAssetTest'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Temple/TEMP_ForAssetTest"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Statue_Pillar_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Statue_Pillar_normals.0"
+          },
+          "ExpressionGUID": "A9D55ED5-41585497-CA095FA5-75676303"
+        }
+      ]
+    }
+  }
+}

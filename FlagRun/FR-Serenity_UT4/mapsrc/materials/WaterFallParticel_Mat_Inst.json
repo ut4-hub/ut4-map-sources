@@ -1,0 +1,61 @@
+{
+  "name": "WaterFallParticel_Mat_Inst",
+  "target": "/Game/Effects/Environment/Materials/WaterFallParticel_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WaterFallParticel_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'WaterFallParticel_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ColorAdd",
+          "ParameterValue": -0.220583,
+          "ExpressionGUID": "DCE2EFA8-43F9B712-55A6098E-71F7F35B"
+        },
+        {
+          "ParameterName": "Depth",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "898D28B0-450C3F17-1F54D383-0ACD60EA"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "47BA3124-4F66BA2E-38ABF8B4-CDB41A1A"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "447724EE-484595EF-F682E5BB-1A7FC403"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.198,
+            "G": 0.295441,
+            "B": 0.33,
+            "A": 1.0,
+            "Hex": "7B949C"
+          },
+          "ExpressionGUID": "93FB4EC4-46D07E3A-2466C2A1-28ED6A4D"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

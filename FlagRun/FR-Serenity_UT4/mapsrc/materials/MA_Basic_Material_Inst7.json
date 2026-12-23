@@ -1,0 +1,65 @@
+{
+  "name": "MA_Basic_Material_Inst7",
+  "target": "/Game/madandy/Materials/MA_Basic_Material_Inst7",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Plastic_01_D.T_Plastic_01_D",
+    "/Game/RestrictedAssets/Textures/T_Plastic_01_N.T_Plastic_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_Basic_Material_Inst7",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MA_Basic_Material'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "AB441A9E-4FD35499-361BC08D-2BA8184B"
+        },
+        {
+          "ParameterName": "Roughness min",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "26F09F53-498E395F-3DFB1FBD-207ABE8E"
+        },
+        {
+          "ParameterName": "TexScaleVariation",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D411532C-47DD5D04-69369891-44A47A69"
+        },
+        {
+          "ParameterName": "Value Metallic",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "D3FBDDF9-493E34DA-E2C6B29B-0983E33E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionNormals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Plastic_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Textures/T_Plastic_01_N"
+          },
+          "ExpressionGUID": "B9D81C0E-4DBB0948-77B39796-9E483820"
+        },
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_6",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Plastic_01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Textures/T_Plastic_01_D"
+          },
+          "ExpressionGUID": "E4A6E6D7-457110C4-378CE593-3EE64844"
+        }
+      ]
+    }
+  }
+}

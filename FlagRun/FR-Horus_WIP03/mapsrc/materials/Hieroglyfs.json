@@ -1,0 +1,102 @@
+{
+  "name": "Hieroglyfs",
+  "target": "/Game/Substance/Hieroglyfs/Hieroglyfs",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Rock_Sandstone_D.T_Rock_Sandstone_D",
+    "/Game/StarterContent/Textures/T_Rock_Sandstone_N.T_Rock_Sandstone_N",
+    "/Game/Substance/Hieroglyfs/Hieroglyphs_Ambient_Occlusion.Hieroglyphs_Ambient_Occlusion",
+    "/Game/Substance/Hieroglyfs/Hieroglyphs_Normal.Hieroglyphs_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Hieroglyfs",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hieroglyfs:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Hieroglyfs/Hieroglyfs.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hieroglyfs:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Hieroglyfs/Hieroglyfs.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hieroglyfs:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Hieroglyfs/Hieroglyfs.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hieroglyfs:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Hieroglyfs/Hieroglyfs.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D6CF3DA1-4A292E38-8E022D9F-176CCACA"
+    }
+  }
+}

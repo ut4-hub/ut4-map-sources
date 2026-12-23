@@ -1,0 +1,116 @@
+{
+  "name": "Transparent",
+  "target": "/Game/GSC/Materials/Transparent",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/scanlines.scanlines",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Transparent",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1168,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Transparent:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Transparent:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Transparent:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Transparent:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Transparent:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Transparent:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Transparent:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Transparent:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3AD6A5BD-4A689987-61165984-680971DB"
+    }
+  }
+}

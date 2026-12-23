@@ -1,0 +1,351 @@
+{
+  "name": "M_Wood_Master",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_D.T_ThickMoss_01_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_MungeRock01.T_MungeRock01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock01_A.T_Rock01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock01_N.T_Rock01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_CliffFace01_normals.T_Rock_CliffFace01_normals",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale01_M.T_Rock_Shale01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_A.T_WoodBoard01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_N.T_WoodBoard01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wood_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Wood_Master:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Wood_Master:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Wood_Master:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.38"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wood_Master:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.33"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wood_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood_Master:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.45"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wood_Master:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wood_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Wood/M_Wood_Master.24"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B009A5A6-4D904DE4-C3AD3681-5194E413"
+    }
+  }
+}

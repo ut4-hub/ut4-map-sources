@@ -1,0 +1,177 @@
+{
+  "name": "Proc_RK_Rock_UT_Statue",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/Proc_RK_Rock_UT_Statue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04b_N.T_CastleWall_04b_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone02_N.T_Stone02_N",
+    "/Game/RestrictedAssets/Environments/Temple/Statue_Pillar_normals.Statue_Pillar_normals",
+    "/Game/RestrictedAssets/Environments/Temple/Textures/T_CliffRock_03_Desert_D.T_CliffRock_03_Desert_D",
+    "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_Base_Color.T_Concrete_Grayscale01_Base_Color",
+    "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_N.T_Concrete_Grayscale01_N",
+    "/Game/RestrictedAssets/Materials/Gradient_4.Gradient_4",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_2_Base_Color.RockTileTemp_2_Base_Color"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Proc_RK_Rock_UT_Statue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PM_ProcRocks'",
+        "ObjectPath": "/Game/RestrictedAssets/Materials/PM_ProcRocks"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "1 Actor N Value",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E3A19B3D-40F89670-6EA802BA-077CD9EC"
+        },
+        {
+          "ParameterName": "Detail N Value",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "6EB5D54F-4A3D18E2-A4A7CD97-7BBC04DA"
+        },
+        {
+          "ParameterName": "Gradient Max",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "85F15625-4860AA93-6CD4D7B4-D4AAA8A9"
+        },
+        {
+          "ParameterName": "Gradient Min",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "71C4217E-460CD563-4C49A3AD-4DB47425"
+        },
+        {
+          "ParameterName": "Leak Value",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "47DD41FC-4F86F322-4969F1B2-2B8E537E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 2.754019,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "R1",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "8C3B8B89-4083F9A8-0CC3989A-21609F17"
+        },
+        {
+          "ParameterName": "R2",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "4483B36B-41C11E1A-BC5C6694-FC6BBBAA"
+        },
+        {
+          "ParameterName": "Smax",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "A8D6F669-4CE79A0D-7796E194-833AC045"
+        },
+        {
+          "ParameterName": "Smin",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "E5B0160A-401804BC-7F5F5581-E96C31C8"
+        },
+        {
+          "ParameterName": "ScaleBottBrightness",
+          "ParameterValue": 0.960417,
+          "ExpressionGUID": "0443CBEC-43CE94F0-0437088B-B234E129"
+        },
+        {
+          "ParameterName": "UV (World XY) Scale Set2",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "3BB47818-491332BB-B0777B93-00F30A51"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Actor Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Grayscale01_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_Base_Color"
+          },
+          "ExpressionGUID": "99A3ADAC-47791F45-08F5CA8F-59F847E9"
+        },
+        {
+          "ParameterName": "Actor Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Statue_Pillar_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Statue_Pillar_normals.0"
+          },
+          "ExpressionGUID": "7B0D9FC1-42080A01-D639ED84-A7ACB7D1"
+        },
+        {
+          "ParameterName": "Detail D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_Desert_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Temple/Textures/T_CliffRock_03_Desert_D"
+          },
+          "ExpressionGUID": "6A206D1B-444BF4A0-83013F94-8B2C4386"
+        },
+        {
+          "ParameterName": "Detail N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N"
+          },
+          "ExpressionGUID": "89B5DF7B-437B6D5B-AC6FF2AF-B2C914BB"
+        },
+        {
+          "ParameterName": "Gradient Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gradient_4'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/Gradient_4"
+          },
+          "ExpressionGUID": "7760FC90-406EF3A7-4E74F28A-17AFE0B5"
+        },
+        {
+          "ParameterName": "D Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Grayscale01_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_Base_Color"
+          },
+          "ExpressionGUID": "C58B3D44-469FED3E-C4EE02A6-76139DCF"
+        },
+        {
+          "ParameterName": "D Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_2_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_2_Base_Color"
+          },
+          "ExpressionGUID": "63E75F5A-455702A2-4B250EB1-4BFA99D8"
+        },
+        {
+          "ParameterName": "N Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Grayscale01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_N"
+          },
+          "ExpressionGUID": "F40C7F22-41ECDF2B-3CBB61BD-AB640D4F"
+        },
+        {
+          "ParameterName": "N Side 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_04b_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04b_N"
+          },
+          "ExpressionGUID": "26F60E5E-439DC746-4118A4A1-7E292595"
+        },
+        {
+          "ParameterName": "N Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone02_N"
+          },
+          "ExpressionGUID": "1F333FED-4240320A-E2EEAFA8-7E95BF63"
+        }
+      ]
+    }
+  }
+}

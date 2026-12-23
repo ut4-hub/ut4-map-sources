@@ -1,0 +1,195 @@
+{
+  "name": "blowing_leaves_masked",
+  "target": "/Game/tidu/Lifted/blowing_leaves_masked",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_CloudScape_01_Mask.T_CloudScape_01_Mask",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Cave_Ice_Noise_D.T_Cave_Ice_Noise_D",
+    "/Game/tidu/Lifted/shell_cloud_mask.shell_cloud_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "blowing_leaves_masked",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Grass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Grass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 544,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'blowing_leaves_masked:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'blowing_leaves_masked:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'blowing_leaves_masked:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'blowing_leaves_masked:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'blowing_leaves_masked:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blowing_leaves_masked:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blowing_leaves_masked:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blowing_leaves_masked:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'blowing_leaves_masked:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blowing_leaves_masked:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blowing_leaves_masked:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'blowing_leaves_masked:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/blowing_leaves_masked.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "StateId": "0B24E6D3-482943B9-78C01180-386D241A"
+    }
+  }
+}

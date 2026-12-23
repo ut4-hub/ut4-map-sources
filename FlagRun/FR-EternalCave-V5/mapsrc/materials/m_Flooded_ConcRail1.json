@@ -1,0 +1,103 @@
+{
+  "name": "m_Flooded_ConcRail1",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Misc/Exo_Deco02/Materials/m_Flooded_ConcRail1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeGrassLands/Environments/Misc/Exo_Deco02/Textures/T_Flooded_ConcRail1_D.T_Flooded_ConcRail1_D",
+    "/Game/InfinityBladeGrassLands/Environments/Misc/Exo_Deco02/Textures/T_Flooded_ConcRail1_D_NRM.T_Flooded_ConcRail1_D_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_Flooded_ConcRail1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_Flooded_ConcRail1:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Misc/Exo_Deco02/Materials/m_Flooded_ConcRail1.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_Flooded_ConcRail1:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Misc/Exo_Deco02/Materials/m_Flooded_ConcRail1.2"
+        }
+      ],
+      "StateId": "128BF04F-488E23BD-AD0C259D-406C0C30"
+    }
+  }
+}

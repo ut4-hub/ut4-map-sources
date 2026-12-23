@@ -1,0 +1,126 @@
+{
+  "name": "MM_ConcreteSlab_01",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MM_ConcreteSlab_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Tiling_02_A.T_Concrete_Tiling_02_A",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base.T_Tunnel_Base"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_ConcreteSlab_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_ConcreteSlab_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_ConcreteSlab_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desaturate",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "F49B636F-412C9F42-73F41984-4E5E1855"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6D7C0ED2-4F9EBC5F-08DA3DB4-23B9999F"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "50179C42-42E910D4-DA024694-F9AF8902"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "5EB03211-46F4156A-5E7D9981-C468DEFD"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "9FCD23FF-4FC00A54-40DD7297-991E8410"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3AA7807D-454DA426-BF74EFA8-F9D0A278"
+        },
+        {
+          "ParameterName": "Main Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "476D0F44-45E91315-C931E5AD-F9B48143"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Tiling_02_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Tiling_02_A"
+          },
+          "ExpressionGUID": "E5B4B7CB-4DED38B7-8F48408C-2D5F8B82"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tunnel_Base'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base"
+          },
+          "ExpressionGUID": "5AA9E155-4C489471-E0AF2C82-0FEA758B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtOverlay",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.431507,
+            "B": 0.311475,
+            "A": 0.0,
+            "Hex": "FFB098"
+          },
+          "ExpressionGUID": "B7A3D3E7-4DBAF8AF-E5365C88-02B3B6E8"
+        },
+        {
+          "ParameterName": "CavityTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.672449,
+            "B": 0.436151,
+            "A": 1.0,
+            "Hex": "FFD6B1"
+          },
+          "ExpressionGUID": "576EDFBE-41BA57D0-413A60A1-01892459"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 1.5,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "C09C069E-448D3E9D-971D9498-E4D3F5D3"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.8,
+            "G": 0.79704,
+            "B": 0.792,
+            "A": 1.0,
+            "Hex": "E8E7E6"
+          },
+          "ExpressionGUID": "3CBE1345-48F43CD9-86505196-D9DD5726"
+        }
+      ]
+    }
+  }
+}

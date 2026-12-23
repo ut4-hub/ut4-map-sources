@@ -1,0 +1,63 @@
+{
+  "name": "MM_Metal_01cD_red",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MM_Metal_01cD_red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal01_N.T_Metal_Metal01_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal01c_D.T_Metal_Metal01c_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_Metal_01cD_red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Metal_GenericMetal02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal02.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseTiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "D8E374C0-44BE7C9A-6F978988-AAA7B15F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Metal01c_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal01c_D"
+          },
+          "ExpressionGUID": "87CF0F31-40BD9359-1DD78689-D2526757"
+        },
+        {
+          "ParameterName": "BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Metal01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal01_N"
+          },
+          "ExpressionGUID": "5E2AEC7B-4C0CEF00-EEDE40AA-4849FF5E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.402783,
+            "B": 0.20151,
+            "A": 1.0,
+            "Hex": "FFAA7C"
+          },
+          "ExpressionGUID": "0C970249-403B7160-B5C6B5A1-6C9E72DA"
+        }
+      ]
+    }
+  }
+}

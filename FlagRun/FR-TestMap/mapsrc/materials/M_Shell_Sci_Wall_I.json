@@ -1,0 +1,77 @@
+{
+  "name": "M_Shell_Sci_Wall_I",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_Sci_Wall_I",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Sci_Wall_I",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Sci_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_Sci_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "CDC70CEC-4BC15038-F296A182-02DF502A"
+        },
+        {
+          "ParameterName": "Metallic A",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "628EBC0A-4532BAA6-5155B992-67949EDC"
+        },
+        {
+          "ParameterName": "Metallic B",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6B54ADF4-49FE0889-B8E21599-EE3E52D8"
+        },
+        {
+          "ParameterName": "Roughness A",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C32525F8-4B7F52E6-8D25E1B8-A7F0B305"
+        },
+        {
+          "ParameterName": "Roughness B",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B75EF6F4-41ADCDA8-48F9929E-75C08DCD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.515,
+            "G": 0.515,
+            "B": 0.515,
+            "A": 1.0,
+            "Hex": "BEBEBE"
+          },
+          "ExpressionGUID": "18CF4BFA-4319FC54-8A6685A8-0A4EBC53"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.26,
+            "G": 0.26,
+            "B": 0.26,
+            "A": 1.0,
+            "Hex": "8B8B8B"
+          },
+          "ExpressionGUID": "DEB0131F-425121A6-A1C6FD83-FFC92B55"
+        }
+      ]
+    }
+  }
+}

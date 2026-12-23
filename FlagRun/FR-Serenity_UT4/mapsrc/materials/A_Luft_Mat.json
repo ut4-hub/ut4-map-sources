@@ -1,0 +1,45 @@
+{
+  "name": "A_Luft_Mat",
+  "target": "/Game/madandy/Materials/A_Luft_Mat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/madandy/Textures/MA_default_normal.MA_default_normal",
+    "/Game/madandy/Textures/MA_Luft_Tex.MA_Luft_Tex"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "A_Luft_Mat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'A_Foliage_Master_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Converted/DM-Arsenal-UT3/A_Foliage_Master_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TextureDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MA_Luft_Tex'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MA_Luft_Tex.0"
+          },
+          "ExpressionGUID": "E4A6E6D7-457110C4-378CE593-3EE64844"
+        },
+        {
+          "ParameterName": "TextureNormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MA_default_normal'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MA_default_normal.0"
+          },
+          "ExpressionGUID": "31F9916E-402CAA80-F587A0B4-E585F4F0"
+        }
+      ]
+    }
+  }
+}

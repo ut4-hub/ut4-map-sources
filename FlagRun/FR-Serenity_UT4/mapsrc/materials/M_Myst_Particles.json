@@ -1,0 +1,111 @@
+{
+  "name": "M_Myst_Particles",
+  "target": "/Game/Polar/Materials/Particle_Materials/M_Myst_Particles",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Polar/Textures/T_Masks_01.T_Masks_01",
+    "/Game/Polar/Textures/T_Masks_02.T_Masks_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Myst_Particles",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 1088,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Myst_Particles:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Particle_Materials/M_Myst_Particles.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Myst_Particles:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Particle_Materials/M_Myst_Particles.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Myst_Particles:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Particle_Materials/M_Myst_Particles.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F17445D3-47654BC3-2BDB27AD-330F93F9"
+    }
+  }
+}

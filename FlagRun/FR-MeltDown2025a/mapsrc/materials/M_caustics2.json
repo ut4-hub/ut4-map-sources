@@ -1,0 +1,96 @@
+{
+  "name": "M_caustics2",
+  "target": "/Game/tidu/meltdown2/M_caustics2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/T_DecalMask_Radial01.T_DecalMask_Radial01",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Translocator/Textures/T_Caustics_2.T_Caustics_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_caustics2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1424,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_caustics2:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_caustics2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_caustics2:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_caustics2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_caustics2:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_caustics2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_caustics2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_caustics2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_caustics2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_caustics2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_caustics2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/meltdown2/M_caustics2.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1A673A19-4E7DE274-97A38983-9D24BE41"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "name": "MA_Foliage_Master_Mat_Inst",
+  "target": "/Game/madandy/Materials/MA_Foliage_Master_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_D01.T_KRS_Foliage_Foliage_D01",
+    "/Game/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_M.T_KRS_Foliage_Foliage_M",
+    "/Game/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_N.T_KRS_Foliage_Foliage_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_Foliage_Master_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MA_Foliage_Master_Mat'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Foliage_Master_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness Overall",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "4CBB4512-49354127-84150896-CC0C28B1"
+        },
+        {
+          "ParameterName": "Value Metallic",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "D3FBDDF9-493E34DA-E2C6B29B-0983E33E"
+        },
+        {
+          "ParameterName": "Value Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "AB441A9E-4FD35499-361BC08D-2BA8184B"
+        },
+        {
+          "ParameterName": "wind_intensity",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "5B2D1C5C-458CBA91-B68577B4-A281FD06"
+        },
+        {
+          "ParameterName": "wind_speed",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "985DBCA4-4D9D6F9B-E6D82C86-BCA8302E"
+        },
+        {
+          "ParameterName": "wind_weight",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "59745FD2-4ABA3BAC-BD3C2797-346FB613"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_3",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_KRS_Foliage_Foliage_M'",
+            "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_M.0"
+          },
+          "ExpressionGUID": "1A51739D-4FBF12C8-C6890EB0-42F36699"
+        },
+        {
+          "ParameterName": "TextureDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_KRS_Foliage_Foliage_D01'",
+            "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_D01.0"
+          },
+          "ExpressionGUID": "E4A6E6D7-457110C4-378CE593-3EE64844"
+        },
+        {
+          "ParameterName": "TextureNormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_KRS_Foliage_Foliage_N'",
+            "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_N.0"
+          },
+          "ExpressionGUID": "31F9916E-402CAA80-F587A0B4-E585F4F0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Roughness Surface",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.86,
+            "B": 0.44,
+            "A": 1.0,
+            "Hex": "FFEFB1"
+          },
+          "ExpressionGUID": "F8349BD8-4692CFDB-05E02AB1-940EFAF9"
+        },
+        {
+          "ParameterName": "Subsurface Color",
+          "ParameterValue": {
+            "R": 0.021111,
+            "G": 0.035,
+            "B": 0.0147,
+            "A": 1.0,
+            "Hex": "283420"
+          },
+          "ExpressionGUID": "F5221C0B-41BEE5B2-144B4F8E-680C0D92"
+        }
+      ]
+    }
+  }
+}

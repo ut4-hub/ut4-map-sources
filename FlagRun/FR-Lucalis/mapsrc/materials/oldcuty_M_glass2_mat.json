@@ -1,0 +1,41 @@
+{
+  "name": "oldcuty_M_glass2_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/oldcuty_M_glass2_mat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_3_normals.bil_wall_3_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "oldcuty_M_glass2_mat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Glass2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessGlassLOW",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "D6BDFCFD-47FBC069-DB524EA6-7B196C25"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bil_wall_3_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_3_normals.0"
+          },
+          "ExpressionGUID": "CED54064-4ED97D19-2B94C597-E562BB47"
+        }
+      ]
+    }
+  }
+}

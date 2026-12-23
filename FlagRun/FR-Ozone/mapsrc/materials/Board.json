@@ -1,0 +1,190 @@
+{
+  "name": "Board",
+  "target": "/Game/My_Materials/Board/Board",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/My_Materials/Board/particle_board_Ambient_Occlusion.particle_board_Ambient_Occlusion",
+    "/Game/My_Materials/Board/particle_board_Base_Color.particle_board_Base_Color",
+    "/Game/My_Materials/Board/particle_board_Metallic.particle_board_Metallic",
+    "/Game/My_Materials/Board/particle_board_Normal.particle_board_Normal",
+    "/Game/My_Materials/Board/particle_board_Roughness.particle_board_Roughness",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_StoneTrim_01_M.T_Castle_StoneTrim_01_M",
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Wear/T_Scratches.T_Scratches"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Board",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Board:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Board:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Board:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Board:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Board:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Board:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Board:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Board:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Board:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Board:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Board:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Board:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Board:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Board:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Board:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/My_Materials/Board/Board.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F8F033D9-4B39D2A6-3321EC8A-313CFBE5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime2.0"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DDCBF134-488BC6EA-BBEA8881-DF565F42"
+    }
+  }
+}

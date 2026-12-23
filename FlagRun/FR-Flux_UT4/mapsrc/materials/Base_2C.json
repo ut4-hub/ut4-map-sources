@@ -1,0 +1,263 @@
+{
+  "name": "Base_2C",
+  "target": "/Game/ModularScifiHallways/Materials/Base_2C",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ModularScifiHallways/Textures/Ceiling_A_Buffer_Diff.Ceiling_A_Buffer_Diff",
+    "/Game/ModularScifiHallways/Textures/Ceiling_A_Buffer_M.Ceiling_A_Buffer_M",
+    "/Game/ModularScifiHallways/Textures/Ceiling_A_Buffer_N_normals.Ceiling_A_Buffer_N_normals",
+    "/Game/ModularScifiHallways/Textures/DefaultLight_S.DefaultLight_S",
+    "/Game/ModularScifiHallways/Textures/Metal_Brushed_N.Metal_Brushed_N",
+    "/Game/ModularScifiHallways/Textures/Metal_Scratches_M.Metal_Scratches_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Base_2C",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 672,
+      "EditorY": -608,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_2C:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_2C:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_2C:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_2C:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_2C:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Base_2C:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_2C:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_2C:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Base_2C:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Base_2C:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Base_2C:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_2C:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularScifiHallways/Materials/Base_2C.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "StateId": "A0FF4E3B-429513C6-378CF294-A3596AB7"
+    }
+  }
+}

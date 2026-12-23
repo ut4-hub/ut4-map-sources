@@ -1,0 +1,59 @@
+{
+  "name": "M_Metal_GenericMetal02",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal02_D.T_Metal_Metal02_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal02_N.T_Metal_Metal02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal02_R.T_Metal_Metal02_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Metal_GenericMetal02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Metal_GenericMetal01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseNormalIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A1EADFA1-4EE78FA4-944DB38F-9951C864"
+        },
+        {
+          "ParameterName": "BaseTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D8E374C0-44BE7C9A-6F978988-AAA7B15F"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Metal02_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal02_D.0"
+          },
+          "ExpressionGUID": "87CF0F31-40BD9359-1DD78689-D2526757"
+        },
+        {
+          "ParameterName": "BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Metal02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal02_N.0"
+          },
+          "ExpressionGUID": "5E2AEC7B-4C0CEF00-EEDE40AA-4849FF5E"
+        },
+        {
+          "ParameterName": "BaseRoughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Metal02_R'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Metal/T_Metal_Metal02_R.0"
+          },
+          "ExpressionGUID": "4E9EE471-45BB73B6-B03D90AB-210C048F"
+        }
+      ]
+    }
+  }
+}

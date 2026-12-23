@@ -1,0 +1,140 @@
+{
+  "name": "Gideon",
+  "target": "/Game/FOOD/Gideon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FOOD/gid_mask.gid_mask",
+    "/Game/RestrictedAssets/Effects/Atmos/Flares/Textures/T_Round_Soft_01.T_Round_Soft_01",
+    "/Game/RestrictedAssets/Effects/GodRay/Textures/T_Clouds_01.T_Clouds_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Gideon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EditorX": 528,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Gideon:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/Gideon.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Gideon:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/Gideon.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Gideon:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/Gideon.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Gideon:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/Gideon.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Gideon:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/Gideon.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Gideon:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/Gideon.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2C69EBBD-40BACD4C-346F8EA1-E3C099CE"
+    }
+  }
+}

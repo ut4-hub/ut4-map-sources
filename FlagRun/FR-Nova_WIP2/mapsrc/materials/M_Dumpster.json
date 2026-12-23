@@ -1,0 +1,111 @@
+{
+  "name": "M_Dumpster",
+  "target": "/Game/CustomContent/Dumpster/M_Dumpster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomContent/Dumpster/Dumpster_lambert1_BaseColor.Dumpster_lambert1_BaseColor",
+    "/Game/CustomContent/Dumpster/Dumpster_lambert1_Normal.Dumpster_lambert1_Normal",
+    "/Game/CustomContent/Dumpster/Dumpster_lambert1_OcclusionRoughnessMetallic.Dumpster_lambert1_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Dumpster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Dumpster:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Dumpster/M_Dumpster.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Dumpster:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Dumpster/M_Dumpster.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Dumpster:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Dumpster/M_Dumpster.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "006EC540-45D4C717-A007E59C-6EE2BD99"
+    }
+  }
+}

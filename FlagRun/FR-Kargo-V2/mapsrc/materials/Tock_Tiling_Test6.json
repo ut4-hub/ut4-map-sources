@@ -1,0 +1,122 @@
+{
+  "name": "Tock_Tiling_Test6",
+  "target": "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/Test/Tock_Tiling_Test6",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rocks_Zero/RK_Rock_Zero_normals.RK_Rock_Zero_normals",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/RK_Rock_Tile_Zero_HM.RK_Rock_Tile_Zero_HM",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/RK_Rock_Tile_Zero_N.RK_Rock_Tile_Zero_N",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/Rock_Tiling_RK_1_D.Rock_Tiling_RK_1_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tock_Tiling_Test6",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Tock_Tiling_Test6:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Rock_Tiling/Test/Tock_Tiling_Test6.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tock_Tiling_Test6:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Rock_Tiling/Test/Tock_Tiling_Test6.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tock_Tiling_Test6:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Rock_Tiling/Test/Tock_Tiling_Test6.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tock_Tiling_Test6:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Rock_Tiling/Test/Tock_Tiling_Test6.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tock_Tiling_Test6:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Rock_Tiling/Test/Tock_Tiling_Test6.5"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C655ED64-4481EB30-1137E19A-CB294EF9"
+    }
+  }
+}

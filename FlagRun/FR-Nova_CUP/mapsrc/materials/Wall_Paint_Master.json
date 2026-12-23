@@ -1,0 +1,230 @@
+{
+  "name": "Wall_Paint_Master",
+  "target": "/Game/CustomContent/Materials/Wall_Paint_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomContent/Textures/Wall_Paint/Wall_Paint_Base_Color.Wall_Paint_Base_Color",
+    "/Game/CustomContent/Textures/Wall_Paint/Wall_Paint_Normal.Wall_Paint_Normal",
+    "/Game/CustomContent/Textures/Wall_Paint/Wall_Paint_Roughness.Wall_Paint_Roughness",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_Wall_02_D.T_FFA_Wall_02_D",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_Wall_02_M.T_FFA_Wall_02_M",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_Wall_02_N.T_FFA_Wall_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wall_Paint_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Wall_Paint_Master:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Wall_Paint_Master:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Wall_Paint_Master:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Wall_Paint_Master:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Wall_Paint_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Wall_Paint_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Wall_Paint_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Wall_Paint_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wall_Paint_Master:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Wall_Paint_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.6"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F3DBA2A0-411F2F4F-004CF68A-49C9DDF2"
+    }
+  }
+}

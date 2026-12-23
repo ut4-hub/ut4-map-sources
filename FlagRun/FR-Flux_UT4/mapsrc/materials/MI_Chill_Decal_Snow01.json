@@ -1,0 +1,87 @@
+{
+  "name": "MI_Chill_Decal_Snow01",
+  "target": "/Game/madandy/Materials/MI_Chill_Decal_Snow01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_A.T_Snow_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01.T_Moss_Decal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Decal_Snow01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Decal_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/M_Chill_Decal_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaskStrength",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "73994755-483FEBA3-AC58D7B0-8279E7A6"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "640A048A-44333FE6-70D8889C-52BC22E5"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "13BFE7A1-4D25D30D-97FAA4A4-90FE0413"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "9E9DAF6B-4A361167-8F0CB1A2-9AB40E85"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Snow_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_A"
+          },
+          "ExpressionGUID": "08B98185-469F2D86-5D432FA2-DE262C39"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_Decal01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01"
+          },
+          "ExpressionGUID": "11876639-462FEDF5-14D1F1B4-82263E0E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ThickMoss_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N"
+          },
+          "ExpressionGUID": "BEC7A72F-4795B52A-9A878D8E-3C1FBC5A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MossNormalStrength",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.4,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "95AAFF"
+          },
+          "ExpressionGUID": "63710398-4FA7AD9C-987E618F-46EA9CB6"
+        }
+      ]
+    }
+  }
+}

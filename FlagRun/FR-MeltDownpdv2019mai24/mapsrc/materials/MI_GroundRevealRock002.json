@@ -1,0 +1,75 @@
+{
+  "name": "MI_GroundRevealRock002",
+  "target": "/Game/KiteDemo/Environments/Rocks/GroundRevealRock002/MI_GroundRevealRock002",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Rocks/GroundRevealRock002/T_GroundRevealRock002_D_CC_R.T_GroundRevealRock002_D_CC_R",
+    "/Game/KiteDemo/Environments/Rocks/GroundRevealRock002/T_GroundRevealRock002_N.T_GroundRevealRock002_N",
+    "/Game/KiteDemo/Textures/T_CliffRock_03_N.T_CliffRock_03_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_GroundRevealRock002",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Material/M_Photoscan_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "6EB9C16D-4785AA01-6E5AFE97-5D89FBD2"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 2.3,
+          "ExpressionGUID": "242D292A-4D533EF6-BD7B778D-AC5A4832"
+        },
+        {
+          "ParameterName": "MinSpec",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "55910847-4ADADFB0-0C6EF1AC-D2DDAA9E"
+        },
+        {
+          "ParameterName": "SpecSubtractAmt",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7765993D-407BCE18-AC040AB4-704895F4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_N'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Textures/T_CliffRock_03_N.0"
+          },
+          "ExpressionGUID": "710CBA17-411EA872-32D0AF95-8D9E1979"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GroundRevealRock002_D_CC_R'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Rocks/GroundRevealRock002/T_GroundRevealRock002_D_CC_R.0"
+          },
+          "ExpressionGUID": "9345D1B9-46657E09-1C581190-D7E64356"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GroundRevealRock002_N'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Rocks/GroundRevealRock002/T_GroundRevealRock002_N.0"
+          },
+          "ExpressionGUID": "2E44E827-45D12C60-8CA070B3-EEDFBB40"
+        }
+      ]
+    }
+  }
+}

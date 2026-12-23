@@ -1,0 +1,63 @@
+{
+  "name": "MM_Metal_Shutter_rust_01",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MM_Metal_Shutter_rust_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/texture/MM_Metal_Gray.MM_Metal_Gray",
+    "/Game/RestrictedAssets/mmMeshes/texture/mm_shutter_01_normal.mm_shutter_01_normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_Metal_Shutter_rust_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Metal_GenericMetal02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal02.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseRoughnessMAX",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "585C49F6-482A67E9-61D11DAF-A2ECD782"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MM_Metal_Gray'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_Gray.0"
+          },
+          "ExpressionGUID": "87CF0F31-40BD9359-1DD78689-D2526757"
+        },
+        {
+          "ParameterName": "BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'mm_shutter_01_normal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/mm_shutter_01_normal.0"
+          },
+          "ExpressionGUID": "5E2AEC7B-4C0CEF00-EEDE40AA-4849FF5E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 0.586987,
+            "G": 0.561983,
+            "B": 0.6,
+            "A": 1.0,
+            "Hex": "CAC6CC"
+          },
+          "ExpressionGUID": "0C970249-403B7160-B5C6B5A1-6C9E72DA"
+        }
+      ]
+    }
+  }
+}

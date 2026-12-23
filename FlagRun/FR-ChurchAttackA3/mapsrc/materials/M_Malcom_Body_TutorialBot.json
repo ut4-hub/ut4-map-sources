@@ -1,0 +1,123 @@
+{
+  "name": "M_Malcom_Body_TutorialBot",
+  "target": "/Game/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Malcolm_Body_Mask01.T_Malcolm_Body_Mask01",
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Malcolm_Body_N.T_Malcolm_Body_N",
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Malcolm_Body_RGB.T_Malcolm_Body_RGB"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Malcom_Body_TutorialBot",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Flesh_Human'",
+        "ObjectPath": "/Game/RestrictedAssets/Proto/TempCharacter/Environment/PhysicalMaterials/PhysMat_Flesh_Human"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -400,
+      "EditorY": -256,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Malcom_Body_TutorialBot:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Malcom_Body_TutorialBot:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Malcom_Body_TutorialBot:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Malcom_Body_TutorialBot:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Malcom_Body_TutorialBot:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Malcom_Body_TutorialBot:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Materials/M_Malcom_Body_TutorialBot.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7373D801-4D72D0DB-D712E59A-00707C45"
+    }
+  }
+}

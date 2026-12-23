@@ -1,0 +1,57 @@
+{
+  "name": "MA_Decal_Master_Inst2",
+  "target": "/Game/madandy/Materials/MA_Decal_Master_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/madandy/Textures/skull.skull"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_Decal_Master_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MA_Decal_Master'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rough",
+          "ParameterValue": 0.59292,
+          "ExpressionGUID": "90366838-48D99031-41128681-7679A469"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'skull'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/skull.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.485,
+            "G": 0.485,
+            "B": 0.485,
+            "A": 1.0,
+            "Hex": "B9B9B9"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ],
+      "LightmassSettings": {
+        "bOverrideEmissiveBoost": true
+      }
+    }
+  }
+}

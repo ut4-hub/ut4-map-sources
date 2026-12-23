@@ -1,0 +1,86 @@
+{
+  "name": "String_Aurora",
+  "target": "/Game/tidu/ParagonHair/Aurora_Hair/String_Aurora",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/tidu/ParagonHair/Aurora_Hair/T_PillPattern_N2.T_PillPattern_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "String_Aurora",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'String_Aurora:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Aurora_Hair/String_Aurora.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'String_Aurora:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Aurora_Hair/String_Aurora.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'String_Aurora:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Aurora_Hair/String_Aurora.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8140C438-4EA74666-BC07B9AE-0B4260CF"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "name": "snow_terrain_mat",
+  "target": "/Game/tidu/FR-Poundhouse/snow_terrain_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Mud_A.T_Chill_Mud_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_A.T_Snow_Dirty_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_N.T_Snow_Dirty_N",
+    "/Game/RestrictedAssets/Environments/Outside/RockTilingTest/TilingRockTest_H.TilingRockTest_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/SharpRock01_N.SharpRock01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock04_A.T_Rock04_A",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Mud/T_Desert_Mud_09_heights.T_Desert_Mud_09_heights"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "snow_terrain_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -16,
+      "EditorY": -240,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'snow_terrain_mat:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'snow_terrain_mat:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'snow_terrain_mat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'snow_terrain_mat:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/snow_terrain_mat.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "8889FBD6-41B2CC46-BEF5AA84-C3E308A4",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalIntensity'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/NormalIntensity"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "01F1E5B5-476F3469-BB4B91AC-D0FB674A"
+    }
+  }
+}

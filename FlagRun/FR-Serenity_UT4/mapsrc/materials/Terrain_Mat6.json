@@ -1,0 +1,155 @@
+{
+  "name": "Terrain_Mat6",
+  "target": "/Game/madandy/Materials/Terrain_Mat6",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/madandy/Textures/hnpdennen1.hnpdennen1",
+    "/Game/madandy/Textures/hnpgrass2_COLOR.hnpgrass2_COLOR",
+    "/Game/madandy/Textures/hnpgrass2_NRM.hnpgrass2_NRM",
+    "/Game/madandy/Textures/hnprock16.hnprock16",
+    "/Game/madandy/Textures/hnprock16_norm.hnprock16_norm",
+    "/Game/madandy/Textures/hnpsand2_norm.hnpsand2_norm",
+    "/Game/madandy/Textures/hnpsand4.hnpsand4",
+    "/Game/madandy/Textures/hnpsand4_NRM.hnpsand4_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Terrain_Mat6",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 496,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Terrain_Mat6:MaterialExpressionLandscapeLayerBlend_4'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Terrain_Mat6:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Terrain_Mat6:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Terrain_Mat6:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Terrain_Mat6:MaterialExpressionLandscapeLayerCoords_4'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Terrain_Mat6:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Terrain_Mat6:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Terrain_Mat6:MaterialExpressionLandscapeLayerCoords_5'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Terrain_Mat6:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/Terrain_Mat6.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FE861806-478B58C5-02881EA7-9B3D4B48"
+    }
+  }
+}

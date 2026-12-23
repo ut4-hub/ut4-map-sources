@@ -1,0 +1,126 @@
+{
+  "name": "M_Shelf",
+  "target": "/Game/StarterContent/Props/Materials/M_Shelf",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Shelf_M.T_Shelf_M",
+    "/Game/StarterContent/Textures/T_Shelf_N.T_Shelf_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shelf",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shelf:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shelf:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shelf:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shelf:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shelf:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shelf:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shelf:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Shelf.2"
+        }
+      ],
+      "StateId": "DC9A00C3-4B114732-FFC9A38A-62183907"
+    }
+  }
+}

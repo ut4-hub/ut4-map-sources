@@ -1,0 +1,131 @@
+{
+  "name": "M_Tut_TokenCage_Top_chopse",
+  "target": "/Game/0pl/chopse/M_Tut_TokenCage_Top_chopse",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_holoscanline.tut_holoscanline"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tut_TokenCage_Top_chopse",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 400,
+      "EditorY": 112,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_TokenCage_Top_chopse:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Tut_TokenCage_Top_chopse.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_TokenCage_Top_chopse:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Tut_TokenCage_Top_chopse.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_TokenCage_Top_chopse:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Tut_TokenCage_Top_chopse.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_TokenCage_Top_chopse:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Tut_TokenCage_Top_chopse.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_TokenCage_Top_chopse:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Tut_TokenCage_Top_chopse.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_TokenCage_Top_chopse:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/0pl/chopse/M_Tut_TokenCage_Top_chopse.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E346E615-4EF902CE-CE31759A-24DDBA55",
+          "Function": {
+            "ObjectName": "MaterialFunction'PanTextureCoordinateChannelfrom-1ton+1'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/PanTextureCoordinateChannelfrom-1toN+1"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "694658B0-4877ABD9-B9494E98-0D2A7EE4"
+    }
+  }
+}

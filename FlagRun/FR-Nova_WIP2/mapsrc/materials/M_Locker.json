@@ -1,0 +1,135 @@
+{
+  "name": "M_Locker",
+  "target": "/Game/CustomContent/Locker/M_Locker",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomContent/Locker/Locker_Locker_BaseColor.Locker_Locker_BaseColor",
+    "/Game/CustomContent/Locker/Locker_Locker_Emissive.Locker_Locker_Emissive",
+    "/Game/CustomContent/Locker/Locker_Locker_Normal.Locker_Locker_Normal",
+    "/Game/CustomContent/Locker/Locker_Locker_OcclusionRoughnessMetallic.Locker_Locker_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Locker",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Locker:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Locker/M_Locker.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Locker:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Locker/M_Locker.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Locker:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Locker/M_Locker.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Locker:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Locker/M_Locker.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "674884D8-49F32091-47ABDBB6-E0020E55"
+    }
+  }
+}

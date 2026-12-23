@@ -1,0 +1,334 @@
+{
+  "name": "Hair_FacialMasterTidu",
+  "target": "/Game/tidu/BP_HorseMask/Hair_FacialMasterTidu",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/tidu/F2019Coz/Good64x64TilingNoiseHighFreq.Good64x64TilingNoiseHighFreq",
+    "/Game/tidu/F2019Coz/T_Narbash_Depth.T_Narbash_Depth",
+    "/Game/tidu/F2019Coz/T_Narbash_Hair_ID.T_Narbash_Hair_ID",
+    "/Game/tidu/F2019Coz/T_Narbash_Opacity.T_Narbash_Opacity",
+    "/Game/tidu/F2019Coz/T_Narbash_Root.T_Narbash_Root"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Hair_FacialMasterTidu",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Hair",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_0"
+      },
+      "TwoSided": true,
+      "DitherOpacityMask": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Hair_FacialMasterTidu:MaterialExpressionQualitySwitch_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Hair_FacialMasterTidu:MaterialExpressionQualitySwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_FacialMasterTidu:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_FacialMasterTidu:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_FacialMasterTidu:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_FacialMasterTidu:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_FacialMasterTidu:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_FacialMasterTidu:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Hair_FacialMasterTidu:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.35"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hair_FacialMasterTidu:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_FacialMasterTidu:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hair_FacialMasterTidu:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'Hair_FacialMasterTidu:MaterialExpressionQualitySwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_FacialMasterTidu:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_FacialMasterTidu:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_FacialMasterTidu:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Hair_FacialMasterTidu:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/BP_HorseMask/Hair_FacialMasterTidu.32"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "5450A6FC-4760E7F8-A4C71BA2-DA29C5C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendHairColors'",
+            "ObjectPath": "/Game/tidu/ParagonHair/BlendHairColors"
+          }
+        },
+        {
+          "StateId": "5450A6FC-4760E7F8-A4C71BA2-DA29C5C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendHairColors'",
+            "ObjectPath": "/Game/tidu/ParagonHair/BlendHairColors"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "DBD0AD1B-46BE21E1-9BA5B7AE-4E5DF727"
+    }
+  }
+}

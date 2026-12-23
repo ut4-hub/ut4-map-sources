@@ -1,0 +1,104 @@
+{
+  "name": "M_Snow_Blowing_unLitDistanceFade",
+  "target": "/Game/SoulCity/EffectsMobileOpt/Steam/Materials/M_Snow_Blowing_unLitDistanceFade",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SoulCity/Effects/Textures/Smoke/T_SmokeSubUV_8X8_02_D.T_SmokeSubUV_8X8_02_D",
+    "/Game/SoulCity/Effects/Textures/Smoke/T_TilingClouds_01_M.T_TilingClouds_01_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Snow_Blowing_unLitDistanceFade",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureCoordinate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 2,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "bUsedWithParticleSprites": true,
+      "EditorX": 336,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_Snow_Blowing_unLitDistanceFade:MaterialExpressionTextureSampleParameterSubUV_1'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/EffectsMobileOpt/Steam/Materials/M_Snow_Blowing_unLitDistanceFade.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_Blowing_unLitDistanceFade:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/EffectsMobileOpt/Steam/Materials/M_Snow_Blowing_unLitDistanceFade.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Snow_Blowing_unLitDistanceFade:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SoulCity/EffectsMobileOpt/Steam/Materials/M_Snow_Blowing_unLitDistanceFade.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "DE92B934-4A1A4697-4CF62591-317ED99C"
+    }
+  }
+}

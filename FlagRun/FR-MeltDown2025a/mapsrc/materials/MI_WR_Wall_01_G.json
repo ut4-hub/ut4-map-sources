@@ -1,0 +1,105 @@
+{
+  "name": "MI_WR_Wall_01_G",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/MI_WR_Wall_01_G",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/JumpPad/gradientZ2.gradientZ2",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/WallRun/wallrun_base.wallrun_base"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WR_Wall_01_G",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_WR_Wall_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/M_WR_Wall_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GlowMultiply",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "92362B56-40E337F9-BCC1FDBA-0852E8BB"
+        },
+        {
+          "ParameterName": "GlowPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FF9960C8-4F2FEE9E-30CD71AA-F9589F27"
+        },
+        {
+          "ParameterName": "WorldDetailScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "WorldGlowScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5369670A-4D8708C3-4B67D7AD-3DB58A70"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailTexObject",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'wallrun_base'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/WallRun/wallrun_base"
+          },
+          "ExpressionGUID": "A41F5D00-465ECF9C-AF6C889B-39156C31"
+        },
+        {
+          "ParameterName": "GlowTexObject",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'gradientZ2'",
+            "ObjectPath": "/Game/RestrictedAssets/Blueprints/JumpPad/gradientZ2"
+          },
+          "ExpressionGUID": "475697F3-47F02257-FAD358BE-4E626457"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.2,
+            "B": 0.1,
+            "A": 1.0,
+            "Hex": "597C59"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        },
+        {
+          "ParameterName": "ColorGlow",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "9946220C-46EA89AD-A1F86C9F-F045F8E3"
+        }
+      ]
+    }
+  }
+}

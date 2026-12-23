@@ -1,0 +1,155 @@
+{
+  "name": "MAT_MAS_Plume",
+  "target": "/Game/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/GreekHelmet/Plume_BaseColor.Plume_BaseColor",
+    "/Game/Mogno/Cosmetics/GreekHelmet/Plume_Normal.Plume_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MAS_Plume",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_Plume:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Plume:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Plume:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_Plume:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_Plume:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_Plume:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_Plume:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_Plume.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "StateId": "7A3B6B07-4F18ACE1-0411CD91-3B553FE7"
+    }
+  }
+}

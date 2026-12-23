@@ -1,0 +1,99 @@
+{
+  "name": "asphalt_02_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02.asphalt_02",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_Displacement.asphalt_02_Displacement",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_NormalDX.asphalt_02_NormalDX",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_NormalGL.asphalt_02_NormalGL",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_Roughness.asphalt_02_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "asphalt_02_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'asphalt_02_master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'asphalt_02_master:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'asphalt_02_master:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'asphalt_02_master:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'asphalt_02_master:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/ground/asphalt_02_master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "12B7C879-45477E75-8CFB12A5-F3D77A82"
+    }
+  }
+}

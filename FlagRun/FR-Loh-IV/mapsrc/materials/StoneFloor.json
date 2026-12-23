@@ -1,0 +1,129 @@
+{
+  "name": "StoneFloor",
+  "target": "/Game/RestrictedAssets/Sand/Materials/StoneFloor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_N.T_Patina_Metal_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_02_M_OLD.T_CastleWall_02_M_OLD",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_02_N_OLD.T_CastleWall_02_N_OLD",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04_A.T_CastleWall_04_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "StoneFloor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_White_Metal2_rk_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_White_Metal2_rk_Inst"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Intensity",
+          "ParameterValue": 11.893477,
+          "ExpressionGUID": "0F1C60BE-47F2A6CA-F7183DB5-9A69BD88"
+        },
+        {
+          "ParameterName": "Detail Normal Tiling",
+          "ParameterValue": 0.397377,
+          "ExpressionGUID": "D709B071-412C66AD-C18D30AE-237CF6F3"
+        },
+        {
+          "ParameterName": "GrimeEdge Roughness",
+          "ParameterValue": 9.710436,
+          "ExpressionGUID": "10861A6C-43AC83FF-FE9A2696-C753AEC4"
+        },
+        {
+          "ParameterName": "Main Roughness Strength",
+          "ParameterValue": 1.25,
+          "ExpressionGUID": "C2A4B3D1-4BC21708-61349B85-BC6FA9EF"
+        },
+        {
+          "ParameterName": "Main Roughness Tiling",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F6E6FD14-47EFDFA0-61DA2CB0-2A0B59F4"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7F69BE42-49F16740-FF7C1999-3245B533"
+        },
+        {
+          "ParameterName": "Roughness MAX",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "B5D148DD-4DEA0358-9A6CD8A9-25E1D104"
+        },
+        {
+          "ParameterName": "Roughness MIN",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "86226FC4-45F92107-770C18A5-1EB41E5A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "2nd Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D"
+          },
+          "ExpressionGUID": "11E109AC-41CC87B7-53900989-DBE7A6D3"
+        },
+        {
+          "ParameterName": "Detail Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Patina_Metal_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_N"
+          },
+          "ExpressionGUID": "DF3F4D8F-4763CE2D-B078D195-E6A37C95"
+        },
+        {
+          "ParameterName": "Diffue Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_04_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04_A"
+          },
+          "ExpressionGUID": "C3D52D91-4A977933-AE4DF485-4B57AD9B"
+        },
+        {
+          "ParameterName": "Main Rough Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_02_M_OLD'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_02_M_OLD.0"
+          },
+          "ExpressionGUID": "327E4CDA-41AADA56-597DDDB0-46D582A3"
+        },
+        {
+          "ParameterName": "Normal Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_02_N_OLD'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_02_N_OLD.0"
+          },
+          "ExpressionGUID": "5AE9AAEC-4D1AE7A0-F4AA9EAD-DC3F246F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.58,
+            "G": 0.410035,
+            "B": 0.266103,
+            "A": 1.0,
+            "Hex": "C9AC8D"
+          },
+          "ExpressionGUID": "9A4A7962-46E7015F-994127A6-2BFD82B6"
+        }
+      ]
+    }
+  }
+}

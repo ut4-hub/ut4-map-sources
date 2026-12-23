@@ -1,0 +1,63 @@
+{
+  "name": "M_Desert_Fogsheet_Simple_Inst",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Desert_Fogsheet_Simple_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Desert_Fogsheet_Simple_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Desert_Fogsheet'",
+        "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Desert_Fogsheet.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fade distance",
+          "ParameterValue": 3000.0,
+          "ExpressionGUID": "1129822C-46FE21D0-23882087-3DB7202A"
+        },
+        {
+          "ParameterName": "Opacity multiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A567294C-47F3152C-8149B381-46326AEE"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "448FD342-4EC7C85A-77D974BC-3F912327"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "2C73765F-4118B7F1-85AAF7B6-C2734BA0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Fog color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.54323,
+            "B": 0.22,
+            "A": 0.0,
+            "Hex": "FFC381"
+          },
+          "ExpressionGUID": "9BC85671-46C91C6D-101C40AB-AD4B9905"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

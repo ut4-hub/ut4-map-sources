@@ -1,0 +1,58 @@
+{
+  "name": "M_Decal_Cracks_Dark_01",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/M_Decal_Cracks_Dark_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Decal_Crack_MEH_Color.Decal_Crack_MEH_Color",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_Cracks_Dark_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Cracks_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Cracks_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Crack_MEH_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Decal_Crack_MEH_Color"
+          },
+          "ExpressionGUID": "6C64AB54-48BB9D70-66E3C9B9-6B30DAD2"
+        },
+        {
+          "ParameterName": "Texture Sample",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D"
+          },
+          "ExpressionGUID": "DEA7E7DC-481B195C-1FE98D85-6EFD7B80"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.32,
+            "G": 0.166304,
+            "B": 0.07487,
+            "A": 1.0,
+            "Hex": "99714D"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": "GBG_Book_Spline4",
+  "target": "/Game/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmGBGSet/texture/gbg_book_spine4.gbg_book_spine4",
+    "/Game/RestrictedAssets/mmGBGSet/texture/gbg_book_spine4_mask.gbg_book_spine4_mask",
+    "/Game/RestrictedAssets/mmGBGSet/texture/gbg_book_spine4_n.gbg_book_spine4_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GBG_Book_Spline4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GBG_Book_Spline4:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GBG_Book_Spline4:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'GBG_Book_Spline4:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GBG_Book_Spline4:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GBG_Book_Spline4:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GBG_Book_Spline4:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GBG_Book_Spline4:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GBG_Book_Spline4:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/GBG_Book_Spline4.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56AC1296-4976AA13-131F53A0-312566D5"
+    }
+  }
+}

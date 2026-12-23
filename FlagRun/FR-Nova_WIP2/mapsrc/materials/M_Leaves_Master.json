@@ -1,0 +1,196 @@
+{
+  "name": "M_Leaves_Master",
+  "target": "/Game/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Foliage/Leaves/T_Cave_LeavePile_D.T_Cave_LeavePile_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Foliage/Leaves/T_Cave_LeavePile_N.T_Cave_LeavePile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Leaves_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Leaves_Master:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Leaves_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Leaves_Master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Leaves_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Leaves_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Leaves_Master:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Leaves_Master:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/SM/RestrictedAssets/Environments/Outside/Materials/Foliage/Leaves/M_Leaves_Master.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "StateId": "FAA08A0E-4543A8AF-7E0D9887-A7492343"
+    }
+  }
+}

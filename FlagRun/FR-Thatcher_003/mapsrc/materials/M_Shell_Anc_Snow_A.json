@@ -1,0 +1,52 @@
+{
+  "name": "M_Shell_Anc_Snow_A",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Snow_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Anc_Snow_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Anc_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.1218,
+            "G": 0.133139,
+            "B": 0.14,
+            "A": 1.0,
+            "Hex": "626668"
+          },
+          "ExpressionGUID": "17FD3EE6-42BD3009-C4656581-298AB201"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.076,
+            "G": 0.08,
+            "B": 0.08,
+            "A": 1.0,
+            "Hex": "4E5050"
+          },
+          "ExpressionGUID": "891D1481-4CE7CF46-93B8BF9B-FCFEE6C5"
+        }
+      ]
+    }
+  }
+}

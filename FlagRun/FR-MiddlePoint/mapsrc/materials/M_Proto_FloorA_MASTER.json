@@ -1,0 +1,119 @@
+{
+  "name": "M_Proto_FloorA_MASTER",
+  "target": "/Game/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/T_Default_BaseColor.T_Default_BaseColor",
+    "/Engine/EngineMaterials/T_Default_Material_Grid_N.T_Default_Material_Grid_N",
+    "/Game/RestrictedAssets/Environments/ProtoFloors/Textures/T_Base_Metal_Gray_D.T_Base_Metal_Gray_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Proto_FloorA_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Proto_FloorA_MASTER:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Proto_FloorA_MASTER:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Proto_FloorA_MASTER:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Proto_FloorA_MASTER:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Proto_FloorA_MASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Proto_FloorA_MASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Proto_FloorA_MASTER:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ProtoFloors/materials/FloorA/M_Proto_FloorA_MASTER.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D9D6DA49-4AE2B053-EE66899C-543D9358"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "R_Light",
+  "target": "/Game/GSC/Materials/R_Light",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "R_Light",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 320,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'R_Light:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/R_Light.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'R_Light:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/R_Light.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "86730E60-4E8AFD93-7B73D89B-44A94C6B"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "M_Ruins_Wall_Inst",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Ruins_Wall_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_D.T_CraggyWall_D",
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_N.T_CraggyWall_N",
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_Stucco_N.T_CraggyWall_Stucco_N",
+    "/Game/VehiculeGame/Assets/Texture/T_Sand_D.T_Sand_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ruins_Wall_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ruins_Master'",
+        "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint mod max",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "668E1E85-4BD67CFD-395DAD96-B0C1C835"
+        },
+        {
+          "ParameterName": "Paint mod min",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "3247B8DE-43AD4EC5-F0663EAD-F0314429"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CraggyWall_D'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_CraggyWall_D.0"
+          },
+          "ExpressionGUID": "8448EB2F-412882F7-78313083-EE34493C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CraggyWall_N'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_CraggyWall_N.0"
+          },
+          "ExpressionGUID": "8512812A-4077653D-162079A1-81682ED4"
+        },
+        {
+          "ParameterName": "Painted diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand_D'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_Sand_D.0"
+          },
+          "ExpressionGUID": "4CD9E84C-46008EC2-1D1CC2B8-99A36D11"
+        },
+        {
+          "ParameterName": "Painted normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CraggyWall_Stucco_N'",
+            "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Texture/T_CraggyWall_Stucco_N.0"
+          },
+          "ExpressionGUID": "3E9F569A-45F1B498-92EF6885-33313963"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Painted color",
+          "ParameterValue": {
+            "R": 0.29,
+            "G": 0.247088,
+            "B": 0.15225,
+            "A": 0.0,
+            "Hex": "93886D"
+          },
+          "ExpressionGUID": "CD78CE6A-4B1959C2-72AC578E-29CCBE11"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "M_Skaarji_Head_HC",
+  "target": "/Game/0PLME/M_Skaarji_Head_HC",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Skaarji/Textures/T_Skaarji_Head_D.T_Skaarji_Head_D",
+    "/Game/RestrictedAssets/Character/Skaarji/Textures/T_Skaarji_Head_Mask.T_Skaarji_Head_Mask",
+    "/Game/RestrictedAssets/Character/Skaarji/Textures/T_Skaarji_Head_N.T_Skaarji_Head_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Skaarji_Head_HC",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "ShadingModel": "MSM_SubsurfaceProfile",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 368,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Skaarji_Head_HC:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Skaarji_Head_HC:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Skaarji_Head_HC:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Skaarji_Head_HC:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Skaarji_Head_HC:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Skaarji_Head_HC:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Skaarji_Head_HC:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Skaarji_Head_HC:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Skaarji_Head_HC:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Skaarji_Head_HC.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "04D36485-4220934F-A5C651A3-DEF9E969",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_GameplayCharacterFX'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MF_GameplayCharacterFX"
+          }
+        },
+        {
+          "StateId": "69FD2686-4775172C-92E45AB6-B0C89E09",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectLocalBounds'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalBounds"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "62DA9865-4653E449-3385F69C-97674F2E",
+          "Function": {
+            "ObjectName": "MaterialFunction'BoundingBoxBased_0-1_UVW'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "1D7BE9EE-4378DB0F-11E2EF90-48CA6C78",
+      "SubsurfaceProfile": {
+        "ObjectName": "SubsurfaceProfile'SS_Skaarji'",
+        "ObjectPath": "/Game/RestrictedAssets/Character/Skaarji/Materials/SS_Skaarji"
+      }
+    }
+  }
+}

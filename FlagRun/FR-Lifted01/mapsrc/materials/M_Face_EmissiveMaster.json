@@ -1,0 +1,48 @@
+{
+  "name": "M_Face_EmissiveMaster",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_EmissiveMaster",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Face_EmissiveMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Face_EmissiveMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_EmissiveMaster.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Face_EmissiveMaster:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_EmissiveMaster.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "46E69E6C-4E55A91C-B4692C9D-56A83367"
+    }
+  }
+}

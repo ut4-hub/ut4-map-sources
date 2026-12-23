@@ -1,0 +1,61 @@
+{
+  "name": "M_Spark",
+  "target": "/Game/StarterContent/Particles/Materials/M_Spark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Spark_Core.T_Spark_Core"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Spark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_64",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TranslucentShadowDensityScale": 0.0,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Spark:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Particles/Materials/M_Spark.1"
+        }
+      ],
+      "StateId": "82AB387A-48AD6BA8-A47E6E80-71982D09"
+    }
+  }
+}

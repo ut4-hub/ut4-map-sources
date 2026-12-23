@@ -1,0 +1,78 @@
+{
+  "name": "_M_Master_Stars",
+  "target": "/Game/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Polar/Textures/Vista_Textures/T_Sky_Masks.T_Sky_Masks",
+    "/Game/Polar/Textures/Vista_Textures/T_Sky_Masks_03.T_Sky_Masks_03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "_M_Master_Stars",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 2016,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Stars:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Stars:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Stars:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Stars:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Stars:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/Vista_Materials/Sky_Materials/_M_Master_Stars.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0050FFB2-43692345-7D683E98-9D44E0A1"
+    }
+  }
+}

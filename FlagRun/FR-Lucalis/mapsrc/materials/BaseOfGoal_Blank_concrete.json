@@ -1,0 +1,127 @@
+{
+  "name": "BaseOfGoal_Blank_concrete",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rusty_Pipe_D.T_Infil1_Metal_Rusty_Pipe_D",
+    "/Game/RestrictedAssets/Textures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Textures/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BaseOfGoal_Blank_concrete",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 416,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BaseOfGoal_Blank_concrete:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BaseOfGoal_Blank_concrete:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BaseOfGoal_Blank_concrete:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BaseOfGoal_Blank_concrete:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'BaseOfGoal_Blank_concrete:MaterialExpressionStaticComponentMaskParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'BaseOfGoal_Blank_concrete:MaterialExpressionStaticComponentMaskParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BaseOfGoal_Blank_concrete:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BaseOfGoal_Blank_concrete:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BaseOfGoal_Blank_concrete:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/BaseOfGoal_Blank_concrete.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3DBD855B-41C961CF-07D5BDBF-8CA55B87"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Embers_01",
+  "target": "/Game/raster/Particles/Fireball/Embers_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_LUT_Fire_01.T_LUT_Fire_01",
+    "/Game/StarterContent/Textures/T_Dust_Particle_D.T_Dust_Particle_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Embers_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "EditorX": 112,
+      "EditorY": 256,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Embers_01:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Embers_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'Embers_01:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Embers_01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Embers_01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Embers_01.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1B1F96FA-49E97AD9-51B36990-0DEA86C3"
+    }
+  }
+}

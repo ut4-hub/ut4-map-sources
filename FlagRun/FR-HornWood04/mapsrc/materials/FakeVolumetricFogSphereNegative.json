@@ -1,0 +1,162 @@
+{
+  "name": "FakeVolumetricFogSphereNegative",
+  "target": "/Game/tidu/Lifted/FakeVolumetricFogSphereNegative",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/FX/WaterDrips/Unsorted/T_Clouds_01.T_Clouds_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FakeVolumetricFogSphereNegative",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bAllowNegativeEmissiveColor": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 416,
+      "EditorY": -112,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'FakeVolumetricFogSphereNegative:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'FakeVolumetricFogSphereNegative:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'FakeVolumetricFogSphereNegative:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'FakeVolumetricFogSphereNegative:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FakeVolumetricFogSphereNegative:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'FakeVolumetricFogSphereNegative:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'FakeVolumetricFogSphereNegative:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/FakeVolumetricFogSphereNegative.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "322A2967-451D2546-664A44AA-9F018047",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-3D'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-3D.2"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "488C2388-4E2B06EC-787D80AD-C4617C45",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionWithScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale"
+          }
+        },
+        {
+          "StateId": "C55AD2A5-430D280F-DC32C885-6897955F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionBehindTranslucency'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "868598D4-48318C1A-9702AC91-32F17907"
+    }
+  }
+}

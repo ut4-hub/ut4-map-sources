@@ -1,0 +1,64 @@
+{
+  "name": "MI_Reflector_Orange",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Reflector/MI_Reflector_Orange",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineMaterials/FlatNormal.FlatNormal",
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Reflector/T_ReflectorHexagon_N.T_ReflectorHexagon_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Reflector_Orange",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Reflector'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Reflector/M_Reflector.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "7B7D6033-46D5F013-A0686F96-4DA71A60"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Cover (Top Layer) Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'FlatNormal'",
+            "ObjectPath": "/Engine/EngineMaterials/FlatNormal"
+          },
+          "ExpressionGUID": "9D20984C-4B1E5C9E-06729E98-773C793E"
+        },
+        {
+          "ParameterName": "Reflector (Bottom Layer) Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ReflectorHexagon_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Reflector/T_ReflectorHexagon_N.0"
+          },
+          "ExpressionGUID": "3A4D1983-4B30A343-DBBF7393-19D23F16"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Reflector Color",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.116407,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "DA6000"
+          },
+          "ExpressionGUID": "7FD5B2FB-44569510-CD6B3E90-11C22A71"
+        }
+      ]
+    }
+  }
+}

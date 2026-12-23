@@ -1,0 +1,108 @@
+{
+  "name": "M_Shell_Anc_Base_Clight",
+  "target": "/Game/PLME4/M_Shell_Anc_Base_Clight",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Metal_01_D_repurposed.T_Metal_01_D_repurposed"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Anc_Base_Clight",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Anc_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailMaskPower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "C5319A2C-4A8C42FA-D9E0E49A-54DB135B"
+        },
+        {
+          "ParameterName": "DetailMaskScale",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "1E9FE1D5-4051199F-848D9CAC-CBEC6BC0"
+        },
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "213A4064-440D96DB-66794F9A-241FC079"
+        },
+        {
+          "ParameterName": "RoughnessA",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EC0DC2B7-4A3DFB8A-D4B5D186-62339939"
+        },
+        {
+          "ParameterName": "RoughnessB",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0A465B3A-4BED77E9-5307899A-3CF81823"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_D_repurposed'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Metal_01_D_repurposed"
+          },
+          "ExpressionGUID": "C91E69C8-4890BA1A-AC4F81A8-EF11D771"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_D_repurposed'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Metal_01_D_repurposed"
+          },
+          "ExpressionGUID": "2B5DFFDD-41376949-FACAA093-FB8816A9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.214066,
+            "G": 0.22,
+            "B": 0.2101,
+            "A": 1.0,
+            "Hex": "80817E"
+          },
+          "ExpressionGUID": "17FD3EE6-42BD3009-C4656581-298AB201"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.192945,
+            "G": 0.2,
+            "B": 0.188,
+            "A": 1.0,
+            "Hex": "797C78"
+          },
+          "ExpressionGUID": "891D1481-4CE7CF46-93B8BF9B-FCFEE6C5"
+        },
+        {
+          "ParameterName": "Detail Color",
+          "ParameterValue": {
+            "R": 0.104908,
+            "G": 0.16,
+            "B": 0.0768,
+            "A": 1.0,
+            "Hex": "5B6F4E"
+          },
+          "ExpressionGUID": "F4E1CEBB-464BFD02-C0D7999E-8E50105C"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": "Metal",
+  "target": "/Game/ShooterDemoAssets/Environment/Materials/Metal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ShooterDemoAssets/Environment/Textures/T_FFA_ConcreteGroundPlane_01_N.T_FFA_ConcreteGroundPlane_01_N",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_Fps_Vista_Wall_D.T_Fps_Vista_Wall_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_26",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal:MaterialExpressionVectorParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal:MaterialExpressionVectorParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal:MaterialExpressionVectorParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal:MaterialExpressionVectorParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Metal.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DBB35F45-4DF45D74-8466A7AC-D73FB50F"
+    }
+  }
+}

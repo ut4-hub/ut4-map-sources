@@ -1,0 +1,174 @@
+{
+  "name": "M_WaterFalls_New",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_TilingNoise03.T_TilingNoise03",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_01.T_FallingWater_01",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_01_N.T_FallingWater_01_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_02.T_FallingWater_02",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_02_N.T_FallingWater_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterFalls_New",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDynamicParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.751605,
+        "G": 1.0,
+        "B": 0.833986,
+        "A": 1.0,
+        "Hex": "E1FFEC"
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsesDistortion": true,
+      "EditorX": 512,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WaterFalls_New:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFalls_New:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WaterFalls_New:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterFalls_New.8"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        }
+      ],
+      "StateId": "1994ECFE-4ECA4D45-227C85A7-9465F6A3"
+    }
+  }
+}

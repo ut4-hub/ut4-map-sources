@@ -1,0 +1,164 @@
+{
+  "name": "MI_GlassGrid_2layers_Bars_HeavyMask2b",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Material/MI_GlassGrid_2layers_Bars_HeavyMask2b",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01c.T_RB_PlankMask_01c",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_Tile_WindowBars_02_N.T_Tile_WindowBars_02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_WindowInterior_Room_01.T_WindowInterior_Room_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_GlassGrid_2layers_Bars_HeavyMask2b",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_GlassGrid_Master_Submaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master_Submaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Floor height",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "AF264BA9-46BA48E7-52908BA7-825113D7"
+        },
+        {
+          "ParameterName": "Floor Offset",
+          "ParameterValue": -16.0,
+          "ExpressionGUID": "8E86DE2F-40778FBB-D1044084-A0F772D1"
+        },
+        {
+          "ParameterName": "Floor Scale",
+          "ParameterValue": 900.0,
+          "ExpressionGUID": "3A6BF812-4DEED04F-0B03D2A4-6C38E5D1"
+        },
+        {
+          "ParameterName": "Glowmap Offset",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D4084A21-42EC1120-547D8BB1-C50C2C5E"
+        },
+        {
+          "ParameterName": "Glowmap Tiling",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "584E5D89-49252924-D5CFB5AB-B3C7A59D"
+        },
+        {
+          "ParameterName": "Interior Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "60F2DD4C-4995F428-9D8D0D8A-E70270E2"
+        },
+        {
+          "ParameterName": "Clean Roughness",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "FCE238E8-451913C0-BBD0DEB6-706E2500"
+        },
+        {
+          "ParameterName": "Dirty Roughness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "7501BA7C-4F35FD43-D51B7188-C27C6999"
+        },
+        {
+          "ParameterName": "LowPass Normals",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "6C2230BA-4AD48DB1-509769AE-59987C2D"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "9EE1CF4C-4E3BCE75-7E71A0BD-3E3482AC"
+        },
+        {
+          "ParameterName": "Tile X",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "F4E73755-4925EE26-E3EEB4B3-E1FAEEA8"
+        },
+        {
+          "ParameterName": "Tile Y",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "A09E26EA-4B6AD55A-39446D89-26BC5317"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "GlowMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowInterior_Room_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_WindowInterior_Room_01.0"
+          },
+          "ExpressionGUID": "E3B24F9B-4C861C22-AD825D85-03944350"
+        },
+        {
+          "ParameterName": "GlowMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowInterior_Room_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_WindowInterior_Room_01.0"
+          },
+          "ExpressionGUID": "3FBA0E06-401BC8A1-8C85F09B-8B0D2DC1"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_WindowBars_02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_Tile_WindowBars_02_N.0"
+          },
+          "ExpressionGUID": "1F48F6DB-4F24ED30-48B8AB99-8F247F90"
+        },
+        {
+          "ParameterName": "Tile Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RB_PlankMask_01c'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01c.0"
+          },
+          "ExpressionGUID": "6CDF56F6-4CA90DD2-8200CFB3-11A6761B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlowColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 2.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "70E9412F-400E69C5-D58F26A8-92AE68B0"
+        },
+        {
+          "ParameterName": "Interior Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "1290BBE3-4A6B97C3-2644D388-536A3794"
+        },
+        {
+          "ParameterName": "Glass Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F05E99C7-45CA00C7-5FB0079E-09AF9C87"
+        },
+        {
+          "ParameterName": "Metal Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.75,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "FFE1BC"
+          },
+          "ExpressionGUID": "CAA5EC00-4EE84E1B-B83184AC-6D07C99C"
+        }
+      ]
+    }
+  }
+}

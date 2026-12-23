@@ -1,0 +1,106 @@
+{
+  "name": "MI_GlassGrid_Simple",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/MI_GlassGrid_Simple",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/T_Tile_1_by_1_googenheim5.T_Tile_1_by_1_googenheim5",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01.T_RB_PlankMask_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_GlassGrid_Simple",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_GlassGrid_Master_Submaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master_Submaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Clean Roughness",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "FCE238E8-451913C0-BBD0DEB6-706E2500"
+        },
+        {
+          "ParameterName": "Dirty Roughness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "7501BA7C-4F35FD43-D51B7188-C27C6999"
+        },
+        {
+          "ParameterName": "LowPass Normals",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "6C2230BA-4AD48DB1-509769AE-59987C2D"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "9EE1CF4C-4E3BCE75-7E71A0BD-3E3482AC"
+        },
+        {
+          "ParameterName": "Tile X",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "F4E73755-4925EE26-E3EEB4B3-E1FAEEA8"
+        },
+        {
+          "ParameterName": "Tile Y",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "A09E26EA-4B6AD55A-39446D89-26BC5317"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tile_1_by_1_googenheim5'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/T_Tile_1_by_1_googenheim5.0"
+          },
+          "ExpressionGUID": "1F48F6DB-4F24ED30-48B8AB99-8F247F90"
+        },
+        {
+          "ParameterName": "Tile Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RB_PlankMask_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01.0"
+          },
+          "ExpressionGUID": "6CDF56F6-4CA90DD2-8200CFB3-11A6761B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlowColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "70E9412F-400E69C5-D58F26A8-92AE68B0"
+        },
+        {
+          "ParameterName": "Glass Color",
+          "ParameterValue": {
+            "R": 0.9,
+            "G": 1.1,
+            "B": 1.2,
+            "A": 1.0,
+            "Hex": "F4FFFF"
+          },
+          "ExpressionGUID": "F05E99C7-45CA00C7-5FB0079E-09AF9C87"
+        },
+        {
+          "ParameterName": "Metal Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "CAA5EC00-4EE84E1B-B83184AC-6D07C99C"
+        }
+      ]
+    }
+  }
+}

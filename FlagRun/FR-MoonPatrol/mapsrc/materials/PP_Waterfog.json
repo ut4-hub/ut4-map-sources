@@ -1,0 +1,139 @@
+{
+  "name": "PP_Waterfog",
+  "target": "/Game/GSC/Materials/PP_Waterfog",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_StarNoise_M.T_StarNoise_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PP_Waterfog",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "EditorX": 1872,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PP_Waterfog:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PP_Waterfog:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'PP_Waterfog:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PP_Waterfog:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PP_Waterfog:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/PP_Waterfog.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "BlendableLocation": "BL_BeforeTranslucency",
+      "StateId": "ECD69975-4132B5E9-51973EAA-384ECE9A"
+    }
+  }
+}

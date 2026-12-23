@@ -1,0 +1,166 @@
+{
+  "name": "M_Shell_Glass_ctru",
+  "target": "/Game/PLME4/M_Shell_Glass_ctru",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/racetrack_stripe_mask.racetrack_stripe_mask",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Glass_ctru",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_12",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Glass_ctru:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Glass_ctru:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Glass_ctru:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Glass_ctru:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Glass_ctru:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Glass_ctru:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Glass_ctru:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Glass_ctru:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Glass_ctru:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Shell_Glass_ctru.1"
+        }
+      ],
+      "StateId": "ED4DBA36-411C2E17-88531CA8-1B6B4F54"
+    }
+  }
+}

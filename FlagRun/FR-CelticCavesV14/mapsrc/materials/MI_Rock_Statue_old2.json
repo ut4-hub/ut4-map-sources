@@ -1,0 +1,140 @@
+{
+  "name": "MI_Rock_Statue_old2",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Statues/MI_Rock_Statue_old2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_M.T_Statue_Male_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_N.T_Statue_Male_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rock_Statue_old2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Castle_StoneTrim_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_StoneTrim_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 16.42974,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "AO Mask Strength",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "9CB18DAB-4258CE19-99ABE6B1-83581E22"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.53,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "Moss Z Scale",
+          "ParameterValue": 0.56,
+          "ExpressionGUID": "019FFB8C-42691CC9-E66BC6A7-02BD17E5"
+        },
+        {
+          "ParameterName": "mossheight",
+          "ParameterValue": 0.653675,
+          "ExpressionGUID": "687FAE91-4DE9AA8E-9B9D01BB-B45C7BE8"
+        },
+        {
+          "ParameterName": "Precomputed AO Moss Influence",
+          "ParameterValue": 2.50016,
+          "ExpressionGUID": "2EDCA9F3-48E2B6EE-BBB90DAE-2D158380"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "D8783210-4E806E42-1D519D88-10C5F095"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Male_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_M"
+          },
+          "ExpressionGUID": "07D267A6-498080CF-F25E7998-25744B70"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Male_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_N"
+          },
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtTint",
+          "ParameterValue": {
+            "R": 0.32382,
+            "G": 0.49,
+            "B": 0.35847,
+            "A": 0.0,
+            "Hex": "9ABAA2"
+          },
+          "ExpressionGUID": "EB5189F6-470DAD9F-DC6A2783-5E0FAB07"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.385,
+            "G": 0.385,
+            "B": 0.385,
+            "A": 1.0,
+            "Hex": "A7A7A7"
+          },
+          "ExpressionGUID": "1CC8B3B2-440CC59F-631F3297-ADEB62D4"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.485,
+            "G": 0.485,
+            "B": 0.485,
+            "A": 1.0,
+            "Hex": "B9B9B9"
+          },
+          "ExpressionGUID": "D07A41EB-406A2836-7E082696-82A09EF0"
+        }
+      ]
+    }
+  }
+}

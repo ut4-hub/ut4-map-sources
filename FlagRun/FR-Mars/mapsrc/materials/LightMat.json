@@ -1,0 +1,62 @@
+{
+  "name": "LightMat",
+  "target": "/Game/Mars/MyContent/UE4Assets/Map/LightMat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "LightMat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BaseMat'",
+        "ObjectPath": "UnrealTournament/Content/MyContent/UE4Assets/Map/BaseMat.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "E",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "71C93048-4B34D66C-B03A15B5-2BFC14FE"
+        },
+        {
+          "ParameterName": "M",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "AC517610-4E19C23F-3CEF5DA6-1D08A7CC"
+        },
+        {
+          "ParameterName": "R",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9F751AD7-454F3816-7440D9A8-0E3D8471"
+        },
+        {
+          "ParameterName": "S",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6054B4C1-4524BF1A-B8A5F29E-982B926D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "B",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0D6AF2C7-4103E1DE-ACE25DB7-E6DF7823"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": "M_WP_LinkGun_PulseBeam2",
+  "target": "/Game/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/T_DecalMask_Radial01.T_DecalMask_Radial01",
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/T_EFX_Beam_EnergyScroll_01.T_EFX_Beam_EnergyScroll_01",
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/T_EFX_Flare_Round_Hard_01.T_EFX_Flare_Round_Hard_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WP_LinkGun_PulseBeam2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "OpacityMaskClipValue": 1.0,
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "EditorX": 496,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_LinkGun_PulseBeam2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_LinkGun_PulseBeam2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_LinkGun_PulseBeam2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WP_LinkGun_PulseBeam2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WP_LinkGun_PulseBeam2:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WP_LinkGun_PulseBeam2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WP_LinkGun_PulseBeam2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/M_WP_LinkGun_PulseBeam2.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E23ADCF4-40EE05F9-4A36A59B-8200034C"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "name": "sidewalkcurb_01_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Texture/T_Concrete_Dirty.T_Concrete_Dirty",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalk_curb_normals.sidewalk_curb_normals",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalk_curb_occlusion.sidewalk_curb_occlusion"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "sidewalkcurb_01_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sidewalkcurb_01_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sidewalkcurb_01_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sidewalkcurb_01_mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'sidewalkcurb_01_mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'sidewalkcurb_01_mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'sidewalkcurb_01_mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'sidewalkcurb_01_mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'sidewalkcurb_01_mat:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'sidewalkcurb_01_mat:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/sidewalkcurb_01_mat.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AF10A683-4285317D-E311ACAD-3CC50AFC"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Transparent_Inst",
+  "target": "/Game/GSC/Materials/Transparent_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/GSC/Materials/scanlines.scanlines"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Transparent_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Transparent'",
+        "ObjectPath": "UnrealTournament/Content/GSC/Materials/Transparent.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rotation",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "1823E3D8-4DE8FAE1-0858D5BA-F6A77559"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'scanlines'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/scanlines.0"
+          },
+          "ExpressionGUID": "81031663-49B2C2F6-7BA330BC-75932037"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.198932,
+            "G": 0.829489,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "7BEBFF"
+          },
+          "ExpressionGUID": "C00BE78C-42BC2780-F7253AB3-79D92C5D"
+        }
+      ]
+    }
+  }
+}

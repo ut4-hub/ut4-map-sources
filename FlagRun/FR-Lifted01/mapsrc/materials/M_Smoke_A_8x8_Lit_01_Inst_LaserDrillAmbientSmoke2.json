@@ -1,0 +1,47 @@
+{
+  "name": "M_Smoke_A_8x8_Lit_01_Inst_LaserDrillAmbientSmoke2",
+  "target": "/Game/tidu/Lifted/M_Smoke_A_8x8_Lit_01_Inst_LaserDrillAmbientSmoke2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Smoke_A_8x8_Lit_01_Inst_LaserDrillAmbientSmoke2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Smoke_A_8x8_Lit_01'",
+        "ObjectPath": "/Game/RestrictedAssets/Effects/Materials/M_Smoke_A_8x8_Lit_01"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Detail Lerp",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6189FEB9-46E20A0C-EBFDC2BE-5AF80ABC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color Boost",
+          "ParameterValue": {
+            "R": 0.061081,
+            "G": 0.150546,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "466CBC"
+          },
+          "ExpressionGUID": "4C35CB3D-4C36921D-F585019C-8BE6973E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

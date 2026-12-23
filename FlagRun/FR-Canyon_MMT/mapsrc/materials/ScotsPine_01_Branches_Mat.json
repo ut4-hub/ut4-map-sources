@@ -1,0 +1,136 @@
+{
+  "name": "ScotsPine_01_Branches_Mat",
+  "target": "/Game/KiteDemo/Environments/Trees/ScotsPine_01/ScotsPine_01_Branches_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Trees/ScotsPine_01/T_ScotsPine_Bark_01_N_Tex.T_ScotsPine_Bark_01_N_Tex",
+    "/Game/KiteDemo/Environments/Trees/ScotsPine_01/T_ScotsPine_Bark_01_Tex.T_ScotsPine_Bark_01_Tex",
+    "/Game/KiteDemo/Environments/Trees/ScotsPine_01/T_ScotsPine_Bark_03_D_Tex.T_ScotsPine_Bark_03_D_Tex",
+    "/Game/KiteDemo/Environments/Trees/ScotsPine_01/T_ScotsPine_Bark_03_N.T_ScotsPine_Bark_03_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ScotsPine_01_Branches_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_16",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSpeedTree_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVertexColor_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ScotsPine_01_Branches_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/ScotsPine_01/ScotsPine_01_Branches_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ScotsPine_01_Branches_Mat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/ScotsPine_01/ScotsPine_01_Branches_Mat.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ScotsPine_01_Branches_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/ScotsPine_01/ScotsPine_01_Branches_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ScotsPine_01_Branches_Mat:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/ScotsPine_01/ScotsPine_01_Branches_Mat.3"
+        }
+      ],
+      "StateId": "5EEEF6A4-483B5453-B1504EA7-D50D0BB1"
+    }
+  }
+}

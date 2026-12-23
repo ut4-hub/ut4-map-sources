@@ -1,0 +1,110 @@
+{
+  "name": "M_TableRound",
+  "target": "/Game/StarterContent/Props/Materials/M_TableRound",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_TableRound_M.T_TableRound_M",
+    "/Game/StarterContent/Textures/T_TableRound_N.T_TableRound_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TableRound",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TableRound:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_TableRound.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TableRound:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_TableRound.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TableRound:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_TableRound.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TableRound:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_TableRound.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TableRound:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_TableRound.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TableRound:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_TableRound.6"
+        }
+      ],
+      "StateId": "677C75C3-4B1E8E06-9C0483B9-5A43F209"
+    }
+  }
+}

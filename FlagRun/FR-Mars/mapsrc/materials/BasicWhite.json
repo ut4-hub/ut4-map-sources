@@ -1,0 +1,58 @@
+{
+  "name": "BasicWhite",
+  "target": "/Game/Mars/BasicWhite",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "BasicWhite",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BasicWhite:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mars/BasicWhite.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BasicWhite:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mars/BasicWhite.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A31286F7-4BA2078C-5CDE5787-BA3885EC"
+    }
+  }
+}

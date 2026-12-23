@@ -1,0 +1,259 @@
+{
+  "name": "Plasmatic_mat",
+  "target": "/Game/GSC/Materials/Plasmatic_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_gradient_LR.tut_gradient_LR",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_gradient_RL.tut_gradient_RL",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_WaterNormal.T_WaterNormal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Plasmatic_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFresnel_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFresnel_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 304,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Plasmatic_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Plasmatic_mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Plasmatic_mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Plasmatic_mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Plasmatic_mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Plasmatic_mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Plasmatic_mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Plasmatic_mat.14"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A13E71D6-4F73B9EB-B5DA429B-C10109F8"
+    }
+  }
+}

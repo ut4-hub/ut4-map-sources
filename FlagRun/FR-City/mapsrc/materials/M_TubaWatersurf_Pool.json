@@ -1,0 +1,365 @@
+{
+  "name": "M_TubaWatersurf_Pool",
+  "target": "/Game/GSC/Materials/M_TubaWatersurf_Pool",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Translocator/Textures/T_Caustics_2.T_Caustics_2",
+    "/Game/RestrictedAssets/Weapons/Sniper/Assets/TilingNoise05.TilingNoise05",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_WaterNormal.T_WaterNormal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TubaWatersurf_Pool",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_45",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_65",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_14",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 2976,
+      "EditorY": 496,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_TubaWatersurf_Pool:MaterialExpressionQualitySwitch_14'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_TubaWatersurf_Pool:MaterialExpressionQualitySwitch_9'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TubaWatersurf_Pool:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_TubaWatersurf_Pool:MaterialExpressionTextureObject_20'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_79'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TubaWatersurf_Pool:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TubaWatersurf_Pool:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.33"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TubaWatersurf_Pool:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TubaWatersurf_Pool:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TubaWatersurf_Pool:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_TubaWatersurf_Pool:MaterialExpressionTextureObject_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.28"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TubaWatersurf_Pool:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TubaWatersurf_Pool:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TubaWatersurf_Pool:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_TubaWatersurf_Pool:MaterialExpressionQualitySwitch_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TubaWatersurf_Pool:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_TubaWatersurf_Pool:MaterialExpressionQualitySwitch_15'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_TubaWatersurf_Pool:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_TubaWatersurf_Pool:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_TubaWatersurf_Pool:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/M_TubaWatersurf_Pool.24"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "C55AD2A5-430D280F-DC32C885-6897955F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionBehindTranslucency'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency"
+          }
+        },
+        {
+          "StateId": "488C2388-4E2B06EC-787D80AD-C4617C45",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionWithScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "778C3891-4AEC0667-88A0E1B1-59C4AB02"
+    }
+  }
+}

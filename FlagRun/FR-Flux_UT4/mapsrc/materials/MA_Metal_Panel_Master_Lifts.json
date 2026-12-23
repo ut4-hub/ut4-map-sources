@@ -1,0 +1,82 @@
+{
+  "name": "MA_Metal_Panel_Master_Lifts",
+  "target": "/Game/madandy/Materials/MA_Metal_Panel_Master_Lifts",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/madandy/Textures/MA_floor_03_mask.MA_floor_03_mask",
+    "/Game/madandy/Textures/MA_floor_03_mask_nrm.MA_floor_03_mask_nrm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_Metal_Panel_Master_Lifts",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'MA_Metal_Panel_Master'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Metal_Panel_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive A",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9BE845ED-40C9D77D-850E67BE-95ED3B9A"
+        },
+        {
+          "ParameterName": "Emissive B",
+          "ParameterValue": 0.03,
+          "ExpressionGUID": "CCA2C62E-4049811D-3CFF6097-14623121"
+        },
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "CDC70CEC-4BC15038-F296A182-02DF502A"
+        },
+        {
+          "ParameterName": "NormalMaskScale",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "B2CEA180-4B9D2ED7-6D48A089-4CB88079"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MA_floor_03_mask'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MA_floor_03_mask.0"
+          },
+          "ExpressionGUID": "27D7286B-46AE150D-3874D996-70EEF5B2"
+        },
+        {
+          "ParameterName": "NormalMapMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MA_floor_03_mask_nrm'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MA_floor_03_mask_nrm.0"
+          },
+          "ExpressionGUID": "BC18DB3C-4DB8249B-DBFB358D-450B9D5A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.461005,
+            "G": 0.475,
+            "B": 0.464504,
+            "A": 1.0,
+            "Hex": "B5B7B6"
+          },
+          "ExpressionGUID": "DEB0131F-425121A6-A1C6FD83-FFC92B55"
+        }
+      ]
+    }
+  }
+}

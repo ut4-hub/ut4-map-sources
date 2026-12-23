@@ -1,0 +1,72 @@
+{
+  "name": "A_Basic_MaterialExt6_Inst",
+  "target": "/Game/madandy/Materials/A_Basic_MaterialExt6_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_D.T_KRS_Foliage_Foliage_D",
+    "/Game/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_M.T_KRS_Foliage_Foliage_M",
+    "/Game/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_N.T_KRS_Foliage_Foliage_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "A_Basic_MaterialExt6_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'A_Basic_MaterialExt6'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/A_Basic_MaterialExt6.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Value Metallic",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D3FBDDF9-493E34DA-E2C6B29B-0983E33E"
+        },
+        {
+          "ParameterName": "Value Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "AB441A9E-4FD35499-361BC08D-2BA8184B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask Translucent",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_KRS_Foliage_Foliage_M'",
+            "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_M.0"
+          },
+          "ExpressionGUID": "A3433E17-49B1290B-D5DD329F-47BF8CE0"
+        },
+        {
+          "ParameterName": "TextureParameterBaseColour",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_KRS_Foliage_Foliage_D'",
+            "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_D.0"
+          },
+          "ExpressionGUID": "71C05FBA-4521F0B1-987A89A3-56DF9447"
+        },
+        {
+          "ParameterName": "TextureParamNormalmapBase",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_KRS_Foliage_Foliage_N'",
+            "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/T_KRS_Foliage_Foliage_N.0"
+          },
+          "ExpressionGUID": "759AFF3C-4C361479-5429C8B2-5E63E106"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "TwoSided": true
+      }
+    }
+  }
+}
