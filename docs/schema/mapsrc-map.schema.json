@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ut4-hub.github.io/ut4-map-sources/schema/mapsrc-map.schema.json",
+  "title": "mapsrc v1 map.json",
+  "type": "object",
+  "required": ["mapsrc_version", "name", "gametype", "origin", "package", "actors", "level_objects"],
+  "properties": {
+    "mapsrc_version": {"const": 1},
+    "name": {"type": "string"},
+    "gametype": {"type": "string"},
+    "title": {"type": ["string", "null"]},
+    "author": {"type": ["string", "null"]},
+    "source_url": {"type": ["string", "null"]},
+    "origin": {"enum": ["cooked-pak", "uncooked-source"]},
+    "engine_origin": {"type": "string"},
+    "units": {"type": "string"},
+    "package": {"type": "string"},
+    "note": {"type": "string"},
+    "actors": {"type": "array", "items": {"$ref": "#/$defs/object"}},
+    "level_objects": {"type": "array", "items": {"$ref": "#/$defs/object"}}
+  },
+  "$defs": {
+    "object": {
+      "type": "object",
+      "required": ["id", "name", "class"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "class": {"type": "string"},
+        "type": {"type": "string"},
+        "flags": {"type": "integer"},
+        "archetype": {"type": ["string", "null"]},
+        "props": {"type": "object", "additionalProperties": {"$ref": "#/$defs/value"}},
+        "data": {"type": "object", "additionalProperties": {"$ref": "#/$defs/value"}},
+        "sub": {"type": "array", "items": {"$ref": "#/$defs/object"}}
+      },
+      "patternProperties": {"^\\$": {}},
+      "additionalProperties": false
+    },
+    "ref": {
+      "type": "object", "required": ["$ref"],
+      "properties": {"$ref": {"type": "string"}, "$name": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "asset": {
+      "type": "object", "required": ["$asset"],
+      "properties": {"$asset": {"type": "string"}, "$class": {"type": ["string", "null"]}, "$path": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "value": {
+      "anyOf": [
+        {"type": ["number", "boolean", "string", "null"]},
+        {"$ref": "#/$defs/ref"},
+        {"$ref": "#/$defs/asset"},
+        {"type": "array", "items": {"$ref": "#/$defs/value"}},
+        {"type": "object", "additionalProperties": {"$ref": "#/$defs/value"}}
+      ]
+    }
+  }
+}

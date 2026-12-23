@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ut4-hub.github.io/ut4-map-sources/schema/mapsrc-provenance.schema.json",
+  "title": "mapsrc v1 provenance.json",
+  "type": "object",
+  "required": ["mapsrc_version", "map", "origin", "source_pak", "tools", "audit"],
+  "properties": {
+    "mapsrc_version": {"const": 1},
+    "map": {"type": "string"},
+    "title": {"type": ["string", "null"]},
+    "author": {"type": ["string", "null"]},
+    "source_url": {"type": ["string", "null"]},
+    "origin": {"enum": ["cooked-pak", "uncooked-source"]},
+    "source_pak": {
+      "type": "object",
+      "properties": {"name": {"type": ["string", "null"]}, "sha256": {"type": ["string", "null"]}, "md5": {"type": ["string", "null"]}}
+    },
+    "tools": {"type": "object"},
+    "counts": {"type": "object"},
+    "audit": {
+      "type": "object",
+      "properties": {
+        "self_audit": {"type": ["string", "null"]},
+        "oracle_score": {"type": ["number", "null"]},
+        "roundtrip_lossless": {"type": ["boolean", "null"]}
+      }
+    },
+    "exported_utc": {"type": "string"}
+  }
+}
