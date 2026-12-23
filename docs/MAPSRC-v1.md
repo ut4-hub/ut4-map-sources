@@ -1,6 +1,6 @@
 # mapsrc v1 — engine-independent map source
 
-Status: **draft 1** (format version `mapsrc_version: 1`). Tooling:
+Status: **draft 2** (format version `mapsrc_version: 1`). Tooling:
 [`ut4-hub/ut4-map-converter`](https://github.com/ut4-hub/ut4-map-converter) `mapsrc.py`
 (export / restore / verify) and `build_from_mapsrc.sh`.
 
@@ -17,7 +17,8 @@ Design rules:
 
 1. **Lossless for level data.** Everything the cooked map package holds about the level
    (every export, every tagged property) is representable; `mapsrc.py verify` proves the
-   round trip `dump → mapsrc → dump` is object-for-object identical. Nothing is
+   round trip `dump → mapsrc → dump` is object-for-object identical (with `order.json.gz` the
+   regenerated list equals the dump except for the dropped cooked collision). Nothing is
    interpreted or "fixed" at export time — fixes belong to the build, which can improve
    without re-exporting.
 2. **No engine identifiers that change between versions.** Objects are addressed by a
@@ -50,6 +51,8 @@ sha256 and, once published, the OCI manifest digest:
 ```
 level/bsp.json.gz       built BSP model + model components (source brushes do not survive a cook)
 level/nav.json.gz       the original path-node / reach-spec graph (QA oracle only)
+level/order.json.gz     object ids in their original order (reproducibility hint: lets a build from
+                        mapsrc feed the import legs the exact list a build from the pak would)
 meshes/<Name>.json      geometry v2 (below)
 textures/<Name>.png     + <Name>.png.meta.json (sRGB flag, compression class, size)
 heightmaps/*.png        16-bit grayscale landscape heights
