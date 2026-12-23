@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UT4 Map Catalog</title>
+<meta name="description" content="Every known Unreal Tournament 4 map, and which ones are ported to UE 5.8.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff7a1a'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23111'%3EUT%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#grid">Skip to maps</a>
+<header class="top">
+  <div class="wrap">
+    <h1>UT4 Map Catalog</h1>
+    <p class="lede">Every known Unreal Tournament (2017) map and its port to UE 5.8. Community maps mostly survive only as cooked 4.15 paks; the <a href="https://github.com/ut4-hub/ut4-map-converter">map converter</a> rebuilds editable maps from them.</p>
+    <p class="links"><a href="https://github.com/ut4-hub/ut4-map-sources">Source repo</a> <a href="https://github.com/ut4-hub/ut4-install">Install</a> <a href="https://github.com/ut4-hub/ut4-map-sources/blob/main/docs/PIPELINE.md">Pipeline</a></p>
+    <section id="summary" aria-label="Summary" class="summary"></section>
+  </div>
+</header>
+<main class="wrap">
+  <form class="controls" id="controls" role="search" onsubmit="return false">
+    <label class="sr" for="q">Search maps</label>
+    <input id="q" type="search" placeholder="Search name or author" autocomplete="off">
+    <label class="sr" for="gt">Gametype</label>
+    <select id="gt"><option value="">All gametypes</option></select>
+    <label class="sr" for="sort">Sort</label>
+    <select id="sort">
+      <option value="status">Sort: done first</option>
+      <option value="name">Sort: name</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="prev"> Has preview</label>
+    <div class="chips" id="status" role="group" aria-label="Status filter"></div>
+  </form>
+  <p id="count" class="count" role="status" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+</main>
+<footer class="wrap foot" id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>
