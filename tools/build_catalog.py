@@ -165,6 +165,27 @@ def match_recovered(maps, recovered):
         if target: out.setdefault(target["id"], []).append((d, verdict))
     return out
 
+def scan_mapsrc():
+    """every committed mapsrc v1 export -> {map name: summary}"""
+    out = {}
+    for gt in sorted(os.listdir(ROOT)):
+        gd = os.path.join(ROOT, gt)
+        if not os.path.isdir(gd) or gt.startswith(".") or gt in ("docs", "tools", "docker"):
+            continue
+        for name in sorted(os.listdir(gd)):
+            pj = os.path.join(gd, name, "mapsrc", "provenance.json")
+            if not os.path.exists(pj):
+                continue
+            p = load(pj, {})
+            b = load(os.path.join(gd, name, "mapsrc", "bundle.json"), {})
+            a = p.get("audit") or {}
+            out[name] = {"version": p.get("mapsrc_version"), "origin": p.get("origin"),
+                         "path": "%s/%s/mapsrc" % (gt, name), "lossless": a.get("roundtrip_lossless"),
+                         "source_url": p.get("source_url"),
+                         "oracle_score": a.get("oracle_score"), "self_audit": a.get("self_audit"),
+                         "bundle": (b.get("oci") or {}).get("ref") if (b.get("oci") or {}).get("published") else None}
+    return out
+
 # ---------------------------------------------------------------- build
 def main():
     if "--snapshot-nixtop" in sys.argv: snapshot_nixtop()
@@ -206,14 +227,43 @@ def main():
         pv = os.path.join(SITE, "previews", safe_name(n) + ".jpg")
         if os.path.exists(pv): m["preview"] = "previews/" + safe_name(n) + ".jpg"
 
+    # mapsrc v1 (engine-independent source) committed in this repo:
+    # <Gametype>/<Map>/mapsrc/{provenance,bundle}.json  -> m["mapsrc"]
+    msrc = scan_mapsrc()
+    # same name matching as the recovered dirs (pak names carry version suffixes)
+    by_id = {m["id"]: m for m in maps}
+    matched = set()
+    for mid, hits in match_recovered(maps, {n: "x" for n in msrc}).items():
+        m = by_id[mid]
+        for name, _ in sorted(hits):
+            info = dict(msrc[name], name=name); matched.add(name)
+            cur = m.get("mapsrc")
+            # real uncooked source beats a reconstruction when both exist
+            if cur is None or (info["origin"] == "uncooked-source" and cur["origin"] != "uncooked-source"):
+                m["mapsrc"] = info
+        if m["status"] == "todo": m["status"] = "source"
+    # pak names that match no catalog name: fall back to the UTCC id in provenance
+    by_utcc = {str(m["utcc"]): m for m in maps if m.get("utcc")}
+    for name in sorted(set(msrc) - matched):
+        mm = re.search(r"utcustomcontent\.com/map/(\d+)", msrc[name].get("source_url") or "")
+        m = by_utcc.get(mm.group(1)) if mm else None
+        if m is None:
+            continue
+        matched.add(name)
+        if "mapsrc" not in m: m["mapsrc"] = dict(msrc[name], name=name)
+        if m["status"] == "todo": m["status"] = "source"
+    unmatched_src = sorted(set(msrc) - matched)
+
     maps.sort(key=lambda m: m["name"].lower())
     counts = {s: sum(1 for m in maps if m["status"] == s) for s in ("ported", "converted", "source", "todo")}
+    counts["mapsrc"] = sum(1 for m in maps if "mapsrc" in m)
     readme = open(README, encoding="utf-8").read()
     upd = re.search(r"Last updated \*\*([\d-]+)\*\*", readme)
     meta = {"generated": datetime.date.today().isoformat(), "readme_updated": upd.group(1) if upd else None,
             "total": len(maps), "counts": counts, "converted_snapshot": conv["snapshot"],
             "releases_snapshot": rel["snapshot"], "converted_unmatched": sorted(set(conv["maps"]) - {d for v in variants.values() for d, _ in v}),
             "with_preview": sum(1 for m in maps if "preview" in m),
+            "mapsrc_unmatched": unmatched_src,
             "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"}
     dump(os.path.join(SITE, "data", "maps.json"), {"meta": meta, "maps": maps})
     dump(os.path.join(SITE, "data", "converted.json"), conv)

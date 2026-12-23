@@ -1,6 +1,6 @@
 # mapsrc v1 — engine-independent map source
 
-Status: **draft 2** (format version `mapsrc_version: 1`). Tooling:
+Status: **v1** (format version `mapsrc_version: 1`). Tooling:
 [`ut4-hub/ut4-map-converter`](https://github.com/ut4-hub/ut4-map-converter) `mapsrc.py`
 (export / restore / verify) and `build_from_mapsrc.sh`.
 
@@ -43,10 +43,16 @@ Design rules:
     bundle.json                   bundle file name, sha256, size, OCI reference + digest
 ```
 
-The **bundle** is a deterministic `tar.gz` (sorted entries, zero mtime/uid) published as a
-public OCI artifact `ghcr.io/ut4-hub/mapsrc/<map-lowercase>:v1`
-(media type `application/vnd.ut4.mapsrc.bundle.v1.tar+gzip`); `bundle.json` records its
-sha256 and, once published, the OCI manifest digest:
+The **bundle** is a deterministic `tar.gz` (sorted entries, zero mtime/uid) published as
+a public OCI artifact. All bundles are **tags of one package**,
+`ghcr.io/ut4-hub/mapsrc:<tag>`, where `<tag>` = the map name lower-cased with every run
+of characters outside `[a-z0-9._-]` replaced by `-`, plus `-v<mapsrc_version>`
+(e.g. `ghcr.io/ut4-hub/mapsrc:fr-8-ball-v02-v1`; media type
+`application/vnd.ut4.mapsrc.bundle.v1.tar+gzip`). One package rather than one per map
+because a new organisation package is private until flipped by hand. `bundle.json`
+records the bundle's sha256 and, once published, `oci.ref`, `oci.digest` and
+`oci.published: true` (`mapsrc.py record published.tsv <repo>` fills these and refuses a
+bundle whose sha256 differs from the exported one):
 
 ```
 level/bsp.json.gz       built BSP model + model components (source brushes do not survive a cook)
@@ -160,7 +166,7 @@ move to the bundle the same way without changing the object model.
 
 `mapsrc_version` is an integer in every file. A re-export at higher fidelity replaces the
 map's `mapsrc/` and bundle under the same version if the schema is unchanged; a schema
-change bumps the version and the OCI tag (`:v2`). `provenance.json` records the tool
+change bumps the version and the tag suffix (`-v2`). `provenance.json` records the tool
 commits, so two exports are always distinguishable. Consumers must reject a
 `mapsrc_version` they do not know.
 

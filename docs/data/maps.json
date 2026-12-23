@@ -6,8 +6,9 @@
   "counts": {
    "ported": 48,
    "converted": 52,
-   "source": 9,
-   "todo": 1271
+   "source": 72,
+   "todo": 1208,
+   "mapsrc": 126
   },
   "converted_snapshot": "2026-12-23",
   "releases_snapshot": "2026-12-23",
@@ -31,7 +32,8 @@
    "FR-Honeycomb",
    "FR-Loh-IV"
   ],
-  "with_preview": 771,
+  "with_preview": 777,
+  "mapsrc_unmatched": [],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
  "maps": [
@@ -450,10 +452,21 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 630,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-630",
-   "preview": "previews/Aycombohon.jpg"
+   "preview": "previews/Aycombohon.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Aycombohon/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/630",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Aycombohon"
+   }
   },
   {
    "name": "BBurner",
@@ -1231,10 +1244,21 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 272,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-272",
-   "preview": "previews/CanyonWIP.jpg"
+   "preview": "previews/CanyonWIP.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CanyonWIP4/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/272",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CanyonWIP4"
+   }
   },
   {
    "name": "CardCastle",
@@ -1269,10 +1293,21 @@
    "bucket": "utcc",
    "author": "BrokenOnion",
    "utcc": 482,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-482",
-   "preview": "previews/Chocolate_Factory.jpg"
+   "preview": "previews/Chocolate_Factory.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-ChocolateFactory/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/482",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-ChocolateFactory"
+   }
   },
   {
    "name": "Chopse",
@@ -1282,10 +1317,21 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 1391,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1391",
-   "preview": "previews/Chopse.jpg"
+   "preview": "previews/Chopse.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Chopse/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1391",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Chopse"
+   }
   },
   {
    "name": "CL-ArchWays",
@@ -1432,10 +1478,21 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 639,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-639",
-   "preview": "previews/Cliffhanger.jpg"
+   "preview": "previews/Cliffhanger.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Cliffhanger/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/639",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Cliffhanger"
+   }
   },
   {
    "name": "Colossus",
@@ -2249,7 +2306,18 @@
    "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1046",
-   "preview": "previews/CTF-Castle.jpg"
+   "preview": "previews/CTF-Castle.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "CTF/CTF-Castle/mapsrc",
+    "lossless": true,
+    "source_url": "https://github.com/Feikovandijk/UnrealTournament-CTFDevelopment",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "CTF-Castle"
+   }
   },
   {
    "name": "CTF-CastleClash",
@@ -4065,7 +4133,8 @@
    "utcc": 743,
    "status": "todo",
    "category": "Instagib CTF (iCTF)",
-   "id": "utcc-743"
+   "id": "utcc-743",
+   "preview": "previews/CTF-OverFlow.jpg"
   },
   {
    "name": "CTF-Overflow",
@@ -4766,7 +4835,8 @@
    "utcc": 1945,
    "status": "todo",
    "category": "Instagib CTF (iCTF)",
-   "id": "utcc-1945"
+   "id": "utcc-1945",
+   "preview": "previews/CTF-Switchback-PRO2.jpg"
   },
   {
    "name": "CTF-Talya",
@@ -5367,10 +5437,21 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 818,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-818",
-   "preview": "previews/CYA.jpg"
+   "preview": "previews/CYA.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CYA/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/818",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CYA"
+   }
   },
   {
    "name": "D-CTF-First",
@@ -5458,10 +5539,21 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 1392,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1392",
-   "preview": "previews/Diofra.jpg"
+   "preview": "previews/Diofra.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Diofra/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1392",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Diofra"
+   }
   },
   {
    "name": "DM - The Flame Station",
@@ -6952,7 +7044,8 @@
    "utcc": 386,
    "status": "todo",
    "category": "Team Deathmatch (TDM)",
-   "id": "utcc-386"
+   "id": "utcc-386",
+   "preview": "previews/DM-BloodCovenant.jpg"
   },
   {
    "name": "DM-BoneBone",
@@ -8962,7 +9055,18 @@
    "author": "evan-kawa",
    "status": "source",
    "note": "original uncooked test map (early-2015 editor), author unclear (repo evan-kawa)",
-   "id": "dm-ekplayground"
+   "id": "dm-ekplayground",
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "Deathmatch/DM-EKPlayground/mapsrc",
+    "lossless": true,
+    "source_url": "https://github.com/evan-kawa/UnrealTournament4",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "DM-EKPlayground"
+   }
   },
   {
    "name": "DM-Electric",
@@ -9754,7 +9858,18 @@
    "author": "Korbin",
    "status": "source",
    "note": "original uncooked source (umap + BuiltData)",
-   "id": "dm-gd57_korbin"
+   "id": "dm-gd57_korbin",
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "Deathmatch/DM-GD57_Korbin/mapsrc",
+    "lossless": true,
+    "source_url": "https://github.com/ADHDMI/WAD-UT4",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "DM-GD57_Korbin"
+   }
   },
   {
    "name": "DM-Gestalt",
@@ -10357,7 +10472,8 @@
    "utcc": 803,
    "status": "todo",
    "category": "Deathmatch (DM)",
-   "id": "utcc-803"
+   "id": "utcc-803",
+   "preview": "previews/DM-Idoma.jpg"
   },
   {
    "name": "DM-iDoma",
@@ -11154,7 +11270,8 @@
    "utcc": 1701,
    "status": "todo",
    "category": "Deathmatch (DM)",
-   "id": "utcc-1701"
+   "id": "utcc-1701",
+   "preview": "previews/Dm-MetroStation.jpg"
   },
   {
    "name": "DM-MichaelJeffries",
@@ -11178,7 +11295,18 @@
    "author": "Lord_Porksword",
    "status": "source",
    "note": "original uncooked layout prototype (early-2015 editor)",
-   "id": "dm-mik14b"
+   "id": "dm-mik14b",
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "Deathmatch/DM-Mik14b/mapsrc",
+    "lossless": true,
+    "source_url": "https://forums.unrealtournament.com/showthread.php?14688",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "DM-Mik14b"
+   }
   },
   {
    "name": "DM-Milk",
@@ -11985,7 +12113,18 @@
    "author": "Lord_Porksword",
    "status": "source",
    "note": "original uncooked alpha source (early-2015 editor)",
-   "id": "dm-orbitaldebris"
+   "id": "dm-orbitaldebris",
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "Deathmatch/DM-OrbitalDebris/mapsrc",
+    "lossless": true,
+    "source_url": "https://forums.unrealtournament.com/showthread.php?14688",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "DM-OrbitalDebris"
+   }
   },
   {
    "name": "DM-Ordium",
@@ -14599,7 +14738,8 @@
    "utcc": 1588,
    "status": "todo",
    "category": "Elimination (ELI)",
-   "id": "utcc-1588"
+   "id": "utcc-1588",
+   "preview": "previews/Dm-SubSemi.jpg"
   },
   {
    "name": "DM-SubterraneanComplex",
@@ -16084,9 +16224,20 @@
    "bucket": "utcc",
    "author": "HELLBNDR",
    "utcc": 869,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
-   "id": "utcc-869"
+   "id": "utcc-869",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Double_Loh_Heaven/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/869",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Double_Loh_Heaven"
+   }
   },
   {
    "name": "dyd",
@@ -16227,9 +16378,20 @@
    "bucket": "utcc",
    "author": "Heresiarch",
    "utcc": 1577,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1577"
+   "id": "utcc-1577",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Forever-Beta003/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1577",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Forever-Beta003"
+   }
   },
   {
    "name": "FR - Sprint",
@@ -16239,9 +16401,20 @@
    "bucket": "utcc",
    "author": "—",
    "utcc": 1590,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1590"
+   "id": "utcc-1590",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Sprint/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1591",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Sprint"
+   }
   },
   {
    "name": "FR Dock",
@@ -16270,7 +16443,18 @@
    "variants": [
     "FR-8-Ball-v02"
    ],
-   "preview": "previews/FR-8-Ball.jpg"
+   "preview": "previews/FR-8-Ball.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-8-Ball-v02/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1881",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-8-Ball-v02"
+   }
   },
   {
    "name": "FR-AlphainSpain",
@@ -16284,7 +16468,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1469",
    "verdict": "FAIL",
-   "preview": "previews/FR-AlphainSpain.jpg"
+   "preview": "previews/FR-AlphainSpain.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-AlphainSpain/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1469",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-AlphainSpain"
+   }
   },
   {
    "name": "FR-andAction",
@@ -16298,7 +16493,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1915",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-andAction.jpg"
+   "preview": "previews/FR-andAction.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-andAction/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1915",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-andAction"
+   }
   },
   {
    "name": "FR-Aquarium",
@@ -16312,7 +16518,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1373",
    "verdict": "FAIL",
-   "preview": "previews/FR-Aquarium.jpg"
+   "preview": "previews/FR-Aquarium.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Aquarium/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1373",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Aquarium"
+   }
   },
   {
    "name": "FR-Ashes",
@@ -16329,7 +16546,18 @@
    "variants": [
     "FR-Ashes01"
    ],
-   "preview": "previews/FR-Ashes.jpg"
+   "preview": "previews/FR-Ashes.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Ashes01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1999",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Ashes01"
+   }
   },
   {
    "name": "FR-Avast",
@@ -16343,7 +16571,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1366",
    "verdict": "FAIL",
-   "preview": "previews/FR-Avast.jpg"
+   "preview": "previews/FR-Avast.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Avast/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1366",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Avast"
+   }
   },
   {
    "name": "FR-Basilica",
@@ -16360,7 +16599,18 @@
    "variants": [
     "FR-Basilica-v2"
    ],
-   "preview": "previews/FR-Basilica.jpg"
+   "preview": "previews/FR-Basilica.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Basilica-v2/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1845",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Basilica-v2"
+   }
   },
   {
    "name": "FR-Blackstone",
@@ -16388,6 +16638,17 @@
      "size": 57873496,
      "tag": "maps-win-v1"
     }
+   },
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "FlagRun/FR-Blackstone/mapsrc",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Blackstone"
    }
   },
   {
@@ -16401,7 +16662,18 @@
    "status": "converted",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1455",
-   "verdict": "NA"
+   "verdict": "NA",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Blackstone-stock/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1455",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Blackstone-stock"
+   }
   },
   {
    "name": "FR-Blackstone-UC",
@@ -16414,7 +16686,18 @@
    "status": "converted",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-263",
-   "verdict": "NA"
+   "verdict": "NA",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Blackstone-UC/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/263",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Blackstone-UC"
+   }
   },
   {
    "name": "FR-BrokenStreet",
@@ -16428,7 +16711,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1369",
    "verdict": "FAIL",
-   "preview": "previews/FR-BrokenStreet.jpg"
+   "preview": "previews/FR-BrokenStreet.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-BrokenStreet/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1369",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-BrokenStreet"
+   }
   },
   {
    "name": "FR-Canyon_MMT",
@@ -16442,7 +16736,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-2027",
    "verdict": "FAIL",
-   "preview": "previews/FR-Canyon_MMT.jpg"
+   "preview": "previews/FR-Canyon_MMT.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Canyon_MMT/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2027",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Canyon_MMT"
+   }
   },
   {
    "name": "FR-CastleRush",
@@ -16455,7 +16760,18 @@
    "status": "converted",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1388",
-   "verdict": "FAIL"
+   "verdict": "FAIL",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CastleRush/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1388",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CastleRush"
+   }
   },
   {
    "name": "FR-CastleTest",
@@ -16472,7 +16788,18 @@
    "variants": [
     "FR-CastleTest03"
    ],
-   "preview": "previews/FR-CastleTest.jpg"
+   "preview": "previews/FR-CastleTest.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CastleTest03/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/864",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CastleTest03"
+   }
   },
   {
    "name": "FR-CaveAssault",
@@ -16486,7 +16813,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1384",
    "verdict": "FAIL",
-   "preview": "previews/FR-CaveAssault.jpg"
+   "preview": "previews/FR-CaveAssault.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CaveAssault/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1384",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CaveAssault"
+   }
   },
   {
    "name": "FR-Celtic Caves",
@@ -16503,7 +16841,18 @@
    "variants": [
     "FR-CelticCavesV14"
    ],
-   "preview": "previews/FR-Celtic_Caves.jpg"
+   "preview": "previews/FR-Celtic_Caves.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CelticCavesV14/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/496",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CelticCavesV14"
+   }
   },
   {
    "name": "FR-Ceres",
@@ -16517,7 +16866,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1341",
    "verdict": "FAIL",
-   "preview": "previews/FR-Ceres.jpg"
+   "preview": "previews/FR-Ceres.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Ceres/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1341",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Ceres"
+   }
   },
   {
    "name": "FR-Cheops",
@@ -16535,7 +16895,18 @@
     "FR-Cheops",
     "FR-Cheops-v01"
    ],
-   "preview": "previews/FR-Cheops.jpg"
+   "preview": "previews/FR-Cheops.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Cheops/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1883",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Cheops"
+   }
   },
   {
    "name": "FR-Chill",
@@ -16552,7 +16923,18 @@
    "variants": [
     "FR-Chill_V2"
    ],
-   "preview": "previews/FR-Chill.jpg"
+   "preview": "previews/FR-Chill.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Chill_V2/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/542",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Chill_V2"
+   }
   },
   {
    "name": "FR-ChurchAttack",
@@ -16562,10 +16944,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1395,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1395",
-   "preview": "previews/FR-ChurchAttack.jpg"
+   "preview": "previews/FR-ChurchAttack.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-ChurchAttackA3/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1395",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-ChurchAttackA3"
+   }
   },
   {
    "name": "FR-Citadel",
@@ -16579,7 +16972,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1383",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Citadel.jpg"
+   "preview": "previews/FR-Citadel.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-citadel/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1383",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-citadel"
+   }
   },
   {
    "name": "FR-City",
@@ -16594,7 +16998,18 @@
    "category": "Siege (SIEGE)",
    "id": "utcc-448",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-City.jpg"
+   "preview": "previews/FR-City.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-City/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/448",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-City"
+   }
   },
   {
    "name": "FR-Coastal",
@@ -16608,7 +17023,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1765",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Coastal.jpg"
+   "preview": "previews/FR-Coastal.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Coastal/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1765",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Coastal"
+   }
   },
   {
    "name": "FR-Crescendo",
@@ -16622,7 +17048,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-515",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Crescendo.jpg"
+   "preview": "previews/FR-Crescendo.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Crescendo/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/515",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Crescendo"
+   }
   },
   {
    "name": "FR-CWL",
@@ -16638,7 +17075,18 @@
    "verdict": "UNAUDITED",
    "variants": [
     "FR-CWLv9d"
-   ]
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CWLv9d/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/112",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-CWLv9d"
+   }
   },
   {
    "name": "FR-D-Day",
@@ -16655,7 +17103,18 @@
    "variants": [
     "FR-D-Day-v3"
    ],
-   "preview": "previews/FR-D-Day.jpg"
+   "preview": "previews/FR-D-Day.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-D-Day-v3/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1848",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-D-Day-v3"
+   }
   },
   {
    "name": "FR-Decimatus",
@@ -16671,7 +17130,18 @@
    "verdict": "UNAUDITED",
    "variants": [
     "FR-Decimatus-Beta005W"
-   ]
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Decimatus-Beta005W/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1566",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Decimatus-Beta005W"
+   }
   },
   {
    "name": "FR-Diesel",
@@ -16686,7 +17156,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1193",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Diesel.jpg"
+   "preview": "previews/FR-Diesel.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Diesel/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1193",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Diesel"
+   }
   },
   {
    "name": "FR-District",
@@ -16703,7 +17184,18 @@
    "variants": [
     "FR-District-v5"
    ],
-   "preview": "previews/FR-District.jpg"
+   "preview": "previews/FR-District.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-District-v5/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1847",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-District-v5"
+   }
   },
   {
    "name": "FR-District-CUP",
@@ -16717,7 +17209,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-2044",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-District-CUP.jpg"
+   "preview": "previews/FR-District-CUP.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-District-CUP/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2044",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-District-CUP"
+   }
   },
   {
    "name": "FR-DormantCoastV1",
@@ -16727,10 +17230,21 @@
    "bucket": "utcc",
    "author": "Genesislozenge",
    "utcc": 505,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-505",
-   "preview": "previews/FR-DormantCoastV1.jpg"
+   "preview": "previews/FR-DormantCoastV1.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-DormantCoast/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/505",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-DormantCoast"
+   }
   },
   {
    "name": "FR-Downtown",
@@ -16748,7 +17262,18 @@
     "FR-Downtown-v01",
     "FR-Downtown-v02"
    ],
-   "preview": "previews/FR-Downtown.jpg"
+   "preview": "previews/FR-Downtown.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Downtown-v01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2049",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Downtown-v01"
+   }
   },
   {
    "name": "FR-Emberstorm",
@@ -16762,7 +17287,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1371",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Emberstorm.jpg"
+   "preview": "previews/FR-Emberstorm.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Emberstorm/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1371",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Emberstorm"
+   }
   },
   {
    "name": "FR-EternalCaves",
@@ -16772,10 +17308,21 @@
    "bucket": "utcc",
    "author": "unrealxtx",
    "utcc": 1344,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1344",
-   "preview": "previews/FR-EternalCaves.jpg"
+   "preview": "previews/FR-EternalCaves.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-EternalCave-V5/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1344",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-EternalCave-V5"
+   }
   },
   {
    "name": "FR-FacingWorlds",
@@ -16785,10 +17332,21 @@
    "bucket": "utcc",
    "author": "BloodK1nG",
    "utcc": 1872,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1872",
-   "preview": "previews/FR-FacingWorlds.jpg"
+   "preview": "previews/FR-FacingWorlds.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-FaceClassic-v04/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1872",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-FaceClassic-v04"
+   }
   },
   {
    "name": "FR-Fallen",
@@ -16806,7 +17364,18 @@
     "FR-Fallen-v13",
     "FR-Fallen-v14"
    ],
-   "preview": "previews/FR-Fallen.jpg"
+   "preview": "previews/FR-Fallen.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Fallen-v13/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1790",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Fallen-v13"
+   }
   },
   {
    "name": "FR-Farage",
@@ -16819,7 +17388,18 @@
    "status": "converted",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-514",
-   "verdict": "UNAUDITED"
+   "verdict": "UNAUDITED",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Farage/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/514",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Farage"
+   }
   },
   {
    "name": "FR-Flux_UT4",
@@ -16833,7 +17413,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-2026",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Flux_UT4.jpg"
+   "preview": "previews/FR-Flux_UT4.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Flux_UT4/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2026",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Flux_UT4"
+   }
   },
   {
    "name": "FR-Fort",
@@ -16861,6 +17452,17 @@
      "size": 83169511,
      "tag": "maps-win-v1"
     }
+   },
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "FlagRun/FR-Fort/mapsrc",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Fort"
    }
   },
   {
@@ -16900,7 +17502,18 @@
    "verdict": "UNAUDITED",
    "variants": [
     "FR-Fortress-V5"
-   ]
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Fortress-V5/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1362",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Fortress-V5"
+   }
   },
   {
    "name": "FR-Foundry",
@@ -16916,7 +17529,18 @@
    "verdict": "UNAUDITED",
    "variants": [
     "FR-Foundry-WIP6"
-   ]
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Foundry-WIP6/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/99",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Foundry-WIP6"
+   }
   },
   {
    "name": "FR-Free_Fallin_WIP",
@@ -16926,10 +17550,21 @@
    "bucket": "utcc",
    "author": "Greynick",
    "utcc": 880,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-880",
-   "preview": "previews/FR-Free_Fallin_WIP.jpg"
+   "preview": "previews/FR-Free_Fallin_WIP.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-FFwip7/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/880",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-FFwip7"
+   }
   },
   {
    "name": "FR-Garden",
@@ -16943,7 +17578,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1368",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Garden.jpg"
+   "preview": "previews/FR-Garden.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Garden/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1368",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Garden"
+   }
   },
   {
    "name": "FR-Gardens",
@@ -16962,7 +17608,18 @@
     "FR-Gardens02",
     "FR-Gardens03"
    ],
-   "preview": "previews/FR-Gardens.jpg"
+   "preview": "previews/FR-Gardens.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Gardens01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1990",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Gardens01"
+   }
   },
   {
    "name": "FR-GreenHill",
@@ -16993,7 +17650,18 @@
    "variants": [
     "FR-H21-Alpha0007W"
    ],
-   "preview": "previews/FR-H21.jpg"
+   "preview": "previews/FR-H21.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-H21-Alpha0007W/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1417",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-H21-Alpha0007W"
+   }
   },
   {
    "name": "FR-Heist",
@@ -17025,7 +17693,18 @@
    "verdict": "UNAUDITED",
    "variants": [
     "FR-Heist+"
-   ]
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "FlagRun/FR-Heist/mapsrc",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Heist"
+   }
   },
   {
    "name": "FR-HighRoad",
@@ -17053,6 +17732,17 @@
      "size": 117764823,
      "tag": "maps-win-v1"
     }
+   },
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "FlagRun/FR-HighRoad/mapsrc",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-HighRoad"
    }
   },
   {
@@ -17066,7 +17756,18 @@
    "status": "converted",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-264",
-   "verdict": "UNAUDITED"
+   "verdict": "UNAUDITED",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-HighRoad-UC/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/264",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-HighRoad-UC"
+   }
   },
   {
    "name": "FR-Hill",
@@ -17080,7 +17781,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1396",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Hill.jpg"
+   "preview": "previews/FR-Hill.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Hill/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1396",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Hill"
+   }
   },
   {
    "name": "FR-HornWood",
@@ -17098,7 +17810,18 @@
     "FR-HornWood04",
     "FR-HornWood05"
    ],
-   "preview": "previews/FR-HornWood.jpg"
+   "preview": "previews/FR-HornWood.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-HornWood04/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/942",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-HornWood04"
+   }
   },
   {
    "name": "FR-Horus",
@@ -17115,7 +17838,18 @@
    "variants": [
     "FR-Horus_WIP03"
    ],
-   "preview": "previews/FR-Horus.jpg"
+   "preview": "previews/FR-Horus.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Horus_WIP03/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/476",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Horus_WIP03"
+   }
   },
   {
    "name": "FR-Hydrodam",
@@ -17129,7 +17863,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1400",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Hydrodam.jpg"
+   "preview": "previews/FR-Hydrodam.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Hydrodam/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1400",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Hydrodam"
+   }
   },
   {
    "name": "FR-Invictus",
@@ -17147,7 +17892,18 @@
    "variants": [
     "FR-Invictus-Beta009W"
    ],
-   "preview": "previews/FR-Invictus.jpg"
+   "preview": "previews/FR-Invictus.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Invictus-Beta009W/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1418",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Invictus-Beta009W"
+   }
   },
   {
    "name": "FR-Kargo",
@@ -17164,7 +17920,18 @@
    "variants": [
     "FR-Kargo-V2"
    ],
-   "preview": "previews/FR-Kargo.jpg"
+   "preview": "previews/FR-Kargo.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Kargo-V2/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1345",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Kargo-V2"
+   }
   },
   {
    "name": "FR-Kingscoast",
@@ -17181,7 +17948,18 @@
    "variants": [
     "FR-Kingscoast01"
    ],
-   "preview": "previews/FR-Kingscoast.jpg"
+   "preview": "previews/FR-Kingscoast.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Kingscoast01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2022",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Kingscoast01"
+   }
   },
   {
    "name": "FR-LavaGiant",
@@ -17195,7 +17973,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1873",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-LavaGiant.jpg"
+   "preview": "previews/FR-LavaGiant.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-LavaGiant/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1873",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-LavaGiant"
+   }
   },
   {
    "name": "FR-Library",
@@ -17209,7 +17998,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1375",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Library.jpg"
+   "preview": "previews/FR-Library.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Library/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1375",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Library"
+   }
   },
   {
    "name": "FR-Lifted",
@@ -17225,7 +18025,18 @@
    "verdict": "UNAUDITED",
    "variants": [
     "FR-Lifted01"
-   ]
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Lifted01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1292",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Lifted01"
+   }
   },
   {
    "name": "FR-Loh",
@@ -17253,6 +18064,17 @@
      "size": 45678013,
      "tag": "maps-win-v1"
     }
+   },
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "FlagRun/FR-Loh/mapsrc",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Loh"
    }
   },
   {
@@ -17263,10 +18085,21 @@
    "bucket": "utcc",
    "author": "m-mouse",
    "utcc": 1333,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1333",
-   "preview": "previews/FR-LostMemories.jpg"
+   "preview": "previews/FR-LostMemories.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-LostMemories/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1333",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-LostMemories"
+   }
   },
   {
    "name": "FR-LostTree",
@@ -17276,9 +18109,20 @@
    "bucket": "utcc",
    "author": "bezy-boomsa",
    "utcc": 1565,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1565"
+   "id": "utcc-1565",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-LostTree_Test/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1565",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-LostTree_Test"
+   }
   },
   {
    "name": "FR-Lucalis",
@@ -17288,10 +18132,21 @@
    "bucket": "utcc",
    "author": "m-mouse",
    "utcc": 1774,
-   "status": "todo",
+   "status": "source",
    "category": "No gametype tagged (NONE)",
    "id": "utcc-1774",
-   "preview": "previews/FR-Lucalis.jpg"
+   "preview": "previews/FR-Lucalis.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Lucalis/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1774",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Lucalis"
+   }
   },
   {
    "name": "FR-Mall",
@@ -17301,10 +18156,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1376,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1376",
-   "preview": "previews/FR-Mall.jpg"
+   "preview": "previews/FR-Mall.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Mall/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1376",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Mall"
+   }
   },
   {
    "name": "FR-Mars",
@@ -17314,9 +18180,20 @@
    "bucket": "utcc",
    "author": "TheReckoning",
    "utcc": 540,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-540"
+   "id": "utcc-540",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Mars/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/540",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Mars"
+   }
   },
   {
    "name": "FR-Megapheus",
@@ -17326,10 +18203,21 @@
    "bucket": "utcc",
    "author": "BloodK1nG",
    "utcc": 1882,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1882",
-   "preview": "previews/FR-Megapheus.jpg"
+   "preview": "previews/FR-Megapheus.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Megapheus-v01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1882",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Megapheus-v01"
+   }
   },
   {
    "name": "FR-MeltDown",
@@ -17357,6 +18245,17 @@
      "size": 40236724,
      "tag": "maps-win-v1"
     }
+   },
+   "mapsrc": {
+    "version": 1,
+    "origin": "uncooked-source",
+    "path": "FlagRun/FR-MeltDown/mapsrc",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-MeltDown"
    }
   },
   {
@@ -17393,10 +18292,21 @@
    "bucket": "utcc",
    "author": "Ue4adept",
    "utcc": 893,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-893",
-   "preview": "previews/Fr-MeltdownPG.jpg"
+   "preview": "previews/Fr-MeltdownPG.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-MeltDownpdv2019mai24/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/893",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-MeltDownpdv2019mai24"
+   }
   },
   {
    "name": "FR-MeltNite",
@@ -17407,10 +18317,21 @@
    "bucket": "utcc",
    "author": "krogtomarka",
    "utcc": 1886,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1886",
-   "preview": "previews/FR-MeltNite.jpg"
+   "preview": "previews/FR-MeltNite.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-MeltNite/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1886",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-MeltNite"
+   }
   },
   {
    "name": "FR-MiddlePoint",
@@ -17420,10 +18341,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1382,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1382",
-   "preview": "previews/FR-MiddlePoint.jpg"
+   "preview": "previews/FR-MiddlePoint.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-MiddlePoint/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1382",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-MiddlePoint"
+   }
   },
   {
    "name": "FR-MoonPatrol",
@@ -17434,10 +18366,21 @@
    "bucket": "utcc",
    "author": "GSC",
    "utcc": 962,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
    "id": "utcc-962",
-   "preview": "previews/FR-MoonPatrol.jpg"
+   "preview": "previews/FR-MoonPatrol.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-MoonPatrol/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/962",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-MoonPatrol"
+   }
   },
   {
    "name": "FR-Morbias",
@@ -17451,7 +18394,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1890",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Morbias.jpg"
+   "preview": "previews/FR-Morbias.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Morbias/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1890",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Morbias"
+   }
   },
   {
    "name": "FR-Morbias_Gothic",
@@ -17461,10 +18415,21 @@
    "bucket": "utcc",
    "author": "madandy",
    "utcc": 2028,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-2028",
-   "preview": "previews/FR-Morbias_Gothic.jpg"
+   "preview": "previews/FR-Morbias_Gothic.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Morbias_Gothic/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2028",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Morbias_Gothic"
+   }
   },
   {
    "name": "FR-Morphine-Beta006",
@@ -17475,9 +18440,20 @@
    "bucket": "utcc",
    "author": "EnticingBanana",
    "utcc": 1399,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1399"
+   "id": "utcc-1399",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Morphine-Beta006/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1399",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Morphine-Beta006"
+   }
   },
   {
    "name": "FR-NecrisLohBeta",
@@ -17488,10 +18464,21 @@
    "bucket": "utcc",
    "author": "krogtomarka",
    "utcc": 1885,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
    "id": "utcc-1885",
-   "preview": "previews/FR-NecrisLohBeta.jpg"
+   "preview": "previews/FR-NecrisLohBeta.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-NecrisLohBeta/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1885",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-NecrisLohBeta"
+   }
   },
   {
    "name": "FR-NecrisLohBetaoptimized",
@@ -17502,9 +18489,20 @@
    "bucket": "utcc",
    "author": "krogtomarka",
    "utcc": 1884,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
-   "id": "utcc-1884"
+   "id": "utcc-1884",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-NecrisLohBetaoptimized/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1884",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-NecrisLohBetaoptimized"
+   }
   },
   {
    "name": "FR-Nemphis",
@@ -17514,10 +18512,21 @@
    "bucket": "utcc",
    "author": "unrealxtx",
    "utcc": 1320,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1320",
-   "preview": "previews/FR-Nemphis.jpg"
+   "preview": "previews/FR-Nemphis.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Nemphis-V5/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1320",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Nemphis-V5"
+   }
   },
   {
    "name": "FR-Nexus",
@@ -17527,10 +18536,21 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 1688,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1688",
-   "preview": "previews/FR-Nexus.jpg"
+   "preview": "previews/FR-Nexus.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Nexus_WIP1/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1688",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Nexus_WIP1"
+   }
   },
   {
    "name": "FR-NightCity",
@@ -17540,10 +18560,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1358,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1358",
-   "preview": "previews/FR-NightCity.jpg"
+   "preview": "previews/FR-NightCity.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-NightCity/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1358",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-NightCity"
+   }
   },
   {
    "name": "FR-Nova",
@@ -17553,10 +18584,21 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 332,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-332",
-   "preview": "previews/FR-Nova.jpg"
+   "preview": "previews/FR-Nova.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Nova_WIP2/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/332",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Nova_WIP2"
+   }
   },
   {
    "name": "FR-NOVA_CUP",
@@ -17566,9 +18608,20 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 531,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-531"
+   "id": "utcc-531",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Nova_CUP/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/531",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Nova_CUP"
+   }
   },
   {
    "name": "FR-Oudegracht",
@@ -17578,10 +18631,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1359,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1359",
-   "preview": "previews/FR-Oudegracht.jpg"
+   "preview": "previews/FR-Oudegracht.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Oudegracht/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1359",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Oudegracht"
+   }
   },
   {
    "name": "FR-Ozone",
@@ -17591,9 +18655,20 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 623,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-623"
+   "id": "utcc-623",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Ozone/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/623",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Ozone"
+   }
   },
   {
    "name": "FR-Pits",
@@ -17603,10 +18678,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1374,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1374",
-   "preview": "previews/FR-Pits.jpg"
+   "preview": "previews/FR-Pits.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Pits/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1374",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Pits"
+   }
   },
   {
    "name": "FR-Platforms",
@@ -17616,9 +18702,20 @@
    "bucket": "utcc",
    "author": "twigs",
    "utcc": 966,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-966"
+   "id": "utcc-966",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Platforms/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/966",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Platforms"
+   }
   },
   {
    "name": "FR-Poundhouse",
@@ -17628,10 +18725,21 @@
    "bucket": "utcc",
    "author": "tidu",
    "utcc": 1226,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1226",
-   "preview": "previews/FR-Poundhouse.jpg"
+   "preview": "previews/FR-Poundhouse.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Poundhouse01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1226",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Poundhouse01"
+   }
   },
   {
    "name": "FR-Process",
@@ -17641,10 +18749,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1364,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1364",
-   "preview": "previews/FR-Process.jpg"
+   "preview": "previews/FR-Process.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Process/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1364",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Process"
+   }
   },
   {
    "name": "FR-Quarry",
@@ -17654,9 +18773,20 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 792,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-792"
+   "id": "utcc-792",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Quarry/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/792",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Quarry"
+   }
   },
   {
    "name": "FR-RAILROADS",
@@ -17670,7 +18800,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1379",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-RAILROADS.jpg"
+   "preview": "previews/FR-RAILROADS.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-RAILROADS/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1379",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-RAILROADS"
+   }
   },
   {
    "name": "FR-RicSim_Bathroom",
@@ -17680,10 +18821,21 @@
    "bucket": "utcc",
    "author": "BloodK1nG",
    "utcc": 1875,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1875",
-   "preview": "previews/FR-RicSim_Bathroom.jpg"
+   "preview": "previews/FR-RicSim_Bathroom.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-RicSim_Bathroom-v01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1875",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-RicSim_Bathroom-v01"
+   }
   },
   {
    "name": "FR-RiverCity",
@@ -17693,10 +18845,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1370,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1370",
-   "preview": "previews/FR-RiverCity.jpg"
+   "preview": "previews/FR-RiverCity.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-RiverCity/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1370",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-RiverCity"
+   }
   },
   {
    "name": "FR-Rooftops",
@@ -17706,10 +18869,21 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 958,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-958",
-   "preview": "previews/FR-Rooftops.jpg"
+   "preview": "previews/FR-Rooftops.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Rooftops/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/958",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Rooftops"
+   }
   },
   {
    "name": "FR-Ruination",
@@ -17720,9 +18894,20 @@
    "bucket": "utcc",
    "author": "bezy-boomsa",
    "utcc": 1698,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
-   "id": "utcc-1698"
+   "id": "utcc-1698",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Ruination-Beta002/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1698",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Ruination-Beta002"
+   }
   },
   {
    "name": "FR-RuinCombat_FlagRun",
@@ -17732,9 +18917,20 @@
    "bucket": "utcc",
    "author": "sleepingcj",
    "utcc": 891,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-891"
+   "id": "utcc-891",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-RuinCombat_FlagRun_Demo/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/891",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-RuinCombat_FlagRun_Demo"
+   }
   },
   {
    "name": "FR-Schwanstein",
@@ -17744,9 +18940,20 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1438,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1438"
+   "id": "utcc-1438",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Schwanstein/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1438",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Schwanstein"
+   }
   },
   {
    "name": "FR-ScrapYard",
@@ -17757,10 +18964,21 @@
    "bucket": "utcc",
    "author": "GSC",
    "utcc": 871,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
    "id": "utcc-871",
-   "preview": "previews/FR-ScrapYard.jpg"
+   "preview": "previews/FR-ScrapYard.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Scrapyard/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/871",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Scrapyard"
+   }
   },
   {
    "name": "FR-Serenity_UT4",
@@ -17770,10 +18988,21 @@
    "bucket": "utcc",
    "author": "madandy",
    "utcc": 2035,
-   "status": "todo",
+   "status": "source",
    "category": "No gametype tagged (NONE)",
    "id": "utcc-2035",
-   "preview": "previews/FR-Serenity_UT4.jpg"
+   "preview": "previews/FR-Serenity_UT4.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Serenity_UT4/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/2035",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Serenity_UT4"
+   }
   },
   {
    "name": "FR-SleepyHollow",
@@ -17783,10 +19012,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1381,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1381",
-   "preview": "previews/FR-SleepyHollow.jpg"
+   "preview": "previews/FR-SleepyHollow.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-SleepyHoIIow/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1381",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-SleepyHoIIow"
+   }
   },
   {
    "name": "FR-Spacecadet",
@@ -17796,10 +19036,21 @@
    "bucket": "utcc",
    "author": "tidu",
    "utcc": 526,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-526",
-   "preview": "previews/FR-Spacecadet.jpg"
+   "preview": "previews/FR-Spacecadet.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Spacecadet_01/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/526",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Spacecadet_01"
+   }
   },
   {
    "name": "FR-Split",
@@ -17837,7 +19088,18 @@
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1398",
    "verdict": "UNAUDITED",
-   "preview": "previews/FR-Station.jpg"
+   "preview": "previews/FR-Station.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Station/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1398",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Station"
+   }
   },
   {
    "name": "FR-SteakIsland",
@@ -17847,10 +19109,21 @@
    "bucket": "utcc",
    "author": "BloodK1nG",
    "utcc": 1894,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1894",
-   "preview": "previews/FR-SteakIsland.jpg"
+   "preview": "previews/FR-SteakIsland.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-SteakIsland/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1894",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-SteakIsland"
+   }
   },
   {
    "name": "FR-Testmap2",
@@ -17860,10 +19133,21 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 640,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-640",
-   "preview": "previews/FR-Testmap2.jpg"
+   "preview": "previews/FR-Testmap2.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-TestMap/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/640",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-TestMap"
+   }
   },
   {
    "name": "FR-Thatcher_003",
@@ -17873,9 +19157,20 @@
    "bucket": "utcc",
    "author": "york_wbu",
    "utcc": 530,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-530"
+   "id": "utcc-530",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Thatcher_003/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/530",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Thatcher_003"
+   }
   },
   {
    "name": "FR-Theatre",
@@ -17885,10 +19180,21 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1372,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1372",
-   "preview": "previews/FR-Theatre.jpg"
+   "preview": "previews/FR-Theatre.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Theatre/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1372",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Theatre"
+   }
   },
   {
    "name": "FR-TheObservatory",
@@ -17898,9 +19204,20 @@
    "bucket": "utcc",
    "author": "TheReckoning",
    "utcc": 538,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-538"
+   "id": "utcc-538",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-TheObservatory/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/538",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-TheObservatory"
+   }
   },
   {
    "name": "FR-U-Party",
@@ -17911,10 +19228,21 @@
    "bucket": "utcc",
    "author": "GSC",
    "utcc": 298,
-   "status": "todo",
+   "status": "source",
    "category": "Siege (SIEGE)",
    "id": "utcc-298",
-   "preview": "previews/FR-U-Party.jpg"
+   "preview": "previews/FR-U-Party.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-U-Party/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/298",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-U-Party"
+   }
   },
   {
    "name": "FR-Villa",
@@ -17924,9 +19252,20 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1380,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1380"
+   "id": "utcc-1380",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Villa/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1380",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Villa"
+   }
   },
   {
    "name": "FS-ConeJump",
@@ -17960,10 +19299,21 @@
    "bucket": "utcc",
    "author": "BrokenOnion",
    "utcc": 888,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-888",
-   "preview": "previews/Fudge_Factory.jpg"
+   "preview": "previews/Fudge_Factory.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-FudgeFactory/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/888",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-FudgeFactory"
+   }
   },
   {
    "name": "GreenThrillZone",
@@ -18000,10 +19350,21 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 1800,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1800",
-   "preview": "previews/Grim.jpg"
+   "preview": "previews/Grim.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Grim/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1800",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Grim"
+   }
   },
   {
    "name": "Halloween'08",
@@ -18103,10 +19464,21 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 656,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-656",
-   "preview": "previews/Honeycomb.jpg"
+   "preview": "previews/Honeycomb.jpg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Honeycomb/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/656",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Honeycomb"
+   }
   },
   {
    "name": "ICTF-Anfractuous",
@@ -18328,9 +19700,20 @@
    "bucket": "utcc",
    "author": "Shaddycat",
    "utcc": 1274,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1274"
+   "id": "utcc-1274",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Loh-IV/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/1274",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Loh-IV"
+   }
   },
   {
    "name": "Meltdown",
@@ -18381,9 +19764,20 @@
    "bucket": "utcc",
    "author": "Doctor Beaver",
    "utcc": 319,
-   "status": "todo",
+   "status": "source",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-319"
+   "id": "utcc-319",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Meltup/mapsrc",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/map/319",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": null,
+    "name": "FR-Meltup"
+   }
   },
   {
    "name": "Moscow: Suicide Slide",
