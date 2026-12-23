@@ -150,6 +150,21 @@ These shipped in the retail pak under `EpicInternal/` but have **no uncooked sou
 | FR-Fort5 | FR | community remaster of FR-Fort by draankyman/KROGTOMARKA — `FlagRun/FR-Fort/v0.2` | ✅ |
 | CTF-EyeofRa58 | CTF | community fix of CTF-EyeofRa by KROGTOMARKA — `CTF/CTF-EyeofRa/v0.2` | ✅ |
 
+## Community maps — original source found (in this repo)
+
+Original **uncooked** UT4 editor source found publicly (2026-12-23 search) and preserved here for rebuilding on newer
+engines. Each folder has `provenance.json` (source URL, author, upstream commit, package versions, sha256 per file) and
+the author's notes. No licence was stated by any author; credit belongs to them and a folder is removed on request.
+If a later version of a map's source turns up, it is added as a new sibling folder. CTF-Castle (UTCC #1046) also has
+found source: `CTF/CTF-Castle/found-feikovandijk-github` (12 map versions, 4.15-era editor).
+
+| Map | Gametype | Provenance | Status |
+|---|---|---|---|
+| DM-GD57_Korbin | DM | original uncooked source (umap + BuiltData) by Korbin — `Deathmatch/DM-GD57_Korbin/found-adhdmi-github` | 📦 |
+| DM-OrbitalDebris | DM | original uncooked alpha source (early-2015 editor) by Lord_Porksword — `Deathmatch/DM-OrbitalDebris/found-lordporksword-mediafire` | 📦 |
+| DM-Mik14b | DM | original uncooked layout prototype (early-2015 editor) by Lord_Porksword — `Deathmatch/DM-Mik14b/found-lordporksword-mediafire` | 📦 |
+| DM-EKPlayground | DM | original uncooked test map (early-2015 editor), author unclear (repo evan-kawa) by evan-kawa — `Deathmatch/DM-EKPlayground/found-evan-kawa-github` | 📦 |
+
 ## Community maps — stevelois.com
 
 53 maps by Steve Lois, from his [complete UT4 levels index](https://stevelois.com/ut/ut4/my-levels/). Downloads are cooked paks only → **cooked-4.15-only** (bridge required). Maps marked *also on UTCC* are cross-listed there; port each once.
@@ -1010,7 +1025,7 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | CTF-BurgerWars-J33 | CTF | Jayyeeet | [#1672](https://utcustomcontent.com/map/1672) | ⬜ |
 | CTF-Camelot | CTF | BUAS Y2 D&P | [#1323](https://utcustomcontent.com/map/1323) | ⬜ |
 | CTF-Canyon | CTF | BUAS Y2 D&P | [#1088](https://utcustomcontent.com/map/1088) | ⬜ |
-| CTF-Castle | CTF/iCTF | FeikovanDijk | [#1046](https://utcustomcontent.com/map/1046) | ⬜ |
+| CTF-Castle | CTF/iCTF | FeikovanDijk | [#1046](https://utcustomcontent.com/map/1046) | 📦 |
 | CTF-CastleClash | CTF | BUAS Y2 D&P | [#1050](https://utcustomcontent.com/map/1050) | ⬜ |
 | CTF-Centias | CTF | BUAS Y2 D&P | [#1054](https://utcustomcontent.com/map/1054) | ⬜ |
 | CTF-Central-Point | CTF | Danos | [#1421](https://utcustomcontent.com/map/1421) | ⬜ |
