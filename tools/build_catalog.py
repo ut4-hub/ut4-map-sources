@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+"""Regenerate docs/data/maps.json from README.md + cached data.
+
+Inputs (all local, no network):
+  README.md                      the catalog tables (source of truth)
+  tools/cache/converted.json     snapshot of reconstructed maps + audit verdict
+  tools/cache/releases.json      snapshot of released map paks per platform
+  tools/cache/previews.json      preview fetch index (written by fetch_previews.py)
+  docs/previews/*.jpg            committed thumbnails
+
+Optional refresh of the snapshots (needs ssh / gh access, run by hand):
+  build_catalog.py --snapshot-nixtop     read-only ssh to nixtop
+  build_catalog.py --snapshot-releases   gh release view on ut4-hub/ut4-install
+"""
+import json, os, re, subprocess, sys, datetime, urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+README = os.path.join(ROOT, "README.md")
+CACHE = os.path.join(ROOT, "tools", "cache")
+SITE = os.path.join(ROOT, "docs")
+NIXTOP = "lucaspick@192.168.68.158"
+
+def safe_name(name):
+    return re.sub(r"[^A-Za-z0-9._-]", "_", name)
+
+def load(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+def dump(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(obj, f, indent=1, ensure_ascii=False, sort_keys=False)
+        f.write("\n")
+
+# ---------------------------------------------------------------- snapshots
+def snapshot_nixtop():
+    def ssh(cmd):
+        return subprocess.run(["ssh", "-o", "ConnectTimeout=10", NIXTOP, cmd],
+                              check=True, capture_output=True, text=True).stdout
+    dirs = [l.strip() for l in ssh("ls /mnt/vms/recovered").splitlines() if l.strip()]
+    tsv = ssh("cat /mnt/vms/work-mapport/batch_results.tsv").splitlines()
+    verdicts = {}
+    for line in tsv[1:]:
+        c = line.split("\t")
+        # header omits the verdict column; rows are: map, structural, qa_collision,
+        # reach_fail, nodes_nofloor, stairs_fail, grid_passthrough, grid_hover,
+        # fidelity_unresolved, VERDICT, wall_s, timestamp
+        if len(c) >= 10:
+            verdicts[c[0]] = c[9]
+    maps = {d: verdicts.get(d, "UNAUDITED") for d in dirs}
+    dump(os.path.join(CACHE, "converted.json"),
+         {"snapshot": datetime.date.today().isoformat(), "maps": maps})
+
+def snapshot_releases():
+    out = {"snapshot": datetime.date.today().isoformat(), "platforms": {}}
+    for plat, tag in (("linux", "maps-linux-v1"), ("mac", "maps-mac-v1"), ("win", "maps-win-v1")):
+        r = subprocess.run(["gh", "release", "view", tag, "-R", "ut4-hub/ut4-install",
+                            "--json", "assets"], check=True, capture_output=True, text=True)
+        names = {}
+        for a in json.loads(r.stdout)["assets"]:
+            m = re.match(r"(.+)-(?:Linux|Mac|Windows)NoEditor\.pak$", a["name"])
+            if m:
+                names[m.group(1)] = {"asset": a["name"], "size": a["size"]}
+        out["platforms"][plat] = {"tag": tag, "assets": names}
+    dump(os.path.join(CACHE, "releases.json"), out)
+
+# ---------------------------------------------------------------- README
+GT_ALIAS = {"FR": "FR", "FLAGRUN": "FR"}
+
+def status_of(cell):
+    if "✅" in cell: return "ported"
+    if "📦" in cell: return "source"
+    return "todo"
+
+def norm_gt(s):
+    s = s.strip()
+    if s in ("", "—", "-"): return []
+    return [GT_ALIAS.get(g.strip().upper(), "iCTF" if g.strip().upper() == "ICTF" else g.strip().upper()) for g in s.split("/") if g.strip()]
+
+def gt_from_name(name):
+    m = re.match(r"([A-Za-z0-9]+)-", name)
+    if not m: return []
+    p = m.group(1).upper()
+    return [{"CTF": "CTF", "DM": "DM", "FR": "FR", "ICTF": "iCTF", "TDM": "TDM", "DUEL": "DUEL",
+             "TUT": "TUT", "ELI": "ELI", "SD": "SD", "TSD": "TSD"}.get(p, p)]
+
+def parse_readme():
+    lines = open(README, encoding="utf-8").read().splitlines()
+    maps, section, sub, header = [], "", "", None
+    for line in lines:
+        if line.startswith("## "): section, sub, header = line[3:].strip(), "", None
+        elif line.startswith("### "): sub, header = line[4:].strip(), None
+        m = re.search(r"<summary><b>(.+?)</b>", line)
+        if m: sub = m.group(1)
+        if not line.startswith("|"): 
+            if header and not line.strip(): header = None
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if cells[0] == "Map": header = cells; continue
+        if set(cells[0]) <= set("-: ") : continue
+        if not header or len(cells) < len(header): continue
+        row = dict(zip(header, cells))
+        name = re.sub(r"[`*]", "", row["Map"]).strip()
+        if section.startswith("Epic"): bucket = "epic"
+        elif "in this repo" in section: bucket = "repo"
+        elif "stevelois" in section: bucket = "stevelois"
+        elif "UTCC" in section: bucket = "utcc"
+        else: continue
+        gts = norm_gt(row.get("Gametype", row.get("Gametypes", "")))
+        m = re.search(r"utcustomcontent\.com/map/(\d+)", row.get("UTCC", row.get("Cross-listed", "")))
+        utcc = int(m.group(1)) if m else None
+        sl = re.search(r"\((https://stevelois\.com[^)]+)\)", row.get("Source page", ""))
+        e = {"name": name, "gametypes": gts or gt_from_name(name), "bucket": bucket,
+             "author": row.get("Creator") or None, "utcc": utcc,
+             "status": status_of(row["Status"]),
+             "group": row.get("Group") or None}
+        if bucket == "utcc": e["category"] = sub
+        if bucket == "epic":
+            e["author"] = "Epic Games"
+            if "EpicInternal" in sub: e["note"] = "Retail-only EpicInternal map (cooked 4.15 only)"
+            if row.get("Source") and "uncooked" in row["Source"]: e["note"] = "Uncooked source archived in this repo"
+        if bucket == "repo":
+            e["note"] = re.sub(r"[`]", "", row.get("Provenance", "")).split(" by ")[0].split(" — ")[0]
+            e["author"] = (re.search(r"by ([^—`]+?)(?: —|$)", row.get("Provenance", "")) or [None, None])[1]
+        if bucket == "stevelois":
+            e["author"] = "Stevelois"
+            e["stevelois_url"] = sl.group(1) if sl else None
+        e = {k: v for k, v in e.items() if v not in (None, [])} | {"gametypes": e["gametypes"]}
+        maps.append(e)
+    # fold stevelois maps cross-listed on UTCC into their UTCC entry
+    by_utcc = {m["utcc"]: m for m in maps if m["bucket"] == "utcc"}
+    out = []
+    for m in maps:
+        if m["bucket"] == "stevelois" and m.get("utcc") in by_utcc:
+            by_utcc[m["utcc"]]["stevelois_url"] = m.get("stevelois_url")
+            continue
+        out.append(m)
+    return out
+
+VERDICT_RANK = {"PASS": 0, "PASS-WITH-GAPS": 1, "FAIL": 2, "UNAUDITED": 3, "NA": 4}
+VERSION_RE = re.compile(r"^(v?\d+[a-z]?|wip\d*|beta\d*[a-z]*|alpha\d*[a-z]*|stock|uc|cup|mmt|ut4|final|fix|test|team|xl|classic)+$")
+
+def key(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+def match_recovered(maps, recovered):
+    """Map recovered dir names onto catalog entries: exact (case-insens.), else
+    catalog name + version-like suffix (Cheops-v01, Gardens02, Foundry-WIP6 ...)."""
+    by_key = {}
+    for m in maps: by_key.setdefault(key(m["name"]), []).append(m)
+    out = {}
+    for d, verdict in recovered.items():
+        dk = key(d); target = None
+        if dk in by_key: target = by_key[dk][0]
+        else:
+            best = ""
+            for mk in by_key:
+                if dk.startswith(mk) and len(mk) > len(best) and VERSION_RE.match(re.sub(r"[^a-z0-9]", "", d.lower())[len(mk):] or "x"):
+                    best = mk
+            if best: target = by_key[best][0]
+        if target: out.setdefault(target["id"], []).append((d, verdict))
+    return out
+
+# ---------------------------------------------------------------- build
+def main():
+    if "--snapshot-nixtop" in sys.argv: snapshot_nixtop()
+    if "--snapshot-releases" in sys.argv: snapshot_releases()
+
+    maps = parse_readme()
+    conv = load(os.path.join(CACHE, "converted.json"), {"snapshot": None, "maps": {}})
+    rel = load(os.path.join(CACHE, "releases.json"), {"snapshot": None, "platforms": {}})
+    prev_idx = load(os.path.join(CACHE, "previews.json"), {})
+    conv_l = {k.lower(): (k, v) for k, v in conv["maps"].items()}
+    rel_l = {p: {k.lower(): v for k, v in d["assets"].items()} for p, d in rel["platforms"].items()}
+
+    # assign ids first, then match recovered dirs (pak names often carry version suffixes)
+    seen, paks_claimed = set(), set()
+    prio = {"epic": 0, "repo": 1, "stevelois": 2, "utcc": 3}
+    seen = set()
+    for i, m in enumerate(maps):
+        m["id"] = (f"utcc-{m['utcc']}" if m.get("utcc") else safe_name(m["name"]).lower())
+        if m["id"] in seen: m["id"] += f"-{i}"
+        seen.add(m["id"])
+    variants = match_recovered(maps, conv["maps"])
+    for i, m in enumerate(sorted(maps, key=lambda m: prio[m["bucket"]])):
+        n = m["name"]
+        k = n.lower()
+        base = re.sub(r"\+$", "", k)
+        dl = {} if (k in paks_claimed) else {p: {"asset": d[k]["asset"], "size": d[k]["size"], "tag": rel["platforms"][p]["tag"]}
+              for p, d in rel_l.items() if k in d}
+        if dl:
+            paks_claimed.add(k)
+            m["downloads"] = dl
+            if m["status"] == "todo": m["status"] = "ported"
+        hits = variants.get(m["id"])
+        if hits:
+            hits.sort(key=lambda h: VERDICT_RANK.get(h[1], 9))
+            m["verdict"] = hits[0][1]
+            if len(hits) > 1 or hits[0][0].lower() != k:
+                m["variants"] = [h[0] for h in hits]
+            if m["status"] == "todo": m["status"] = "converted"
+        pv = os.path.join(SITE, "previews", safe_name(n) + ".jpg")
+        if os.path.exists(pv): m["preview"] = "previews/" + safe_name(n) + ".jpg"
+
+    maps.sort(key=lambda m: m["name"].lower())
+    counts = {s: sum(1 for m in maps if m["status"] == s) for s in ("ported", "converted", "source", "todo")}
+    readme = open(README, encoding="utf-8").read()
+    upd = re.search(r"Last updated \*\*([\d-]+)\*\*", readme)
+    meta = {"generated": datetime.date.today().isoformat(), "readme_updated": upd.group(1) if upd else None,
+            "total": len(maps), "counts": counts, "converted_snapshot": conv["snapshot"],
+            "releases_snapshot": rel["snapshot"], "converted_unmatched": sorted(set(conv["maps"]) - {d for v in variants.values() for d, _ in v}),
+            "with_preview": sum(1 for m in maps if "preview" in m),
+            "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"}
+    dump(os.path.join(SITE, "data", "maps.json"), {"meta": meta, "maps": maps})
+    dump(os.path.join(SITE, "data", "converted.json"), conv)
+    print(json.dumps(meta, indent=1))
+
+if __name__ == "__main__":
+    main()

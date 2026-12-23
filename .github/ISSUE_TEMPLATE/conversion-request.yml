@@ -1,0 +1,41 @@
+name: Map conversion request
+description: Request that a UT4 map be converted to an editable UE 5.8 map.
+title: "Convert: "
+labels: ["conversion-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A maintainer reviews requests and adds the `approved` label, which starts the automated converter.
+        Browse the catalog at https://ut4-hub.github.io/ut4-map-sources/ - its Request button pre-fills this form.
+  - type: input
+    id: map_name
+    attributes:
+      label: Map name
+      placeholder: DM-Example
+    validations:
+      required: true
+  - type: input
+    id: utcc_id
+    attributes:
+      label: UTCC id
+      description: Number from the utcustomcontent.com map URL (leave blank if the map is not on UTCC).
+      placeholder: "365"
+  - type: input
+    id: utcc_url
+    attributes:
+      label: Source URL
+      description: Where the cooked pak can be downloaded.
+      placeholder: https://utcustomcontent.com/map/365
+    validations:
+      required: true
+  - type: input
+    id: gametype
+    attributes:
+      label: Gametype
+      placeholder: DM / CTF / FR / DUEL ...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything useful (why this map, known issues, author permission...).
