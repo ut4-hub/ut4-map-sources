@@ -1,15 +1,15 @@
 {
  "counts": {
-  "converted": 112,
-  "cooked": 10,
-  "failed": 5,
-  "pending": 10
+  "converted": 111,
+  "cooked": 15,
+  "failed": 4,
+  "pending": 7
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T19:21:07Z",
+ "generated_utc": "2026-12-24T20:01:59Z",
  "maps": {
   "CTF-Castle": {
-   "built_utc": "2026-12-24T19:18:37Z",
+   "built_utc": "2026-12-24T19:54:09Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -20,13 +20,15 @@
     "self_audit": null
    },
    "engine": "5.9",
-   "mapsrc_bundle": null,
-   "origin": "uncooked-source",
+   "mapsrc_bundle": "sha256:b481139a58f34c49f7ce32b5d859ad434ed778f5ce68c7d039d98f442004a2fb",
+   "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "rebuilt from CTF-181353-Version2.umap (complete level); awaiting the client check",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "CTF-EyeofRa58": {
    "built_utc": "2026-12-24T08:54:34Z",
@@ -112,12 +114,12 @@
    "status": "pending"
   },
   "DM-OrbitalDebris": {
-   "built_utc": "2026-12-24T18:45:46Z",
+   "built_utc": "2026-12-24T19:56:11Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -130,7 +132,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "dark scene accepted: space map, dark as authored; no reference image; reviewed sheet (dark share max/mean 0.53/0.38)",
    "status": "cooked"
   },
   "FR-8-Ball-v02": {
@@ -195,12 +197,12 @@
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-24T19:20:18Z",
+   "built_utc": "2026-12-24T19:58:13Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -209,9 +211,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "failed",
+    "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -238,12 +240,12 @@
    "status": "cooked"
   },
   "FR-Aycombohon": {
-   "built_utc": "2026-12-24T17:36:47Z",
+   "built_utc": "2026-12-24T19:35:09Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": null,
+    "lightmap_uv_warnings": "wrapping=0 overlapping=9",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -253,18 +255,18 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-Basilica-v2": {
-   "built_utc": "2026-12-24T16:41:58Z",
+   "built_utc": "2026-12-24T19:26:23Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -272,9 +274,12 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Basilica-v2/view/v1/FR-Basilica-v2/report.html",
-   "status": "failed"
+   "platforms": {
+    "linux": "published+archived",
+    "win": "cooked"
+   },
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Blackstone": {
    "built_utc": "2026-12-24T17:55:21Z",
@@ -336,7 +341,7 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": "2026-12-24T19:18:30Z",
+   "built_utc": "2026-12-24T19:26:24Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -350,10 +355,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.24/0.06; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
-   "status": "pending"
+   "reason": "first screenshot taken before the player spawned (harness timing); spawn verified",
+   "status": "cooked"
   },
   "FR-CWLv9d": {
    "built_utc": null,
@@ -475,7 +481,7 @@
    "status": "pending"
   },
   "FR-CelticCavesV14": {
-   "built_utc": "2026-12-24T19:11:39Z",
+   "built_utc": "2026-12-24T19:21:42Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -489,20 +495,32 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.28/0.11; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CelticCavesV14/view/v1/FR-CelticCavesV14/report.html",
-   "status": "pending"
+   "reason": "dark scene accepted: reviewed sheet: dark by design (lava-lit cave spawn rooms; dark share max/mean 0.28/0.11)",
+   "status": "cooked"
   },
   "FR-Ceres": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T19:47:12Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=45",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "win": "staged"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Cheops": {
    "built_utc": null,
