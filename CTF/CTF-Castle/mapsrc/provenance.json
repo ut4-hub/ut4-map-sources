@@ -6,20 +6,27 @@
  },
  "author": "Feiko van Dijk",
  "counts": {
-  "actors": 363,
+  "actors": 376,
   "bundle_files": 3,
-  "exports": 1564,
-  "external_packages": 22,
+  "exports": 1643,
+  "external_packages": 30,
   "materials": 0
  },
- "exported_utc": "2026-12-23T22:36:45Z",
+ "exported_utc": "2026-12-24T19:02:26Z",
  "map": "CTF-Castle",
  "mapsrc_version": 1,
  "origin": "uncooked-source",
  "source_pak": {
-  "md5": "929c589ced8fefd62a8980d5915ceaaa",
-  "name": "CTF-Castle.umap",
-  "sha256": "55c3e255e63263d26df1ddb041765fa9aa6728387a9bd73759ed7d271358f445"
+  "md5": "c92d7753c9c26c79bda9557a9ddce53b",
+  "name": "CTF-181353-Version2.umap",
+  "sha256": "9710f1e86ce6d0cd5a681afe19fdcf0d8fa63d754382349800a916081cb8d438"
+ },
+ "source_selection": {
+  "chosen": "CTF-181353-Version2.umap (sha256 9710f1e86ce6d0cd5a681afe19fdcf0d8fa63d754382349800a916081cb8d438)",
+  "decided": "2026-12-24",
+  "from": "ut4-map-sources CTF/CTF-Castle/found-feikovandijk-github (12 .umap versions)",
+  "not_built": "3 heatmap tool actors (HeatMapDeployer, HeatMapLoader, HeatMapVisualizer; classes under /Game/Heatmap are not part of the game) do not load and are not in the map.",
+  "why": "The file named CTF-Castle.umap (sha256 55c3e255...) holds two subtract brushes, DESTROYBRUSH and DESTROYBRUSH2, that cut away everything except Z 450..550 (a heatmap working copy): rebuilt from its brushes it is a slab without floors. CTF-181353-Version2.umap is the same level - the same 363 actors in the same level order - without those two brushes, plus 4 cylinder brushes, 2 proximity doors, 8 team banners and 2 exit signs; it is the only other version with both flag bases, 8 team starts and all 29 pickups/weapon bases. The other versions (V01..V06, V1, V2, BestMap, GoodMap) are earlier states (2-6 starts, 0-8 pickups)."
  },
  "source_url": "https://github.com/Feikovandijk/UnrealTournament-CTFDevelopment",
  "title": null,
