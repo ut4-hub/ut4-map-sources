@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-24",
   "readme_updated": "2026-08-05",
-  "total": 1381,
+  "total": 1382,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1209,
+   "todo": 1210,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -35,7 +35,8 @@
   "with_preview": 771,
   "mapsrc_unmatched": [],
   "mapsrc_added": [
-   "FR-Aycombohon"
+   "FR-Aycombohon",
+   "FR-CanyonWIP4"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
@@ -1236,28 +1237,10 @@
    "bucket": "utcc",
    "author": "RicSim",
    "utcc": 272,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-272",
-   "preview": "previews/CanyonWIP.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-CanyonWIP4/mapsrc",
-    "folder": "FlagRun",
-    "author": "RicSim",
-    "title": "FR-CanyonWIP4",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/272",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-canyonwip4-v1",
-    "name": "FR-CanyonWIP4"
-   },
-   "variants": [
-    "CanyonWIP",
-    "FR-CanyonWIP4"
-   ]
+   "preview": "previews/CanyonWIP.jpg"
   },
   {
    "name": "CardCastle",
@@ -16931,6 +16914,30 @@
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-canyon_mmt-v1",
     "name": "FR-Canyon_MMT"
    }
+  },
+  {
+   "name": "FR-CanyonWIP4",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-canyonwip4",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CanyonWIP4/mapsrc",
+    "folder": "FlagRun",
+    "author": "RicSim",
+    "title": "FR-CanyonWIP4",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-canyonwip4-v1",
+    "name": "FR-CanyonWIP4"
+   },
+   "author": "RicSim"
   },
   {
    "name": "FR-CastleRush",
