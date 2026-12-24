@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 127,
+  "converted": 125,
   "cooked": 3,
-  "failed": 2,
-  "pending": 5
+  "failed": 3,
+  "pending": 6
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T10:03:18Z",
+ "generated_utc": "2026-12-24T10:33:36Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -43,7 +43,8 @@
    "origin": "upgrade-5.8",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -82,7 +83,8 @@
    "origin": "uncooked-source",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -143,14 +145,23 @@
    "status": "failed"
   },
   "FR-AlphainSpain": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T10:26:50Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "client check passed, but the terrain mesh baked black (fixed since); rebuild queued",
+   "status": "pending"
   },
   "FR-Aquarium": {
    "built_utc": null,
@@ -665,7 +676,8 @@
    "origin": "upgrade-5.8",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1451,14 +1463,21 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T10:24:42Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "nav": "nav_complete",
+    "qa_gate": "FAIL",
+    "self_audit": null
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=15 lighting=- cook=- pak=- FATAL: QA GATE FAILED for FR-andAction",
+   "status": "failed"
   },
   "FR-citadel": {
    "built_utc": null,
