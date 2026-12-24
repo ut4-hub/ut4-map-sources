@@ -1,20 +1,20 @@
 {
  "counts": {
-  "converted": 113,
-  "cooked": 9,
+  "converted": 112,
+  "cooked": 10,
   "failed": 5,
   "pending": 10
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T18:47:10Z",
+ "generated_utc": "2026-12-24T19:21:07Z",
  "maps": {
   "CTF-Castle": {
-   "built_utc": "2026-12-24T18:45:02Z",
+   "built_utc": "2026-12-24T19:18:37Z",
    "checks": {
     "collision": null,
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=3",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -25,7 +25,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "geometry is sliced: the source file holds two subtract brushes (DESTROYBRUSH, DESTROYBRUSH2) that remove everything but Z 450..550; source decision pending",
+   "reason": "rebuilt from CTF-181353-Version2.umap (complete level); awaiting the client check",
    "status": "pending"
   },
   "CTF-EyeofRa58": {
@@ -128,7 +128,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -195,12 +195,12 @@
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-24T18:13:48Z",
+   "built_utc": "2026-12-24T19:20:18Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -209,10 +209,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "failed",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "too dark (0.55/0.17) and the sky renders black; not the skylight-recapture case (r.SkylightRecapture changes nothing); mesh rebake queued, cause under investigation",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Avast": {
    "built_utc": "2026-12-24T15:49:54Z",
@@ -334,11 +336,12 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": "2026-12-24T15:46:48Z",
+   "built_utc": "2026-12-24T19:18:30Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=39",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -349,7 +352,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "players cannot spawn at the team starts: client log SpawnActor failed because of collision at the spawn location (UTTeamPlayerStart8, -7167.9 21712.6 100.0); the first two shots stay on the spectator camera. Lighting fine (0 unbuilt, dark 0.26/0.06). Collision at the spawn rooms needs a look",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.24/0.06; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
    "status": "pending"
   },
   "FR-CWLv9d": {
@@ -446,7 +449,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -472,14 +475,24 @@
    "status": "pending"
   },
   "FR-CelticCavesV14": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T19:11:39Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.28/0.11; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CelticCavesV14/view/v1/FR-CelticCavesV14/report.html",
+   "status": "pending"
   },
   "FR-Ceres": {
    "built_utc": null,
