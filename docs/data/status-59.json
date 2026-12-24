@@ -2,13 +2,14 @@
  "counts": {
   "converted": 128,
   "cooked": 1,
-  "failed": 8
+  "failed": 1,
+  "pending": 7
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T08:40:45Z",
+ "generated_utc": "2026-12-24T08:42:11Z",
  "maps": {
   "CTF-Castle": {
-   "built_utc": "2026-12-24T08:38:49Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -20,12 +21,14 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "uncooked-source",
-   "platforms": {},
-   "reason": "not client-verified / no reference yet",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built from the found source; waiting for a client check against a reference",
+   "status": "pending"
   },
   "CTF-EyeofRa58": {
-   "built_utc": "2026-12-24T08:39:09Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -37,17 +40,19 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "upgrade-5.8",
-   "platforms": {},
-   "reason": "HOLD: lighting A/B (author built data vs rebake) and plain-stem repack pending",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built and client-checked on Linux; waiting for the lighting comparison (author built data vs rebake) and final pak naming",
+   "status": "pending"
   },
   "DM-EKPlayground": {
-   "built_utc": "2026-12-24T08:38:50Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": null,
-    "lighting": null,
-    "nav": null,
+    "lighting": "OK",
+    "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
    },
@@ -55,11 +60,11 @@
    "mapsrc_bundle": null,
    "origin": "uncooked-source",
    "platforms": {},
-   "reason": "not client-verified / no reference yet",
-   "status": "failed"
+   "reason": "built from the found source; waiting for a client check against a reference",
+   "status": "pending"
   },
   "DM-GD57_Korbin": {
-   "built_utc": "2026-12-24T08:38:49Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -73,13 +78,13 @@
    "origin": "uncooked-source",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived"
+    "mac": "published+archived (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "DM-Mik14b": {
-   "built_utc": "2026-12-24T08:38:50Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -91,12 +96,14 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "uncooked-source",
-   "platforms": {},
-   "reason": "not client-verified / no reference yet",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built from the found source; waiting for a client check against a reference",
+   "status": "pending"
   },
   "DM-OrbitalDebris": {
-   "built_utc": "2026-12-24T08:38:50Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -108,9 +115,11 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "uncooked-source",
-   "platforms": {},
-   "reason": "not client-verified / no reference yet",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built from the found source; waiting for a client check against a reference",
+   "status": "pending"
   },
   "FR-8-Ball-v02": {
    "built_utc": null,
@@ -183,7 +192,7 @@
    "status": "converted"
   },
   "FR-Blackstone": {
-   "built_utc": "2026-12-24T08:38:50Z",
+   "built_utc": "2026-12-24T08:41:43Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -195,9 +204,11 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "uncooked-source",
-   "platforms": {},
-   "reason": "not client-verified / no reference yet",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "converter test map (stock map; not for release)",
+   "status": "pending"
   },
   "FR-Blackstone-UC": {
    "built_utc": null,
@@ -627,7 +638,7 @@
    "status": "converted"
   },
   "FR-Fort5": {
-   "built_utc": "2026-12-24T08:39:09Z",
+   "built_utc": "2026-12-24T08:41:42Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -639,9 +650,11 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "upgrade-5.8",
-   "platforms": {},
-   "reason": "HOLD: lighting A/B (author built data vs rebake) and plain-stem repack pending",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built and client-checked on Linux; waiting for the lighting comparison (author built data vs rebake) and final pak naming",
+   "status": "pending"
   },
   "FR-Fortress-V5": {
    "built_utc": null,
