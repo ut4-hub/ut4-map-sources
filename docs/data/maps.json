@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-24",
   "readme_updated": "2026-08-05",
-  "total": 1382,
+  "total": 1384,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1210,
+   "todo": 1212,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -36,7 +36,9 @@
   "mapsrc_unmatched": [],
   "mapsrc_added": [
    "FR-Aycombohon",
-   "FR-CanyonWIP4"
+   "FR-CanyonWIP4",
+   "FR-ChocolateFactory",
+   "FR-Chopse"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
@@ -1275,28 +1277,10 @@
    "bucket": "utcc",
    "author": "BrokenOnion",
    "utcc": 482,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-482",
-   "preview": "previews/Chocolate_Factory.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-ChocolateFactory/mapsrc",
-    "folder": "FlagRun",
-    "author": "BrokenOnion",
-    "title": "Chocolate Factory",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/482",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-chocolatefactory-v1",
-    "name": "FR-ChocolateFactory"
-   },
-   "variants": [
-    "Chocolate Factory",
-    "FR-ChocolateFactory"
-   ]
+   "preview": "previews/Chocolate_Factory.jpg"
   },
   {
    "name": "Chopse",
@@ -1306,28 +1290,10 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 1391,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1391",
-   "preview": "previews/Chopse.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Chopse/mapsrc",
-    "folder": "FlagRun",
-    "author": "Ployed",
-    "title": "Chopse",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/1391",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-chopse-v1",
-    "name": "FR-Chopse"
-   },
-   "variants": [
-    "Chopse",
-    "FR-Chopse"
-   ]
+   "preview": "previews/Chopse.jpg"
   },
   {
    "name": "CL-ArchWays",
@@ -17155,6 +17121,54 @@
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-chill_v2-v1",
     "name": "FR-Chill_V2"
    }
+  },
+  {
+   "name": "FR-ChocolateFactory",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-chocolatefactory",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-ChocolateFactory/mapsrc",
+    "folder": "FlagRun",
+    "author": "BrokenOnion",
+    "title": "Chocolate Factory",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-chocolatefactory-v1",
+    "name": "FR-ChocolateFactory"
+   },
+   "author": "BrokenOnion"
+  },
+  {
+   "name": "FR-Chopse",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-chopse",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Chopse/mapsrc",
+    "folder": "FlagRun",
+    "author": "Ployed",
+    "title": "Chopse",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-chopse-v1",
+    "name": "FR-Chopse"
+   },
+   "author": "Ployed"
   },
   {
    "name": "FR-ChurchAttack",
