@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 125,
+  "converted": 123,
   "cooked": 3,
   "failed": 3,
-  "pending": 6
+  "pending": 8
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T10:33:36Z",
+ "generated_utc": "2026-12-24T11:05:55Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -164,24 +164,42 @@
    "status": "pending"
   },
   "FR-Aquarium": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T11:01:46Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.79/0.24; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aquarium/view/v1/FR-Aquarium/report.html",
+   "status": "pending"
   },
   "FR-Ashes01": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T11:05:35Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.72/0.30; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Ashes01/view/v1/FR-Ashes01/report.html",
+   "status": "pending"
   },
   "FR-Avast": {
    "built_utc": null,
