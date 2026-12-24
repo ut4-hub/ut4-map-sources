@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 118,
-  "cooked": 4,
+  "cooked": 5,
   "failed": 4,
-  "pending": 11
+  "pending": 10
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T14:48:26Z",
+ "generated_utc": "2026-12-24T15:22:23Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -202,7 +202,7 @@
    "status": "pending"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-24T13:47:41Z",
+   "built_utc": "2026-12-24T15:21:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -215,13 +215,15 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "client crash, UTFindNearestPoly (uninitialised SharedNavQuery in the water-volume branch, UTRecastNavMesh.cpp:1738); map builds and bakes; re-check when the client hotfix lands",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Aycombohon": {
-   "built_utc": "2026-12-24T14:21:33Z",
+   "built_utc": "2026-12-24T15:09:18Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -291,7 +293,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1536,7 +1538,7 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-24T12:12:58Z",
+   "built_utc": "2026-12-24T15:02:20Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
