@@ -2,11 +2,11 @@
  "counts": {
   "converted": 128,
   "cooked": 3,
-  "failed": 2,
-  "pending": 4
+  "failed": 1,
+  "pending": 5
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T09:08:17Z",
+ "generated_utc": "2026-12-24T09:30:33Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -49,7 +49,7 @@
    "status": "cooked"
   },
   "DM-EKPlayground": {
-   "built_utc": "2026-12-24T08:42:39Z",
+   "built_utc": "2026-12-24T09:09:21Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -61,9 +61,11 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "uncooked-source",
-   "platforms": {},
-   "reason": "awaiting client check",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built from the found source; waiting for a client check against a reference",
+   "status": "pending"
   },
   "DM-GD57_Korbin": {
    "built_utc": "2026-12-24T08:41:42Z",
