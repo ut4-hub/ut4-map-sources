@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-24",
   "readme_updated": "2026-08-05",
-  "total": 1380,
+  "total": 1381,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1208,
+   "todo": 1209,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -34,7 +34,9 @@
   ],
   "with_preview": 771,
   "mapsrc_unmatched": [],
-  "mapsrc_added": [],
+  "mapsrc_added": [
+   "FR-Aycombohon"
+  ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
  "maps": [
@@ -453,28 +455,10 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 630,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-630",
-   "preview": "previews/Aycombohon.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Aycombohon/mapsrc",
-    "folder": "FlagRun",
-    "author": "Ployed",
-    "title": "zzz HoneycombAs",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/630",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-aycombohon-v1",
-    "name": "FR-Aycombohon"
-   },
-   "variants": [
-    "Aycombohon",
-    "FR-Aycombohon"
-   ]
+   "preview": "previews/Aycombohon.jpg"
   },
   {
    "name": "BBurner",
@@ -16725,6 +16709,30 @@
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-avast-v1",
     "name": "FR-Avast"
    }
+  },
+  {
+   "name": "FR-Aycombohon",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-aycombohon",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Aycombohon/mapsrc",
+    "folder": "FlagRun",
+    "author": "Ployed",
+    "title": "zzz HoneycombAs",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-aycombohon-v1",
+    "name": "FR-Aycombohon"
+   },
+   "author": "Ployed"
   },
   {
    "name": "FR-Basilica",
