@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 122,
+  "converted": 120,
   "cooked": 3,
-  "failed": 4,
-  "pending": 8
+  "failed": 5,
+  "pending": 9
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T13:07:18Z",
+ "generated_utc": "2026-12-24T13:40:56Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -202,7 +202,7 @@
    "status": "pending"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-24T12:52:21Z",
+   "built_utc": "2026-12-24T13:09:38Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -219,24 +219,40 @@
    "status": "failed"
   },
   "FR-Aycombohon": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T13:27:58Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.83/0.26; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_FR_Aycombohon_BSP_14(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aycombohon/view/v1/FR-Aycombohon/report.html",
+   "status": "pending"
   },
   "FR-Basilica-v2": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T13:28:50Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=NA, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Basilica-v2/view/v1/FR-Basilica-v2/report.html",
+   "status": "failed"
   },
   "FR-Blackstone": {
    "built_utc": "2026-12-24T08:41:43Z",
