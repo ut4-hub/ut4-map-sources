@@ -1,0 +1,25 @@
+name: releases-59
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+permissions:
+  contents: write
+concurrency: releases-59
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Refresh docs/data/releases-59.json from the maps-*-v2 releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/build_releases_59.py
+      - name: Commit if changed
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add docs/data/releases-59.json
+          git diff --cached --quiet || (git commit -m "catalog: refresh releases-59.json" && git pull --rebase -q && git push)

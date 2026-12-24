@@ -202,8 +202,33 @@ function toggleStatus(s) {
   apply();
 }
 
-const load59 = () => fetch("data/status-59.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => (d && typeof d.maps === "object" && d.maps ? d : null)).catch(() => null);
+const getJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(() => null);
+
+// status-59.json (pipeline status) + releases-59.json (paks on the maps-*-v2 releases), either may be missing.
+// A published pak sets that platform to "published" and wins over the status file's platform string,
+// except that a "(not client-tested)" note from the status file is kept.
+function merge59(st, rel) {
+  const okSt = st && typeof st.maps === "object" && st.maps;
+  const pls = rel && typeof rel.platforms === "object" && rel.platforms;
+  if (!pls) return okSt ? st : null;
+  const d = okSt ? st : {engine: rel.engine || "5.9", maps: {}};
+  const idx = new Map(Object.keys(d.maps).map(k => [nkey(k), k]));
+  let any = false;
+  for (const [plat, p] of Object.entries(pls)) {
+    for (const name of Object.keys((p && p.maps) || {})) {
+      any = true;
+      let k = idx.get(nkey(name));
+      if (!k) { k = name; idx.set(nkey(name), k); d.maps[k] = {status: "cooked", platforms: {}, origin: "release " + (p.tag || "")}; }
+      const e = d.maps[k]; e.platforms = e.platforms || {};
+      const old = String(e.platforms[plat] || "");
+      e.platforms[plat] = /^published/i.test(old) ? old : "published";
+    }
+  }
+  if (!any && !okSt) return null;
+  d.generated_utc = [st && st.generated_utc, rel.generated_utc].filter(Boolean).sort().pop() || d.generated_utc;
+  return d;
+}
+const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json")]).then(([a, b]) => merge59(a, b)).catch(() => null);
 
 Promise.all([fetch("data/maps.json").then(r => r.json()), load59()]).then(([d, s9]) => {
   all = d.maps; meta = d.meta;
