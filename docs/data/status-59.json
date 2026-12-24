@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 119,
-  "cooked": 3,
+  "converted": 118,
+  "cooked": 4,
   "failed": 4,
   "pending": 11
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T14:15:04Z",
+ "generated_utc": "2026-12-24T14:48:26Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -128,11 +128,11 @@
    "status": "pending"
   },
   "FR-8-Ball-v02": {
-   "built_utc": "2026-12-24T11:44:09Z",
+   "built_utc": "2026-12-24T14:30:24Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -221,7 +221,7 @@
    "status": "pending"
   },
   "FR-Aycombohon": {
-   "built_utc": "2026-12-24T14:13:01Z",
+   "built_utc": "2026-12-24T14:21:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -236,7 +236,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.42/0.08; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_FR_Aycombohon_BSP_14(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aycombohon/view/v1/FR-Aycombohon/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.42/0.08; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_FR_Aycombohon_BSP_14(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aycombohon/view/v1/FR-Aycombohon/report.html",
    "status": "pending"
   },
   "FR-Basilica-v2": {
@@ -276,7 +276,7 @@
    "status": "pending"
   },
   "FR-Blackstone-UC": {
-   "built_utc": "2026-12-24T14:14:10Z",
+   "built_utc": "2026-12-24T14:47:25Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -289,10 +289,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "built; awaiting the client check",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Blackstone-stock": {
    "built_utc": "2026-12-24T08:39:09Z",
@@ -312,14 +314,23 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T14:17:51Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.25/0.07; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
+   "status": "pending"
   },
   "FR-CWLv9d": {
    "built_utc": null,
