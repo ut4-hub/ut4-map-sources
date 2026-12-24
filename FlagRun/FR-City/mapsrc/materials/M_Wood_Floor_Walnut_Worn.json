@@ -1,0 +1,153 @@
+{
+  "name": "M_Wood_Floor_Walnut_Worn",
+  "target": "/Game/StarterContent/Materials/M_Wood_Floor_Walnut_Worn",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Wood_Floor_Walnut_D.T_Wood_Floor_Walnut_D",
+    "/Game/StarterContent/Textures/T_Wood_Floor_Walnut_M.T_Wood_Floor_Walnut_M",
+    "/Game/StarterContent/Textures/T_Wood_Floor_Walnut_N.T_Wood_Floor_Walnut_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wood_Floor_Walnut_Worn",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Floor_Walnut_Worn:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Floor_Walnut_Worn:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Floor_Walnut_Worn:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Floor_Walnut_Worn:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Floor_Walnut_Worn:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wood_Floor_Walnut_Worn:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wood_Floor_Walnut_Worn:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Wood_Floor_Walnut_Worn.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B3D22742-433F2318-B2869EA5-0F195463",
+          "Function": {
+            "ObjectName": "MaterialFunction'AlphaOffset'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Opacity/AlphaOffset.0"
+          }
+        }
+      ],
+      "StateId": "EB111F55-416B8C7F-E39FF6AA-15258B23"
+    }
+  }
+}

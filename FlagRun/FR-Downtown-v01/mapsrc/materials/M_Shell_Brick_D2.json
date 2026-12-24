@@ -1,0 +1,52 @@
+{
+  "name": "M_Shell_Brick_D2",
+  "target": "/Game/maps/FR-Downtown/M_Shell_Brick_D2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Brick_D2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Brick_B'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Brick_B"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.175,
+            "G": 0.175,
+            "B": 0.175,
+            "A": 1.0,
+            "Hex": "747474"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.385,
+            "G": 0.281694,
+            "B": 0.24287,
+            "A": 1.0,
+            "Hex": "A79187"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

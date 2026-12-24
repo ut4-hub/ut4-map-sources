@@ -1,0 +1,218 @@
+{
+  "name": "M_ChocolateWaterfall",
+  "target": "/Game/Maps/FR-ChocolateFactory/M_ChocolateWaterfall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_LaserDrill_Gradient_01.T_LaserDrill_Gradient_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_2_D.Foam_2_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_N.Foam_N",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Beam_mask_01b.T_Beam_mask_01b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ChocolateWaterfall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": -48,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ChocolateWaterfall:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ChocolateWaterfall:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ChocolateWaterfall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ChocolateWaterfall:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ChocolateWaterfall:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ChocolateWaterfall:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ChocolateWaterfall:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ChocolateWaterfall:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChocolateWaterfall:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/FR-ChocolateFactory/M_ChocolateWaterfall.14"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0990EF69-4EEA5E38-32A9C9A8-68CCB2D0"
+    }
+  }
+}

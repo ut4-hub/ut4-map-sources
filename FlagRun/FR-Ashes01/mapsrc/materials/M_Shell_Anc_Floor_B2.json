@@ -1,0 +1,100 @@
+{
+  "name": "M_Shell_Anc_Floor_B2",
+  "target": "/Game/tidu/volcano/M_Shell_Anc_Floor_B2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Anc_Floor_B2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Anc_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailMaskPower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "C5319A2C-4A8C42FA-D9E0E49A-54DB135B"
+        },
+        {
+          "ParameterName": "Hardness",
+          "ParameterValue": 0.464183,
+          "ExpressionGUID": "B56165DA-476BDF98-7FF15EAE-8B094148"
+        },
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 0.08,
+          "ExpressionGUID": "213A4064-440D96DB-66794F9A-241FC079"
+        },
+        {
+          "ParameterName": "RoughnessA",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EC0DC2B7-4A3DFB8A-D4B5D186-62339939"
+        },
+        {
+          "ParameterName": "RoughnessB",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0A465B3A-4BED77E9-5307899A-3CF81823"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'shell_sci_floor_mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask"
+          },
+          "ExpressionGUID": "2B5DFFDD-41376949-FACAA093-FB8816A9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.094893,
+            "G": 0.095,
+            "B": 0.085296,
+            "A": 1.0,
+            "Hex": "575752"
+          },
+          "ExpressionGUID": "17FD3EE6-42BD3009-C4656581-298AB201"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.03,
+            "G": 0.029633,
+            "B": 0.025381,
+            "A": 1.0,
+            "Hex": "30302C"
+          },
+          "ExpressionGUID": "891D1481-4CE7CF46-93B8BF9B-FCFEE6C5"
+        },
+        {
+          "ParameterName": "Detail Color",
+          "ParameterValue": {
+            "R": 0.065,
+            "G": 0.065,
+            "B": 0.065,
+            "A": 1.0,
+            "Hex": "484848"
+          },
+          "ExpressionGUID": "F4E1CEBB-464BFD02-C0D7999E-8E50105C"
+        }
+      ]
+    }
+  }
+}

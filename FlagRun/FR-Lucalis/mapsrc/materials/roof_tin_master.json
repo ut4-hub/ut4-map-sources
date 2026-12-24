@@ -1,0 +1,121 @@
+{
+  "name": "roof_tin_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin.roof_tin",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_normal.roof_tin_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "roof_tin_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'roof_tin_master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'roof_tin_master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'roof_tin_master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'roof_tin_master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'roof_tin_master:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'roof_tin_master:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'roof_tin_master:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'roof_tin_master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/roof/roof_tin_master.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "79F9652B-406995B9-6FAD5682-6C4140D4"
+    }
+  }
+}

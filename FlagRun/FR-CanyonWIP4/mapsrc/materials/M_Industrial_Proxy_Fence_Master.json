@@ -1,0 +1,148 @@
+{
+  "name": "M_Industrial_Proxy_Fence_Master",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/grate.grate"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Industrial_Proxy_Fence_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 16,
+      "EditorY": 320,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_Fence_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_Fence_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_Fence_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Proxy_Fence_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_Fence_Master:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_Fence_Master:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Proxy_Fence_Master:MaterialExpressionTextureObjectParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/ProxyMeshes/M_Industrial_Proxy_Fence_Master.6"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "StateId": "6729DC89-41F5646E-8A57CB88-423D8317"
+    }
+  }
+}

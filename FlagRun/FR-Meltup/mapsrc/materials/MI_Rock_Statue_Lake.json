@@ -1,0 +1,144 @@
+{
+  "name": "MI_Rock_Statue_Lake",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Statues/MI_Rock_Statue_lAKE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Regal_M.T_Statue_Regal_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Regal_N.T_Statue_Regal_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rock_Statue_Lake",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Rock_New'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_New"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness1",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "F00CDE09-4F93E2CD-2CBB9597-94E5791A"
+        },
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 2.219141,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "AO Mask Strength",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "9CB18DAB-4258CE19-99ABE6B1-83581E22"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.53,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "Moss Z Scale",
+          "ParameterValue": 0.57,
+          "ExpressionGUID": "019FFB8C-42691CC9-E66BC6A7-02BD17E5"
+        },
+        {
+          "ParameterName": "mossheight",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "687FAE91-4DE9AA8E-9B9D01BB-B45C7BE8"
+        },
+        {
+          "ParameterName": "Base RoughnessMax",
+          "ParameterValue": -2.0,
+          "ExpressionGUID": "64073C7F-4A330E7F-CB4D9A89-6009D783"
+        },
+        {
+          "ParameterName": "Base RoughnessMin",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F772ABFF-46933046-D5BD078D-91BBFB0D"
+        },
+        {
+          "ParameterName": "BaseSpec",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "58342FE7-454AF722-C89EC7A4-7B682590"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "D8783210-4E806E42-1D519D88-10C5F095"
+        },
+        {
+          "ParameterName": "Rust RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B12E080D-49F91813-0E20D09D-28165FD0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Regal_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Regal_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Regal_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Regal_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtTint",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.089025,
+            "B": 0.065,
+            "A": 0.0,
+            "Hex": "595448"
+          },
+          "ExpressionGUID": "EB5189F6-470DAD9F-DC6A2783-5E0FAB07"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "90A0D2CF-4EA0FC54-74AD24A1-0DE9A675"
+        }
+      ]
+    }
+  }
+}

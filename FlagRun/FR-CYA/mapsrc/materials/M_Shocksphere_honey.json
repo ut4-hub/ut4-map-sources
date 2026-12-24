@@ -1,0 +1,120 @@
+{
+  "name": "M_Shocksphere_honey",
+  "target": "/Game/0PLME/M_Shocksphere_honey",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_PlasmaNoise_A_02.T_PlasmaNoise_A_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shocksphere_honey",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shocksphere_honey:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Shocksphere_honey.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shocksphere_honey:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Shocksphere_honey.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shocksphere_honey:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Shocksphere_honey.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shocksphere_honey:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Shocksphere_honey.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shocksphere_honey:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Shocksphere_honey.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B13187FB-428FA36D-120EA38E-5CFBC903",
+          "Function": {
+            "ObjectName": "MaterialFunction'RemapLDRtoHDR'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/RemapLDRtoHDR"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A1F0CDB7-420A3520-07646A93-C297D7C9"
+    }
+  }
+}

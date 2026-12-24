@@ -1,0 +1,163 @@
+{
+  "name": "M_Metal_plate",
+  "target": "/Game/0PLME/M_Metal_plate",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Metal/T_Metal_Plate_1.T_Metal_Plate_1",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Metal/T_Metal_Plate_1_N.T_Metal_Plate_1_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_D.T_Metal_Rust_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Metal_plate",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_plate:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_plate:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_plate:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_plate:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_plate:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_plate:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Metal_plate:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_plate:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Metal_plate:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/M_Metal_plate.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7AB45DCD-44D44195-AADBA3BA-8CAABBAF"
+    }
+  }
+}

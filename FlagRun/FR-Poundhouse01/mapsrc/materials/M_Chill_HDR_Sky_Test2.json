@@ -1,0 +1,51 @@
+{
+  "name": "M_Chill_HDR_Sky_Test2",
+  "target": "/Game/tidu/FR-Poundhouse/M_Chill_HDR_Sky_Test2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Sky/T_Dark_Sky_RK.T_Dark_Sky_RK"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Chill_HDR_Sky_Test2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HDR_Sky_Test2'",
+        "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": 1.191419,
+          "ExpressionGUID": "969BA397-434E01F2-125209B9-40336DA4"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.51682,
+          "ExpressionGUID": "5BB0A357-47A7FEF3-B3167CAC-996D5854"
+        },
+        {
+          "ParameterName": "SkyBrightness",
+          "ParameterValue": 3.282399,
+          "ExpressionGUID": "848A8F74-47A26811-9807DE84-F35AF5AB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'T_Dark_Sky_RK'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Sky/T_Dark_Sky_RK"
+          },
+          "ExpressionGUID": "4F46966C-4831FFF2-F146FABE-3C0CCE59"
+        }
+      ]
+    }
+  }
+}

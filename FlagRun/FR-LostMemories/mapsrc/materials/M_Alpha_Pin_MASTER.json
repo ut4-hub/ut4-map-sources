@@ -1,0 +1,183 @@
+{
+  "name": "M_Alpha_Pin_MASTER",
+  "target": "/Game/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/CosmeticItems/Alpha_Pin/Textures/T_Alpha_Pin_M.T_Alpha_Pin_M",
+    "/Game/RestrictedAssets/CosmeticItems/Alpha_Pin/Textures/T_Alpha_Pin_N.T_Alpha_Pin_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Alpha_Pin_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Alpha_Pin_MASTER:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Alpha_Pin_MASTER:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Alpha_Pin_MASTER:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Alpha_Pin_MASTER:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Alpha_Pin_MASTER:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Alpha_Pin_MASTER:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Alpha_Pin_MASTER:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Alpha_Pin_MASTER:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/M_Alpha_Pin_MASTER.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "B750208B-45B25E49-079C8085-13C950E7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_AlphaPin_Gold'",
+            "ObjectPath": "/Game/RestrictedAssets/CosmeticItems/Alpha_Pin/MaterialLayers/ML_AlphaPin_Gold"
+          }
+        },
+        {
+          "StateId": "B750208B-45B25E49-079C8085-13C950E7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_AlphaPin_Gold'",
+            "ObjectPath": "/Game/RestrictedAssets/CosmeticItems/Alpha_Pin/MaterialLayers/ML_AlphaPin_Gold"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "E9328412-488FADE3-B6563BAE-F54ABE5A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Pin_Grime'",
+            "ObjectPath": "/Game/RestrictedAssets/CosmeticItems/Alpha_Pin/MaterialLayers/ML_Pin_Grime"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4AC09BCC-40A0F97A-20EDE697-FE9AD5B5"
+    }
+  }
+}

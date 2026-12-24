@@ -1,0 +1,68 @@
+{
+  "name": "M_Candle",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_Candle",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/T_Flame_BC.T_Flame_BC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Candle",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Candle:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_Candle.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Candle:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_Candle.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "45DE95A5-4DE79E20-520DEBA9-68AC66FB"
+    }
+  }
+}

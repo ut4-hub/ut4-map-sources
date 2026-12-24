@@ -1,0 +1,160 @@
+{
+  "name": "M_UDamageSparks_NearFade",
+  "target": "/Game/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_UDamageSparks_NearFade",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 224,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UDamageSparks_NearFade:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UDamageSparks_NearFade:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UDamageSparks_NearFade:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UDamageSparks_NearFade:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UDamageSparks_NearFade:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_UDamageSparks_NearFade:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UDamageSparks_NearFade:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UDamageSparks_NearFade:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UDamageSparks_NearFade:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/RallyPointAssets/M_UDamageSparks_NearFade.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        },
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7DAB4C21-47331C03-0B2DDA9F-768D1080"
+    }
+  }
+}

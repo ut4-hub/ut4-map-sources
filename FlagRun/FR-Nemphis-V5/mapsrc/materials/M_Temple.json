@@ -1,0 +1,217 @@
+{
+  "name": "M_Temple",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Temple",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_Rock_N.T_Rock_N",
+    "/Game/VehiculeGame/Assets/Texture/T_Sand_N2.T_Sand_N2",
+    "/Game/VehiculeGame/Assets/Texture/T_StoneBrickWall_AO.T_StoneBrickWall_AO",
+    "/Game/VehiculeGame/Assets/Texture/T_StoneBrickWall_D.T_StoneBrickWall_D",
+    "/Game/VehiculeGame/Assets/Texture/T_StoneBrickWall_M.T_StoneBrickWall_M",
+    "/Game/VehiculeGame/Assets/Texture/T_StoneBrickWall_N.T_StoneBrickWall_N",
+    "/Game/VehiculeGame/Assets/Texture/T_Temple1_M.T_Temple1_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Temple",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Temple:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Temple:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Temple:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Temple:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Temple:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Temple.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "8F922B4B-46652EC7-E3F413AB-D4357DEA"
+    }
+  }
+}

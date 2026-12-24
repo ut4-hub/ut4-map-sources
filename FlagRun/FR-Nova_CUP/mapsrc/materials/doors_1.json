@@ -1,0 +1,142 @@
+{
+  "name": "doors_1",
+  "target": "/Game/ShooterDemoAssets/Environment/Materials/Doors_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ShooterDemoAssets/Environment/Textures/doors_1_dff.doors_1_dff",
+    "/Game/ShooterDemoAssets/Environment/Textures/doors_1_nm.doors_1_nm",
+    "/Game/ShooterDemoAssets/Environment/Textures/doors_1_occlusion.doors_1_occlusion"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "doors_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'doors_1:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Doors_1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'doors_1:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Doors_1.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'doors_1:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Doors_1.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'doors_1:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/Doors_1.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0E521CF2-4E610560-FED3E382-63175CEF"
+    }
+  }
+}

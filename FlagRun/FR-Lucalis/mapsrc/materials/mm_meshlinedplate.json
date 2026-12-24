@@ -1,0 +1,91 @@
+{
+  "name": "mm_meshlinedplate",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_meshlinedplate",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Fence_Mesh_M.T_Liandri_Fence_Mesh_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_meshlinedplate",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_meshlinedplate:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_meshlinedplate.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_meshlinedplate:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_meshlinedplate.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_meshlinedplate:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_meshlinedplate.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_meshlinedplate:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_meshlinedplate.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_meshlinedplate:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_meshlinedplate.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5CBA70A7-4945CB11-05F0BFAD-ABE674B7"
+    }
+  }
+}

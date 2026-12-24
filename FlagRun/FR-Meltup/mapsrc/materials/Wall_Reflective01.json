@@ -1,0 +1,67 @@
+{
+  "name": "Wall_Reflective01",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Floors/Wall_Reflective01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_Floor_Tiling02_M.T_Liandri_Floor_Tiling02_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_N.T_Patina_Metal_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Wall_Reflective01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint01 Roughness Min",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "C06ADCC6-468EB80F-0C0FABB4-F044121D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Patina_Metal_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Floor_Tiling02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_Floor_Tiling02_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.59,
+            "B": 0.18,
+            "A": 1.0,
+            "Hex": "FFCA76"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

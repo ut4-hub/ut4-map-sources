@@ -1,0 +1,186 @@
+{
+  "name": "M_Floor_Tech_1",
+  "target": "/Game/Assets/Materials/M_Floor_Tech_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_Floor_Tech_1_M.T_Floor_Tech_1_M",
+    "/Game/Assets/Textures/T_Floor_Tech_1_N.T_Floor_Tech_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Floor_Tech_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Floor_Tech_1:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Floor_Tech_1.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "F88DB605-4A049031-440695A7-29825E87",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Shiny_Grey_1'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Shiny_Grey_1.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0B3536E9-4FA904A3-D8EBA284-D5023BB6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Dull_Grey_1'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Dull_Grey_1.2"
+          }
+        },
+        {
+          "StateId": "46763303-47C7E916-571A41B1-240B17C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Metal_Rust'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_Metal_Rust.2"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "E4E47CA1-426F5A12-B2641CA5-8CD6DFA1"
+    }
+  }
+}

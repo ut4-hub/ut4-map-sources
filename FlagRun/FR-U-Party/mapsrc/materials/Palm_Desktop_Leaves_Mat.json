@@ -1,0 +1,126 @@
+{
+  "name": "Palm_Desktop_Leaves_Mat",
+  "target": "/Game/SpeedTree/Palm_Desktop_Leaves_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SpeedTree/Palm_Desktop_Atlas_Normal_Tex.Palm_Desktop_Atlas_Normal_Tex",
+    "/Game/SpeedTree/Palm_Desktop_Atlas_Tex.Palm_Desktop_Atlas_Tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Palm_Desktop_Leaves_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVertexColor_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Palm_Desktop_Leaves_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/SpeedTree/Palm_Desktop_Leaves_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_Desktop_Leaves_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SpeedTree/Palm_Desktop_Leaves_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_Desktop_Leaves_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SpeedTree/Palm_Desktop_Leaves_Mat.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4D53BF2C-4611FCC2-E70915B0-C9DF17B9",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpeedTreeColorVariation'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/SpeedTree/SpeedTreeColorVariation"
+          }
+        }
+      ],
+      "StateId": "E2FB3A2E-4840DBD3-345873B8-2CAB3EB1",
+      "LightmassSettings": {
+        "bCastShadowAsMasked": true
+      }
+    }
+  }
+}

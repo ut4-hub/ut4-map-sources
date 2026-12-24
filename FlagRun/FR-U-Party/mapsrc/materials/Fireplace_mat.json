@@ -1,0 +1,93 @@
+{
+  "name": "Fireplace_mat",
+  "target": "/Game/GSC/Materials/Fireplace_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/Fireplace_bump.Fireplace_bump",
+    "/Game/GSC/Materials/Fireplace_Tex.Fireplace_Tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Fireplace_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 208,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Fireplace_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Fireplace_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Fireplace_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Fireplace_mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7C120D13-4774AFD7-0D9DC8B8-39DAE50F"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "name": "M_Crate_2",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Crates/Crate_02/M_Crate_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Crates/Crate_02/Crate_2_M.Crate_2_M",
+    "/Game/RestrictedAssets/Environments/Industrial/Crates/Crate_02/Crate_2_N.Crate_2_N",
+    "/Game/RestrictedAssets/Environments/Industrial/Crates/Crate_08/Crate8_AGD.Crate8_AGD",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N.T_Cream_Paint_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Crate_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Industrial_Metal_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/LiandriRepurpose/M_Industrial_Metal_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Grime01 Diffuse Tiling",
+          "ParameterValue": 2.626923,
+          "ExpressionGUID": "BA614793-4A5E9BDE-964E378D-EAEB094E"
+        },
+        {
+          "ParameterName": "Grime01 NormalMap Strength",
+          "ParameterValue": 0.477064,
+          "ExpressionGUID": "BF6CC4C3-4F229254-29306BA6-ACC3F2D1"
+        },
+        {
+          "ParameterName": "Grime01 Roughness Max",
+          "ParameterValue": 0.538074,
+          "ExpressionGUID": "084A9D38-4B2F5F60-A49F4CA1-CA5277AC"
+        },
+        {
+          "ParameterName": "Grime01 Roughness Min",
+          "ParameterValue": 0.112843,
+          "ExpressionGUID": "E7CFEE78-456EBF15-C96A38AE-8460F168"
+        },
+        {
+          "ParameterName": "Grime02 Metalness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "3DA60DB4-42E667E2-E72CF099-B9FB053A"
+        },
+        {
+          "ParameterName": "Grime02 Roughness Max",
+          "ParameterValue": 0.794495,
+          "ExpressionGUID": "CC0411A6-4F5D91A6-6A36E5BC-0AB2294A"
+        },
+        {
+          "ParameterName": "Grime02 Roughness Min",
+          "ParameterValue": 0.616055,
+          "ExpressionGUID": "EECF9DAC-4A918892-994F7689-3C0E0257"
+        },
+        {
+          "ParameterName": "Metal01 Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5092BDD7-48524DD3-475B2285-D95A9E50"
+        },
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Metal01 Roughness Min",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "7A1C4211-4DD7902D-498F8FB4-F667C131"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Crate8_AGD'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Crate_08/Crate8_AGD.0"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Crate_2_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Crate_02/Crate_2_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Crate_2_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Crates/Crate_02/Crate_2_M.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.34,
+            "G": 0.306796,
+            "B": 0.274984,
+            "A": 0.85,
+            "Hex": "D99E968F"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.077189,
+            "G": 0.09,
+            "B": 0.0558,
+            "A": 1.0,
+            "Hex": "4E5443"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Grime02 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.08,
+            "G": 0.08,
+            "B": 0.08,
+            "A": 1.0,
+            "Hex": "505050"
+          },
+          "ExpressionGUID": "7FAEFADA-4B436371-427073A4-69E7D2F1"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.019847,
+            "G": 0.02,
+            "B": 0.018878,
+            "A": 1.0,
+            "Hex": "262625"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  }
+}

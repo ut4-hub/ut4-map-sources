@@ -1,0 +1,136 @@
+{
+  "name": "MI_Rect350x500_Damaged",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/MI_Rect350x500_Damaged",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Tiling_06_A.T_Concrete_Tiling_06_A",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Tiling_06_N.T_Concrete_Tiling_06_N",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Rect350x500_Damaged_M.T_Rect350x500_Damaged_M",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Rect350x500_Damaged_N.T_Rect350x500_Damaged_N",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_D.T_Underground_Broken_Concrete_02_D",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_N.T_Underground_Broken_Concrete_02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rect350x500_Damaged",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteSlab_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/M_ConcreteSlab_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "5EB03211-46F4156A-5E7D9981-C468DEFD"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "9FCD23FF-4FC00A54-40DD7297-991E8410"
+        },
+        {
+          "ParameterName": "CavityPower",
+          "ParameterValue": 0.706422,
+          "ExpressionGUID": "09DCBD7C-4B4CB6DF-9958ADB7-B53B933B"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "3AA7807D-454DA426-BF74EFA8-F9D0A278"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Underground_Broken_Concrete_02_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_D.0"
+          },
+          "ExpressionGUID": "E5B4B7CB-4DED38B7-8F48408C-2D5F8B82"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Tiling_06_A'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Tiling_06_A.0"
+          },
+          "ExpressionGUID": "5AA9E155-4C489471-E0AF2C82-0FEA758B"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Underground_Broken_Concrete_02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_N.0"
+          },
+          "ExpressionGUID": "F9E669A1-41E4585D-01C11C93-31F2F0FE"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Tiling_06_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Tiling_06_N.0"
+          },
+          "ExpressionGUID": "7120AA4C-40B83AB2-AE5C2FB1-A6AAB3EB"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rect350x500_Damaged_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Rect350x500_Damaged_M.0"
+          },
+          "ExpressionGUID": "244BCA21-4441036F-0D37BE81-DFE1EFF1"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rect350x500_Damaged_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Rect350x500_Damaged_N.0"
+          },
+          "ExpressionGUID": "DB414C05-4233D0A0-D66298B1-320310F9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CavityTint",
+          "ParameterValue": {
+            "R": 2.5,
+            "G": 2.5,
+            "B": 2.5,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "576EDFBE-41BA57D0-413A60A1-01892459"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 1.5,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "C09C069E-448D3E9D-971D9498-E4D3F5D3"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.8,
+            "G": 0.79704,
+            "B": 0.792,
+            "A": 1.0,
+            "Hex": "E8E7E6"
+          },
+          "ExpressionGUID": "3CBE1345-48F43CD9-86505196-D9DD5726"
+        }
+      ]
+    }
+  }
+}

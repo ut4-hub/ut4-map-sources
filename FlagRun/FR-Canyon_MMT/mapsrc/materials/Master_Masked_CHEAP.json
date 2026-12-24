@@ -1,0 +1,277 @@
+{
+  "name": "Master_Masked_CHEAP",
+  "target": "/Game/Materials/Master_Masked_CHEAP",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Textures/Floor_01_D.Floor_01_D",
+    "/Game/Textures/Floor_01_G.Floor_01_G",
+    "/Game/Textures/Floor_01_M.Floor_01_M",
+    "/Game/Textures/Floor_01_N.Floor_01_N",
+    "/Game/Textures/Floor_01_S.Floor_01_S",
+    "/Game/Textures/Metal_Scratches_M.Metal_Scratches_M",
+    "/Game/Textures/Tile_02_E.Tile_02_E"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Masked_CHEAP",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Master_Masked_CHEAP:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Master_Masked_CHEAP:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Master_Masked_CHEAP:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "StateId": "BB21C1AE-47D974F6-2406A5AD-5E7053AE"
+    }
+  }
+}

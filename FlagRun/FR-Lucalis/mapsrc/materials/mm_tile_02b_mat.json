@@ -1,0 +1,95 @@
+{
+  "name": "mm_tile_02b_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/floorTile/mm_tile_02b_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/floorTile/mm_tile_02_normal.mm_tile_02_normal",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/floorTile/mm_tile_02b.mm_tile_02b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_tile_02b_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_tile_02b_mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/floorTile/mm_tile_02b_mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_tile_02b_mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/floorTile/mm_tile_02b_mat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B0928834-433838AD-E9809AA0-84C9DAF3"
+    }
+  }
+}

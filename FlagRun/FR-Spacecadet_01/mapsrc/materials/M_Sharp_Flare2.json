@@ -1,0 +1,107 @@
+{
+  "name": "M_Sharp_Flare2",
+  "target": "/Game/raster/Particles/Skaarj/M_Sharp_Flare2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMoteNoise.TankMoteNoise",
+    "/Game/RestrictedAssets/Effects/Atmos/Flares/Textures/T_Round_Soft_01.T_Round_Soft_01",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_EFX_Flare_Spiked_Red_01.T_EFX_Flare_Spiked_Red_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Sharp_Flare2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "EditorX": 656,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sharp_Flare2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Skaarj/M_Sharp_Flare2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Sharp_Flare2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Skaarj/M_Sharp_Flare2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sharp_Flare2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Skaarj/M_Sharp_Flare2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sharp_Flare2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Skaarj/M_Sharp_Flare2.4"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D8E91D89-44287B74-C2B98699-BD781E16"
+    }
+  }
+}

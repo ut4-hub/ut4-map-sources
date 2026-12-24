@@ -1,0 +1,151 @@
+{
+  "name": "MAT_MAS_Mask",
+  "target": "/Game/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_BlackMetal_BaseColor.RoschachMask_BlackMetal_BaseColor",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_BlackMetal_Normal.RoschachMask_BlackMetal_Normal",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_BlackMetal_OcclusionRoughnessMetallic.RoschachMask_BlackMetal_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MAS_Mask",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MAS_Mask:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MAS_Mask:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MAS_Mask:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_Mask:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_Mask:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_Mask:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_Mask:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_Mask:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "63C0E187-452BE595-9FC41498-8515E89B"
+    }
+  }
+}

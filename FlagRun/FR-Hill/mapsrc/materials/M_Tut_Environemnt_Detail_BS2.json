@@ -1,0 +1,58 @@
+{
+  "name": "M_Tut_Environemnt_Detail_BS2",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team2/Simonis_Bram/M_Tut_Environemnt_Detail_BS2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_Environemnt_Detail_BS2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.001815,
+            "G": 0.0,
+            "B": 0.01,
+            "A": 1.0,
+            "Hex": "060019"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.012792,
+            "G": 0.009682,
+            "B": 0.025,
+            "A": 1.0,
+            "Hex": "1D192B"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  }
+}

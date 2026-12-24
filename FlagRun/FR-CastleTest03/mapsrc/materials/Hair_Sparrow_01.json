@@ -1,0 +1,133 @@
+{
+  "name": "Hair_Sparrow_01",
+  "target": "/Game/tidu/ParagonHair/SparrowHair/Hair_Sparrow_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/tidu/ParagonHair/SparrowHair/female_hair01_depth.female_hair01_depth",
+    "/Game/tidu/ParagonHair/SparrowHair/female_hair01_id.female_hair01_id",
+    "/Game/tidu/ParagonHair/SparrowHair/female_hair01_opacity.female_hair01_opacity",
+    "/Game/tidu/ParagonHair/SparrowHair/female_hair01_roots.female_hair01_roots"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Hair_Sparrow_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Hair_Master'",
+        "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/Hair_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "9C772044-4583F2E4-F04B1291-CAE130D3"
+        },
+        {
+          "ParameterName": "EdgeMaskMin",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D414B19B-48520EDA-3EF6B196-F74CDF79"
+        },
+        {
+          "ParameterName": "Fresnel Exp",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "1F3C1DF3-4DD739D4-55E762B1-62F65DD1"
+        },
+        {
+          "ParameterName": "Fresnel Fraction",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "275E1DC8-4F55E720-CD59789A-9CC89176"
+        },
+        {
+          "ParameterName": "RandomHueVaration",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "8FB464C3-4D298F7E-65193C86-82865645"
+        },
+        {
+          "ParameterName": "RandomValueVaration",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "D6B675D7-4E89C418-BCA11D97-C518BD3D"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "2BF75FD3-4025B835-1AAD5AA0-05037FE6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'female_hair01_opacity'",
+            "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/SparrowHair/female_hair01_opacity.0"
+          },
+          "ExpressionGUID": "6C4F0D3E-44A9550C-30D14DA4-48F0E0A5"
+        },
+        {
+          "ParameterName": "Depth",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'female_hair01_depth'",
+            "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/SparrowHair/female_hair01_depth.0"
+          },
+          "ExpressionGUID": "9B2650EB-47B46F39-18EA4197-0FE4AB33"
+        },
+        {
+          "ParameterName": "Root",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'female_hair01_roots'",
+            "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/SparrowHair/female_hair01_roots.0"
+          },
+          "ExpressionGUID": "450F8C20-4F8B05AB-855AD8B7-5852033D"
+        },
+        {
+          "ParameterName": "Unique_Hair_Value",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'female_hair01_id'",
+            "ObjectPath": "UnrealTournament/Content/tidu/ParagonHair/SparrowHair/female_hair01_id.0"
+          },
+          "ExpressionGUID": "68E0AE9B-4E4F939E-1FF2679A-5FC9264E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "RootColor",
+          "ParameterValue": {
+            "R": 0.77,
+            "G": 0.254961,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "E48A00"
+          },
+          "ExpressionGUID": "F31C2400-4E61F3B4-FC08FBAF-30C065CC"
+        },
+        {
+          "ParameterName": "RootColorBlended",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "D06F3373-4837DDCF-16B0B38C-022512E5"
+        },
+        {
+          "ParameterName": "TipColor",
+          "ParameterValue": {
+            "R": 0.52,
+            "G": 0.118616,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "BF6100"
+          },
+          "ExpressionGUID": "43CCF589-4446534D-A767A2B8-A87DE255"
+        }
+      ]
+    }
+  }
+}

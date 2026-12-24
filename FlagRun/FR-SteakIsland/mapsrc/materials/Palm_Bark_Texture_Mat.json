@@ -1,0 +1,65 @@
+{
+  "name": "Palm_Bark_Texture_Mat",
+  "target": "/Game/maps/FR-SteakIsland/others/Palm_Bark_Texture_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/maps/FR-SteakIsland/others/Palm_Bark_Texture.Palm_Bark_Texture",
+    "/Game/maps/FR-SteakIsland/others/PalmBark_Normal.PalmBark_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Palm_Bark_Texture_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_Bark_Texture_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-SteakIsland/others/Palm_Bark_Texture_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_Bark_Texture_Mat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-SteakIsland/others/Palm_Bark_Texture_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4C13671D-4FD8D97E-8F612FA1-61DD7005"
+    }
+  }
+}

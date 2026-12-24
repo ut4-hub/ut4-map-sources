@@ -1,0 +1,151 @@
+{
+  "name": "M_Candle_Flame",
+  "target": "/Game/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/T_LF_LightFlicker03.T_LF_LightFlicker03",
+    "/Game/RestrictedAssets/Meshes/Halloween/Candle/T_Salt_Candle_Flame.T_Salt_Candle_Flame"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Candle_Flame",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_28",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Candle_Flame:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Candle_Flame:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Candle_Flame:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Candle_Flame:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candle_Flame:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candle_Flame:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Meshes/Halloween/Candle/M_Candle_Flame.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D9841AE0-4483B94D-7FE819B2-2A6D00A8"
+    }
+  }
+}

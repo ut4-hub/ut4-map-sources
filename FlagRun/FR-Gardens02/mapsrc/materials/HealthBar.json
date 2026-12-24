@@ -1,0 +1,102 @@
+{
+  "name": "HealthBar",
+  "target": "/Game/raster/FR_Test/HealthBar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/JumpPad/gradientZ2.gradientZ2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HealthBar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HealthBar:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HealthBar:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7D8D48B4-4AF35AB6-C3D0B298-D7208A44"
+    }
+  }
+}

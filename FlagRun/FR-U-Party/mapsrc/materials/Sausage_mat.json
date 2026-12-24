@@ -1,0 +1,78 @@
+{
+  "name": "Sausage_mat",
+  "target": "/Game/GSC/Materials/Sausage_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/Fireplace_bump.Fireplace_bump",
+    "/Game/GSC/Materials/Sausage_Tex.Sausage_Tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Sausage_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sausage_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Sausage_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sausage_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Sausage_mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "11578DB7-4DCF0DD6-42F21DA9-AFB443DD"
+    }
+  }
+}

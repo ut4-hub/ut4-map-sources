@@ -1,0 +1,137 @@
+{
+  "name": "Decal_mat",
+  "target": "/Game/GSC/Materials/Decal_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/explosives.explosives",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_03_D.T_Moss_03_D",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal.Blank_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Decal_mat:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Decal_mat:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_mat:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_mat:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_mat:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_mat:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_mat:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_mat:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_mat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "98BDFB3D-484A2DE5-32EA5B91-05A0211A"
+    }
+  }
+}

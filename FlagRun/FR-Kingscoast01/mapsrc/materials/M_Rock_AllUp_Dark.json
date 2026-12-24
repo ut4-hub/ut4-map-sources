@@ -1,0 +1,235 @@
+{
+  "name": "M_Rock_AllUp_Dark",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_AllUp_Dark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_AllUp_M.T_Rock_AllUp_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_AllUp_N.T_Rock_AllUp_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_A.T_Castle_Stone_01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_N.T_Castle_Stone_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_A.T_Stone09_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_N.T_Stone09_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rock_AllUp_Dark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Rock_Master_TEST_Shale01'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_Master_TEST_Shale01"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.313733,
+          "ExpressionGUID": "0E667F09-4985BE64-046F80AC-D79F23C4"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 2.481528,
+          "ExpressionGUID": "A9C2FC2A-4645C3F4-2FF4DFBE-D1DD1A89"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "8B939610-42CBFD6E-F29276BF-1AC0CFC4"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 0.850061,
+          "ExpressionGUID": "E26E021E-4D10E1B4-75CE15AE-4B6EF463"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.445133,
+          "ExpressionGUID": "256A2DE8-4E72B132-8FE93B98-78340031"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "D673C25E-4E445BC2-3CFD43B8-D5A726D9"
+        },
+        {
+          "ParameterName": "AlbedoDesaturation",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "FCBE9D2C-4B0DE024-A714C680-025B6323"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.69,
+          "ExpressionGUID": "B152A63E-47E28B17-D8640C90-7066D512"
+        },
+        {
+          "ParameterName": "CavityPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BD852956-4E6364A5-AB07388D-57C45DD7"
+        },
+        {
+          "ParameterName": "DetailNormal Tiling",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "8EE3786D-4761E4DE-5EEDD4A7-1332BFA7"
+        },
+        {
+          "ParameterName": "DetailNormal2 Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "DCCBC718-4DCCD446-DDBCEC9F-975E6D62"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FDD2017E-49A2A2A0-EA0F10BF-59FC3796"
+        },
+        {
+          "ParameterName": "MossTiling",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "1E5E9F13-44023E5B-00B0899A-08663F2C"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "C1DDBD58-4E8A8017-BFD99E8D-D4A56272"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone09_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_A"
+          },
+          "ExpressionGUID": "EAF5AD17-4ABB7F3A-406B10B3-11A12408"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_A"
+          },
+          "ExpressionGUID": "3401D050-48758D89-667AF3A4-84773FD8"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone09_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_N"
+          },
+          "ExpressionGUID": "617F29EA-41E79361-887E4C90-5ED4FF65"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_N"
+          },
+          "ExpressionGUID": "B711B199-4BC2034B-F347FBA0-1DEA9477"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_AllUp_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_AllUp_M"
+          },
+          "ExpressionGUID": "36E57D04-41A96AA2-0EA030BA-69266BB4"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_AllUp_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_AllUp_N"
+          },
+          "ExpressionGUID": "0BE3535D-4360B96E-BFB7C9B4-ECC56464"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CavityTint",
+          "ParameterValue": {
+            "R": 0.095,
+            "G": 0.072294,
+            "B": 0.0361,
+            "A": 1.0,
+            "Hex": "574C35"
+          },
+          "ExpressionGUID": "CFB8F843-4E9FB494-EF1E10BB-D03F9A0A"
+        },
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.365,
+            "G": 0.360535,
+            "B": 0.35405,
+            "A": 1.0,
+            "Hex": "A3A2A1"
+          },
+          "ExpressionGUID": "C8DF7486-4CE3F4AD-AC5501A9-E0D41EB7"
+        },
+        {
+          "ParameterName": "Moss Fresnel Power",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 4.0,
+            "B": 2.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "66F90762-4B818B31-666A0988-E736ABBD"
+        },
+        {
+          "ParameterName": "Moss Tint",
+          "ParameterValue": {
+            "R": 0.235623,
+            "G": 0.53,
+            "B": 0.415517,
+            "A": 1.0,
+            "Hex": "85C1AD"
+          },
+          "ExpressionGUID": "E1EE6B8C-4E3D3AF1-BB10F6BC-FE244C6E"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F503DC7B-4A4B1678-1E37FF93-E32A907C"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 0.138841,
+            "B": 0.085083,
+            "A": 1.0,
+            "Hex": "6C6852"
+          },
+          "ExpressionGUID": "D8FBDBF4-4ABCFDF5-E5288F8F-7EBBC112"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.035,
+            "G": 0.031382,
+            "B": 0.025269,
+            "A": 1.0,
+            "Hex": "34312C"
+          },
+          "ExpressionGUID": "1448FB33-4D15B68A-CDC1D28D-5B6AED63"
+        }
+      ]
+    }
+  }
+}

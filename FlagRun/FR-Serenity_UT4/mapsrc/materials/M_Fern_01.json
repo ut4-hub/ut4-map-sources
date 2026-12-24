@@ -1,0 +1,386 @@
+{
+  "name": "M_Fern_01",
+  "target": "/Game/KiteDemo/Environments/Foliage/Ferns/M_Fern_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Foliage/Ferns/T_Fern_01_D2.T_Fern_01_D2",
+    "/Game/KiteDemo/Environments/Foliage/Ferns/T_Fern_01_N.T_Fern_01_N",
+    "/Game/KiteDemo/Environments/Foliage/Ferns/T_Ice_Noise_N.T_Ice_Noise_N",
+    "/Game/KiteDemo/Environments/Foliage/Ferns/T_TilingNoise06_N.T_TilingNoise06_N",
+    "/Game/KiteDemo/Environments/Textures/T_Water_N.T_Water_N",
+    "/Game/KiteDemo/Environments/Textures/T_Water_Screen_Noise_Soft2.T_Water_Screen_Noise_Soft2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fern_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 592,
+      "EditorY": -80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fern_01:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fern_01:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fern_01:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fern_01:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fern_01:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Fern_01:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fern_01:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Fern_01:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fern_01:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fern_01:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fern_01:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fern_01:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fern_01:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.25"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F24E7B70-4E3F45B5-71C51DB9-55BFD4B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_PerObjectData'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_PerObjectData"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "C03F1AE6-491B6F93-9356578E-ABDD2D2E",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_PerObjectFoliageData'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_PerObjectFoliageData"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "7034BA31-45FC598B-F48AC192-8A3F1EBA",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectLocalToWorldData'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalToWorldData"
+          }
+        },
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        },
+        {
+          "StateId": "A063D73F-4FCD4885-7EA80CB5-067E1F86",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldCoords-XY'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Material/WorldCoords-XY.0"
+          }
+        }
+      ],
+      "StateId": "217ABD95-4B83A43B-8A8F7794-12D0465F"
+    }
+  }
+}

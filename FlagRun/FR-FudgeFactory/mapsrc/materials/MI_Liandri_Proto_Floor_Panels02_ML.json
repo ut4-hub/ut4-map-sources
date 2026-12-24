@@ -1,0 +1,49 @@
+{
+  "name": "MI_Liandri_Proto_Floor_Panels02_ML",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Floors/MI_Liandri_Proto_Floor_Panels02_ML",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_M.T_Floor_Panels_02_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_N.T_Floor_Panels_02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Proto_Floor_Panels02_ML",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor_Panels_02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor_Panels_02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ]
+    }
+  }
+}

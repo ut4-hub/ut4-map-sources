@@ -1,0 +1,126 @@
+{
+  "name": "Pipe_material_orig",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/HDRI/Pipe_material_orig",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_FloororigE2_M.T_FloororigE2_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorE_N.T_Proto_FloorE_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_02_D.T_Metal_02_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Pipe_material_orig",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'MetalMaster01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/HDRI/MetalMaster01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bolts Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "B725AAEA-4D35B477-D24D7A9A-FB1F949C"
+        },
+        {
+          "ParameterName": "DiffuseMultiplier",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E50ED35A-447DCD76-E74B2C9F-478E3E9F"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "5EE4E107-47E6124B-88D6148A-52E6432F"
+        },
+        {
+          "ParameterName": "Roughness MAX",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "49A7898E-4B74B7F9-05F6BAB7-B421B68E"
+        },
+        {
+          "ParameterName": "Roughness MIN",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "FD9EA29E-4D4FA9FA-6A453E98-01E97DF5"
+        },
+        {
+          "ParameterName": "RubberBrightness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "C0D96E63-4884B353-BADCD297-C1D17B38"
+        },
+        {
+          "ParameterName": "tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "3A5EF6F2-488D583E-4685C0BF-8D3169EE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_02_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_02_D"
+          },
+          "ExpressionGUID": "247029EC-4925004B-960574A6-69139218"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_FloorE_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorE_N"
+          },
+          "ExpressionGUID": "0B4242A9-46D7386B-207C689B-F09E81FE"
+        },
+        {
+          "ParameterName": "Main Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "78D7DF6F-496B916E-8EFF8EBE-C8473695"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloororigE2_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Floors/T_FloororigE2_M.0"
+          },
+          "ExpressionGUID": "C6A30885-409AE8D7-6A97C487-C3CA4044"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Color 2",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "A2FF23EE-40EE4509-F3A966B6-70A6A515"
+        },
+        {
+          "ParameterName": "Diffuse Tiling",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 3.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "000644F2-4BFC8860-66F59ABE-2C0311D2"
+        }
+      ]
+    }
+  }
+}

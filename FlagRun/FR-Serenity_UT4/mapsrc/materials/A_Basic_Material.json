@@ -1,0 +1,220 @@
+{
+  "name": "A_Basic_Material",
+  "target": "/Game/Converted/DM-Fearless-UT3/A_Basic_Material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/DM-Fearless-UT3/NEC_Deco_SM_Materials_T_NEC_Deco_SM_Infection_Tech01_D.NEC_Deco_SM_Materials_T_NEC_Deco_SM_Infection_Tech01_D",
+    "/Game/Converted/DM-Fearless-UT3/NEC_Deco_SM_Materials_T_NEC_Deco_SM_Infection_Tech01_D_SPEC.NEC_Deco_SM_Materials_T_NEC_Deco_SM_Infection_Tech01_D_SPEC",
+    "/Game/Converted/DM-Fearless-UT3/NEC_Walls_BSP_Materials_T_NEC_Walls_BSP_Ornatewall01_E.NEC_Walls_BSP_Materials_T_NEC_Walls_BSP_Ornatewall01_E",
+    "/Game/Converted/DM-Fearless-UT3/T_NEC_Deco_SM_Infection_Tech01_M.T_NEC_Deco_SM_Infection_Tech01_M",
+    "/Game/Converted/DM-Fearless-UT3/T_NEC_Deco_SM_Infection_Tech01_N.T_NEC_Deco_SM_Infection_Tech01_N",
+    "/Game/Converted/DM-Fearless-UT3/T_UN_CubeMaps_City_Bak.T_UN_CubeMaps_City_Bak",
+    "/Game/madandy/Textures/GameBasics_Normals_2.GameBasics_Normals_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "A_Basic_Material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'Metal'",
+        "ObjectPath": "UnrealTournament/Content/ContentExamples/Content/ExampleContent/Audio/Physical_Materials/Metal.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'A_Basic_Material:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Basic_Material:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Basic_Material:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'A_Basic_Material:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Fearless-UT3/A_Basic_Material.19"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "81507440-42E32CE5-59115C83-B0E172E6"
+    }
+  }
+}

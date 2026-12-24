@@ -1,0 +1,83 @@
+{
+  "name": "rocket_deco_diffuse_Mat",
+  "target": "/Game/tidu/Lifted/rocket_deco_diffuse_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_pebbles.shell_pebbles",
+    "/Game/tidu/Lifted/rocket_deco_diffuse.rocket_deco_diffuse"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "rocket_deco_diffuse_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 496,
+      "EditorY": -240,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rocket_deco_diffuse_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/rocket_deco_diffuse_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rocket_deco_diffuse_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/rocket_deco_diffuse_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5C849F7F-46580E81-363A0FB4-3FD19BB6"
+    }
+  }
+}

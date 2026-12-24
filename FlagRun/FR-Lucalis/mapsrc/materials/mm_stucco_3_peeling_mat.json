@@ -1,0 +1,99 @@
+{
+  "name": "mm_stucco_3_peeling_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_3_peeling_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/dirtOrPeeling/paint_peeling_04.paint_peeling_04"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_stucco_3_peeling_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -416,
+      "EditorY": -688,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'mm_stucco_3_peeling_mat:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_3_peeling_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'mm_stucco_3_peeling_mat:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_3_peeling_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'mm_stucco_3_peeling_mat:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_3_peeling_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_stucco_3_peeling_mat:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_3_peeling_mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "B73071E3-4AC7E01B-684AAFA5-F56B5542",
+          "Function": {
+            "ObjectName": "MaterialFunction'mm_stucco_2_func'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_2_func.3"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "88514F1B-486404B7-833F7386-66D01702",
+          "Function": {
+            "ObjectName": "MaterialFunction'mm_stucco_3_func'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stucco/peeling/mm_stucco_3_func.3"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "3BA765BC-4091A613-A1E9B084-7CE96E39"
+    }
+  }
+}

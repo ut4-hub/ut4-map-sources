@@ -1,0 +1,43 @@
+{
+  "name": "MA_Decal_Master_Inst5_Inst2",
+  "target": "/Game/madandy/Materials/MA_Decal_Master_Inst5_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/madandy/Textures/MMT_Logo_Decal_White.MMT_Logo_Decal_White"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_Decal_Master_Inst5_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MA_Decal_Master_Inst5'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master_Inst5.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MMT_Logo_Decal_White'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MMT_Logo_Decal_White.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

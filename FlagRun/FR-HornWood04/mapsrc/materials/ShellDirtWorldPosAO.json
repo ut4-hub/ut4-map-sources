@@ -1,0 +1,279 @@
+{
+  "name": "ShellDirtWorldPosAO",
+  "target": "/Game/tidu/Hornwood04/Materials/ShellDirtWorldPosAO",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMoteNoise.TankMoteNoise",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_rock_mask.shell_rock_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ShellDirtWorldPosAO",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8"
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 1088,
+      "EditorY": 112,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShellDirtWorldPosAO:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'ShellDirtWorldPosAO:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'ShellDirtWorldPosAO:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShellDirtWorldPosAO:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShellDirtWorldPosAO:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ShellDirtWorldPosAO:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ShellDirtWorldPosAO:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ShellDirtWorldPosAO:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ShellDirtWorldPosAO:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShellDirtWorldPosAO:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ShellDirtWorldPosAO:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ShellDirtWorldPosAO:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShellDirtWorldPosAO:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'ShellDirtWorldPosAO:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Hornwood04/Materials/ShellDirtWorldPosAO.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "9AEC343B-4175B888-D2DDD588-DFE2871F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SeedGlow'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/MF_SeedGlow"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "D6E68120-453BE8F9-382B3ABD-DA07F7B0",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_Seed'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/MPC_Seed"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "921518D5-48F87077-52C518B9-F48BBCCD"
+    }
+  }
+}

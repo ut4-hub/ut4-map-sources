@@ -1,0 +1,80 @@
+{
+  "name": "M_Dust_Particle",
+  "target": "/Game/StarterContent/Particles/Materials/M_Dust_Particle",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Dust_Particle_D.T_Dust_Particle_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Dust_Particle",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bFullyRough": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'M_Dust_Particle:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Particles/Materials/M_Dust_Particle.1"
+        }
+      ],
+      "StateId": "C401BEF9-400EEB36-C99252A9-776E667B"
+    }
+  }
+}

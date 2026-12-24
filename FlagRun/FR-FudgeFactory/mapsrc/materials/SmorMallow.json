@@ -1,0 +1,105 @@
+{
+  "name": "SmorMallow",
+  "target": "/Game/Cosmetic/TheSmore/SmorMallow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cosmetic/TheSmore/BurntSmorTex.BurntSmorTex",
+    "/Game/Cosmetic/TheSmore/SmorTex.SmorTex",
+    "/Game/Cosmetic/TheSmore/SmorTex_N.SmorTex_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SmorMallow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmorMallow:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorMallow.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SmorMallow:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorMallow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmorMallow:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorMallow.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmorMallow:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorMallow.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SmorMallow:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorMallow.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D81722D3-43B3F616-C0C7AFB8-8384DF14"
+    }
+  }
+}

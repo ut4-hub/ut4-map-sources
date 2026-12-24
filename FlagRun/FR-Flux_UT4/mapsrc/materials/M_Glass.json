@@ -1,0 +1,124 @@
+{
+  "name": "M_Glass",
+  "target": "/Game/Materials/M_Glass",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_Glass:MaterialExpressionFeatureLevelSwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Glass.2"
+        },
+        null
+      ],
+      "StateId": "851038FE-497E828E-A424E199-6304579A"
+    }
+  }
+}

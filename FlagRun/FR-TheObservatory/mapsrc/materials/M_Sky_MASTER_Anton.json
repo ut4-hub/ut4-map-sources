@@ -1,0 +1,96 @@
+{
+  "name": "M_Sky_MASTER_Anton",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineSky/T_Sky_Blue.T_Sky_Blue",
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011_2048_LDR.DS360_011_2048_LDR",
+    "/Game/RestrictedAssets/Environments/Liandri/Sky/T_Dark_Sky_RK.T_Dark_Sky_RK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Sky_MASTER_Anton",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Sky_MASTER_Anton:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_Sky_MASTER_Anton:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Sky_MASTER_Anton:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Sky_MASTER_Anton:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Sky_MASTER_Anton:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sky_MASTER_Anton:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sky_MASTER_Anton:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Sky/M_Sky_MASTER_Anton.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1E76BC7C-44CA87C6-3F3342BC-AC857E80"
+    }
+  }
+}

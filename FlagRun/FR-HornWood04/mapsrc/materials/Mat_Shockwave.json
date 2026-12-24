@@ -1,0 +1,92 @@
+{
+  "name": "Mat_Shockwave",
+  "target": "/Game/RestrictedAssets/Effects/fabiom/Mat_Shockwave",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/fabiom/shockwave.shockwave",
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_StarNoise_M.T_StarNoise_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_Shockwave",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Shockwave:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/fabiom/Mat_Shockwave.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Shockwave:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/fabiom/Mat_Shockwave.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Shockwave:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/fabiom/Mat_Shockwave.3"
+        },
+        null
+      ],
+      "StateId": "EB94AC81-4660E87F-C7EDE8BA-F5BBA908"
+    }
+  }
+}

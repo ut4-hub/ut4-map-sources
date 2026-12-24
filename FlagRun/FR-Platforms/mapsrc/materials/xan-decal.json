@@ -1,0 +1,111 @@
+{
+  "name": "xan-decal",
+  "target": "/Game/Bigmap/xan-decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Bigmap/decal-xan-emission.decal-xan-emission",
+    "/Game/Bigmap/decal-xan.decal-xan"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "xan-decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 384,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'xan-decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/xan-decal.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'xan-decal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/xan-decal.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'xan-decal:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Bigmap/xan-decal.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "371C8BD2-4A6A5C8C-59B612BB-61C045F2"
+    }
+  }
+}

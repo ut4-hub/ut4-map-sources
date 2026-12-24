@@ -1,0 +1,62 @@
+{
+  "name": "MM_Cylinder_Floor_01_Tut_Orange",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MM_Cylinder_Floor_01_Tut_Orange",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/texture/mm_cyrinder_Floor_M.mm_cyrinder_Floor_M",
+    "/Game/RestrictedAssets/mmMeshes/texture/mm_cyrinder_Floor_N.mm_cyrinder_Floor_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MM_Cylinder_Floor_01_Tut_Orange",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Tutorial_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Liandri_Tutorial_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'mm_cyrinder_Floor_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/mm_cyrinder_Floor_M.0"
+          },
+          "ExpressionGUID": "A406C294-41439257-0FAD478A-2DD7A291"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'mm_cyrinder_Floor_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/mm_cyrinder_Floor_N.0"
+          },
+          "ExpressionGUID": "DE88E3AF-454C1FD9-0C896E90-9B900ED9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.665387,
+            "G": 0.212231,
+            "B": 0.045186,
+            "A": 1.0,
+            "Hex": "D57F3C"
+          },
+          "ExpressionGUID": "E682A5DE-4593798E-14B6749E-5AF347D4"
+        }
+      ]
+    }
+  }
+}

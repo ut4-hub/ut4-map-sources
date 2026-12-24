@@ -1,0 +1,567 @@
+{
+  "name": "M_CustomDepthBillboard",
+  "target": "/Game/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/Functions/Engine_MaterialFunctions02/ExampleContent/Textures/SphereRenderMask.SphereRenderMask",
+    "/Game/KiteDemo/Environments/Trees/HillTree_02/T_HillTreeBillboard_01.T_HillTreeBillboard_01",
+    "/Game/KiteDemo/Environments/Trees/HillTree_02/T_HillTreeBillboard_01_Depth.T_HillTreeBillboard_01_Depth",
+    "/Game/KiteDemo/Environments/Trees/HillTree_02/T_HillTreeBillboard_01_N.T_HillTreeBillboard_01_N",
+    "/Game/KiteDemo/Environments/Trees/HillTree_02/T_HillTreeBillboard_01_S_R.T_HillTreeBillboard_01_S_R",
+    "/Game/KiteDemo/Environments/Trees/HillTree_02/T_HillTreeBillboard_01_SSS.T_HillTreeBillboard_01_SSS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CustomDepthBillboard",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "TwoSided": true,
+      "NumCustomizedUVs": 6,
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 1968,
+      "EditorY": 432,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CustomDepthBillboard:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CustomDepthBillboard:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CustomDepthBillboard:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CustomDepthBillboard:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CustomDepthBillboard:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CustomDepthBillboard:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CustomDepthBillboard:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CustomDepthBillboard:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CustomDepthBillboard:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CustomDepthBillboard:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CustomDepthBillboard:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CustomDepthBillboard:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CustomDepthBillboard:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CustomDepthBillboard:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Trees/HillTree_02/M_CustomDepthBillboard.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "FEB82653-4E11C420-74130785-716AF0B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ImposterUVs'",
+            "ObjectPath": "Engine/Content/ArtTools/RenderToTexture/MaterialFunctions/ImposterUVs.15"
+          }
+        },
+        {
+          "StateId": "5E28F255-4817E6E7-2D027C9A-2F7126C6",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorToRadialValue'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorToRadialValue"
+          }
+        },
+        {
+          "StateId": "FDF0E218-49F6EE8B-E9059C85-221B2F68",
+          "Function": {
+            "ObjectName": "MaterialFunction'Pi'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        },
+        {
+          "StateId": "9CA10CD6-44385C18-9FE5B7B6-5A4EB9D8",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlipBook'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/FlipBook.2"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "FE6A4AD9-4C2A8CD8-02C1229A-4260A57E",
+          "Function": {
+            "ObjectName": "MaterialFunction'FoliageZRotation'",
+            "ObjectPath": "Engine/Content/ArtTools/RenderToTexture/MaterialFunctions/FoliageZRotation.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        },
+        {
+          "StateId": "5E28F255-4817E6E7-2D027C9A-2F7126C6",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorToRadialValue'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorToRadialValue"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        }
+      ],
+      "StateId": "D5A06444-4D270A98-9F795FAF-E1AF65ED"
+    }
+  }
+}

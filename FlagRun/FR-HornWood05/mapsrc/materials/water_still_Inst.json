@@ -1,0 +1,36 @@
+{
+  "name": "water_still_Inst",
+  "target": "/Game/tidu/FR_ForestRuins/Materials/water_still_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/D_Puddle_Mask.D_Puddle_Mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "water_still_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'water_still'",
+        "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/water_still.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Opacity Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'D_Puddle_Mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/D_Puddle_Mask"
+          },
+          "ExpressionGUID": "DF6ECE21-45AE3C8F-2DF1D996-0E2C27DD"
+        }
+      ]
+    }
+  }
+}

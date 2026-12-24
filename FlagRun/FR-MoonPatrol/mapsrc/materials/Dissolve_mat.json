@@ -1,0 +1,172 @@
+{
+  "name": "Dissolve_mat",
+  "target": "/Game/GSC/Materials/Dissolve_mat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Dissolve_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 224,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Dissolve_mat:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Dissolve_mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Dissolve_mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'Dissolve_mat:MaterialExpressionCollectionParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Dissolve_mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_mat.7"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F11AE35C-4C117BEF-8DF82B87-B76D4857",
+          "Function": {
+            "ObjectName": "MaterialFunction'Dissolve_funk_mat'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_funk_mat.1"
+          }
+        },
+        {
+          "StateId": "69FD2686-4775172C-92E45AB6-B0C89E09",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectLocalBounds'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalBounds"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "62DA9865-4653E449-3385F69C-97674F2E",
+          "Function": {
+            "ObjectName": "MaterialFunction'BoundingBoxBased_0-1_UVW'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "DDB7A2BF-4E44EA8C-D5CABCB3-1016F819",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'Angle'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/Angle.0"
+          }
+        }
+      ],
+      "StateId": "0E385C75-420001B3-EF493081-FEDCFE35"
+    }
+  }
+}

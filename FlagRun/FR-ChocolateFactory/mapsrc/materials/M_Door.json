@@ -1,0 +1,150 @@
+{
+  "name": "M_Door",
+  "target": "/Game/StarterContent/Props/Materials/M_Door",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Door_M.T_Door_M",
+    "/Game/StarterContent/Textures/T_Door_N.T_Door_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Door",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Door:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Door:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Door:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Door.6"
+        }
+      ],
+      "StateId": "2A10CA15-4E80212D-FA875090-5ECC28A9"
+    }
+  }
+}

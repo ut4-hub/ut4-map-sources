@@ -1,0 +1,124 @@
+{
+  "name": "swaymaterial",
+  "target": "/Game/tidu/Lifted/swaymaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/tidu/Lifted/cattail_diff.cattail_diff"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "swaymaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 528,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'swaymaterial:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'swaymaterial:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'swaymaterial:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'swaymaterial:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'swaymaterial:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'swaymaterial:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'swaymaterial:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8924BEBD-477F054E-8A700B9C-2E6EC31C"
+    }
+  }
+}

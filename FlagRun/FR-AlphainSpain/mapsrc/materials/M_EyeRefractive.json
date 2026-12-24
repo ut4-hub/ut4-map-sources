@@ -1,0 +1,489 @@
+{
+  "name": "M_EyeRefractive",
+  "target": "/Game/Characters/Global/Eyes/Materials/M_EyeRefractive",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Characters/Global/Eyes/Textures/Example/EYE_NORMALS.EYE_NORMALS",
+    "/Game/Characters/Global/Eyes/Textures/Example/EyeIrisBaseColor_Example_2.EyeIrisBaseColor_Example_2",
+    "/Game/Characters/Global/Eyes/Textures/Example/EyeMidPlaneDisplacement_Example.EyeMidPlaneDisplacement_Example",
+    "/Game/Characters/Global/Eyes/Textures/Example/EyeScleraBaseColor_Example_2.EyeScleraBaseColor_Example_2",
+    "/Game/Characters/Global/Eyes/Textures/Example/Sphere_EYE_NORMALS.Sphere_EYE_NORMALS",
+    "/Game/Characters/Global/Eyes/Textures/Example/T_Eye_Wet_Normal.T_Eye_Wet_Normal",
+    "/Game/Characters/Global/Eyes/Textures/EpicQuadPanorama_CC.EpicQuadPanorama_CC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EyeRefractive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "ShadingModel": "MSM_Eye",
+      "ClearCoat": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_55"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithMorphTargets": true,
+      "EditorX": 1968,
+      "EditorY": -1088,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_55'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EyeRefractive:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EyeRefractive:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EyeRefractive:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EyeRefractive:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.41"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EyeRefractive:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EyeRefractive:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.37"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EyeRefractive:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EyeRefractive:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EyeRefractive:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_EyeRefractive:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_EyeRefractive:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EyeRefractive:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EyeRefractive:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EyeRefractive:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/Materials/M_EyeRefractive.45"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "27327687-438BD559-D8689B95-FF55F019",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CharacterEffects'",
+            "ObjectPath": "UnrealTournament/Content/Characters/Global/MaterialFunctions/MF_CharacterEffects.4"
+          }
+        },
+        {
+          "StateId": "FFAF4A8A-44D880C4-30183881-CF498E2F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Emissive'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Emissive"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "C3678D96-4C2D58F4-E93BF6A3-9D89AECA",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "UnrealTournament/Content/Global/MaterialLayers/ML__Blank.5"
+          }
+        },
+        {
+          "StateId": "6D56166C-42AC9002-E4056992-D5951FC2",
+          "Function": {
+            "ObjectName": "MaterialFunction'HitFlash'",
+            "ObjectPath": "UnrealTournament/Content/Characters/Global/MaterialFunctions/HitFlash.5"
+          }
+        },
+        {
+          "StateId": "F88B3721-44EAA12D-3E0AB092-82103BB3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DeathFade'",
+            "ObjectPath": "UnrealTournament/Content/Characters/Global/MaterialFunctions/MF_DeathFade.4"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "69FD2686-4775172C-92E45AB6-B0C89E09",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectLocalBounds'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalBounds"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "62DA9865-4653E449-3385F69C-97674F2E",
+          "Function": {
+            "ObjectName": "MaterialFunction'BoundingBoxBased_0-1_UVW'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW"
+          }
+        },
+        {
+          "StateId": "B016752B-4A0395A8-870B2F88-C12420B5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RimLight'",
+            "ObjectPath": "UnrealTournament/Content/Characters/Global/MaterialFunctions/MF_RimLight.7"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "FA9651BB-408B502D-844F5F87-BB9963DB",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_EyeRefraction'",
+            "ObjectPath": "UnrealTournament/Content/Characters/Global/Eyes/MaterialFunctions/ML_EyeRefraction.6"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "2C0AFCEF-4B67951F-85943A89-8827DBDF",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentBasis'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/TangentBasis.0"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "A2423F6B-4CDD8E9F-23897E86-D1D53035",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'OrionGlobalGameplayCollection'",
+            "ObjectPath": "UnrealTournament/Content/Global/ParameterCollections/OrionGlobalGameplayCollection.0"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "9A5C3F85-477F689D-213E3B90-8E81362F"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Flare_mat",
+  "target": "/Game/GSC/Materials/Flare_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/big_light.big_light"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Flare_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 144,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Flare_mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Flare_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Flare_mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Flare_mat.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Flare_mat:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Flare_mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Flare_mat:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Flare_mat.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flare_mat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Flare_mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A7A2B593-4212E5AB-9A800288-C44AF3D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-2D'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D"
+          }
+        },
+        {
+          "StateId": "A7A2B593-4212E5AB-9A800288-C44AF3D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-2D'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B7D28E85-4FD3986F-4B7F93AB-256B3D90"
+    }
+  }
+}

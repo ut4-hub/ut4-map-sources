@@ -1,0 +1,107 @@
+{
+  "name": "ColorText_BlinkEmissive",
+  "target": "/Game/GSC/Materials/ColorText_BlinkEmissive",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "ColorText_BlinkEmissive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Unlit",
+      "EditorX": 144,
+      "EditorY": 144,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionFontSampleParameter'ColorText_BlinkEmissive:MaterialExpressionFontSampleParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/ColorText_BlinkEmissive.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ColorText_BlinkEmissive:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/ColorText_BlinkEmissive.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ColorText_BlinkEmissive:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/ColorText_BlinkEmissive.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ColorText_BlinkEmissive:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/ColorText_BlinkEmissive.3"
+        },
+        null
+      ],
+      "StateId": "9A08BCCA-4FD1775B-2894C680-09C686BF"
+    }
+  }
+}

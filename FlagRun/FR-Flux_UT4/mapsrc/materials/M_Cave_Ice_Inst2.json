@@ -1,0 +1,47 @@
+{
+  "name": "M_Cave_Ice_Inst2",
+  "target": "/Game/madandy/Materials/M_Cave_Ice_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Ice_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Ice'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/M_Cave_Ice.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SS_Scale",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "D3027C89-409FDAA3-93D949AA-A16DF577"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SSS Colour",
+          "ParameterValue": {
+            "R": 0.002736,
+            "G": 0.111932,
+            "B": 0.18,
+            "A": 1.0,
+            "Hex": "095E76"
+          },
+          "ExpressionGUID": "81A49013-4526DF4A-A090DEB7-EA72FC4B"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Subsurface"
+      }
+    }
+  }
+}

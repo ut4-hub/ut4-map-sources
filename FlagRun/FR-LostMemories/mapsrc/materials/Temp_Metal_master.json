@@ -1,0 +1,126 @@
+{
+  "name": "Temp_Metal_master",
+  "target": "/Game/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Temp_Metal_master",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Temp_Metal_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Temp_Metal_master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Temp_Metal_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Temp_Metal_master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Temp_Metal_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Temp_Metal_master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Temp_Metal_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Temp_Metal_master:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Temp_Metal_master.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3C3E77D1-4E9DEA76-540FE88B-20C33719"
+    }
+  }
+}

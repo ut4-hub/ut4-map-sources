@@ -1,0 +1,57 @@
+{
+  "name": "Decal_HazStripes",
+  "target": "/Game/Frits180851_Content/Materials/Decals/Decal_HazStripes",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Hazard_Stripes.T_Decal_Hazard_Stripes"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_HazStripes",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/M_Decal_master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Hazard_Stripes'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Hazard_Stripes"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Hazard_Stripes'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Hazard_Stripes"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.32549,
+            "B": 0.019608,
+            "A": 1.0,
+            "Hex": "FF9B26"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

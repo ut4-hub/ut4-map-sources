@@ -1,0 +1,104 @@
+{
+  "name": "M_WindStrip_Vertex",
+  "target": "/Game/RestrictedAssets/Environments/Outside/FX/Wind/Materials/M_WindStrip_Vertex",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/TilingNoise03.TilingNoise03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WindStrip_Vertex",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WindStrip_Vertex:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/FX/Wind/Materials/M_WindStrip_Vertex.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WindStrip_Vertex:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/FX/Wind/Materials/M_WindStrip_Vertex.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2020F23D-4258422B-8F020FBD-8A134CB2"
+    }
+  }
+}

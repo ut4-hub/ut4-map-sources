@@ -1,0 +1,59 @@
+{
+  "name": "Transparency_material",
+  "target": "/Game/0PLME/Transparency_material",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Transparency_material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Transparency_material:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Transparency_material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Transparency_material:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Transparency_material.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3E1AA9E1-463A40B5-4CF618AB-D16F36AC"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": "M_Fire_Pillar_ARch01",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Env_Ice_PillarArch_N.T_Env_Ice_PillarArch_N",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Fire_PillarArch_D.T_Fire_PillarArch_D",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Fire_PillarArch_E.T_Fire_PillarArch_E",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Terrain2/Textures/T_Fire_Lava.T_Fire_Lava"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fire_Pillar_ARch01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_102",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_Pillar_ARch01:MaterialExpressionTextureSample_102'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_Pillar_ARch01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_Pillar_ARch01:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_Pillar_ARch01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fire_Pillar_ARch01:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fire_Pillar_ARch01:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Pillar_ARch01.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ED6257F5-4E794981-337AFC82-84E13F47"
+    }
+  }
+}

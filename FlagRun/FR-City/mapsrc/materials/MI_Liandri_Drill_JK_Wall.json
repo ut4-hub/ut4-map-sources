@@ -1,0 +1,142 @@
+{
+  "name": "MI_Liandri_Drill_JK_Wall",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Drill/MI_Liandri_Drill_JK_Wall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_BottomDrill_M.T_Liandri_BottomDrill_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_BottomDrill_N.T_Liandri_BottomDrill_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Drill_JK_Wall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rotate Speed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "0A3BEB13-46051EC1-D27DC08C-CE3D56BF"
+        },
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Strength",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "851CF543-45992692-878F7F83-DF2B8FB8"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F735F44C-4FCA864D-3C6D5584-9A1D0811"
+        },
+        {
+          "ParameterName": "Metal01 Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5092BDD7-48524DD3-475B2285-D95A9E50"
+        },
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Metal01 Roughness Min",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7A1C4211-4DD7902D-498F8FB4-F667C131"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_BottomDrill_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_BottomDrill_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_BottomDrill_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_BottomDrill_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Rotate Axis",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "1E5915C9-455A6447-5CE37A9A-985159A2"
+        },
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.23,
+            "G": 0.23,
+            "B": 0.23,
+            "A": 0.85,
+            "Hex": "D9848484"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.053295,
+            "G": 0.239971,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "4186E8"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.53,
+            "G": 0.442214,
+            "B": 0.34185,
+            "A": 1.0,
+            "Hex": "C1B29E"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.78,
+            "G": 0.78,
+            "B": 0.78,
+            "A": 1.0,
+            "Hex": "E5E5E5"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  }
+}

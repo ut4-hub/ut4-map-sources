@@ -1,0 +1,89 @@
+{
+  "name": "M_Rocket_TrailFire",
+  "target": "/Game/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_TrailFire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_SniperRifle/Textures/T_VH_Cicada_ExhaustCone_01.T_VH_Cicada_ExhaustCone_01",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_SniperRifle/Textures/T_Web.T_Web",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_SniperRifle/Textures/T_WP_RocketLauncher_ExhaustSmoke.T_WP_RocketLauncher_ExhaustSmoke"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rocket_TrailFire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rocket_TrailFire:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_TrailFire.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rocket_TrailFire:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_TrailFire.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rocket_TrailFire:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_TrailFire.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rocket_TrailFire:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_TrailFire.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "9FB4164F-4322B7FC-59589784-D6D078DF"
+    }
+  }
+}

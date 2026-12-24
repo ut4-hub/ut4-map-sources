@@ -1,0 +1,208 @@
+{
+  "name": "M_Rock",
+  "target": "/Game/AL2/Meshes/Rock/LavaRock/Materials/M_Rock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Rock/LavaRock/Textures/T_LavaRock_01_N.T_LavaRock_01_N",
+    "/Game/AL2/Meshes/Rock/LavaRock/Textures/T_LavaRock_Tiled_01_A.T_LavaRock_Tiled_01_A",
+    "/Game/AL2/Meshes/Rock/LavaRock/Textures/T_LavaRock_Tiled_01_N.T_LavaRock_Tiled_01_N",
+    "/Game/AL2/Textures/Tileables/T_Rock_01_A.T_Rock_01_A",
+    "/Game/AL2/Textures/Tileables/T_Rock_01_N.T_Rock_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rock:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Rock:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Rock:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rock:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rock:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rock:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rock:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rock:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Rock:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rock:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Rock:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "806E48F3-4A8CB070-F144C682-C97B8747"
+    }
+  }
+}

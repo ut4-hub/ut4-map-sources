@@ -1,0 +1,65 @@
+{
+  "name": "JuiceCup_Diffuse_1K_Mat",
+  "target": "/Game/maps/FR-SteakIsland/others/JuiceCup_Diffuse_1K_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/maps/FR-SteakIsland/others/JuiceCup_Diffuse_1K.JuiceCup_Diffuse_1K",
+    "/Game/maps/FR-SteakIsland/others/JuiceCup_Normal_1K.JuiceCup_Normal_1K"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "JuiceCup_Diffuse_1K_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JuiceCup_Diffuse_1K_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-SteakIsland/others/JuiceCup_Diffuse_1K_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JuiceCup_Diffuse_1K_Mat:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/maps/FR-SteakIsland/others/JuiceCup_Diffuse_1K_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "329EB00A-42B1C54B-92FE6699-CAF3D6FE"
+    }
+  }
+}

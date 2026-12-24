@@ -1,0 +1,107 @@
+{
+  "name": "MA_Decal_Master2",
+  "target": "/Game/madandy/Materials/MA_Decal_Master2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/madandy/Textures/MA_Decals_moss_02.MA_Decals_moss_02",
+    "/Game/madandy/Textures/MA_Decals_moss_02_nrm.MA_Decals_moss_02_nrm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MA_Decal_Master2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Decal_Master2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MA_Decal_Master2:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MA_Decal_Master2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Decal_Master2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Decal_Master2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Decal_Master2.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "29E588E2-498EB31A-15C23AB6-064A6AE7"
+    }
+  }
+}

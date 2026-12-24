@@ -1,0 +1,548 @@
+{
+  "name": "M_CobbleStone_Smooth",
+  "target": "/Game/StarterContent/Materials/M_CobbleStone_Smooth",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_CobbleStone_Smooth_D.T_CobbleStone_Smooth_D",
+    "/Game/StarterContent/Textures/T_CobbleStone_Smooth_M.T_CobbleStone_Smooth_M",
+    "/Game/StarterContent/Textures/T_CobbleStone_Smooth_N.T_CobbleStone_Smooth_N",
+    "/Game/StarterContent/Textures/T_Gradinet_01.T_Gradinet_01",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Rock_Smooth_Granite_D.T_Rock_Smooth_Granite_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CobbleStone_Smooth",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_6",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_44",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBumpOffset_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 6,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -1280,
+      "EditorY": 240,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CobbleStone_Smooth:MaterialExpressionFeatureLevelSwitch_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CobbleStone_Smooth:MaterialExpressionFeatureLevelSwitch_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CobbleStone_Smooth:MaterialExpressionFeatureLevelSwitch_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_39'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.39"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_41'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.42"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.43"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.22"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_45'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.44"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_47'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.45"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_48'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.46"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_50'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.48"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_51'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.49"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_53'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.50"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_54'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_56'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.52"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_57'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.53"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_59'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.54"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_60'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.56"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_62'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.57"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_63'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.58"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_65'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.59"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_66'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.60"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_67'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.61"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_69'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.62"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_72'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_73'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.64"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CobbleStone_Smooth:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_29'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_32'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_35'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_38'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CobbleStone_Smooth:MaterialExpressionTextureSampleParameter2D_40'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CobbleStone_Smooth:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_CobbleStone_Smooth.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "6A19C6B9-4CAF9B25-C0B4B3A5-7A233FD6"
+    }
+  }
+}

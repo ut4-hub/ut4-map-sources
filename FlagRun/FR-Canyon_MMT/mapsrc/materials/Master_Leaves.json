@@ -1,0 +1,176 @@
+{
+  "name": "Master_Leaves",
+  "target": "/Game/Leaves_VFX_Pack/Materials/Master_Leaves",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Leaves_VFX_Pack/Textures/Oak.Oak",
+    "/Game/Leaves_VFX_Pack/Textures/Oak_N.Oak_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Leaves",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 1136,
+      "EditorY": -256,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Leaves:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Leaves:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Leaves:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Leaves:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Leaves:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Leaves:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Leaves:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Leaves:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.8"
+        },
+        null
+      ],
+      "StateId": "954B0B09-43978B26-131E60A6-AE8C01E6"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "MA_Basic_Wall_Mat",
+  "target": "/Game/madandy/Materials/MA_Basic_Wall_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Plastic_01_N.T_Plastic_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MA_Basic_Wall_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bFullyRough": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MA_Basic_Wall_Mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Wall_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Basic_Wall_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Wall_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Wall_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Wall_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Wall_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Wall_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3A931E93-499A672B-3C2FD899-E2EED25A"
+    }
+  }
+}

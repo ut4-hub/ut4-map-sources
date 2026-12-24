@@ -1,0 +1,312 @@
+{
+  "name": "M_Cliffs",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Cliffs",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_Cliff_M.T_Cliff_M",
+    "/Game/VehiculeGame/Assets/Texture/T_Cliff_N.T_Cliff_N",
+    "/Game/VehiculeGame/Assets/Texture/T_RocksCliffs_D.T_RocksCliffs_D",
+    "/Game/VehiculeGame/Assets/Texture/T_RocksCliffs_N.T_RocksCliffs_N",
+    "/Game/VehiculeGame/Assets/Texture/T_Sand_D.T_Sand_D",
+    "/Game/VehiculeGame/Assets/Texture/T_Sand_M.T_Sand_M",
+    "/Game/VehiculeGame/Assets/Texture/T_Sand_N2.T_Sand_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cliffs",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 704,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Cliffs:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cliffs:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cliffs:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cliffs:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cliffs:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cliffs:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.37"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cliffs:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.38"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cliffs:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cliffs:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cliffs:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cliffs:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Cliffs:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cliffs:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cliffs:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cliffs:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cliffs:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cliffs:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Cliffs:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Cliffs.26"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "StateId": "F83FBBBB-4D48F72A-01AA398F-3F419751"
+    }
+  }
+}

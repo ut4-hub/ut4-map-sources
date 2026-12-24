@@ -1,0 +1,269 @@
+{
+  "name": "M_MeshEmitWater_MASTER",
+  "target": "/Game/Effects/Materials/Water/M_MeshEmitWater_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/Effects/Textures/Noise/T_TilingNoise11.T_TilingNoise11",
+    "/Game/Effects/Textures/Water/T_SplashDisc_A.T_SplashDisc_A",
+    "/Game/Effects/Textures/Water/T_SplashDisc_N.T_SplashDisc_N",
+    "/Game/Effects/Textures/Cube/CubeNearEntrance.CubeNearEntrance"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MeshEmitWater_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_93",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_26",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_MeshEmitWater_MASTER:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MeshEmitWater_MASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.12"
+        }
+      ],
+      "StateId": "74C8DCB7-4B607FB6-A7FA0189-448F9EE7"
+    }
+  }
+}

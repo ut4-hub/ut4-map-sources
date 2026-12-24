@@ -1,0 +1,58 @@
+{
+  "name": "M_Decal_Rock3",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Rock3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/RockDecal01baseColor.RockDecal01baseColor",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/RockDecal01baseColor_N.RockDecal01baseColor_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_Rock3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Rock_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Rock_Dirt"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockDecal01baseColor'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/RockDecal01baseColor"
+          },
+          "ExpressionGUID": "F126CC0A-4C66E6A7-52664CA3-650B99E5"
+        },
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockDecal01baseColor_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/RockDecal01baseColor_N"
+          },
+          "ExpressionGUID": "DCB042CC-413B808A-41DA4784-A6FB79EE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.99,
+            "B": 0.99,
+            "A": 1.0,
+            "Hex": "FFFEFE"
+          },
+          "ExpressionGUID": "2F079B4E-44E01CC0-8690ED8B-42B5CFCD"
+        }
+      ]
+    }
+  }
+}

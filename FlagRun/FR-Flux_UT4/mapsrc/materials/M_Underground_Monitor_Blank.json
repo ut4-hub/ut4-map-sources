@@ -1,0 +1,179 @@
+{
+  "name": "M_Underground_Monitor_Blank",
+  "target": "/Game/Assets/Materials/M_Underground_Monitor_Blank",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_Grime_Lines_M.T_Grime_Lines_M",
+    "/Game/Assets/Textures/T_Monitor_Screen_M.T_Monitor_Screen_M",
+    "/Game/Assets/Textures/T_Plank_1_by_1_N.T_Plank_1_by_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Underground_Monitor_Blank",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Underground_Monitor_Blank:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Underground_Monitor_Blank.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Underground_Monitor_Blank:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Underground_Monitor_Blank.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Underground_Monitor_Blank:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Underground_Monitor_Blank.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Underground_Monitor_Blank:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Underground_Monitor_Blank.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Underground_Monitor_Blank:MaterialExpressionMaterialFunctionCall_113'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Underground_Monitor_Blank.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Underground_Monitor_Blank:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Underground_Monitor_Blank.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24FDE95A-4F348F8D-6677EBA3-F9D55CA6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_HOLO_Noise'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_HOLO_Noise.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C1EF3137-4BE04E6E-8D50FCBF-8323A9BB"
+    }
+  }
+}

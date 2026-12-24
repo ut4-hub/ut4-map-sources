@@ -1,0 +1,139 @@
+{
+  "name": "palm_01_bark_b_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b.palm_01_bark_b",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_normal.palm_01_bark_b_normal",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_roughness.palm_01_bark_b_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "palm_01_bark_b_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_49",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_38",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'palm_01_bark_b_mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'palm_01_bark_b_mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'palm_01_bark_b_mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'palm_01_bark_b_mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'palm_01_bark_b_mat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'palm_01_bark_b_mat:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'palm_01_bark_b_mat:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/plants/palm_01/palm_01_bark_b_mat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "197CC9B7-46FBE46C-AEDF739A-56897314"
+    }
+  }
+}

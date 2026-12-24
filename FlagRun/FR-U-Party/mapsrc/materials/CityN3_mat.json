@@ -1,0 +1,57 @@
+{
+  "name": "CityN3_mat",
+  "target": "/Game/GSC/Materials/CityN3_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/city_night3.city_night3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CityN3_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CityN3_mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/CityN3_mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A3B15D21-4A7DF82E-2AB37292-D8CAF179"
+    }
+  }
+}

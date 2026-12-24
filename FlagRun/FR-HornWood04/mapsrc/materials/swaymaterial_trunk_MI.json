@@ -1,0 +1,79 @@
+{
+  "name": "swaymaterial_trunk_MI",
+  "target": "/Game/tidu/Lifted/swaymaterial_trunk_MI",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_wood.shell_wood"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "swaymaterial_trunk_MI",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'swaymaterial_tree'",
+        "ObjectPath": "UnrealTournament/Content/tidu/Lifted/swaymaterial_tree.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Infill Mask",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "FD2EE9F3-43A7DC19-CF7DED96-2B676DAD"
+        },
+        {
+          "ParameterName": "Leaf Fill",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "12A55AB2-41418A54-1D702AA0-7753AC98"
+        },
+        {
+          "ParameterName": "ObjectSwayAmount",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "9C72A759-40DDD46B-08DDEEBE-5853723E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'shell_wood'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_wood"
+          },
+          "ExpressionGUID": "AFEB6ECD-457A65D9-791BA1BD-60F2D056"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.158333,
+            "G": 0.068925,
+            "B": 0.028764,
+            "A": 1.0,
+            "Hex": "6F4A2F"
+          },
+          "ExpressionGUID": "8D871027-42D449E1-02466FBE-35331CE9"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.201667,
+            "G": 0.088795,
+            "B": 0.024536,
+            "A": 1.0,
+            "Hex": "7C542B"
+          },
+          "ExpressionGUID": "3D22DEB3-486DD623-92E84A96-CFA42A52"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true
+      }
+    }
+  }
+}

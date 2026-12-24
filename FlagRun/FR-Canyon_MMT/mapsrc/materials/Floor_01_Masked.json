@@ -1,0 +1,104 @@
+{
+  "name": "Floor_01_Masked",
+  "target": "/Game/Materials/Floor_01_Masked",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Textures/Floor_01_SR.Floor_01_SR"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Floor_01_Masked",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Master_Masked_CHEAP'",
+        "ObjectPath": "UnrealTournament/Content/Materials/Master_Masked_CHEAP.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "B Gloss Int",
+          "ParameterValue": 0.50954,
+          "ExpressionGUID": "97803754-4F7DE1F6-A3A56AA5-4CEFE464"
+        },
+        {
+          "ParameterName": "B Metal Int",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "54DC9538-4C9719C4-591CCB86-25812A7F"
+        },
+        {
+          "ParameterName": "G Gloss Int",
+          "ParameterValue": 2.53338,
+          "ExpressionGUID": "73079DF3-492EE697-B91A66A1-2094DEF8"
+        },
+        {
+          "ParameterName": "G Metal Int",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "69420CDB-41404EF8-BAC0BAA6-0F83CC66"
+        },
+        {
+          "ParameterName": "R Gloss Int",
+          "ParameterValue": 1.205639,
+          "ExpressionGUID": "7A50C15A-48581D24-706D9BA6-97A11F25"
+        },
+        {
+          "ParameterName": "R Metal Int",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AE981F7F-428BD48E-19200198-BE5D2DC1"
+        },
+        {
+          "ParameterName": "Roughness Blend Contrast",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "990E0E50-48070975-83305495-86C5C5EF"
+        },
+        {
+          "ParameterName": "Specular Int",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "2071782B-433BC70B-014DE08D-B8285333"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Specular Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_01_SR'",
+            "ObjectPath": "UnrealTournament/Content/Textures/Floor_01_SR.0"
+          },
+          "ExpressionGUID": "21413C71-49DC3854-4AD2DEAC-B6644ABC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "G Diffuse Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.8,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "FFE8E8"
+          },
+          "ExpressionGUID": "77E96D33-4550E409-E46E509D-A298C5E1"
+        },
+        {
+          "ParameterName": "Roughness Blend Tiling",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 2.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "0E58ABC3-400D65B7-E652E18C-099D02D8"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

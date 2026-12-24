@@ -1,0 +1,63 @@
+{
+  "name": "M_Sky_MASTER_RK_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Sky/M_Sky_MASTER_RK_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/Sky/T_Dark_Sky_RK.T_Dark_Sky_RK"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Sky_MASTER_RK_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Sky_MASTER_RK'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Sky/M_Sky_MASTER_RK.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SkyBrightness",
+          "ParameterValue": 50.104122,
+          "ExpressionGUID": "41204950-465EA69B-ECC5FCB7-B104C443"
+        },
+        {
+          "ParameterName": "desat",
+          "ParameterValue": 0.706195,
+          "ExpressionGUID": "6CADA122-42BC9A15-49CB58A1-DCDE63B2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'T_Dark_Sky_RK'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Sky/T_Dark_Sky_RK.0"
+          },
+          "ExpressionGUID": "D8759A06-4AC0793B-DF5EFC89-AD34952A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.32,
+            "G": 0.681845,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "99D8FF"
+          },
+          "ExpressionGUID": "46FAF60B-4E1BAD2D-EDD241A9-C63DD4A1"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

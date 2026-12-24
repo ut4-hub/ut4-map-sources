@@ -1,0 +1,96 @@
+{
+  "name": "t2_cargounit_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_normals.t2_cargounit_normals",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_occlusion.t2_cargounit_occlusion",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_tex.t2_cargounit_tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "t2_cargounit_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample't2_cargounit_mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample't2_cargounit_mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample't2_cargounit_mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/vehicle/air_truck2/t2_cargounit_mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "69AE8ABF-44A71669-8904AFAD-62C34C41"
+    }
+  }
+}

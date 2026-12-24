@@ -1,0 +1,49 @@
+{
+  "name": "M_WaterDrop_SubUV_Inst",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterDrop_SubUV_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_Droplets_LitShaded_D.T_Droplets_LitShaded_D",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_Droplets_N.T_Droplets_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WaterDrop_SubUV_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WaterDrop_SubUV'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_WaterDrop_SubUV.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AlphaSubUV",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Droplets_LitShaded_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_Droplets_LitShaded_D.0"
+          },
+          "ExpressionGUID": "68D6D350-4A54E120-A073EAA9-DB3542BF"
+        },
+        {
+          "ParameterName": "NormalSubUV",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Droplets_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_Droplets_N.0"
+          },
+          "ExpressionGUID": "60080FF8-44F92888-FA909588-9164EDDD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

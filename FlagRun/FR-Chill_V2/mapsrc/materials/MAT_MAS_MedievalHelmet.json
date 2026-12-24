@@ -1,0 +1,115 @@
+{
+  "name": "MAT_MAS_MedievalHelmet",
+  "target": "/Game/Mogno/Cosmetics/GreekHelmet/MAT_MAS_MedievalHelmet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/GreekHelmet/Roman_Helmet_1_DefaultMaterial_BaseColor.Roman_Helmet_1_DefaultMaterial_BaseColor",
+    "/Game/Mogno/Cosmetics/GreekHelmet/Roman_Helmet_1_DefaultMaterial_Normal.Roman_Helmet_1_DefaultMaterial_Normal",
+    "/Game/Mogno/Cosmetics/GreekHelmet/Roman_Helmet_1_DefaultMaterial_OcclusionRoughnessMetallic.Roman_Helmet_1_DefaultMaterial_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MAS_MedievalHelmet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EditorX": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_MedievalHelmet:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_MedievalHelmet.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_MedievalHelmet:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_MedievalHelmet.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_MedievalHelmet:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/GreekHelmet/MAT_MAS_MedievalHelmet.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9F00051C-45A6F2FC-8FE775A2-B215D985"
+    }
+  }
+}

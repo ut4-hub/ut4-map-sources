@@ -1,0 +1,129 @@
+{
+  "name": "WoodPlanksOldBeat",
+  "target": "/Game/Maps/DM-Bairro/Materials/WoodPlanksOldBeat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bairro/Textures/WoodPlanksOldBeat/wood_planks_old_beat_Ambient_Occlusion.wood_planks_old_beat_Ambient_Occlusion",
+    "/Game/Maps/DM-Bairro/Textures/WoodPlanksOldBeat/wood_planks_old_beat_Diffuse.wood_planks_old_beat_Diffuse",
+    "/Game/Maps/DM-Bairro/Textures/WoodPlanksOldBeat/wood_planks_old_beat_Normal.wood_planks_old_beat_Normal",
+    "/Game/Maps/DM-Bairro/Textures/WoodPlanksOldBeat/wood_planks_old_beat_Roughness.wood_planks_old_beat_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WoodPlanksOldBeat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodPlanksOldBeat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/Materials/WoodPlanksOldBeat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodPlanksOldBeat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/Materials/WoodPlanksOldBeat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodPlanksOldBeat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/Materials/WoodPlanksOldBeat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WoodPlanksOldBeat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bairro/Materials/WoodPlanksOldBeat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AC0BBD45-4F91ECD8-D6A5EAB0-AE423F4A"
+    }
+  }
+}

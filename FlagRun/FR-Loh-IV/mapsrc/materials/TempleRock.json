@@ -1,0 +1,95 @@
+{
+  "name": "TempleRock",
+  "target": "/Game/RestrictedAssets/Environments/Desert/TempleRock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Desert/Desert_Block_Test_RK_2.Desert_Block_Test_RK_2",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D2.T_CliffRock_03_D2",
+    "/Game/RestrictedAssets/Environments/Textures/Gradients/Gradient_JM_18.Gradient_JM_18"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TempleRock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PM_ProcRocks'",
+        "ObjectPath": "/Game/RestrictedAssets/Materials/PM_ProcRocks"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO1",
+          "ParameterValue": 0.512178,
+          "ExpressionGUID": "7F4FDEC5-4776603A-0BC3ABB0-451BBC6B"
+        },
+        {
+          "ParameterName": "AO2",
+          "ParameterValue": -1.848993,
+          "ExpressionGUID": "C74FA209-446DD2B7-D5ED588A-FFEEB348"
+        },
+        {
+          "ParameterName": "Leak Value",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "47DD41FC-4F86F322-4969F1B2-2B8E537E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 9.402454,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "Detail Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "30CF811C-425487AC-83C17288-2A7F2076"
+        },
+        {
+          "ParameterName": "DetailTextureScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4EDD918B-4EB1B01C-BDD5189C-F17DF55C"
+        },
+        {
+          "ParameterName": "RockDetail UV",
+          "ParameterValue": 0.362705,
+          "ExpressionGUID": "83062E58-48B5AA9D-58A009A0-4F202042"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Gradient2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gradient_JM_18'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Gradients/Gradient_JM_18.0"
+          },
+          "ExpressionGUID": "1617AF65-4DF3AEFA-C90F6CBA-061ADF84"
+        },
+        {
+          "ParameterName": "Detail D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D2'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D2"
+          },
+          "ExpressionGUID": "6A206D1B-444BF4A0-83013F94-8B2C4386"
+        },
+        {
+          "ParameterName": "H",
+          "ParameterValue": null,
+          "ExpressionGUID": "99A3ADAC-47791F45-08F5CA8F-59F847E9"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Desert_Block_Test_RK_2'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/Desert_Block_Test_RK_2"
+          },
+          "ExpressionGUID": "7B0D9FC1-42080A01-D639ED84-A7ACB7D1"
+        }
+      ]
+    }
+  }
+}

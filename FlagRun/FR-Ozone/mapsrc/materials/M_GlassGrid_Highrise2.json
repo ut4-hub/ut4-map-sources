@@ -1,0 +1,171 @@
+{
+  "name": "M_GlassGrid_Highrise2",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Material/M_GlassGrid_Highrise2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/T_CrazylightMask_4.T_CrazylightMask_4",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/WindowFacadeTile_M.WindowFacadeTile_M",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/WindowFacadeTile_N.WindowFacadeTile_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GlassGrid_Highrise2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GlassGrid_Master_Emissive'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/GridMaterials/Glass/M_GlassGrid_Master_Emissive.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Glowmap Offset",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "D4084A21-42EC1120-547D8BB1-C50C2C5E"
+        },
+        {
+          "ParameterName": "Clean Roughness",
+          "ParameterValue": -0.4,
+          "ExpressionGUID": "FCE238E8-451913C0-BBD0DEB6-706E2500"
+        },
+        {
+          "ParameterName": "Dirty Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7501BA7C-4F35FD43-D51B7188-C27C6999"
+        },
+        {
+          "ParameterName": "LowPass Normals",
+          "ParameterValue": 0.06,
+          "ExpressionGUID": "6C2230BA-4AD48DB1-509769AE-59987C2D"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "9EE1CF4C-4E3BCE75-7E71A0BD-3E3482AC"
+        },
+        {
+          "ParameterName": "Offset X",
+          "ParameterValue": 0.012,
+          "ExpressionGUID": "B79591D6-4051E1B6-795050AD-64B7E8D3"
+        },
+        {
+          "ParameterName": "Offset Y",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7EA3CA8D-44ECAF76-898B0E88-E1B860C0"
+        },
+        {
+          "ParameterName": "Tile Shift",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "609418FD-4B7F1E9C-A33C3785-5B854157"
+        },
+        {
+          "ParameterName": "Tile X",
+          "ParameterValue": 80.0,
+          "ExpressionGUID": "F4E73755-4925EE26-E3EEB4B3-E1FAEEA8"
+        },
+        {
+          "ParameterName": "Tile Y",
+          "ParameterValue": 64.0,
+          "ExpressionGUID": "A09E26EA-4B6AD55A-39446D89-26BC5317"
+        },
+        {
+          "ParameterName": "EmissiveScaleX",
+          "ParameterValue": 64.0,
+          "ExpressionGUID": "C3EE5FBF-483D3387-C0074FB6-A492F88B"
+        },
+        {
+          "ParameterName": "EmissiveScaleY",
+          "ParameterValue": 32.0,
+          "ExpressionGUID": "6536EA60-4E887776-B80366A5-EFE99471"
+        },
+        {
+          "ParameterName": "GlassBrightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "62F8E4FF-4BD757D8-F9FA5396-2CA053B0"
+        },
+        {
+          "ParameterName": "InteriorBrightness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "9EF85AFB-4FB2A4A3-F7F22899-34D1D625"
+        },
+        {
+          "ParameterName": "Lightscale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BAEC93A4-4F7C3F22-E4D4B780-435A7D99"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "GlowMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CrazylightMask_4'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/T_CrazylightMask_4.0"
+          },
+          "ExpressionGUID": "E3B24F9B-4C861C22-AD825D85-03944350"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'WindowFacadeTile_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/WindowFacadeTile_N.0"
+          },
+          "ExpressionGUID": "1F48F6DB-4F24ED30-48B8AB99-8F247F90"
+        },
+        {
+          "ParameterName": "Tile Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'WindowFacadeTile_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Buildings/Texture/WindowFacadeTile_M.0"
+          },
+          "ExpressionGUID": "6CDF56F6-4CA90DD2-8200CFB3-11A6761B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.8907016,
+            "B": 0.58981717,
+            "A": 1.0,
+            "Hex": "FFF3CA"
+          },
+          "ExpressionGUID": "31B03180-4D0D3EF3-22BB9CA7-EFC884E6"
+        },
+        {
+          "ParameterName": "EmissiveOffset",
+          "ParameterValue": {
+            "R": 368.6278,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "0EA6C116-4ED66B7A-C5DAC087-E45AF21D"
+        },
+        {
+          "ParameterName": "Glass Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.952889,
+            "B": 0.8850332,
+            "A": 1.0,
+            "Hex": "FFFAF2"
+          },
+          "ExpressionGUID": "F05E99C7-45CA00C7-5FB0079E-09AF9C87"
+        },
+        {
+          "ParameterName": "Metal Color",
+          "ParameterValue": {
+            "R": 0.91150445,
+            "G": 0.8038873,
+            "B": 0.7319221,
+            "A": 0.5,
+            "Hex": "7FF5E8DF"
+          },
+          "ExpressionGUID": "CAA5EC00-4EE84E1B-B83184AC-6D07C99C"
+        }
+      ]
+    }
+  }
+}

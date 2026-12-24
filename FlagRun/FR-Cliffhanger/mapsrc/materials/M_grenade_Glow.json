@@ -1,0 +1,46 @@
+{
+  "name": "M_grenade_Glow",
+  "target": "/Game/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Grenade/M_grenade_Glow",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_grenade_Glow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_grenade_Glow:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Grenade/M_grenade_Glow.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_grenade_Glow:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/GrenadeLauncher/Materials/Grenade/M_grenade_Glow.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F7674691-4E29DC58-795B0E9C-C8C77F1F"
+    }
+  }
+}

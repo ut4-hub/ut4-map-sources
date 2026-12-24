@@ -1,0 +1,127 @@
+{
+  "name": "Palm_leaf_B_Mat",
+  "target": "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Palm_leaf_B_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Textures/Palm_leaf_B.Palm_leaf_B",
+    "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Textures/Palm_leaf_nmp.Palm_leaf_nmp"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Palm_leaf_B_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_29",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_98",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "OpacityMaskClipValue": 0.6,
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_leaf_B_Mat:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Palm_leaf_B_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_leaf_B_Mat:MaterialExpressionTextureSample_98'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Palm_leaf_B_Mat.2"
+        }
+      ],
+      "StateId": "8DEDBAEF-4CA346A6-1E5D2284-09D5B9C9"
+    }
+  }
+}

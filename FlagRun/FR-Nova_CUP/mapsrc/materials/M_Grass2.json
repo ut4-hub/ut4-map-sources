@@ -1,0 +1,83 @@
+{
+  "name": "M_Grass2",
+  "target": "/Game/ShooterDemoAssets/Environment/Materials/M_Grass2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ShooterDemoAssets/Environment/Textures/T_Vista_Grass_D.T_Vista_Grass_D",
+    "/Game/ShooterDemoAssets/Environment/Textures/T_Vista_Grass_N.T_Vista_Grass_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Grass2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Grass2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/M_Grass2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Grass2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ShooterDemoAssets/Environment/Materials/M_Grass2.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "13DDA328-4FA943D5-79D47882-294E561D"
+    }
+  }
+}

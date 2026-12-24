@@ -1,0 +1,93 @@
+{
+  "name": "Proc_RK_Rock_UT_5_ScaleBottandAO",
+  "target": "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_UT/Proc_RK_Rock_UT_5_ScaleBottandAO",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color.RockTileTemp_Base_Color",
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal.RockTileTemp_Normal",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_3_Base_Color.RockTileTemp_3_Base_Color",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_3_Normal.RockTileTemp_3_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Proc_RK_Rock_UT_5_ScaleBottandAO",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PM_ProcRocks'",
+        "ObjectPath": "/Game/RestrictedAssets/Materials/PM_ProcRocks"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UV(Mesh*Rad) Detail Scale",
+          "ParameterValue": 0.252387,
+          "ExpressionGUID": "83062E58-48B5AA9D-58A009A0-4F202042"
+        },
+        {
+          "ParameterName": "Leak Value",
+          "ParameterValue": 0.414024,
+          "ExpressionGUID": "47DD41FC-4F86F322-4969F1B2-2B8E537E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 28.248081,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "ScaleTopBrightness",
+          "ParameterValue": 0.480176,
+          "ExpressionGUID": "EEEA8550-46A50FDA-B44FCBAB-D5E3FE93"
+        },
+        {
+          "ParameterName": "UV (Mesh) Scale",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "FCF13457-46345A81-F29C3789-38200CD6"
+        },
+        {
+          "ParameterName": "UV (World XY) Scale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "8EDA5BB8-4EF98131-E0897B9F-3BDA5A50"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_3_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_3_Base_Color"
+          },
+          "ExpressionGUID": "C58B3D44-469FED3E-C4EE02A6-76139DCF"
+        },
+        {
+          "ParameterName": "D Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color"
+          },
+          "ExpressionGUID": "63E75F5A-455702A2-4B250EB1-4BFA99D8"
+        },
+        {
+          "ParameterName": "N Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_3_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_3_Normal"
+          },
+          "ExpressionGUID": "F40C7F22-41ECDF2B-3CBB61BD-AB640D4F"
+        },
+        {
+          "ParameterName": "N Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal"
+          },
+          "ExpressionGUID": "1F333FED-4240320A-E2EEAFA8-7E95BF63"
+        }
+      ]
+    }
+  }
+}

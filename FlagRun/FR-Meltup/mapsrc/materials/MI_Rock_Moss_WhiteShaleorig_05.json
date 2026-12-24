@@ -1,0 +1,242 @@
+{
+  "name": "MI_Rock_Moss_WhiteShaleorig_05",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/MI_Rock_Moss_WhiteShaleorig_05",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D.T_Metal_Gray_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N.T_Metal_Gray_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_D.T_ThickMoss_01_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale02_Mask.T_Rock_Shale02_Mask",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale02_N.T_Rock_Shale02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rock_Moss_WhiteShaleorig_05",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Rock_Master_TEST_Shale01'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Rocks/M_Rock_Master_TEST_Shale01"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0E667F09-4985BE64-046F80AC-D79F23C4"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "A9C2FC2A-4645C3F4-2FF4DFBE-D1DD1A89"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "8B939610-42CBFD6E-F29276BF-1AC0CFC4"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "E26E021E-4D10E1B4-75CE15AE-4B6EF463"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "256A2DE8-4E72B132-8FE93B98-78340031"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "D673C25E-4E445BC2-3CFD43B8-D5A726D9"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "B152A63E-47E28B17-D8640C90-7066D512"
+        },
+        {
+          "ParameterName": "CavityPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BD852956-4E6364A5-AB07388D-57C45DD7"
+        },
+        {
+          "ParameterName": "CavitySpec",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "CD7F05D0-41834997-2CB60881-A83F0014"
+        },
+        {
+          "ParameterName": "DetailNormal Tiling",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "8EE3786D-4761E4DE-5EEDD4A7-1332BFA7"
+        },
+        {
+          "ParameterName": "DetailNormal2 Tiling",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "DCCBC718-4DCCD446-DDBCEC9F-975E6D62"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "FDD2017E-49A2A2A0-EA0F10BF-59FC3796"
+        },
+        {
+          "ParameterName": "Moss RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DA51064C-442548CB-C17873BE-703E847E"
+        },
+        {
+          "ParameterName": "Moss RoughnessMin",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "7B69C789-4A2B2A16-D495E69B-4C7F7A55"
+        },
+        {
+          "ParameterName": "MossTiling",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "1E5E9F13-44023E5B-00B0899A-08663F2C"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "C1DDBD58-4E8A8017-BFD99E8D-D4A56272"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Patina_Metal_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D"
+          },
+          "ExpressionGUID": "EAF5AD17-4ABB7F3A-406B10B3-11A12408"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D"
+          },
+          "ExpressionGUID": "3401D050-48758D89-667AF3A4-84773FD8"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Rust_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_N"
+          },
+          "ExpressionGUID": "617F29EA-41E79361-887E4C90-5ED4FF65"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N"
+          },
+          "ExpressionGUID": "B711B199-4BC2034B-F347FBA0-1DEA9477"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Shale02_Mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale02_Mask"
+          },
+          "ExpressionGUID": "36E57D04-41A96AA2-0EA030BA-69266BB4"
+        },
+        {
+          "ParameterName": "MossAlbedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ThickMoss_01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_D"
+          },
+          "ExpressionGUID": "9F5C7DAD-45F65699-8C330283-C782D7B3"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Shale02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale02_N"
+          },
+          "ExpressionGUID": "0BE3535D-4360B96E-BFB7C9B4-ECC56464"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.545,
+            "G": 0.538333,
+            "B": 0.52865,
+            "A": 1.0,
+            "Hex": "C3C2C1"
+          },
+          "ExpressionGUID": "C8DF7486-4CE3F4AD-AC5501A9-E0D41EB7"
+        },
+        {
+          "ParameterName": "Moss Fresnel Power",
+          "ParameterValue": {
+            "R": 6.0,
+            "G": 8.0,
+            "B": 4.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "66F90762-4B818B31-666A0988-E736ABBD"
+        },
+        {
+          "ParameterName": "Moss Tint",
+          "ParameterValue": {
+            "R": 0.377886,
+            "G": 0.85,
+            "B": 0.666396,
+            "A": 1.0,
+            "Hex": "A5EED5"
+          },
+          "ExpressionGUID": "E1EE6B8C-4E3D3AF1-BB10F6BC-FE244C6E"
+        },
+        {
+          "ParameterName": "MossNormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "BA0A2206-4B394FD8-6088D186-6140D7BF"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "D8FBDBF4-4ABCFDF5-E5288F8F-7EBBC112"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.478431,
+            "G": 0.478431,
+            "B": 0.478431,
+            "A": 1.0,
+            "Hex": "B8B8B8"
+          },
+          "ExpressionGUID": "1448FB33-4D15B68A-CDC1D28D-5B6AED63"
+        }
+      ]
+    }
+  }
+}

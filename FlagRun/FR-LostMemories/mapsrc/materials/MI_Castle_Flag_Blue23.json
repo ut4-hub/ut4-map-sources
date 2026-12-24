@@ -1,0 +1,63 @@
+{
+  "name": "MI_Castle_Flag_Blue23",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Flags/MI_Castle_Flag_Blue23",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Blue_Flag_23.T_Blue_Flag_23",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Castle_Flag_M.T_Castle_Flag_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Castle_Flag_Blue23",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Castle_Flag_Red'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Flags/MI_Castle_Flag_Red"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SubsurfaceIntensity",
+          "ParameterValue": 0.539551,
+          "ExpressionGUID": "28EB6DB2-4A6B3705-99A97A8A-5E28B07B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask (R_Wear/G_Fabric/B_AO)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Flag_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Castle_Flag_M"
+          },
+          "ExpressionGUID": "FC1F46C5-412C6E35-FE35F784-18554883"
+        },
+        {
+          "ParameterName": "TeamLogo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Blue_Flag_23'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Flags/T_Blue_Flag_23.0"
+          },
+          "ExpressionGUID": "A8CA6D30-40A14CD3-A44EA6B3-8A14FFE7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "TeamColor",
+          "ParameterValue": {
+            "R": 0.032323,
+            "G": 0.149451,
+            "B": 0.545,
+            "A": 1.0,
+            "Hex": "326CC3"
+          },
+          "ExpressionGUID": "031E3BA1-43360C3D-A0804DA6-4E37EDE9"
+        }
+      ]
+    }
+  }
+}

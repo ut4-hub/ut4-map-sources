@@ -1,0 +1,265 @@
+{
+  "name": "M_Flag_MASTER3",
+  "target": "/Game/tidu/2026_Kingscoast/M_Flag_MASTER3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Nylon_N.T_Nylon_N",
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Castle_Flag_Logos.T_Castle_Flag_Logos",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Castle_Flag_M.T_Castle_Flag_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Castle_Flag_N.T_Castle_Flag_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Flag_MASTER3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "OpacityMaskClipValue": 0.6,
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_11"
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 976,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Flag_MASTER3:MaterialExpressionMaterialFunctionCall_51'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flag_MASTER3:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Flag_MASTER3:MaterialExpressionMaterialFunctionCall_50'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flag_MASTER3:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag_MASTER3:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Flag_MASTER3:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag_MASTER3:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Flag_MASTER3:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flag_MASTER3:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag_MASTER3:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Flag_MASTER3:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag_MASTER3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag_MASTER3:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.30"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Flag_MASTER3:MaterialExpressionStaticComponentMaskParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Flag_MASTER3:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag_MASTER3:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_Flag_MASTER3.12"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7A74B567-443170B2-7E7E0CA3-ABFFBD48",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ClothShading'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_ClothShading"
+          }
+        },
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "CA1463DD-445D3036-BB21E286-E593773C"
+    }
+  }
+}

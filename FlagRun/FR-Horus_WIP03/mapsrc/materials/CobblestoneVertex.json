@@ -1,0 +1,202 @@
+{
+  "name": "CobblestoneVertex",
+  "target": "/Game/CustomContent/Materials/Horus/CobblestoneVertex",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomContent/Textures/cobblestone/CobblestoneFloor1_1024_albedo.CobblestoneFloor1_1024_albedo",
+    "/Game/CustomContent/Textures/cobblestone/CobblestoneFloor1_1024_height.CobblestoneFloor1_1024_height",
+    "/Game/CustomContent/Textures/cobblestone/CobblestoneFloor1_1024_normal.CobblestoneFloor1_1024_normal",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Textures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CobblestoneVertex",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CobblestoneVertex:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CobblestoneVertex:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'CobblestoneVertex:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CobblestoneVertex:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/CobblestoneVertex.8"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "13AB8524-4F22C9E6-54C09E8C-9E42CC23"
+    }
+  }
+}

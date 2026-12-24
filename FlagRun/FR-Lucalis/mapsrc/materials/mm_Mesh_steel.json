@@ -1,0 +1,56 @@
+{
+  "name": "mm_Mesh_steel",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherVariant/mm_Mesh_steel",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "mm_Mesh_steel",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL_Masked'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL_Masked"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "77716F4E-4FBDE255-2FE9A4AD-05C044D1"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BBD58673-47ACCBAF-05F8079E-D4C9639B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 0.135,
+            "G": 0.117862,
+            "B": 0.109648,
+            "A": 1.0,
+            "Hex": "67605D"
+          },
+          "ExpressionGUID": "77F68A68-49E60185-9B7AE2B7-12B210AE"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  }
+}

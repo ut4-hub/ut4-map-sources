@@ -1,0 +1,166 @@
+{
+  "name": "MAT_MAS_RoschachInkblot",
+  "target": "/Game/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/RoschachMask/RoschachMaskSelection.RoschachMaskSelection",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_WhiteDirty_BaseColor.RoschachMask_WhiteDirty_BaseColor",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_WhiteDirty_Normal.RoschachMask_WhiteDirty_Normal",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_WhiteDirty_OcclusionRoughnessMetallic.RoschachMask_WhiteDirty_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MAS_RoschachInkblot",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1024,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_RoschachInkblot:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_RoschachInkblot:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_RoschachInkblot:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_RoschachInkblot:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_RoschachInkblot:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_RoschachInkblot:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_RoschachInkblot:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_RoschachInkblot:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_MAS_RoschachInkblot:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_RoschachInkblot:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_RoschachInkblot.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "7058934F-46DB6582-B35FDDAE-4F588F95",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Darken'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Darken"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "19EC11D4-4BB5F11F-AED48D96-A2291776"
+    }
+  }
+}

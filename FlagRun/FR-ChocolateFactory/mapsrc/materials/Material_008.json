@@ -1,0 +1,103 @@
+{
+  "name": "Material_008",
+  "target": "/Game/Cosmetic/Smors-Hat/Material_008",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cosmetic/Smors-Hat/N_SMORS-Hat.N_SMORS-Hat",
+    "/Game/Cosmetic/Smors-Hat/T_SMORS-Hat-ACC.T_SMORS-Hat-ACC",
+    "/Game/Cosmetic/Smors-Hat/T_SMORS-Hat.T_SMORS-Hat"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Material_008",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_008:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/Smors-Hat/Material_008.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_008:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/Smors-Hat/Material_008.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material_008:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/Smors-Hat/Material_008.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Material_008:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/Smors-Hat/Material_008.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "21AEDEF9-4699651D-C2260E91-9A211768"
+    }
+  }
+}

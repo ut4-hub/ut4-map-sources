@@ -1,0 +1,257 @@
+{
+  "name": "M_Glass",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_96",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_97",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_30",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "TranslucentShadowDensityScale": 0.649752,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_111'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_40'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Glass:MaterialExpressionStaticBoolParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_107'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_101'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_100'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Glass/M_Glass.19"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "4536007C-4208E456-984BD2BE-4F6FAFDC",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomReflectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CustomReflectionVector"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "16AF7A24-4508936C-3AF0BDAE-31A38300"
+    }
+  }
+}

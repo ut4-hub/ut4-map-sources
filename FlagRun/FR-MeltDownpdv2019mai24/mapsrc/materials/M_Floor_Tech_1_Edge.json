@@ -1,0 +1,137 @@
+{
+  "name": "M_Floor_Tech_1_Edge",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Floor_Tech_2_M.Floor_Tech_2_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Floor_Tech_1_Edge",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -32,
+      "EditorY": 80,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Floor_Tech_1_Edge:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_101'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor_Tech_1_Edge:MaterialExpressionMaterialFunctionCall_102'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_Floor_Tech_1_Edge.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "E60D7200-47003FDE-47A800B1-B9B387D4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_CopperMetal01'",
+            "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_CopperMetal01"
+          }
+        },
+        {
+          "StateId": "323435EB-469B2E68-34B38BBE-F9143C5F",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_YellowPaint01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_YellowPaint01.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DA9F4091-42D22DDD-054E93B3-FAABA4AE"
+    }
+  }
+}

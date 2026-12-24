@@ -1,0 +1,152 @@
+{
+  "name": "mm_stone_wall_03_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03.mm_stone_wall_03",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_normal.mm_stone_wall_03_normal",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_ro.mm_stone_wall_03_ro"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_stone_wall_03_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_18",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_stone_wall_03_master:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_stone_wall_03_master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_stone_wall_03_master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_stone_wall_03_master:MaterialExpressionStaticComponentMaskParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_stone_wall_03_master:MaterialExpressionStaticComponentMaskParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_stone_wall_03_master:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'mm_stone_wall_03_master:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_stone_wall_03_master:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_stone_wall_03_master:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_stone_wall_03_master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/stoneWall/mm_stone_wall_03_master.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "483BA6A9-49D97DC7-2A998898-7817D4E0"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": "BoneWood2",
+  "target": "/Game/tidu/FR_ForestRuins/Materials/BoneWood2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_H.T_Moss_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_MungeRock_R.T_MungeRock_R",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock03_A.T_Rock03_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock03_N.T_Rock03_N",
+    "/Game/tidu/FR_ForestRuins/horn_mask.horn_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BoneWood2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 928,
+      "EditorY": 192,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BoneWood2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BoneWood2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/Materials/BoneWood2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "684E62BD-4A272B79-C8C2F39F-B60748FD"
+    }
+  }
+}

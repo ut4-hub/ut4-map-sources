@@ -1,0 +1,153 @@
+{
+  "name": "Pebbles2",
+  "target": "/Game/raster/Particles/Fireball/Pebbles2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Global/Patterns/Textures/T_SmokeNoise.T_SmokeNoise",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Particle_Rock_Normal.T_Particle_Rock_Normal",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Rock_Tile.T_Rock_Tile"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pebbles2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDecalResponse": "MDR_ColorNormal",
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pebbles2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pebbles2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pebbles2:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pebbles2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pebbles2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pebbles2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pebbles2:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/Particles/Fireball/Pebbles2.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6AEEF90F-48E22910-518F0281-62D3DEE7"
+    }
+  }
+}

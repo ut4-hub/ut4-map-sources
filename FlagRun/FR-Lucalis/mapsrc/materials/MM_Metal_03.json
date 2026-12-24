@@ -1,0 +1,129 @@
+{
+  "name": "MM_Metal_03",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MM_Metal_03",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Painted_05_D.T_Infil1_Metal_Painted_05_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Metal_Tile_2_N.Metal_Tile_2_N",
+    "/Game/RestrictedAssets/MaterialLayers/Painted/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_Metal_03",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_03:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_03:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MM_Metal_03:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MM_Metal_03:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Metal_03:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MM_Metal_03:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_03:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/texture/MM_Metal_03.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C9C9F0F1-4FF03DCB-F224B0B4-7843FC10"
+    }
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "name": "M_Cave_Rock",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Ice/T_Cave_Ice_Noise_D.T_Cave_Ice_Noise_D",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Ice/T_Cave_Ice_Tiling_D.T_Cave_Ice_Tiling_D",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Detail_M.T_Cave_Rock_Detail_M",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Small_M.T_Cave_Rock_Small_M",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Small_N.T_Cave_Rock_Small_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_CaveRock_Detail_N_2.T_CaveRock_Detail_N_2",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Glacier_Cap_N.T_Glacier_Cap_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cave_Rock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Cave_Rock:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.30"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Cave_Rock:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Cave_Rock:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Rock:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Cave_Rock:MaterialExpressionStaticBoolParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cave_Rock:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Rock:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.43"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cave_Rock:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Rock:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Rock:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.45"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cave_Rock:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cave_Rock:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cave_Rock:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Cave_Rock:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Cave_Rock:MaterialExpressionStaticBoolParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cave_Rock:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cave_Rock:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cave_Rock:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.26"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D2F09081-4748C5BA-FEAB1D82-D5973DD4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SnowBlend'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_SnowBlend.6"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "196012E3-40AD67D2-E089C384-C7240246",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SnowMask'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_SnowMask.0"
+          }
+        },
+        {
+          "StateId": "CA706DF5-47AB5DC6-97FA2E8F-77C238C4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Cave_Snow'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_Cave_Snow.3"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "D8A30B18-453A9354-9410279E-CAC9E47B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WetDrips'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_WetDrips.5"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "5255AFC6-49A7576A-25B61D92-D1F204E5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_FuzzyShading'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_FuzzyShading.0"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "3C947563-46AB883B-ACE35CA3-301866B2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Cave_Rock_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_Cave_Rock_01.3"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3C947563-46AB883B-ACE35CA3-301866B2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Cave_Rock_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_Cave_Rock_01.3"
+          }
+        },
+        {
+          "StateId": "79CDFDE0-4595FC41-124A4CA7-DB33F321",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Cave_DetailRock'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_Cave_DetailRock.3"
+          }
+        },
+        {
+          "StateId": "F471AFC2-4DB4790D-3E8D54A2-C05A285A",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Wetness'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/MaterialFunctions/MF_Wetness.1"
+          }
+        }
+      ],
+      "StateId": "A3F711B7-41EA6D74-798A11A0-8FB73F9A"
+    }
+  }
+}

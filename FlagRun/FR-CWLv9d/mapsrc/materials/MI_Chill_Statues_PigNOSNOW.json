@@ -1,0 +1,75 @@
+{
+  "name": "MI_Chill_Statues_PigNOSNOW",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Statues/MI_Chill_Statues_PigNOSNOW",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_Pig_M.T_Chill_Statue_Pig_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_Pig_N.T_Chill_Statue_Pig_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Statues_PigNOSNOW",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Statues_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Statues/M_Chill_Statues_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "3C77D5A9-4D3FDBFC-967DEFB1-C000FFBA"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "4DB4D719-4C34C956-D504F48A-F470941C"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "B85CE698-4415DF60-6148EB92-BD635574"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C6B78966-47A9FE45-1EC7A699-C01E5F59"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 5.204691,
+          "ExpressionGUID": "C7DF072E-42B69B0A-1186C6A6-86F58F7C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_Statue_Pig_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_Pig_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_Statue_Pig_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_Pig_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ]
+    }
+  }
+}

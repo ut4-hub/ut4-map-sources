@@ -1,0 +1,264 @@
+{
+  "name": "M_FirePit",
+  "target": "/Game/SunTemple/Assets/Materials/M_FirePit",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SunTemple/Assets/Textures/T_FirePit_M.T_FirePit_M",
+    "/Game/SunTemple/Assets/Textures/T_FirePit_N.T_FirePit_N",
+    "/Game/SunTemple/Assets/Textures/T_FloorMarble_D.T_FloorMarble_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FirePit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureCoordinate_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPanner_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 3,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FirePit:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FirePit:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FirePit:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FirePit:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FirePit:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FirePit:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FirePit:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FirePit:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FirePit:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FirePit:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/SunTemple/Assets/Materials/M_FirePit.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        }
+      ],
+      "StateId": "EE591609-45115D13-5BDFA19D-5642FC8D"
+    }
+  }
+}

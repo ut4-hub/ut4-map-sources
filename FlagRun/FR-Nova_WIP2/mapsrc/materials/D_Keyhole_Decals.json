@@ -1,0 +1,214 @@
+{
+  "name": "D_Keyhole_Decals",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Wet/T_Environment_Materials_Wet_Wall.T_Environment_Materials_Wet_Wall",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Texture/T_Keyhole_Decal_Col02_D.T_Keyhole_Decal_Col02_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Texture/T_Keyhole_Decal_Col02_N.T_Keyhole_Decal_Col02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Texture/T_Keyhole_Decal_M.T_Keyhole_Decal_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "D_Keyhole_Decals",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_49",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'D_Keyhole_Decals:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'D_Keyhole_Decals:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'D_Keyhole_Decals:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'D_Keyhole_Decals:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'D_Keyhole_Decals:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'D_Keyhole_Decals:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'D_Keyhole_Decals:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'D_Keyhole_Decals:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'D_Keyhole_Decals:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'D_Keyhole_Decals:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'D_Keyhole_Decals:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'D_Keyhole_Decals:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'D_Keyhole_Decals:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'D_Keyhole_Decals:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'D_Keyhole_Decals:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'D_Keyhole_Decals:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Decal/D_Keyhole_Decals.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "444DF0E1-477F5E39-7C35ED87-FF70586B",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Rust_04'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Rust_04.2"
+          }
+        },
+        {
+          "StateId": "444DF0E1-477F5E39-7C35ED87-FF70586B",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Rust_04'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Rust_04.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6AF3C043-479BDBEE-F3FA8FAB-E5E40F8F"
+    }
+  }
+}

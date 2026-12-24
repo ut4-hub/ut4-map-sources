@@ -1,0 +1,68 @@
+{
+  "name": "LF_Flicker02",
+  "target": "/Game/tidu/FR_ForestRuins/LF_Flicker02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/T_LF_LightFlicker02.T_LF_LightFlicker02",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_Caustics.T_Caustics"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LF_Flicker02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "EditorX": 240,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_Flicker02:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/LF_Flicker02.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_Flicker02:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/LF_Flicker02.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_Flicker02:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_ForestRuins/LF_Flicker02.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8A2CDB1C-438C9AC2-B93B4ABC-5B9ED182"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "MI_Crate",
+  "target": "/Game/scifi_kitbash/materials/MI_Crate",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/scifi_kitbash/textures/T_Crate_AO.T_Crate_AO",
+    "/Game/scifi_kitbash/textures/T_Crate_BC.T_Crate_BC",
+    "/Game/scifi_kitbash/textures/T_Crate_N.T_Crate_N",
+    "/Game/scifi_kitbash/textures/T_Crate_R.T_Crate_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Crate",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Wall01'",
+        "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Crate_BC'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Crate_BC.0"
+          },
+          "ExpressionGUID": "B34A9E7C-4F66B7DE-60A3F999-5E950516"
+        },
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Crate_AO'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Crate_AO.0"
+          },
+          "ExpressionGUID": "E9877BC9-44362C60-D2D0A59A-5045584F"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Crate_N'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Crate_N.0"
+          },
+          "ExpressionGUID": "90BB7001-4145C0B2-21FAD9AE-81A76CCC"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Crate_R'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Crate_R.0"
+          },
+          "ExpressionGUID": "020C3315-4ACF9176-34A70AA3-1AF4CA6B"
+        }
+      ]
+    }
+  }
+}

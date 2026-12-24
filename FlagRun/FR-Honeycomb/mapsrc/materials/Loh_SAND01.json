@@ -1,0 +1,156 @@
+{
+  "name": "Loh_SAND01",
+  "target": "/Game/0PLME/Loh_SAND01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground02_A.T_Ground02_A",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Textures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Loh_SAND01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Loh_SAND01:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Loh_SAND01:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Loh_SAND01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Loh_SAND01:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Loh_SAND01:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Loh_SAND01:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Loh_SAND01:MaterialExpressionLandscapeLayerBlend_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Loh_SAND01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME/Loh_SAND01.4"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B3E41018-4A5FBA0A-C5AAD684-D71E8DA9"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "name": "Floor_tiles",
+  "target": "/Game/GSC/Materials/Floor_tiles",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Concrete_Tiles_N.T_Concrete_Tiles_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Floor_tiles",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Floor_tiles:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_tiles:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Floor_tiles:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Floor_tiles:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Floor_tiles:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'Floor_tiles:MaterialExpressionCollectionParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Floor_tiles:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Floor_tiles.10"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F11AE35C-4C117BEF-8DF82B87-B76D4857",
+          "Function": {
+            "ObjectName": "MaterialFunction'Dissolve_funk_mat'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/Dissolve_funk_mat.1"
+          }
+        },
+        {
+          "StateId": "69FD2686-4775172C-92E45AB6-B0C89E09",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectLocalBounds'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalBounds"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "62DA9865-4653E449-3385F69C-97674F2E",
+          "Function": {
+            "ObjectName": "MaterialFunction'BoundingBoxBased_0-1_UVW'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "DDB7A2BF-4E44EA8C-D5CABCB3-1016F819",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'Angle'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/Angle.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0472249B-468BABEB-DF108CB2-2C60AC35"
+    }
+  }
+}

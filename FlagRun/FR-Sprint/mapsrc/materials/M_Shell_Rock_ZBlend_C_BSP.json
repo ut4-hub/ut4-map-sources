@@ -1,0 +1,90 @@
+{
+  "name": "M_Shell_Rock_ZBlend_C_BSP",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock_ZBlend_C_BSP",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Rock_ZBlend_C_BSP",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Rock'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BlendFalloff",
+          "ParameterValue": 16.0,
+          "ExpressionGUID": "1CE9508A-46CB6E2D-F3C69C85-43186344"
+        },
+        {
+          "ParameterName": "MinDOT",
+          "ParameterValue": 0.95,
+          "ExpressionGUID": "65A6D6EB-4A5604BE-4E0AF994-7E13A769"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.09,
+            "G": 0.09,
+            "B": 0.09,
+            "A": 1.0,
+            "Hex": "545454"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.055,
+            "G": 0.055,
+            "B": 0.055,
+            "A": 1.0,
+            "Hex": "424242"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        },
+        {
+          "ParameterName": "ColorC",
+          "ParameterValue": {
+            "R": 0.105,
+            "G": 0.089297,
+            "B": 0.080042,
+            "A": 1.0,
+            "Hex": "5B5450"
+          },
+          "ExpressionGUID": "6889E00E-41BB8F4F-1DFEF196-32FC6ED3"
+        },
+        {
+          "ParameterName": "ColorD",
+          "ParameterValue": {
+            "R": 0.115,
+            "G": 0.115,
+            "B": 0.115,
+            "A": 1.0,
+            "Hex": "5F5F5F"
+          },
+          "ExpressionGUID": "136D3D25-434384A2-2C3C9E92-B4ED3D8A"
+        }
+      ]
+    }
+  }
+}

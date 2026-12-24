@@ -1,0 +1,64 @@
+{
+  "name": "SLC_SkyTest",
+  "target": "/Game/RestrictedAssets/Maps/p4v/Projects2/Y2020A-Y2-DP-Production/UnrealTournament/Team4/leComte_Sandrine/SLC_SkyTest",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Dark_Sky_RK.T_Dark_Sky_RK"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "SLC_SkyTest",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HDR_Sky_Test'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_HDR_Sky_Test"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": 0.92411,
+          "ExpressionGUID": "969BA397-434E01F2-125209B9-40336DA4"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.411711,
+          "ExpressionGUID": "5BB0A357-47A7FEF3-B3167CAC-996D5854"
+        },
+        {
+          "ParameterName": "SkyBrightness",
+          "ParameterValue": 22.313498,
+          "ExpressionGUID": "848A8F74-47A26811-9807DE84-F35AF5AB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'T_Dark_Sky_RK'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Dark_Sky_RK"
+          },
+          "ExpressionGUID": "4F46966C-4831FFF2-F146FABE-3C0CCE59"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.415737,
+            "G": 0.889867,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "ADF3FF"
+          },
+          "ExpressionGUID": "3000A4E6-4ECB98C0-237D43BC-4C3D4527"
+        }
+      ]
+    }
+  }
+}

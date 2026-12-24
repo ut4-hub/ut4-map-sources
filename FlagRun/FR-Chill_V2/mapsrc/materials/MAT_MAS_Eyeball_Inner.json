@@ -1,0 +1,117 @@
+{
+  "name": "MAT_MAS_Eyeball_Inner",
+  "target": "/Game/Mogno/Cosmetics/Eyeball/MAT_MAS_Eyeball_Inner",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/Eyeball/Tex/Eyeball_Irish_Mask.Eyeball_Irish_Mask",
+    "/Game/Mogno/Cosmetics/Eyeball/Tex/Eyeball_low_Eyeball_Normal.Eyeball_low_Eyeball_Normal",
+    "/Game/Mogno/Cosmetics/Eyeball/Tex/Inner_Eye_decimated_high.Inner_Eye_decimated_high"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MAS_Eyeball_Inner",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Eyeball_Inner:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Eyeball/MAT_MAS_Eyeball_Inner.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Eyeball_Inner:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Eyeball/MAT_MAS_Eyeball_Inner.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Eyeball_Inner:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Eyeball/MAT_MAS_Eyeball_Inner.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MAS_Eyeball_Inner:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Eyeball/MAT_MAS_Eyeball_Inner.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MAS_Eyeball_Inner:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Eyeball/MAT_MAS_Eyeball_Inner.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7F9F9716-41757468-9C9D4D99-0B4A1F24"
+    }
+  }
+}

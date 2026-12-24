@@ -1,0 +1,110 @@
+{
+  "name": "Cobblestone1",
+  "target": "/Game/CustomContent/Materials/Horus/Cobblestone1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomContent/Textures/cobblestone/CobblestoneFloor1_1024_albedo.CobblestoneFloor1_1024_albedo",
+    "/Game/CustomContent/Textures/cobblestone/CobblestoneFloor1_1024_AO_R.CobblestoneFloor1_1024_AO_R",
+    "/Game/CustomContent/Textures/cobblestone/CobblestoneFloor1_1024_normal.CobblestoneFloor1_1024_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Cobblestone1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cobblestone1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/Cobblestone1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cobblestone1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/Cobblestone1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cobblestone1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Horus/Cobblestone1.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D78D0144-4B3FBCDC-A5A4F592-92C8CE9E"
+    }
+  }
+}

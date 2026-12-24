@@ -1,0 +1,75 @@
+{
+  "name": "Sky_Outside",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Background/Sky_Outside",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Sky_Outside",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDecalResponse": "MDR_None",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Sky_Outside:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Background/Sky_Outside.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4B9EA37E-429A2E41-47C90580-81ABEAA1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_HDR_Fog'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_HDR_Fog"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "A164A327-4F224ACE-CAF8D89A-6A2060BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'LongLatToUV'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/LongLatToUV"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "13091BB3-4004B078-95C50585-F829A7CF",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'OutsideCollection'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Background/OutsideCollection"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "364C346E-45925935-F86D08AA-DA3F9180"
+    }
+  }
+}

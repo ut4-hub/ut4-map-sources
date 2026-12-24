@@ -1,0 +1,66 @@
+{
+  "name": "M_Cave_Ice_Inst",
+  "target": "/Game/madandy/Materials/M_Cave_Ice_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Environment/Textures/T_Glacier_Cap_N.T_Glacier_Cap_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Ice_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Ice2'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/M_Cave_Ice2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "F00A40CC-48729AB0-B95D8BB8-A42FBE70"
+        },
+        {
+          "ParameterName": "SS_Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D3027C89-409FDAA3-93D949AA-A16DF577"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Glacier_Cap_N'",
+            "ObjectPath": "UnrealTournament/Content/Environment/Textures/T_Glacier_Cap_N.0"
+          },
+          "ExpressionGUID": "D7B41656-4727EFB7-75A05899-C238EB50"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SSS Colour",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.581416,
+            "B": 0.74,
+            "A": 1.0,
+            "Hex": "00C9E0"
+          },
+          "ExpressionGUID": "81A49013-4526DF4A-A090DEB7-EA72FC4B"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Subsurface"
+      }
+    }
+  }
+}

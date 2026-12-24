@@ -1,0 +1,65 @@
+{
+  "name": "Bread_mat",
+  "target": "/Game/GSC/Materials/Bread_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/Bread_tex.Bread_Tex",
+    "/Game/GSC/Materials/Fireplace_bump.Fireplace_bump"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Bread_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bread_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Bread_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Bread_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Bread_mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "72F551C9-4A6150A7-0948708A-F3056909"
+    }
+  }
+}

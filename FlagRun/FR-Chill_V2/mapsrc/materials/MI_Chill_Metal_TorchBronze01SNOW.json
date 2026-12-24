@@ -1,0 +1,109 @@
+{
+  "name": "MI_Chill_Metal_TorchBronze01SNOW",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/MI_Chill_Metal_TorchBronze01SNOW",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Copper01_A.T_Copper01_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Copper01_N.T_Copper01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_M.T_Castle_Torch_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_N.T_Castle_Torch_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Metal_TorchBronze01SNOW",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Metal_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Metal_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo2 Intensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "CD6A6E3E-4313396F-D2E6B9B2-FC7D7078"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "04DF1D50-4274C507-3E50EBA9-35005222"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "3B8D2A2F-41CB8A1D-79B57DA6-BCCD2EAC"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "6F391028-49A7E5ED-C4631589-A7DE079C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Copper01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Copper01_A"
+          },
+          "ExpressionGUID": "3D1CDCAD-4519BD00-52858688-74A99853"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Copper01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Copper01_N"
+          },
+          "ExpressionGUID": "A060AA1D-485A0C61-2CE0F888-A6FD1184"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Copper01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Copper01_N"
+          },
+          "ExpressionGUID": "C2D59749-4AB13B4A-C353A6BE-2C6DBEA8"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Torch_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_M"
+          },
+          "ExpressionGUID": "F376B026-4BFBFD02-C8504885-14EF5529"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Torch_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_N"
+          },
+          "ExpressionGUID": "450E4073-4EA7F478-F4730A91-CAC1FBEE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 3.0,
+            "B": 3.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4529DE77-4936D524-7E51F586-999A18F2"
+        }
+      ]
+    }
+  }
+}

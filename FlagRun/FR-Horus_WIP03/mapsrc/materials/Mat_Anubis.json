@@ -1,0 +1,119 @@
+{
+  "name": "Mat_Anubis",
+  "target": "/Game/Substance/Anubis/Materials/Mat_Anubis",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Substance/Anubis/Materials/MASTER_MATERIAL_AO.MASTER_MATERIAL_AO",
+    "/Game/Substance/Anubis/Materials/MASTER_MATERIAL_Base_Color.MASTER_MATERIAL_Base_Color",
+    "/Game/Substance/Anubis/Materials/MASTER_MATERIAL_Metallic.MASTER_MATERIAL_Metallic",
+    "/Game/Substance/Anubis/Materials/MASTER_MATERIAL_Normal.MASTER_MATERIAL_Normal",
+    "/Game/Substance/Anubis/Materials/MASTER_MATERIAL_Roughness.MASTER_MATERIAL_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_Anubis",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Anubis:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Anubis/Materials/Mat_Anubis.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Anubis:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Anubis/Materials/Mat_Anubis.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Anubis:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Anubis/Materials/Mat_Anubis.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Anubis:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Anubis/Materials/Mat_Anubis.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_Anubis:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Anubis/Materials/Mat_Anubis.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56EBE8CB-423DF90F-96878E8A-B9C8DCCA"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "name": "MI_ASDF_Pipes_Metal",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Mtl/MI_ASDF_Pipes_Metal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01.T_Liandri_PipeB_M_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01.T_Liandri_PipeB_N_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D.T_Metal_colorfloor01_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N.T_Metal_Gray_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF_Pipes_Metal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint01 Normal/Roughness Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "85DF6C08-4F4D8154-D14FCC98-33EDEA53"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "78A0E063-48048F99-878268BE-D7E93F5F"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Min",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "C06ADCC6-468EB80F-0C0FABB4-F044121D"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeB_N_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeB_M_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        },
+        {
+          "ParameterName": "Paint01Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_colorfloor01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D"
+          },
+          "ExpressionGUID": "8875A2AF-41286F5C-CF77FC86-9DCF01C2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.3663,
+            "G": 0.3589,
+            "B": 0.37,
+            "A": 0.85,
+            "Hex": "D9A3A2A4"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

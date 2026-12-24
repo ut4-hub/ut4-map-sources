@@ -1,0 +1,80 @@
+{
+  "name": "Palm_bark_Mat",
+  "target": "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Palm_bark_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Textures/Palm_bark.Palm_bark",
+    "/Game/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Textures/Palm_bark_nmp.Palm_bark_nmp"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Palm_bark_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_27",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_96",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_bark_Mat:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Palm_bark_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Palm_bark_Mat:MaterialExpressionTextureSample_96'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MyContent/UE4Assets/AncientRuins/Nature/Materials/Palm_bark_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3B18427C-40DAF754-B874BD97-CA65BC94"
+    }
+  }
+}

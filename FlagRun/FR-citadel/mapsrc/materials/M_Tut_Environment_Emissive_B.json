@@ -1,0 +1,89 @@
+{
+  "name": "M_Tut_Environment_Emissive_B",
+  "target": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Emissive_B",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tut_Environment_Emissive_B",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Tut_Environment_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Tut_Environment_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "EmissiveMultiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A32B09D9-4D6C90BA-75EDFBAF-FEC245B0"
+        },
+        {
+          "ParameterName": "GlowMultiply",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "92362B56-40E337F9-BCC1FDBA-0852E8BB"
+        },
+        {
+          "ParameterName": "GlowPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FF9960C8-4F2FEE9E-30CD71AA-F9589F27"
+        },
+        {
+          "ParameterName": "GlowScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5369670A-4D8708C3-4B67D7AD-3DB58A70"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorBG",
+          "ParameterValue": {
+            "R": 0.28,
+            "G": 0.258824,
+            "B": 0.233399,
+            "A": 1.0,
+            "Hex": "908B85"
+          },
+          "ExpressionGUID": "28058905-4609DFCA-FDA6B2BF-BF6FB457"
+        },
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        },
+        {
+          "ParameterName": "ColorGlow",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "9946220C-46EA89AD-A1F86C9F-F045F8E3"
+        }
+      ]
+    }
+  }
+}

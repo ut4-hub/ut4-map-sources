@@ -1,0 +1,99 @@
+{
+  "name": "Needle_Mat",
+  "target": "/Game/Desert_Environment/Materials/Needle_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Desert_Environment/Textures/Needle_d.Needle_d",
+    "/Game/Desert_Environment/Textures/Needle_n.Needle_n",
+    "/Game/Desert_Environment/Textures/noise.noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Needle_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "OpacityMaskClipValue": 0.5,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Needle_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Desert_Environment/Materials/Needle_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Needle_Mat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Desert_Environment/Materials/Needle_Mat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Needle_Mat:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Desert_Environment/Materials/Needle_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Needle_Mat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Desert_Environment/Materials/Needle_Mat.4"
+        }
+      ],
+      "StateId": "09FA9C37-4583A488-123E8888-99177260"
+    }
+  }
+}

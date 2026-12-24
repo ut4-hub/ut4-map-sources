@@ -1,0 +1,100 @@
+{
+  "name": "M_CherryBlossom",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_CherryBlossom",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/Flowers0196_11_M_pink3.Flowers0196_11_M_pink3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CherryBlossom",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CherryBlossom:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_CherryBlossom.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CherryBlossom:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_CherryBlossom.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CherryBlossom:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_CherryBlossom.1"
+        }
+      ],
+      "StateId": "A8A0FC6B-4562ABB8-58A06DB1-AFDAE099"
+    }
+  }
+}

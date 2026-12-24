@@ -1,0 +1,110 @@
+{
+  "name": "MI_Chill_Statues_GuardianScar2",
+  "target": "/Game/tidu/Hornwood04/Materials/MI_Chill_Statues_GuardianScar2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_GuardianScar_M.T_Chill_Statue_GuardianScar_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_GuardianScar_N.T_Chill_Statue_GuardianScar_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss02_A.T_Ground_Moss02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss02_N.T_Ground_Moss02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Statues_GuardianScar2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Statues_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Statues/M_Chill_Statues_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "3C77D5A9-4D3FDBFC-967DEFB1-C000FFBA"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "4DB4D719-4C34C956-D504F48A-F470941C"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "B85CE698-4415DF60-6148EB92-BD635574"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "C6B78966-47A9FE45-1EC7A699-C01E5F59"
+        },
+        {
+          "ParameterName": "SnowTiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "B51A5933-4656AFBE-6C42A1A3-F263450C"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 5.459464,
+          "ExpressionGUID": "C7DF072E-42B69B0A-1186C6A6-86F58F7C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_Statue_GuardianScar_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_GuardianScar_M.0"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_Statue_GuardianScar_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/Statues/T_Chill_Statue_GuardianScar_N.0"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        },
+        {
+          "ParameterName": "Snow1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground_Moss02_A'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss02_A.0"
+          },
+          "ExpressionGUID": "AB9042D7-46AB0FCA-0E7F6297-9751CEC1"
+        },
+        {
+          "ParameterName": "SnowNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground_Moss02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss02_N.0"
+          },
+          "ExpressionGUID": "9C209AE7-4E32B768-31D1C69C-84CBB0C3"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo1Tint",
+          "ParameterValue": {
+            "R": 0.062876,
+            "G": 0.090714,
+            "B": 0.058553,
+            "A": 1.0,
+            "Hex": "475544"
+          },
+          "ExpressionGUID": "B11CB222-40E9345B-67210C94-690E496A"
+        }
+      ]
+    }
+  }
+}

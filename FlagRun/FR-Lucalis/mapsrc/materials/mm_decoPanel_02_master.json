@@ -1,0 +1,121 @@
+{
+  "name": "mm_decoPanel_02_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_deco_panel_02.mm_deco_panel_02",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_deco_panel_02_grayscale.mm_deco_panel_02_grayscale",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_deco_panel_02_normal.mm_deco_panel_02_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_decoPanel_02_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_decoPanel_02_master:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_decoPanel_02_master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_decoPanel_02_master:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_decoPanel_02_master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_decoPanel_02_master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'mm_decoPanel_02_master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_decoPanel_02_master:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_decoPanel_02_master:MaterialExpressionStaticComponentMaskParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/decoPanels/mm_decoPanel_02_master.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A9E6E975-4E5F10CF-1925028A-A7097E86"
+    }
+  }
+}

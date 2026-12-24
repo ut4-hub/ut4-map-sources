@@ -1,0 +1,115 @@
+{
+  "name": "M_Decal_Detail_2_Rk",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Rock_Detail_3_Color.T_Decal_Rock_Detail_3_Color",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Rock_Detail_3_N.T_Decal_Rock_Detail_3_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock03_A.T_Rock03_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Detail_2_Rk",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Detail_2_Rk:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Detail_2_Rk:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Detail_2_Rk:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Detail_2_Rk:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Detail_2_Rk:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Detail_2_Rk:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Detail_2_Rk.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5593827E-4E3787DF-B8723685-27F33FF8"
+    }
+  }
+}

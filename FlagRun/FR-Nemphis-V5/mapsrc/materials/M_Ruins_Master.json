@@ -1,0 +1,146 @@
+{
+  "name": "M_Ruins_Master",
+  "target": "/Game/VehiculeGame/Assets/Materials/M_Ruins_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_Broken_D.T_CraggyWall_Broken_D",
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_Broken_N.T_CraggyWall_Broken_N",
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_S.T_CraggyWall_S",
+    "/Game/VehiculeGame/Assets/Texture/T_CraggyWall_Stucco_N.T_CraggyWall_Stucco_N",
+    "/Game/VehiculeGame/Assets/Texture/T_Sand_D.T_Sand_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Ruins_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ruins_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ruins_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ruins_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ruins_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ruins_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ruins_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ruins_Master:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ruins_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ruins_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Ruins_Master:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ruins_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ruins_Master:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ruins_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ruins_Master:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/VehiculeGame/Assets/Materials/M_Ruins_Master.14"
+        },
+        null,
+        null
+      ],
+      "StateId": "4A262423-4E881D5C-DDE06EBB-BAA987A2"
+    }
+  }
+}

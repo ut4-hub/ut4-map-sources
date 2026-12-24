@@ -1,0 +1,46 @@
+{
+  "name": "MI_Chill_MetalBoard_SNOW",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/MI_Chill_MetalBoard_SNOW",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Metal/T_Castle_Metal_Boards02_M.T_Castle_Metal_Boards02_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Metal/T_Castle_Metal_Boards02_N.T_Castle_Metal_Boards02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_MetalBoard_SNOW",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Metal_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Metal_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Metal_Boards02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Metal/T_Castle_Metal_Boards02_M"
+          },
+          "ExpressionGUID": "F376B026-4BFBFD02-C8504885-14EF5529"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Metal_Boards02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Metal/T_Castle_Metal_Boards02_N"
+          },
+          "ExpressionGUID": "450E4073-4EA7F478-F4730A91-CAC1FBEE"
+        }
+      ]
+    }
+  }
+}

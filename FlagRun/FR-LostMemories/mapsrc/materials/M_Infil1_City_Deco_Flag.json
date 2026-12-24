@@ -1,0 +1,155 @@
+{
+  "name": "M_Infil1_City_Deco_Flag",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Texture/T_Infil1_City_Deco_Flag_N.T_Infil1_City_Deco_Flag_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Noise/TilingNoise14.TilingNoise14"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_City_Deco_Flag",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Infil1_City_Deco_Flag:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Deco_Flag:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Infil1_City_Deco_Flag:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Infil1_City_Deco_Flag:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Infil1_City_Deco_Flag:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Material/M_Infil1_City_Deco_Flag.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0D14EDBF-4C83BCF2-0914E7B1-5CFCA7E5"
+    }
+  }
+}

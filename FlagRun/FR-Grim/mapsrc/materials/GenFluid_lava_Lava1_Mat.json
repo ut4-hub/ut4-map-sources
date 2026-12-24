@@ -1,0 +1,59 @@
+{
+  "name": "GenFluid_lava_Lava1_Mat",
+  "target": "/Game/textures/GenFluid_lava_Lava1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/textures/GenFluid_lava_Lava1.GenFluid_lava_Lava1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenFluid_lava_Lava1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenFluid_lava_Lava1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/textures/GenFluid_lava_Lava1_Mat.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DB09A85E-4D69BD61-09E9848C-4414132D"
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "name": "M_Rock_Spike02_DarkCoalSNOW",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Rock_Spike02_DarkCoalSNOW",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/T_Base_Dirt_Fine.T_Base_Dirt_Fine",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/T_Base_Dirt_Fine_N.T_Base_Dirt_Fine_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Spike02_M.T_Rock_Spike02_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Spike02_N.T_Rock_Spike02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone07_A.T_Stone07_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone07_N.T_Stone07_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_A.T_Stone09_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_N.T_Stone09_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rock_Spike02_DarkCoalSNOW",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Rock_Coal_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Rock_Coal_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 1.25,
+          "ExpressionGUID": "B12E080D-49F91813-0E20D09D-28165FD0"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "C3BABD56-466E8641-4422A9A2-EAEEB0EA"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "3C77D5A9-4D3FDBFC-967DEFB1-C000FFBA"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 0.850061,
+          "ExpressionGUID": "64073C7F-4A330E7F-CB4D9A89-6009D783"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "F772ABFF-46933046-D5BD078D-91BBFB0D"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "4DB4D719-4C34C956-D504F48A-F470941C"
+        },
+        {
+          "ParameterName": "AlbedoDesaturation",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "7A1A4B6E-40FB72BD-D9466F9F-B1E3AB55"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "B85CE698-4415DF60-6148EB92-BD635574"
+        },
+        {
+          "ParameterName": "CavityPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BC83A751-4A2EAB5E-F3BD76BC-2A20BE52"
+        },
+        {
+          "ParameterName": "Dirt RoughnessMax",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "BFFA6B6E-4B89766A-EE35E880-99AACE77"
+        },
+        {
+          "ParameterName": "Dirt RoughnessMin",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "6690A5A6-4A9FD713-51825596-F203F57B"
+        },
+        {
+          "ParameterName": "DirtTiling",
+          "ParameterValue": 4.028767,
+          "ExpressionGUID": "B51A5933-4656AFBE-6C42A1A3-F263450C"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "C6B78966-47A9FE45-1EC7A699-C01E5F59"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 6.075393,
+          "ExpressionGUID": "C7DF072E-42B69B0A-1186C6A6-86F58F7C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone09_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_A"
+          },
+          "ExpressionGUID": "B98D8D37-4C554BE3-F3A418AA-5778A4DE"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone07_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone07_A"
+          },
+          "ExpressionGUID": "9D087431-48780772-D35AADA8-E64F6B58"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone09_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_N"
+          },
+          "ExpressionGUID": "855F34A2-48CAD1C9-AC4528A9-1C9C7291"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone07_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone07_N"
+          },
+          "ExpressionGUID": "B78FEB75-4661D488-EE326AB0-A89FD77D"
+        },
+        {
+          "ParameterName": "DirtAlbedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Dirt_Fine'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/T_Base_Dirt_Fine"
+          },
+          "ExpressionGUID": "50522E11-40198EB1-9AE66885-535A9053"
+        },
+        {
+          "ParameterName": "DirtNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Dirt_Fine_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/T_Base_Dirt_Fine_N"
+          },
+          "ExpressionGUID": "9C209AE7-4E32B768-31D1C69C-84CBB0C3"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Spike02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Spike02_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_Spike02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Spike02_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CavityTint",
+          "ParameterValue": {
+            "R": 0.485,
+            "G": 0.485,
+            "B": 0.485,
+            "A": 1.0,
+            "Hex": "B9B9B9"
+          },
+          "ExpressionGUID": "1F5D7ACA-4C0EF517-03F6F1B5-C221C0E3"
+        },
+        {
+          "ParameterName": "Dirt Fresnel Power",
+          "ParameterValue": {
+            "R": 0.86,
+            "G": 0.910966,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "EFF5FF"
+          },
+          "ExpressionGUID": "059E54B8-47279D36-780F81B2-4625B945"
+        },
+        {
+          "ParameterName": "Dirt Tint",
+          "ParameterValue": {
+            "R": 1.77,
+            "G": 2.254121,
+            "B": 3.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "8A8A3FBB-4FFA7E27-CA9A7096-3F5517F3"
+        },
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.78,
+            "G": 0.78,
+            "B": 0.78,
+            "A": 1.0,
+            "Hex": "E5E5E5"
+          },
+          "ExpressionGUID": "04E94FBC-46DE7F0E-0CEA6AA4-B90EFA98"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "90A0D2CF-4EA0FC54-74AD24A1-0DE9A675"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.04,
+            "G": 0.039553,
+            "B": 0.0374,
+            "A": 1.0,
+            "Hex": "383836"
+          },
+          "ExpressionGUID": "37FAA8E3-47D0741A-63B03AA6-D24B5010"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.115,
+            "G": 0.114575,
+            "B": 0.11385,
+            "A": 1.0,
+            "Hex": "5F5F5F"
+          },
+          "ExpressionGUID": "10734978-499E2450-0EF2D5B2-407A259E"
+        }
+      ]
+    }
+  }
+}

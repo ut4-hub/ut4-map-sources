@@ -1,0 +1,198 @@
+{
+  "name": "M_GroundFog",
+  "target": "/Game/RestrictedAssets/Environments/Skies/M_GroundFog",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GroundFog",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 800,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GroundFog:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GroundFog:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GroundFog:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GroundFog:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundFog:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_GroundFog.15"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "9C83D4D5-494AC4D9-5CC603AD-E710ECDB"
+    }
+  }
+}

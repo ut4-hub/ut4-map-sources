@@ -1,0 +1,103 @@
+{
+  "name": "mm_concrete_dirty2_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_01.mm_concrete_dirty2_01",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_01_normal.mm_concrete_dirty2_01_normal",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_01_rough.mm_concrete_dirty2_01_rough"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_concrete_dirty2_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_concrete_dirty2_master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_concrete_dirty2_master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_concrete_dirty2_master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_dirty2_master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_dirty2_master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_concrete_dirty2_master:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_concrete_dirty2_master:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty2_master.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "910F4499-48EBB15E-4FCF9A99-6BB4B225"
+    }
+  }
+}

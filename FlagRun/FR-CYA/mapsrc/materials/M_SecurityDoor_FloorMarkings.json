@@ -1,0 +1,60 @@
+{
+  "name": "M_SecurityDoor_FloorMarkings",
+  "target": "/Game/PLME4/M_SecurityDoor_FloorMarkings",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/PLME4/securitydoor_floormarking.securitydoor_floormarking"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SecurityDoor_FloorMarkings",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SecurityDoor_FloorMarkings:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_SecurityDoor_FloorMarkings.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SecurityDoor_FloorMarkings:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_SecurityDoor_FloorMarkings.2"
+        }
+      ],
+      "StateId": "F273094C-4E966E52-48CE46A3-03D11D33"
+    }
+  }
+}

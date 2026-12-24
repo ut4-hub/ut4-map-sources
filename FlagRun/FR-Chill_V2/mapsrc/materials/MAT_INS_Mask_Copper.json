@@ -1,0 +1,69 @@
+{
+  "name": "MAT_INS_Mask_Copper",
+  "target": "/Game/Mogno/Cosmetics/RoschachMask/MAT_INS_Mask_Copper",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_CopperWorn_BaseColor.RoschachMask_CopperWorn_BaseColor",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_CopperWorn_Normal.RoschachMask_CopperWorn_Normal",
+    "/Game/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_CopperWorn_OcclusionRoughnessMetallic.RoschachMask_CopperWorn_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAT_INS_Mask_Copper",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_MAS_Mask'",
+        "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/MAT_MAS_Mask.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metalness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DF168665-4550E53F-F6363DBB-C14D5337"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 0.596331,
+          "ExpressionGUID": "D2706BDF-406639D1-D9B52DA4-222633E0"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 9.67694,
+          "ExpressionGUID": "D0B8E4C3-478CD82B-59D262A4-3B6606CE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RoschachMask_CopperWorn_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_CopperWorn_BaseColor.0"
+          },
+          "ExpressionGUID": "5F90573A-493E19E7-ABC5DEA0-5392AC2D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RoschachMask_CopperWorn_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_CopperWorn_Normal.0"
+          },
+          "ExpressionGUID": "C97F993B-4D19EC3B-F57BA5BD-3F507953"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RoschachMask_CopperWorn_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/RoschachMask/Tex/RoschachMask_CopperWorn_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "7D84A608-4984A009-8CAF9EBE-26854D14"
+        }
+      ]
+    }
+  }
+}

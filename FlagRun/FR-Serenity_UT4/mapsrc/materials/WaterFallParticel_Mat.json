@@ -1,0 +1,104 @@
+{
+  "name": "WaterFallParticel_Mat",
+  "target": "/Game/Effects/Environment/Materials/WaterFallParticel_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Environment/Textures/WaterFallParticle.WaterFallParticle"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WaterFallParticel_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterFallParticel_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterFallParticel_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterFallParticel_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterFallParticel_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WaterFallParticel_Mat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterFallParticel_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterFallParticel_Mat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterFallParticel_Mat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Environment/Materials/WaterFallParticel_Mat.4"
+        }
+      ],
+      "StateId": "EB0A20DC-4DBE7FF2-E01BE4AB-C9A26DD7"
+    }
+  }
+}

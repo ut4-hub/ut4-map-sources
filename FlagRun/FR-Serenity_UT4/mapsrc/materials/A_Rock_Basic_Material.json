@@ -1,0 +1,129 @@
+{
+  "name": "A_Rock_Basic_Material",
+  "target": "/Game/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-Serenity-UT3/T_UN_Rock_BSP_Rock09_D.T_UN_Rock_BSP_Rock09_D",
+    "/Game/Converted/CTF-Serenity-UT3/T_UN_Rock_BSP_Rock09_N.T_UN_Rock_BSP_Rock09_N",
+    "/Game/madandy/Textures/GameBasics_Normals_2.GameBasics_Normals_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "A_Rock_Basic_Material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Rock_Basic_Material:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Rock_Basic_Material:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Rock_Basic_Material:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Rock_Basic_Material:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'A_Rock_Basic_Material:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Rock_Basic_Material:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Rock_Basic_Material:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Rock_Basic_Material:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'A_Rock_Basic_Material:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Serenity-UT3/A_Rock_Basic_Material.6"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7F3E82C9-4C0B1353-C6444AAD-B27B5E81"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Environment_Glass_Green_Pane2",
+  "target": "/Game/Mars/Environment_Glass_Green_Pane2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011Mask.DS360_011Mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Environment_Glass_Green_Pane2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Environment_Glass_Master'",
+        "ObjectPath": "UnrealTournament/Content/Mars/Environment_Glass_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AmbientCubemapScale",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "79D15EAC-4FBFE6DF-B97E2CA8-C47D2E1A"
+        },
+        {
+          "ParameterName": "GlassOpacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "9DF65B48-4F8686B6-9BF48985-9F15EC25"
+        },
+        {
+          "ParameterName": "GlassThickness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4E06B3DF-448D40A6-B07A47AF-74BABBB9"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C31F1F23-4E0D418A-DBC9E68B-82436337"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "LevelCubemap",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DS360_011Mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Skies/DS360_011Mask"
+          },
+          "ExpressionGUID": "6FA1A15D-44189F4E-DF6367A9-1F0237A4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlassColor",
+          "ParameterValue": {
+            "R": 0.045,
+            "G": 0.029398,
+            "B": 0.002901,
+            "A": 1.0,
+            "Hex": "3C3009"
+          },
+          "ExpressionGUID": "5525A8B4-4CA55D95-33CF57B0-62ED49AB"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  }
+}

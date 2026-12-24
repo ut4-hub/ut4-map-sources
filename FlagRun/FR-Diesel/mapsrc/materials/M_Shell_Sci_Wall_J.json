@@ -1,0 +1,62 @@
+{
+  "name": "M_Shell_Sci_Wall_J",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_Sci_Wall_J",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Sci_Wall_J",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Sci_Wall_G'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_Sci_Wall_G"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness A",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C32525F8-4B7F52E6-8D25E1B8-A7F0B305"
+        },
+        {
+          "ParameterName": "Roughness B",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "B75EF6F4-41ADCDA8-48F9929E-75C08DCD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.0615,
+            "G": 0.075,
+            "B": 0.073171,
+            "A": 1.0,
+            "Hex": "464D4C"
+          },
+          "ExpressionGUID": "18CF4BFA-4319FC54-8A6685A8-0A4EBC53"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.075,
+            "G": 0.075,
+            "B": 0.075,
+            "A": 1.0,
+            "Hex": "4D4D4D"
+          },
+          "ExpressionGUID": "DEB0131F-425121A6-A1C6FD83-FFC92B55"
+        }
+      ]
+    }
+  }
+}

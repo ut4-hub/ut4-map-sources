@@ -1,0 +1,94 @@
+{
+  "name": "M_Poster_Trim",
+  "target": "/Game/Assets/Materials/M_Poster_Trim",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_Metal_Painted01_D.T_Metal_Painted01_D",
+    "/Game/Assets/Textures/T_WaterTextures_M.T_WaterTextures_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Poster_Trim",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Poster_Trim:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Poster_Trim.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Poster_Trim:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Poster_Trim.2"
+        },
+        null
+      ],
+      "StateId": "4B4F2BBD-4E45EF36-12892E9E-EF178BDC"
+    }
+  }
+}

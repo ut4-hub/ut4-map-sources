@@ -1,0 +1,100 @@
+{
+  "name": "MI_ASDF_lightMetalWallPanels3",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Misc/MI_ASDF_lightMetalWallPanels3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Disc_M.T_Liandri_Disc_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Disc_N.T_Liandri_Disc_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF_lightMetalWallPanels3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CE2ED416-4EE60FD1-182AFBA7-97B3846D"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "851CF543-45992692-878F7F83-DF2B8FB8"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Disc_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Disc_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Disc_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Disc_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.802423,
+            "B": 0.46,
+            "A": 1.0,
+            "Hex": "FFE8B5"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.116811,
+            "B": 0.0903,
+            "A": 1.0,
+            "Hex": "686055"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.73,
+            "G": 0.690136,
+            "B": 0.6205,
+            "A": 1.0,
+            "Hex": "DED9CF"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  }
+}

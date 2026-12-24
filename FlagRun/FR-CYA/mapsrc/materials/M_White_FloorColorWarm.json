@@ -1,0 +1,107 @@
+{
+  "name": "M_White_FloorColorWarm",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_White_FloorColorWarm",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk_N.Untitled2_rk_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D.T_Metal_colorfloor01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_White_FloorColorWarm",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_White_MetalMASTER_rk'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_White_MetalMASTER_rk"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0F1C60BE-47F2A6CA-F7183DB5-9A69BD88"
+        },
+        {
+          "ParameterName": "GrimeEdge Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "10861A6C-43AC83FF-FE9A2696-C753AEC4"
+        },
+        {
+          "ParameterName": "Main Roughness Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C2A4B3D1-4BC21708-61349B85-BC6FA9EF"
+        },
+        {
+          "ParameterName": "Main Roughness Tiling",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "F6E6FD14-47EFDFA0-61DA2CB0-2A0B59F4"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7F69BE42-49F16740-FF7C1999-3245B533"
+        },
+        {
+          "ParameterName": "Roughness MAX",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "B5D148DD-4DEA0358-9A6CD8A9-25E1D104"
+        },
+        {
+          "ParameterName": "Roughness MIN",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "86226FC4-45F92107-770C18A5-1EB41E5A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "2nd Diffuse",
+          "ParameterValue": null,
+          "ExpressionGUID": "11E109AC-41CC87B7-53900989-DBE7A6D3"
+        },
+        {
+          "ParameterName": "Diffue Main",
+          "ParameterValue": null,
+          "ExpressionGUID": "C3D52D91-4A977933-AE4DF485-4B57AD9B"
+        },
+        {
+          "ParameterName": "Main Rough Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_colorfloor01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D"
+          },
+          "ExpressionGUID": "327E4CDA-41AADA56-597DDDB0-46D582A3"
+        },
+        {
+          "ParameterName": "Normal Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Untitled2_rk_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk_N"
+          },
+          "ExpressionGUID": "5AE9AAEC-4D1AE7A0-F4AA9EAD-DC3F246F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "9A4A7962-46E7015F-994127A6-2BFD82B6"
+        }
+      ]
+    }
+  }
+}

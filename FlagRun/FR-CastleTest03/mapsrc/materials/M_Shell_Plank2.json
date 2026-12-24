@@ -1,0 +1,101 @@
+{
+  "name": "M_Shell_Plank2",
+  "target": "/Game/tidu/FR_CastleTest01/M_Shell_Plank2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_planks_mask.shell_planks_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Plank2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Plank2:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Plank2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Plank2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Plank2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Plank2:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Plank2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Plank2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Plank2.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Plank2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR_CastleTest01/M_Shell_Plank2.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "9AEC343B-4175B888-D2DDD588-DFE2871F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SeedGlow'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/MF_SeedGlow"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "D6E68120-453BE8F9-382B3ABD-DA07F7B0",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_Seed'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/MPC_Seed"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "384E36B8-4B77D8C7-7FF15C87-BF996329"
+    }
+  }
+}

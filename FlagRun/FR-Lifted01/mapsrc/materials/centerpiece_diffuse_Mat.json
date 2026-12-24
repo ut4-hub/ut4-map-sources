@@ -1,0 +1,65 @@
+{
+  "name": "centerpiece_diffuse_Mat",
+  "target": "/Game/tidu/Lifted/centerpiece_diffuse_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Global/Weapon_Skins/Tile_Textures/Patterns/T_TechLine.T_TechLine",
+    "/Game/tidu/Lifted/centerpiece_diffuse.centerpiece_diffuse"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "centerpiece_diffuse_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'centerpiece_diffuse_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/centerpiece_diffuse_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'centerpiece_diffuse_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/Lifted/centerpiece_diffuse_Mat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "452561CD-4E3C4A64-F8C14ABA-8B7C6416"
+    }
+  }
+}

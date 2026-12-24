@@ -1,0 +1,72 @@
+{
+  "name": "M_Skaarji_Head_Faction2",
+  "target": "/Game/RestrictedAssets/Character/Skaarji/Materials/M_Skaarji_Head_Faction2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Skaarji_Head_Faction2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Skaarji_Head'",
+        "ObjectPath": "/Game/RestrictedAssets/Character/Skaarji/Materials/M_Skaarji_Head"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "TeamSelect",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E30D54D2-46925DEC-FC363D94-6E510FED"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Head Texture",
+          "ParameterValue": null,
+          "ExpressionGUID": "AC1F9261-49F93A05-9C0B3FA0-59B05B71"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Solo Distance Color",
+          "ParameterValue": {
+            "R": 0.8,
+            "G": 0.8,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "E8E8E8"
+          },
+          "ExpressionGUID": "C94F4E4E-46F049EB-736606AF-97FD2E90"
+        },
+        {
+          "ParameterName": "Blue Team HeadColor",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.01,
+            "A": 1.0,
+            "Hex": "000019"
+          },
+          "ExpressionGUID": "83F11940-4FF4B513-4AF9F2AD-2978CAC9"
+        },
+        {
+          "ParameterName": "Red Team HeadColor",
+          "ParameterValue": {
+            "R": 0.01,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "190000"
+          },
+          "ExpressionGUID": "7BB9F4EE-4AB167E7-E090FABC-A9C0E6BA"
+        }
+      ]
+    }
+  }
+}

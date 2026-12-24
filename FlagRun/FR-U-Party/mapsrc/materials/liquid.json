@@ -1,0 +1,66 @@
+{
+  "name": "liquid",
+  "target": "/Game/GSC/Materials/liquid",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "liquid",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'liquid:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/liquid.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "869CE527-4B737535-82C419A5-A561C187",
+          "Function": {
+            "ObjectName": "MaterialFunction'RGBLerp'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Materials/Functions/RGBLerp.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "739C6ED4-48DC4D9A-0CFB8E95-99ADEE14"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": "M_Tech_Hex_Tile",
+  "target": "/Game/Materials/M_Tech_Hex_Tile",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Textures/T_Tech_Hex_Tile_M.T_Tech_Hex_Tile_M",
+    "/Game/Textures/T_Tech_Hex_Tile_N.T_Tech_Hex_Tile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tech_Hex_Tile",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_42",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": 208,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tech_Hex_Tile:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Tech_Hex_Tile.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Tech_Hex_Tile.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Tech_Hex_Tile.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Tech_Hex_Tile.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tech_Hex_Tile:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Tech_Hex_Tile.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tech_Hex_Tile:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Materials/M_Tech_Hex_Tile.6"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "54069727-456D0C81-1EAE5787-C7C7BCB7"
+    }
+  }
+}

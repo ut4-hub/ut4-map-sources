@@ -1,0 +1,139 @@
+{
+  "name": "Proc_RK_Rock_UT_FortAlien",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/Proc_RK_Rock_UT_FortAlien",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color.RockTileTemp_Base_Color",
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal.RockTileTemp_Normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_A.T_Castle_Stone_01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone02_N.T_Stone02_N",
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_UT/T_Rock_UP_H.T_Rock_UP_H",
+    "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_UT/T_Rock_UP_N.T_Rock_UP_N",
+    "/Game/RestrictedAssets/Materials/Gradient_4.Gradient_4",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_3_Base_Color.RockTileTemp_3_Base_Color",
+    "/Game/RestrictedAssets/Materials/RockTileTemp_3_Normal.RockTileTemp_3_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Proc_RK_Rock_UT_FortAlien",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PM_ProcRocks'",
+        "ObjectPath": "/Game/RestrictedAssets/Materials/PM_ProcRocks"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Gradient Max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "85F15625-4860AA93-6CD4D7B4-D4AAA8A9"
+        },
+        {
+          "ParameterName": "Gradient Min",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "71C4217E-460CD563-4C49A3AD-4DB47425"
+        },
+        {
+          "ParameterName": "Leak Value",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "47DD41FC-4F86F322-4969F1B2-2B8E537E"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 2.676209,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "ScaleBottBrightness",
+          "ParameterValue": 1.177048,
+          "ExpressionGUID": "0443CBEC-43CE94F0-0437088B-B234E129"
+        },
+        {
+          "ParameterName": "UV (World XY) Scale Set2",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "3BB47818-491332BB-B0777B93-00F30A51"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Actor Height Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_UP_H'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_UT/T_Rock_UP_H"
+          },
+          "ExpressionGUID": "99A3ADAC-47791F45-08F5CA8F-59F847E9"
+        },
+        {
+          "ParameterName": "Actor Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_UP_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Rocks/RK_Rock_UT/T_Rock_UP_N"
+          },
+          "ExpressionGUID": "7B0D9FC1-42080A01-D639ED84-A7ACB7D1"
+        },
+        {
+          "ParameterName": "Gradient Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gradient_4'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/Gradient_4"
+          },
+          "ExpressionGUID": "7760FC90-406EF3A7-4E74F28A-17AFE0B5"
+        },
+        {
+          "ParameterName": "D Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_3_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_3_Base_Color"
+          },
+          "ExpressionGUID": "C58B3D44-469FED3E-C4EE02A6-76139DCF"
+        },
+        {
+          "ParameterName": "D Side 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_A"
+          },
+          "ExpressionGUID": "97A22A9B-45013901-33BC08A0-3B3E0CD3"
+        },
+        {
+          "ParameterName": "D Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color"
+          },
+          "ExpressionGUID": "63E75F5A-455702A2-4B250EB1-4BFA99D8"
+        },
+        {
+          "ParameterName": "N Side",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_3_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/RockTileTemp_3_Normal"
+          },
+          "ExpressionGUID": "F40C7F22-41ECDF2B-3CBB61BD-AB640D4F"
+        },
+        {
+          "ParameterName": "N Side 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone02_N"
+          },
+          "ExpressionGUID": "26F60E5E-439DC746-4118A4A1-7E292595"
+        },
+        {
+          "ParameterName": "N Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal"
+          },
+          "ExpressionGUID": "1F333FED-4240320A-E2EEAFA8-7E95BF63"
+        }
+      ]
+    }
+  }
+}

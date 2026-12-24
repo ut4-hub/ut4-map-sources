@@ -1,0 +1,54 @@
+{
+  "name": "MA_LensFlare_Fireflies",
+  "target": "/Game/madandy/Materials/MA_LensFlare_Fireflies",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_LensFlare_Fireflies",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LensFlare_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Effects/Atmos/Flares/Materials/M_LensFlare_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness_Scale_Distant",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "A31087B1-413A66C3-BC8810A8-41D98575"
+        },
+        {
+          "ParameterName": "BrightnessDistance",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "3E5DF46A-4091F86B-EC98CDAE-456E4071"
+        },
+        {
+          "ParameterName": "DepthFadeDistance",
+          "ParameterValue": 12.0,
+          "ExpressionGUID": "81BD4F9C-4B780E73-6B41C3B7-E5F996A9"
+        },
+        {
+          "ParameterName": "FarFadeDistance",
+          "ParameterValue": 3200.0,
+          "ExpressionGUID": "40E2F112-4C43C609-0C5A1FB1-6B4DCD71"
+        },
+        {
+          "ParameterName": "FlareLerpDistance",
+          "ParameterValue": 640.0,
+          "ExpressionGUID": "DCFDF021-42B4E45A-80CBE7AA-B6DC65C4"
+        },
+        {
+          "ParameterName": "NearFadeDistance",
+          "ParameterValue": 400.0,
+          "ExpressionGUID": "80BB8645-40DC9C5D-A147C1A7-38B44B66"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "MI_WR_Glass_03",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/MI_WR_Glass_03",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WR_Glass_03",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_WR_Glass_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/WallRun/M_WR_Glass_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissiveMultiply",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A32B09D9-4D6C90BA-75EDFBAF-FEC245B0"
+        },
+        {
+          "ParameterName": "GradientMultiply",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "264E2E9F-4731AD29-7C27D191-405E6609"
+        },
+        {
+          "ParameterName": "GradientPower",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "E35762CF-4C03895E-67A774BD-D7757DA5"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F68F9C11-437B7AD5-9B0EC69E-A5070CD9"
+        },
+        {
+          "ParameterName": "WorldDetailScale",
+          "ParameterValue": 250.0,
+          "ExpressionGUID": "5E2100D8-45AE254D-741834AF-9B646CF8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorDetail",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "8959B802-4850A3E8-FBA3FA84-9AD47FC7"
+        }
+      ]
+    }
+  }
+}

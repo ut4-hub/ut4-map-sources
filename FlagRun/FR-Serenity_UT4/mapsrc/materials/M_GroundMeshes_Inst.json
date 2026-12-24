@@ -1,0 +1,106 @@
+{
+  "name": "M_GroundMeshes_Inst",
+  "target": "/Game/madandy/Materials/M_GroundMeshes_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N.T_Cave_Mud_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GroundMeshes_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GroundMeshes2'",
+        "ObjectPath": "UnrealTournament/Content/madandy/Materials/M_GroundMeshes2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness1",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "F00CDE09-4F93E2CD-2CBB9597-94E5791A"
+        },
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "Cement_R1",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "DBF8C8EC-49982D6F-2C38298B-B0408D13"
+        },
+        {
+          "ParameterName": "Cement_R2",
+          "ParameterValue": 4.874961,
+          "ExpressionGUID": "F4E8E3E8-46EC8D26-ABD87992-AADF84AD"
+        },
+        {
+          "ParameterName": "BrightnessBake",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "12061EF2-4CAD8F39-E0F7F0BB-A2C2A5EF"
+        },
+        {
+          "ParameterName": "LightmassDesaturate",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C06D911F-4F9C4030-C272CF91-1E094034"
+        },
+        {
+          "ParameterName": "HeightMapScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1F5B101C-4EA323CA-4E939A8B-6CD79A7A"
+        },
+        {
+          "ParameterName": "ScaleAll",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "697AA66C-433AF174-BF0096A2-70376DDA"
+        },
+        {
+          "ParameterName": "TileBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A1CB16EF-48D6088C-B4BF499E-AF0B540E"
+        },
+        {
+          "ParameterName": "WetSpec",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "070EE1AB-44696209-117C0E98-48C50A77"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D_Tile",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D"
+          },
+          "ExpressionGUID": "A61DD788-48EA8376-07F1A3A2-A36C0A7A"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Mud_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N"
+          },
+          "ExpressionGUID": "03600209-4664281D-9D602BBB-96117315"
+        }
+      ]
+    }
+  }
+}

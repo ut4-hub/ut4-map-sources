@@ -1,0 +1,53 @@
+{
+  "name": "CWLwater",
+  "target": "/Game/RestrictedAssets/CWL/CWLwater",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CWLwater",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Misc/M_Shell_Water"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "PanSpeed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F3876788-46218D2A-5A40848E-8E6DC500"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DepthColor",
+          "ParameterValue": {
+            "R": 0.061782,
+            "G": 1.0,
+            "B": 0.067327,
+            "A": 1.0,
+            "Hex": "46FF49"
+          },
+          "ExpressionGUID": "83CCD463-4DFFEE86-D7514CB3-0D6C0443"
+        },
+        {
+          "ParameterName": "SurfaceColorA",
+          "ParameterValue": {
+            "R": 0.0728,
+            "G": 0.13,
+            "B": 0.088755,
+            "A": 1.0,
+            "Hex": "4C6554"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "name": "M_Lamp",
+  "target": "/Game/StarterContent/Props/Materials/M_Lamp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Lamp_M.T_Lamp_M",
+    "/Game/StarterContent/Textures/T_Lamp_N.T_Lamp_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Lamp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lamp:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lamp:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lamp:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lamp:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lamp:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lamp:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_Lamp.4"
+        }
+      ],
+      "StateId": "6C93DFF8-4A0631F2-C93E7B9E-27ECACFF"
+    }
+  }
+}

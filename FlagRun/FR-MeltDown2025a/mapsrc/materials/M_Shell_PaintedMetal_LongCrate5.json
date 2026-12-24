@@ -1,0 +1,114 @@
+{
+  "name": "M_Shell_PaintedMetal_LongCrate5",
+  "target": "/Game/tidu/meltdown2/M_Shell_PaintedMetal_LongCrate5",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Metal_01_D_repurposed.T_Metal_01_D_repurposed"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_PaintedMetal_LongCrate5",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Metal_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_Metal_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Mask A Power",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "C16A523A-4BF219CC-33AE22A0-7CFC72BC"
+        },
+        {
+          "ParameterName": "Mask B Power",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "D0E972A4-42EF1633-F21147B1-E9FB0149"
+        },
+        {
+          "ParameterName": "Metallic A",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6DC5EB8B-4F8D4CC3-0F5244A8-AC6E8358"
+        },
+        {
+          "ParameterName": "Metallic B",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C66B99E9-46418603-D6EA4A88-136573F7"
+        },
+        {
+          "ParameterName": "Roughess A",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "7E093AA7-4ABA3A39-539018A9-F21EA3BE"
+        },
+        {
+          "ParameterName": "Roughness B",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C637743E-48CA79D1-1005D9B9-F615CE55"
+        },
+        {
+          "ParameterName": "Scale A",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "Scale B",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "B9560513-43A02A15-574DB580-2171473A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask A",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_D_repurposed'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_Metal_01_D_repurposed"
+          },
+          "ExpressionGUID": "4CCBA72F-4F9C2D90-6B5DF281-1F5C1535"
+        },
+        {
+          "ParameterName": "Mask B",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CloudHeight'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight"
+          },
+          "ExpressionGUID": "86DCC5A4-4FB34395-FC7D7491-44D63814"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.004361,
+            "G": 0.165,
+            "B": 0.028081,
+            "A": 1.0,
+            "Hex": "0D712E"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.055,
+            "G": 0.055,
+            "B": 0.055,
+            "A": 1.0,
+            "Hex": "424242"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

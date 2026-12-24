@@ -1,0 +1,55 @@
+{
+  "name": "MI_Boulder05a",
+  "target": "/Game/KiteDemo/Environments/Rocks/Boulder_05a/MI_Boulder05a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Rocks/Boulder_05a/T_Boulder05_D_CC_R.T_Boulder05_D_CC_R",
+    "/Game/KiteDemo/Environments/Rocks/Boulder_05a/T_Boulder05_N.T_Boulder05_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Boulder05a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Material/M_Photoscan_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "6EB9C16D-4785AA01-6E5AFE97-5D89FBD2"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "242D292A-4D533EF6-BD7B778D-AC5A4832"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Boulder05_D_CC_R'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Rocks/Boulder_05a/T_Boulder05_D_CC_R.0"
+          },
+          "ExpressionGUID": "9345D1B9-46657E09-1C581190-D7E64356"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Boulder05_N'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Rocks/Boulder_05a/T_Boulder05_N.0"
+          },
+          "ExpressionGUID": "2E44E827-45D12C60-8CA070B3-EEDFBB40"
+        }
+      ]
+    }
+  }
+}

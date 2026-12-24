@@ -1,0 +1,150 @@
+{
+  "name": "HealthBar",
+  "target": "/Game/raster/FR_Test/HealthBar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/raster/UNIVERSAL/mask_crosshair.mask_crosshair"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HealthBar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HealthBar:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HealthBar:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HealthBar:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HealthBar:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/FR_Test/HealthBar.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "184869DE-4D79C1F0-5D0CFCB7-50108FFD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedUVs"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "41CDE377-4A9980A1-356939AE-058F9AD8",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenResolution'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/ScreenResolution"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "58F82E2E-43D6E158-41DC8BBD-971E9A4E"
+    }
+  }
+}

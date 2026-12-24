@@ -1,0 +1,145 @@
+{
+  "name": "M_PowerUp_Base_test",
+  "target": "/Game/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Pickups/PowerUps/T_Pickups_Base_Powerup_D.T_Pickups_Base_Powerup_D",
+    "/Game/RestrictedAssets/Proto/UT3_Pickups/PowerUps/T_Pickups_Base_Powerup_Maskx3.T_Pickups_Base_Powerup_Maskx3",
+    "/Game/RestrictedAssets/Proto/UT3_Pickups/PowerUps/T_Pickups_Base_Powerup_N.T_Pickups_Base_Powerup_N",
+    "/Game/RestrictedAssets/Weapons/Weapon_Base_Effects/Textures/T_hologram_01b.T_hologram_01b",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_plasma_01.T_tilling_plasma_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PowerUp_Base_test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_48",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_50",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_77",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PowerUp_Base_test:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PowerUp_Base_test:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PowerUp_Base_test:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PowerUp_Base_test:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PowerUp_Base_test:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PowerUp_Base_test:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Effects/Materials/M_PowerUp_Base_test.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2F818656-4439F624-DF44EC9F-3EC0A2A7"
+    }
+  }
+}

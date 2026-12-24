@@ -1,0 +1,83 @@
+{
+  "name": "BlackHOle",
+  "target": "/Game/GSC/Materials/BlackHOle",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "BlackHOle",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 688,
+      "EditorY": 224,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BlackHOle:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/BlackHOle.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BlackHOle:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/BlackHOle.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BlackHOle:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/BlackHOle.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BlackHOle:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/BlackHOle.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'BlackHOle:MaterialExpressionCollectionParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/BlackHOle.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "F46D5249-46524F6E-F395278A-F4FA763D",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'Hue'",
+            "ObjectPath": "UnrealTournament/Content/GSC/Materials/Hue.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A288BF8A-4EF3FF8D-2D2ECA9C-DF40D2B1"
+    }
+  }
+}

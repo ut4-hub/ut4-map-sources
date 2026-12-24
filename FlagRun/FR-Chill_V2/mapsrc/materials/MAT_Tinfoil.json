@@ -1,0 +1,123 @@
+{
+  "name": "MAT_Tinfoil",
+  "target": "/Game/Mogno/Cosmetics/Tinfoil_Hat/MAT_Tinfoil",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Cosmetics/Tinfoil_Hat/69_crumpled_aluminium_foil_paper_texture-seamless_normal.69_crumpled_aluminium_foil_paper_texture-seamless_normal",
+    "/Game/Mogno/Cosmetics/Tinfoil_Hat/stockfresh_id254510_0f7312.stockfresh_id254510_0f7312"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Tinfoil",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EditorX": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Tinfoil:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Tinfoil_Hat/MAT_Tinfoil.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Tinfoil:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Tinfoil_Hat/MAT_Tinfoil.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Tinfoil:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Cosmetics/Tinfoil_Hat/MAT_Tinfoil.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FA2CF75-4BC9EF9C-81DE93BC-223ED59C",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_by_ObjectSize'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialLayers/UV_by_ObjectSize"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8CAC0740-4ACC3786-60B495BF-531BD542"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Decal_RK_LightASDF1Floor_Detail4",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Misc/Decal_RK_LightASDF1Floor_Detail4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Decal_Floor_RK.Decal_Floor_RK",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Floor_RK_N.Floor_RK_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_RK_LightASDF1Floor_Detail4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_RK_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/Decal_RK_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rough Max",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "4E3373E2-42BDCD3E-5B8FB5A9-B167694F"
+        },
+        {
+          "ParameterName": "Rough Min",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "101B5946-46D6C834-574973B4-8F6F88EE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_RK_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Floor_RK_N"
+          },
+          "ExpressionGUID": "954BD9F4-406E29D3-C73191B6-5CC04285"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Floor_RK'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Decal_Floor_RK.0"
+          },
+          "ExpressionGUID": "CB244D0D-4C9BA71C-B09ECAAF-81ABC9A5"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Floor_RK'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Decal_Floor_RK.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.3,
+            "G": 1.3,
+            "B": 1.3,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

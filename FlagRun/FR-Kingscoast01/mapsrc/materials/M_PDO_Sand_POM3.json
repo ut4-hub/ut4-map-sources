@@ -1,0 +1,204 @@
+{
+  "name": "M_PDO_Sand_POM3",
+  "target": "/Game/tidu/2026_Kingscoast/M_PDO_Sand_POM3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_H.T_Cave_Mud_H"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PDO_Sand_POM3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "BlendMode": "BLEND_Masked",
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PDO_Sand_POM3:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PDO_Sand_POM3:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Sand_POM3:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Sand_POM3:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Sand_POM3:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PDO_Sand_POM3:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Sand_POM3:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PDO_Sand_POM3:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_PDO_Sand_POM3:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_PDO_Sand_POM3.8"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A696006F-45AC13C8-AB2935A7-9192F50A",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LS_Sand_02'",
+            "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/MF_LS_Sand_02.37"
+          }
+        },
+        {
+          "StateId": "F2C6DB25-4E240C04-3ED877B0-D9C7E679",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WHInput'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WHInput"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1B2E7454-4ED29DC6-ACEBBB96-09B36E54"
+    }
+  }
+}

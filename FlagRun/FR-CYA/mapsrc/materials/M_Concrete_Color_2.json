@@ -1,0 +1,54 @@
+{
+  "name": "M_Concrete_Color_2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_Color_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Concrete_Color_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Concrete_RK_Color_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Concrete_RK_Color_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "6B815ED7-4F272710-9B284C88-588F3783"
+        },
+        {
+          "ParameterName": "RoughnessMIN",
+          "ParameterValue": 1.33166,
+          "ExpressionGUID": "D55B767D-44B6983D-30222CBA-028DA30E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint Color",
+          "ParameterValue": {
+            "R": 0.425,
+            "G": 0.211593,
+            "B": 0.025749,
+            "A": 1.0,
+            "Hex": "AF7F2C"
+          },
+          "ExpressionGUID": "12196849-4257F6B8-CBCF9496-BE80F4C5"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

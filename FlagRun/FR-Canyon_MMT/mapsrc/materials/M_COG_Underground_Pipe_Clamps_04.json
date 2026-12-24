@@ -1,0 +1,160 @@
+{
+  "name": "M_COG_Underground_Pipe_Clamps_04",
+  "target": "/Game/Assets/Materials/M_COG_Underground_Pipe_Clamps_04",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_Underground_Clamp04_M.T_Underground_Clamp04_M",
+    "/Game/Assets/Textures/T_Underground_Clamp04_N.T_Underground_Clamp04_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_COG_Underground_Pipe_Clamps_04",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_COG_Underground_Pipe_Clamps_04:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Pipe_Clamps_04.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Pipe_Clamps_04:MaterialExpressionMaterialFunctionCall_126'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Pipe_Clamps_04.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_COG_Underground_Pipe_Clamps_04:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Pipe_Clamps_04.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Pipe_Clamps_04:MaterialExpressionMaterialFunctionCall_133'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Pipe_Clamps_04.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Pipe_Clamps_04:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Pipe_Clamps_04.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_COG_Underground_Pipe_Clamps_04:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_COG_Underground_Pipe_Clamps_04.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "46763303-47C7E916-571A41B1-240B17C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Metal_Rust'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_Metal_Rust.2"
+          }
+        },
+        {
+          "StateId": "0B3536E9-4FA904A3-D8EBA284-D5023BB6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_COG_Dull_Grey_1'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Materials/ML_COG_Dull_Grey_1.2"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "3F2B05BD-4CBCF00C-44641CA7-66CB5881"
+    }
+  }
+}

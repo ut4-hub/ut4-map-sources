@@ -1,0 +1,118 @@
+{
+  "name": "M_ShockCombo_Overlap2",
+  "target": "/Game/invrpg/Assets/M_ShockCombo_Overlap2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_Seafoam_01.T_Seafoam_01",
+    "/Game/RestrictedAssets/Effects/Character/T_PlasmaCoils_01.T_PlasmaCoils_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ShockCombo_Overlap2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 384,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ShockCombo_Overlap2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ShockCombo_Overlap2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ShockCombo_Overlap2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ShockCombo_Overlap2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ShockCombo_Overlap2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ShockCombo_Overlap2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ShockCombo_Overlap2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ShockCombo_Overlap2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/invrpg/Assets/M_ShockCombo_Overlap2.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6C238E49-4B8F00A2-D2F4928F-1DBB702F",
+          "Function": {
+            "ObjectName": "MaterialFunction'DeriveHDRfromLDR'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/DeriveHDRfromLDR"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "bUseTranslucencyVertexFog": false,
+      "StateId": "671F1A53-44000583-6C315984-4017C113"
+    }
+  }
+}

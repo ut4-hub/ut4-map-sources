@@ -1,0 +1,398 @@
+{
+  "name": "M_VertPaint_Test",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/Ground_M.Ground_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03_H.T_Ground_03_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_M.T_Mud02_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_H.T_Ground_Moss01_H"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_VertPaint_Test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Grass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Grass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 2016,
+      "EditorY": -560,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VertPaint_Test:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VertPaint_Test:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VertPaint_Test:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_VertPaint_Test:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_VertPaint_Test:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_VertPaint_Test:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VertPaint_Test:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VertPaint_Test:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_VertPaint_Test:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/M_VertPaint_Test.39"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "1327B07F-4D878595-4207C6AC-90899198",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_GroundWetness'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_GroundWetness"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "54D5C02A-487213C2-47DF108E-664EA79E",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_StonePath'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialLayers/ML_StonePath.4"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "4B5032A7-414ED93B-0D685FAB-3C24D439",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Mud'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialLayers/ML_Mud"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "00D0F9DF-4222B0CA-F3C0B199-2E8C89F6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Pebbles'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialLayers/ML_Pebbles"
+          }
+        },
+        {
+          "StateId": "BDB84B07-413E2F91-4969CE97-C2F72912",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_GroundWetness2'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_GroundWetness2"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "0FB10971-43C537D9-4A7DFD8C-54D96524",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_StoneFloor_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialLayers/ML_StoneFloor_01.7"
+          }
+        },
+        {
+          "StateId": "C1BC2679-4FCD434E-0A5AB9B9-143008AF",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_MossGround'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialLayers/ML_MossGround.4"
+          }
+        },
+        {
+          "StateId": "3F2C7942-421479CC-33121E96-A00E99E2",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Ground_Moss_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialLayers/ML_Ground_Moss_01.7"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C7361366-49A3530C-AE2A3792-18B2075B"
+    }
+  }
+}

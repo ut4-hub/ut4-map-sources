@@ -1,0 +1,50 @@
+{
+  "name": "TriPlanar_JM_RockCrag01",
+  "target": "/Game/RestrictedAssets/Environments/Rocks/JM_Rock_Crag01/TriPlanar_JM_RockCrag01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Rocks/JM_Rock_Crag01/T_WhiteDesert_RockCrag01_H.T_WhiteDesert_RockCrag01_H",
+    "/Game/RestrictedAssets/Environments/Rocks/JM_Rock_Crag01/T_WhiteDesert_RockCrag01_N.T_WhiteDesert_RockCrag01_N",
+    "/Game/RestrictedAssets/Environments/Textures/Gradients/Gradient_JM_04.Gradient_JM_04"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TriPlanar_JM_RockCrag01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Gradient",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gradient_JM_04'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Gradients/Gradient_JM_04.0"
+          },
+          "ExpressionGUID": "5A2D3867-4A516AC2-09540C8F-E362C073"
+        },
+        {
+          "ParameterName": "H",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WhiteDesert_RockCrag01_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Rocks/JM_Rock_Crag01/T_WhiteDesert_RockCrag01_H.0"
+          },
+          "ExpressionGUID": "99A3ADAC-47791F45-08F5CA8F-59F847E9"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WhiteDesert_RockCrag01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Rocks/JM_Rock_Crag01/T_WhiteDesert_RockCrag01_N.0"
+          },
+          "ExpressionGUID": "638E6612-422E7EC4-89828698-A3EBB5BC"
+        }
+      ]
+    }
+  }
+}

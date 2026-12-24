@@ -1,0 +1,167 @@
+{
+  "name": "M_Carrot",
+  "target": "/Game/FOOD/M_Carrot",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FOOD/carrot1.carrot1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Carrot",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Carrot:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Carrot:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Carrot:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Carrot:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Carrot:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Carrot:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Carrot:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Carrot:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Carrot:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FOOD/M_Carrot.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A9C51BD5-43A036EC-A0A67F9D-C577564E"
+    }
+  }
+}

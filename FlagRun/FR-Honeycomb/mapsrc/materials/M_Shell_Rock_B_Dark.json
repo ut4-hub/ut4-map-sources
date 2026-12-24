@@ -1,0 +1,52 @@
+{
+  "name": "M_Shell_Rock_B_Dark",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock_B_Dark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Rock_B_Dark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Rock'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.0175,
+            "G": 0.0175,
+            "B": 0.0175,
+            "A": 1.0,
+            "Hex": "232323"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.025,
+            "G": 0.025,
+            "B": 0.025,
+            "A": 1.0,
+            "Hex": "2B2B2B"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

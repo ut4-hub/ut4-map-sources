@@ -1,0 +1,123 @@
+{
+  "name": "M_HDR_Sky_Test2",
+  "target": "/Game/tidu/FR-Poundhouse/M_HDR_Sky_Test2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Sky/T_Overcast_A_LDR.T_Overcast_A_LDR",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_Gradient_Spherical_01.T_Gradient_Spherical_01",
+    "/Game/tidu/FR-Poundhouse/T_LF_Lightning.T_LF_Lightning",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Dark_Sky_RK.T_Dark_Sky_RK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HDR_Sky_Test2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HDR_Sky_Test2:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_HDR_Sky_Test2:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_Test2:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HDR_Sky_Test2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_Test2:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_Test2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HDR_Sky_Test2:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_Test2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HDR_Sky_Test2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HDR_Sky_Test2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HDR_Sky_Test2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HDR_Sky_Test2:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/tidu/FR-Poundhouse/M_HDR_Sky_Test2.9"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FDBD169B-4F3124D8-4BD8D8A6-688EF815",
+          "Function": {
+            "ObjectName": "MaterialFunction'LongLatToUV'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/LongLatToUV"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FBCC3D31-478200D2-16DDB791-18782138"
+    }
+  }
+}

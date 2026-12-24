@@ -1,0 +1,99 @@
+{
+  "name": "Material__2",
+  "target": "/Game/GSC/UTHats/Material__2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/UTHats/Cgrid.Cgrid",
+    "/Game/GSC/UTHats/Nat_grid_bump.Nat_grid_bump"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Material__2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 496,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Material__2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Material__2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material__2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Material__2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Material__2:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Material__2:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Material__2:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Material__2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/GSC/UTHats/Material__2.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "258ABF56-453D1F92-248318B1-2EA56CD4"
+    }
+  }
+}

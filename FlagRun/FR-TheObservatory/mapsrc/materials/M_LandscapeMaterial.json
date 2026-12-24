@@ -1,0 +1,156 @@
+{
+  "name": "M_LandscapeMaterial",
+  "target": "/Game/ExampleContent/Landscapes/Materials/M_LandscapeMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ExampleContent/Dirt.Dirt",
+    "/Game/ExampleContent/Grass.Grass",
+    "/Game/ExampleContent/Landscapes/Textures/T_ForestGround_D.T_ForestGround_D",
+    "/Game/ExampleContent/Landscapes/Textures/T_ForestGround_N.T_ForestGround_N",
+    "/Game/ExampleContent/Landscapes/Textures/T_GroundGrass_D.T_GroundGrass_D",
+    "/Game/ExampleContent/Landscapes/Textures/T_GroundGrass_N.T_GroundGrass_N",
+    "/Game/MyContent/UE4Assets/Map/Colour.Colour",
+    "/Game/MyContent/UE4Assets/Map/FlowMap.FlowMap",
+    "/Game/MyContent/UE4Assets/Map/Rock.Rock",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/Rock_Tiling_RK_2_D.Rock_Tiling_RK_2_D",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/Rock_Tiling_RK_2_N.Rock_Tiling_RK_2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LandscapeMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "EditorY": -512,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LandscapeMaterial:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LandscapeMaterial:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LandscapeMaterial:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Landscapes/Materials/M_LandscapeMaterial.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "831FBC4E-46F3A096-FE9BFFAE-495A20EC"
+    }
+  }
+}

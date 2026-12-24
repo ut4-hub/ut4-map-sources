@@ -1,0 +1,69 @@
+{
+  "name": "Render_mat",
+  "target": "/Game/GSC/Materials/Render_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GSC/Materials/AssaultTV.AssaultTV"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Render_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -48,
+      "EditorY": 96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Render_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Render_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Render_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GSC/Materials/Render_mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4794A614-42191E2B-A6ED08B7-08CC8256"
+    }
+  }
+}

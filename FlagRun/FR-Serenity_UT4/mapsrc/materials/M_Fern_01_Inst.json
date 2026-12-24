@@ -1,0 +1,123 @@
+{
+  "name": "M_Fern_01_Inst",
+  "target": "/Game/KiteDemo/Environments/Foliage/Ferns/M_Fern_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Textures/T_Water_Screen_Noise_Soft.T_Water_Screen_Noise_Soft"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fern_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fern_01'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Ferns/M_Fern_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BasicWindPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "467D8E60-43F09E8D-BD319EAB-BDBDDC76"
+        },
+        {
+          "ParameterName": "BasicWindSpeed",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "D6B5213E-4F42E997-D790B387-66EA2389"
+        },
+        {
+          "ParameterName": "PivotPainterWindSpeed",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "5FDB17E2-4E2ED392-AEA43F95-CFD310D9"
+        },
+        {
+          "ParameterName": "PivotWindMax",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "F347E6B2-4C075B34-B1C9F0B2-F3AE5229"
+        },
+        {
+          "ParameterName": "PivotWindMin",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "496047F6-4554666E-C1378382-944144AD"
+        },
+        {
+          "ParameterName": "PivotWindNoiseScale",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "11254AC7-48729DE2-BDA35A9C-24C8C979"
+        },
+        {
+          "ParameterName": "WPOWaveSpeed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "CE573A6D-4C56DFAE-3F8E5BA7-05AD06D8"
+        },
+        {
+          "ParameterName": "WPOWaveTile",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "45A44996-4617FEA8-357C07A9-8E6679A0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "WindNoiseTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Water_Screen_Noise_Soft'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Textures/T_Water_Screen_Noise_Soft.0"
+          },
+          "ExpressionGUID": "11348E53-4A1ADC80-A6D67198-D6B8C8D9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WindVector1",
+          "ParameterValue": {
+            "R": 0.75,
+            "G": 0.25,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "E189BC"
+          },
+          "ExpressionGUID": "3027ABA0-48463A04-E319F898-7461D123"
+        },
+        {
+          "ParameterName": "WindVector2",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.25,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "0089BC"
+          },
+          "ExpressionGUID": "97D3B42A-427D9F3B-9C487BAD-46057C38"
+        },
+        {
+          "ParameterName": "WPOWaveAmounttXYZ",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 5.0,
+            "B": -5.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "95BC9E76-4CF710F3-B53FFBB1-C893E3B4"
+        },
+        {
+          "ParameterName": "SSS",
+          "ParameterValue": {
+            "R": 0.211089,
+            "G": 0.25,
+            "B": 0.138617,
+            "A": 1.0,
+            "Hex": "7F8968"
+          },
+          "ExpressionGUID": "5E2985A8-48688185-986270A0-9C13B285"
+        }
+      ]
+    }
+  }
+}

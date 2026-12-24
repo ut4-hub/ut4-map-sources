@@ -42,7 +42,14 @@ function card(m) {
   if (m.verdict && m.status === "converted") {
     extra += `<div class="verdict v-${esc(m.verdict)}">Self-audit: ${esc(m.verdict)}</div>`;
   }
+  if (m.mapsrc) {
+    const o = m.mapsrc.origin === "uncooked-source" ? "from original source" : "reconstructed from the cooked pak";
+    extra += `<div class="mapsrc">Source (mapsrc v${esc(String(m.mapsrc.version))}): ${o}` +
+      (m.mapsrc.lossless ? ", round trip lossless" : "") +
+      (m.mapsrc.oracle_score != null ? `, oracle ${esc(String(m.mapsrc.oracle_score))}` : "") + `</div>`;
+  }
   const links = [];
+  if (m.mapsrc) links.push(`<a href="https://github.com/${REPO}/tree/main/${m.mapsrc.path.split("/").map(encodeURIComponent).join("/")}">mapsrc</a>`);
   if (m.utcc) links.push(`<a href="https://utcustomcontent.com/map/${m.utcc}">UTCC #${m.utcc}</a>`);
   if (m.stevelois_url) links.push(`<a href="${esc(m.stevelois_url)}">stevelois.com</a>`);
   const act = (m.status === "todo" || (m.status === "converted"))

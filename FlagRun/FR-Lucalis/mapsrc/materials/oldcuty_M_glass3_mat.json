@@ -1,0 +1,60 @@
+{
+  "name": "oldcuty_M_glass3_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/oldcuty_M_glass3_mat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_3_normals.bil_wall_3_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "oldcuty_M_glass3_mat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass2'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Glass2"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bil_wall_3_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bil_wall_3_normals.0"
+          },
+          "ExpressionGUID": "CED54064-4ED97D19-2B94C597-E562BB47"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "GlassColorInner",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "4B3B4BF7-43C3F57F-DCB5F282-483F09C5"
+        },
+        {
+          "ParameterName": "SandColorColor",
+          "ParameterValue": {
+            "R": 0.09,
+            "G": 0.09,
+            "B": 0.09,
+            "A": 1.0,
+            "Hex": "545454"
+          },
+          "ExpressionGUID": "F60421D7-4DFB69C8-FA34C296-4C6C8EF5"
+        }
+      ]
+    }
+  }
+}

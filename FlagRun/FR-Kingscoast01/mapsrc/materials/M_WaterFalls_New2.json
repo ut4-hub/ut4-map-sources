@@ -1,0 +1,153 @@
+{
+  "name": "M_WaterFalls_New2",
+  "target": "/Game/tidu/2026_Kingscoast/M_WaterFalls_New2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Textures/Noise/T_TilingNoise03.T_TilingNoise03",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_01.T_FallingWater_01",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_01_N.T_FallingWater_01_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_02.T_FallingWater_02",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_FallingWater_02_N.T_FallingWater_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterFalls_New2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDynamicParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.751605,
+        "G": 1.0,
+        "B": 0.833986,
+        "A": 1.0,
+        "Hex": "E1FFEC"
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsesDistortion": true,
+      "EditorX": 512,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WaterFalls_New2:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFalls_New2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterFalls_New2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/tidu/2026_Kingscoast/M_WaterFalls_New2.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E9CA1C0F-4549C8E6-BE76E19B-0E5CA801"
+    }
+  }
+}

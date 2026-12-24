@@ -1,0 +1,41 @@
+{
+  "name": "M_TeamDeco_HealsFX_Life",
+  "target": "/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_HealsFX_Life",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/hearticon.hearticon"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_TeamDeco_HealsFX_Life",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TeamDeco_HealsFX'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/TeamDecos/Materials/M_TeamDeco_HealsFX"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "InnerRadius",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "12AA2CAD-4C20FCDF-178B8386-8B2341AE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Icon",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'hearticon'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/TeamDecos/Textures/hearticon.0"
+          },
+          "ExpressionGUID": "555BCB7D-42DB4FD8-61D47095-C6D5EB37"
+        }
+      ]
+    }
+  }
+}

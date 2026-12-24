@@ -1,0 +1,119 @@
+{
+  "name": "M_Plastic_Base",
+  "target": "/Game/Substance/Plastic_Base/M_Plastic_Base",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Substance/Plastic_Base/plastic_base_Ambient_Occlusion.plastic_base_Ambient_Occlusion",
+    "/Game/Substance/Plastic_Base/plastic_base_Diffuse.plastic_base_Diffuse",
+    "/Game/Substance/Plastic_Base/plastic_base_Normal.plastic_base_Normal",
+    "/Game/Substance/Plastic_Base/plastic_base_Roughness.plastic_base_Roughness",
+    "/Game/Substance/Plastic_Base/plastic_base_Specular.plastic_base_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Plastic_Base",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plastic_Base:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Plastic_Base/M_Plastic_Base.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plastic_Base:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Plastic_Base/M_Plastic_Base.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plastic_Base:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Plastic_Base/M_Plastic_Base.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plastic_Base:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Plastic_Base/M_Plastic_Base.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plastic_Base:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Substance/Plastic_Base/M_Plastic_Base.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4661C55C-409DD697-90DBE3BF-09A8FDC7"
+    }
+  }
+}

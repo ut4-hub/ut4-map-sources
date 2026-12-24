@@ -1,0 +1,36 @@
+{
+  "name": "TEMP_ForAssetTest_Stone",
+  "target": "/Game/RestrictedAssets/Environments/Temple/TEMP_ForAssetTest_Stone",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Stone/RK_Block_Eroded_2_normals.RK_Block_Eroded_2_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TEMP_ForAssetTest_Stone",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'TEMP_ForAssetTest_Statue'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Statues/TEMP_ForAssetTest_Statue"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RK_Block_Eroded_2_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Stone/RK_Block_Eroded_2_normals.0"
+          },
+          "ExpressionGUID": "A9D55ED5-41585497-CA095FA5-75676303"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "M_ForceField",
+  "target": "/Game/CustomContent/Materials/M_ForceField",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-equilibrium/Materials/M_Tech_Hex/StarterContent/Textures/T_Tech_Hex_Tile_M.T_Tech_Hex_Tile_M",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_holoscanline.tut_holoscanline"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ForceField",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceField:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/M_ForceField.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceField:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/M_ForceField.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceField:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/M_ForceField.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceField:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/M_ForceField.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B0801FDE-4515C0D4-4440CEAD-93BE0C67"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "name": "Master_Simple",
+  "target": "/Game/Materials/Master_Simple",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Simple",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Simple:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Simple.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Simple:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Simple.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Simple:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Simple.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Simple:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Simple.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Simple:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Simple.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Simple:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Master_Simple.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5FBA9ABF-483F5A1A-3521A584-65D78C03"
+    }
+  }
+}

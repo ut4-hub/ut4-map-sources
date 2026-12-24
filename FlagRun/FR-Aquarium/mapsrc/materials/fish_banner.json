@@ -1,0 +1,136 @@
+{
+  "name": "fish_banner",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient_02.TeamDeco_Gradient_02",
+    "/Game/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/FishBanner.FishBanner"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "fish_banner",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_43",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'fish_banner:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'fish_banner:MaterialExpressionTextureObjectParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'fish_banner:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'fish_banner:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fish_banner:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'fish_banner:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'fish_banner:MaterialExpressionMaterialFunctionCall_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'fish_banner:MaterialExpressionMaterialFunctionCall_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team3/Opoz_Beyza/Art/fish_banner.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "22F81F71-437A3989-63AF7E91-44F9C455",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_HardLight'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_HardLight"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "595DB979-4D376F0E-80AA3C83-F8237661"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "MI_Liandri_Ramp_DarkGray",
+  "target": "/Game/RestrictedAssets/mmMeshes/texture/MI_Liandri_Ramp_DarkGray",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_M.T_Liandri_Ramp_Plane_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_N.T_Liandri_Ramp_Plane_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Ramp_DarkGray",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Tutorial_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Liandri_Tutorial_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Ramp_Plane_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_M"
+          },
+          "ExpressionGUID": "A406C294-41439257-0FAD478A-2DD7A291"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Ramp_Plane_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_N"
+          },
+          "ExpressionGUID": "DE88E3AF-454C1FD9-0C896E90-9B900ED9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.065,
+            "G": 0.065,
+            "B": 0.065,
+            "A": 1.0,
+            "Hex": "484848"
+          },
+          "ExpressionGUID": "E682A5DE-4593798E-14B6749E-5AF347D4"
+        }
+      ]
+    }
+  }
+}

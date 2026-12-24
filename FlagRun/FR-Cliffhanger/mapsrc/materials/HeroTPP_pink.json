@@ -1,0 +1,183 @@
+{
+  "name": "HeroTPP_pink",
+  "target": "/Game/0PLME_2CH/HeroTPP_pink",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/TempCharacter/Characters/Textures/Chr_FPS_D.Chr_FPS_D",
+    "/Game/RestrictedAssets/Proto/TempCharacter/Characters/Textures/Chr_FPS_M.Chr_FPS_M",
+    "/Game/RestrictedAssets/Proto/TempCharacter/Characters/Textures/Chr_FPS_M_03tga.Chr_FPS_M_03tga",
+    "/Game/RestrictedAssets/Proto/TempCharacter/Characters/Textures/Chr_FPS_N.Chr_FPS_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HeroTPP_pink",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Flesh_Human'",
+        "ObjectPath": "/Game/RestrictedAssets/Proto/TempCharacter/Environment/PhysicalMaterials/PhysMat_Flesh_Human"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 640,
+      "EditorY": -144,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HeroTPP_pink:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/0PLME_2CH/HeroTPP_pink.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HeroTPP_pink:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/0PLME_2CH/HeroTPP_pink.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HeroTPP_pink:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/0PLME_2CH/HeroTPP_pink.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HeroTPP_pink:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/0PLME_2CH/HeroTPP_pink.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HeroTPP_pink:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/0PLME_2CH/HeroTPP_pink.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HeroTPP_pink:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/0PLME_2CH/HeroTPP_pink.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4F2DC418-4CA9892C-DCC0B78E-088D1019",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Metal_Painted'",
+            "ObjectPath": "/Game/RestrictedAssets/Proto/TempCharacter/Characters/Materials/ML_Metal_Painted"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B2A2B4FB-4AB50EAE-5B43589B-5E90AEF6"
+    }
+  }
+}

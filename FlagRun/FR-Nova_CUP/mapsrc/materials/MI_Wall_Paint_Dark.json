@@ -1,0 +1,69 @@
+{
+  "name": "MI_Wall_Paint_Dark",
+  "target": "/Game/CustomContent/Materials/MI_Wall_Paint_Dark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/CustomContent/Textures/Wall_Paint/Wall_Paint_Base_Color.Wall_Paint_Base_Color",
+    "/Game/CustomContent/Textures/Wall_Paint/Wall_Paint_Roughness.Wall_Paint_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Wall_Paint_Dark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Wall_Paint_Master'",
+        "ObjectPath": "UnrealTournament/Content/CustomContent/Materials/Wall_Paint_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailRoughnessStrength",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "11EF494A-4C905941-88B227A7-9BB35D55"
+        },
+        {
+          "ParameterName": "Tiling Multiplier",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "1A081349-4D536D7A-D2639EB4-C8A30DD0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailRoughnessMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_Paint_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/CustomContent/Textures/Wall_Paint/Wall_Paint_Roughness.0"
+          },
+          "ExpressionGUID": "7E41A601-4803F6D9-27965AAC-1FC887AC"
+        },
+        {
+          "ParameterName": "DiffMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_Paint_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/CustomContent/Textures/Wall_Paint/Wall_Paint_Base_Color.0"
+          },
+          "ExpressionGUID": "6C6D83A4-49DAD63A-ADA9BFA5-3E795903"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WallPaintTint",
+          "ParameterValue": {
+            "R": 0.19625,
+            "G": 0.200676,
+            "B": 0.25,
+            "A": 1.0,
+            "Hex": "7A7C89"
+          },
+          "ExpressionGUID": "9FF12D02-4C259565-CA0C88AE-03E6BEB4"
+        }
+      ]
+    }
+  }
+}

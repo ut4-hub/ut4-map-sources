@@ -1,0 +1,69 @@
+{
+  "name": "MI_LavaRock_01",
+  "target": "/Game/AL2/Meshes/Rock/LavaRock/Materials/MI_LavaRock_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Rock/DryRock/Textures/T_DryRock_08_N.T_DryRock_08_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_LavaRock_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Rock'",
+        "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/LavaRock/Materials/M_Rock.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness Amount",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "A0E54E5B-4DA5139B-1A2FDFA0-63E0A3BF"
+        },
+        {
+          "ParameterName": "Roughness Contrast",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "76B71B24-416E4429-F8BBA9BF-9566C58C"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "6CB162F2-4B388E19-ECB91EBD-84BF7D1F"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 0.0026,
+          "ExpressionGUID": "3ADBF391-4F10E764-31E933BD-D28C05C5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Baked Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DryRock_08_N'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Textures/T_DryRock_08_N.0"
+          },
+          "ExpressionGUID": "9CE581B3-4A00D655-9F94A8B4-6DF9A7B0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "BCBCBC"
+          },
+          "ExpressionGUID": "1BAC73EA-4DE47B5B-98A09D86-A1A4B084"
+        }
+      ]
+    }
+  }
+}

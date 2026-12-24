@@ -1,0 +1,76 @@
+{
+  "name": "M_Plains_Floors_Block2",
+  "target": "/Game/RestrictedAssets/Environments/JLevel11/M_Plains_Floors_Block2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Floors/Textures/T_Plains_Terrain_Floors01_D.T_Plains_Terrain_Floors01_D",
+    "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Floors/Textures/T_Plains_Terrain_Floors01_N.T_Plains_Terrain_Floors01_N",
+    "/Game/RestrictedAssets/Environments/JLevel11/T_CastleWall_04b_ANEW.T_CastleWall_04b_ANEW"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Plains_Floors_Block2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysicalMaterial_Stone'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/SurfaceTypes/PhysicalMaterial_Stone.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plains_Floors_Block2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/JLevel11/M_Plains_Floors_Block2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plains_Floors_Block2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/JLevel11/M_Plains_Floors_Block2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plains_Floors_Block2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/JLevel11/M_Plains_Floors_Block2.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "284F4DAB-488775F9-6E7215B8-3E96C382"
+    }
+  }
+}

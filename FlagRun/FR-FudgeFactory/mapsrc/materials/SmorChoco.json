@@ -1,0 +1,133 @@
+{
+  "name": "SmorChoco",
+  "target": "/Game/Cosmetic/TheSmore/SmorChoco",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cosmetic/TheSmore/SmorTex.SmorTex",
+    "/Game/Cosmetic/TheSmore/SmorTex_N.SmorTex_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SmorChoco",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMorphTargets": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SmorChoco:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorChoco.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmorChoco:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorChoco.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SmorChoco:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorChoco.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmorChoco:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorChoco.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SmorChoco:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Cosmetic/TheSmore/SmorChoco.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "StateId": "4E2A38A7-48F50899-5C27F3A0-6BDD6FFC"
+    }
+  }
+}

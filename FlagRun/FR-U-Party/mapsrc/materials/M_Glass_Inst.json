@@ -1,0 +1,66 @@
+{
+  "name": "M_Glass_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Materials/M_Glass_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Materials/M_Glass"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "B62FDC06-4521212A-BDF1A099-B56DCE61"
+        },
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "0D57A1BC-4EE1EE1C-FF0ED68C-EF0ABC96"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "BF207830-408FB34F-8A454F91-4A3F7A07"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "46345D7C-4CB92693-D5A09C81-44D14BE2"
+        },
+        {
+          "ParameterName": "TextureTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FD377307-4E0823E1-352E22AC-6C458D21"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse multiply",
+          "ParameterValue": {
+            "R": 0.067908,
+            "G": 0.115,
+            "B": 0.0621,
+            "A": 1.0,
+            "Hex": "495F46"
+          },
+          "ExpressionGUID": "C8AE03B6-4B7B6972-ACA05A9F-FC2CE4A4"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

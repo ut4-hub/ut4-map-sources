@@ -1,0 +1,43 @@
+{
+  "name": "M_UE4Man_ChestLogo",
+  "target": "/Game/Mannequin/Character/Materials/M_UE4Man_ChestLogo",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Mannequin/Character/Textures/UE4Man_Logo_N.UE4Man_Logo_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_UE4Man_ChestLogo",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_UE4Man_Body'",
+        "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Materials/M_UE4Man_Body.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'UE4Man_Logo_N'",
+            "ObjectPath": "UnrealTournament/Content/Mannequin/Character/Textures/UE4Man_Logo_N.0"
+          },
+          "ExpressionGUID": "347A778B-4FE646AE-0492CDA2-39ED79BA"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "bOverride_BlendMode": true,
+        "OpacityMaskClipValue": 0.333,
+        "BlendMode": "BLEND_Masked"
+      }
+    }
+  }
+}

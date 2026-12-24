@@ -1,0 +1,78 @@
+{
+  "name": "M_WP_LinkGun_PulseBeam_Trans",
+  "target": "/Game/RestrictedAssets/Weapons/LinkGun/Materials/M_WP_LinkGun_PulseBeam_Trans",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/T_EFX_Beam_EnergyScroll_01.T_EFX_Beam_EnergyScroll_01",
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/T_EFX_Flare_Round_Hard_01.T_EFX_Flare_Round_Hard_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WP_LinkGun_PulseBeam_Trans",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_32",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "OpacityMaskClipValue": 1.0,
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_LinkGun_PulseBeam_Trans:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/LinkGun/Materials/M_WP_LinkGun_PulseBeam_Trans.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WP_LinkGun_PulseBeam_Trans:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/LinkGun/Materials/M_WP_LinkGun_PulseBeam_Trans.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B6EC29EA-405A268D-7C679E8E-1B06A5E3"
+    }
+  }
+}

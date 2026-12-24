@@ -1,0 +1,140 @@
+{
+  "name": "M_Glass_Mrk2",
+  "target": "/Game/raster/vector/M_Glass_Mrk2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Window_Mask.T_Window_Mask",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Sand_D.T_Sand_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass_Mrk2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_Mrk2:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass_Mrk2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_Mrk2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_Mrk2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass_Mrk2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_Mrk2:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_Mrk2:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_Mrk2:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass_Mrk2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass_Mrk2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/vector/M_Glass_Mrk2.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8353CD95-4965D84F-01C099B8-E22F68D1"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "M_Shell_Dirt2",
+  "target": "/Game/tidu/Lifted/M_Shell_Dirt2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Dirt2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Rock'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Rock"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MinGlow",
+          "ParameterValue": 0.005,
+          "ExpressionGUID": "D796AC70-42346E4F-D6F45C8F-7DDC7FD2"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.075,
+            "G": 0.047004,
+            "B": 0.022625,
+            "A": 1.0,
+            "Hex": "4D3D29"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": "mm_concrete_dirty_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_City_Decos/Texture/T_Concrete_Dirty.T_Concrete_Dirty",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_normal.mm_concrete_dirty_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_concrete_dirty_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_concrete_dirty_master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_concrete_dirty_master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_dirty_master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_dirty_master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_concrete_dirty_master:MaterialExpressionStaticComponentMaskParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'mm_concrete_dirty_master:MaterialExpressionStaticComponentMaskParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'mm_concrete_dirty_master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_dirty_master:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_dirty_master.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F792CEC6-43B5565E-E3C32289-FEF909F3"
+    }
+  }
+}

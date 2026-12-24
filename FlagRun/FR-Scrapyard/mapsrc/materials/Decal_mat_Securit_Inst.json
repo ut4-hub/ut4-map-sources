@@ -1,0 +1,49 @@
+{
+  "name": "Decal_mat_Securit_Inst",
+  "target": "/Game/GSC/Materials/Decal_mat_Securit_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/Overlord/securitydoor_hazardtrim.securitydoor_hazardtrim"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_mat_Securit_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_mat'",
+        "ObjectPath": "UnrealTournament/Content/GSC/Materials/Decal_mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'securitydoor_hazardtrim'",
+            "ObjectPath": "/Game/RestrictedAssets/Proto/Overlord/securitydoor_hazardtrim"
+          },
+          "ExpressionGUID": "B1A5D90B-42BA3ADF-6DD34499-CB32DDEF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.209889,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF7E00"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  }
+}
