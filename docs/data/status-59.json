@@ -1,15 +1,15 @@
 {
  "counts": {
-  "converted": 114,
-  "cooked": 8,
+  "converted": 113,
+  "cooked": 9,
   "failed": 5,
   "pending": 10
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T18:12:12Z",
+ "generated_utc": "2026-12-24T18:47:10Z",
  "maps": {
   "CTF-Castle": {
-   "built_utc": "2026-12-24T17:47:48Z",
+   "built_utc": "2026-12-24T18:45:02Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -25,7 +25,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "rebaked with a working importance volume; waiting for a client check against a reference",
+   "reason": "geometry is sliced: the source file holds two subtract brushes (DESTROYBRUSH, DESTROYBRUSH2) that remove everything but Z 450..550; source decision pending",
    "status": "pending"
   },
   "CTF-EyeofRa58": {
@@ -51,11 +51,12 @@
    "status": "cooked"
   },
   "DM-EKPlayground": {
-   "built_utc": "2026-12-24T16:54:54Z",
+   "built_utc": "2026-12-24T18:38:03Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -66,7 +67,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "rebaked with a working importance volume; waiting for a client check against a reference",
+   "reason": "repacked under the author-source stem; awaiting a client check and sheet review (no reference image)",
    "status": "pending"
   },
   "DM-GD57_Korbin": {
@@ -91,7 +92,7 @@
    "status": "cooked"
   },
   "DM-Mik14b": {
-   "built_utc": "2026-12-24T17:24:38Z",
+   "built_utc": "2026-12-24T18:45:02Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -107,11 +108,11 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "recooked with per-component BSP collision (physics DDC bypass); waiting for a client check against a reference",
+   "reason": "to be rebuilt with the source brushes in level order (export lost the CSG order); then awaiting client skylight-recapture hotfix (dark share 0.45/0.17 -> 0.26/0.07 after r.SkylightRecapture)",
    "status": "pending"
   },
   "DM-OrbitalDebris": {
-   "built_utc": "2026-12-24T17:31:25Z",
+   "built_utc": "2026-12-24T18:45:46Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -122,16 +123,18 @@
     "self_audit": null
    },
    "engine": "5.9",
-   "mapsrc_bundle": null,
-   "origin": "uncooked-source",
+   "mapsrc_bundle": "sha256:71e821e4b5485f0945f6d6a4e69172f2645244adbe08559f943276f0a571e029",
+   "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "recooked with per-component BSP collision (physics DDC bypass); waiting for a client check against a reference",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-8-Ball-v02": {
-   "built_utc": "2026-12-24T17:36:18Z",
+   "built_utc": "2026-12-24T18:18:56Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -145,11 +148,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": "client check: ut4view PASS, missing=15, unbuilt=0, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-8-Ball-v02/view/v1/FR-8-Ball-v02/report.html",
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-8-Ball-v02/view/v1/FR-8-Ball-v02/report.html",
    "status": "failed"
   },
   "FR-AlphainSpain": {
-   "built_utc": "2026-12-24T18:08:30Z",
+   "built_utc": "2026-12-24T18:28:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -163,10 +166,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
+    "linux": "cooked",
     "mac": "published+archived (not client-tested)"
    },
-   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; map lit correctly after r.SkylightRecapture)",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.52/0.14; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-AlphainSpain/view/v1/FR-AlphainSpain/report.html",
    "status": "pending"
   },
   "FR-Aquarium": {
@@ -186,13 +189,13 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-24T18:08:30Z",
+   "built_utc": "2026-12-24T18:13:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -208,7 +211,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; map lit correctly after r.SkylightRecapture)",
+   "reason": "too dark (0.55/0.17) and the sky renders black; not the skylight-recapture case (r.SkylightRecapture changes nothing); mesh rebake queued, cause under investigation",
    "status": "pending"
   },
   "FR-Avast": {
@@ -249,7 +252,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -292,11 +295,12 @@
    "status": "pending"
   },
   "FR-Blackstone-UC": {
-   "built_utc": "2026-12-24T14:47:25Z",
+   "built_utc": "2026-12-24T18:43:49Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=14",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -406,7 +410,7 @@
    "status": "pending"
   },
   "FR-CastleRush": {
-   "built_utc": "2026-12-24T18:08:29Z",
+   "built_utc": "2026-12-24T18:13:49Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -422,7 +426,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; map lit correctly after r.SkylightRecapture)",
+   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; dark share 0.63/0.36 -> 0.00 after r.SkylightRecapture at frame 150 or later)",
    "status": "pending"
   },
   "FR-CastleTest03": {
@@ -442,20 +446,30 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "staged"
+    "win": "cooked"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-CaveAssault": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T18:31:52Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.53/0.27; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
+   "status": "pending"
   },
   "FR-CelticCavesV14": {
    "built_utc": null,
@@ -1591,11 +1605,12 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-24T15:02:20Z",
+   "built_utc": "2026-12-24T18:34:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
