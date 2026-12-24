@@ -1,15 +1,15 @@
 {
  "counts": {
-  "converted": 118,
+  "converted": 117,
   "cooked": 6,
   "failed": 4,
-  "pending": 9
+  "pending": 10
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T16:29:07Z",
+ "generated_utc": "2026-12-24T17:01:46Z",
  "maps": {
   "CTF-Castle": {
-   "built_utc": "2026-12-24T08:41:42Z",
+   "built_utc": "2026-12-24T16:43:48Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -24,7 +24,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "built from the found source; waiting for a client check against a reference",
+   "reason": "rebaked with a working importance volume; waiting for a client check against a reference",
    "status": "pending"
   },
   "CTF-EyeofRa58": {
@@ -50,7 +50,7 @@
    "status": "cooked"
   },
   "DM-EKPlayground": {
-   "built_utc": "2026-12-24T09:09:21Z",
+   "built_utc": "2026-12-24T16:54:54Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -65,7 +65,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "built from the found source; waiting for a client check against a reference",
+   "reason": "rebaked with a working importance volume; waiting for a client check against a reference",
    "status": "pending"
   },
   "DM-GD57_Korbin": {
@@ -244,7 +244,7 @@
    "status": "pending"
   },
   "FR-Basilica-v2": {
-   "built_utc": "2026-12-24T13:28:50Z",
+   "built_utc": "2026-12-24T16:41:58Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -257,7 +257,7 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": "client check: ut4view PASS, missing=1, unbuilt=NA, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Basilica-v2/view/v1/FR-Basilica-v2/report.html",
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Basilica-v2/view/v1/FR-Basilica-v2/report.html",
    "status": "failed"
   },
   "FR-Blackstone": {
@@ -367,14 +367,23 @@
    "status": "converted"
   },
   "FR-Canyon_MMT": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T16:40:09Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.99/0.61; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
+   "status": "pending"
   },
   "FR-CastleRush": {
    "built_utc": null,
