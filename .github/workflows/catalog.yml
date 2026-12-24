@@ -14,7 +14,9 @@ on:
       - tools/build_catalog.py
 permissions:
   contents: write
-concurrency: catalog
+concurrency:
+  group: site-data   # shared: both jobs push docs/data to main, never run them at once
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,4 +31,6 @@ jobs:
           git config user.name "catalog-bot"
           git config user.email "catalog-bot@users.noreply.github.com"
           git add docs/data
-          git diff --cached --quiet || (git commit -m "catalog: regenerate maps.json" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "catalog: regenerate maps.json"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*5)); done; exit 1
