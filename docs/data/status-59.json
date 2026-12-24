@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 118,
-  "cooked": 5,
+  "cooked": 6,
   "failed": 4,
-  "pending": 10
+  "pending": 9
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T15:22:23Z",
+ "generated_utc": "2026-12-24T15:58:21Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -145,7 +145,7 @@
    "status": "failed"
   },
   "FR-AlphainSpain": {
-   "built_utc": "2026-12-24T12:09:09Z",
+   "built_utc": "2026-12-24T15:54:59Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -158,10 +158,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.52/0.09; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-AlphainSpain/view/v1/FR-AlphainSpain/report.html",
-   "status": "pending"
+   "reason": "dark scene accepted: dark as authored: two deliberately dark rooms (red-lit attacker spawn, spot-lit cave at the flag); the other 8 shots are fully lit, 0 unbuilt, importance volume valid (dark share max/mean 0.52/0.14)",
+   "status": "cooked"
   },
   "FR-Aquarium": {
    "built_utc": "2026-12-24T12:51:15Z",
@@ -183,11 +185,11 @@
    "status": "pending"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-24T11:05:35Z",
+   "built_utc": "2026-12-24T15:41:54Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -198,15 +200,15 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.72/0.30; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Ashes01/view/v1/FR-Ashes01/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.55/0.17; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Ashes01/view/v1/FR-Ashes01/report.html",
    "status": "pending"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-24T15:21:26Z",
+   "built_utc": "2026-12-24T15:49:54Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -217,7 +219,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -316,7 +318,7 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": "2026-12-24T14:17:51Z",
+   "built_utc": "2026-12-24T15:46:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -331,7 +333,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.25/0.07; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
+   "reason": "players cannot spawn at the team starts: client log SpawnActor failed because of collision at the spawn location (UTTeamPlayerStart8, -7167.9 21712.6 100.0); the first two shots stay on the spectator camera. Lighting fine (0 unbuilt, dark 0.26/0.06). Collision at the spawn rooms needs a look",
    "status": "pending"
   },
   "FR-CWLv9d": {
