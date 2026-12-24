@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 108,
-  "cooked": 22,
+  "converted": 106,
+  "cooked": 25,
   "failed": 1,
-  "pending": 6
+  "pending": 5
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T21:09:53Z",
+ "generated_utc": "2026-12-24T21:46:28Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -109,7 +109,7 @@
    "origin": "uncooked-source",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "no reference image; reviewed sheet; author proto materials; checked with client exe:56d6281c89f9 (skylight recapture hotfix): dark share 0.26 max / 0.07 mean, pawn stands at a start",
    "status": "cooked"
@@ -158,12 +158,12 @@
    "status": "cooked"
   },
   "FR-AlphainSpain": {
-   "built_utc": "2026-12-24T20:49:44Z",
+   "built_utc": "2026-12-24T21:38:04Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=83",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=84",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -175,7 +175,7 @@
     "linux": "published+archived",
     "win": "published (not client-tested)"
    },
-   "reason": "dark scene accepted: reviewed sheet: one deliberately dark spawn room (0.52 max / 0.14 mean); mesh repair + skylight hotfix applied",
+   "reason": "dark scene accepted: reviewed sheet: one deliberately dark spawn room (0.52 max / 0.14 mean); mesh repair + skylight hotfix applied (dark share max/mean 0.53/0.14); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
   },
   "FR-Aquarium": {
@@ -399,7 +399,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_TubaWater M_Underground_Monitor_Status_Screen ",
    "status": "cooked"
@@ -425,7 +425,7 @@
    "status": "pending"
   },
   "FR-CastleRush": {
-   "built_utc": "2026-12-24T20:46:35Z",
+   "built_utc": "2026-12-24T21:13:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -440,13 +440,13 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
-   "reason": "author graybox: 1083 BSP surfaces carry the engine WorldGridMaterial in the source (reviewed); lit correctly with the skylight recapture client (dark share 0.63/0.36 -> 0.00); checked with client exe:56d6281c89f9",
+   "reason": "author graybox: 1083 BSP surfaces carry the engine WorldGridMaterial in the source (reviewed); lit correctly with the skylight recapture client (dark share 0.63/0.36 -> 0.00); stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
   },
   "FR-CastleTest03": {
-   "built_utc": "2026-12-24T18:10:47Z",
+   "built_utc": "2026-12-24T21:23:54Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -461,10 +461,9 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
   },
   "FR-CaveAssault": {
@@ -566,7 +565,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
@@ -582,7 +581,7 @@
    "status": "converted"
   },
   "FR-ChocolateFactory": {
-   "built_utc": "2026-12-24T21:03:46Z",
+   "built_utc": "2026-12-24T21:19:49Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -596,20 +595,32 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.21/0.07; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-ChocolateFactory/view/v1/FR-ChocolateFactory/report.html",
-   "status": "pending"
+   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_TubaWater ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
   },
   "FR-Chopse": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T21:16:46Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "win": "cooked"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
   },
   "FR-ChurchAttackA3": {
    "built_utc": null,
@@ -1675,7 +1686,7 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-24T21:06:02Z",
+   "built_utc": "2026-12-24T21:07:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1689,20 +1700,31 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
+    "linux": "published+archived",
+    "win": "cooked"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
+  },
+  "FR-citadel": {
+   "built_utc": "2026-12-24T21:41:33Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
     "linux": "cooked"
    },
    "reason": "built; awaiting the client check",
    "status": "pending"
-  },
-  "FR-citadel": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
-   "mapsrc_bundle": null,
-   "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
   }
  }
 }
