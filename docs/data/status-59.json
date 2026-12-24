@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 120,
+  "converted": 119,
   "cooked": 3,
-  "failed": 5,
-  "pending": 9
+  "failed": 4,
+  "pending": 11
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T13:40:56Z",
+ "generated_utc": "2026-12-24T14:15:04Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -202,7 +202,7 @@
    "status": "pending"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-24T13:09:38Z",
+   "built_utc": "2026-12-24T13:47:41Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -214,12 +214,14 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": "client check: ut4view FAIL, missing=0, unbuilt=NA, dark max/mean=NA/NA; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Avast/view/v1/FR-Avast/report.html",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "client crash, UTFindNearestPoly (uninitialised SharedNavQuery in the water-volume branch, UTRecastNavMesh.cpp:1738); map builds and bakes; re-check when the client hotfix lands",
+   "status": "pending"
   },
   "FR-Aycombohon": {
-   "built_utc": "2026-12-24T13:27:58Z",
+   "built_utc": "2026-12-24T14:13:01Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -234,7 +236,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.83/0.26; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_FR_Aycombohon_BSP_14(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aycombohon/view/v1/FR-Aycombohon/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.42/0.08; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_FR_Aycombohon_BSP_14(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aycombohon/view/v1/FR-Aycombohon/report.html",
    "status": "pending"
   },
   "FR-Basilica-v2": {
@@ -274,14 +276,23 @@
    "status": "pending"
   },
   "FR-Blackstone-UC": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T14:14:10Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built; awaiting the client check",
+   "status": "pending"
   },
   "FR-Blackstone-stock": {
    "built_utc": "2026-12-24T08:39:09Z",
