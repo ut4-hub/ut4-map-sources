@@ -1,19 +1,20 @@
 {
  "counts": {
-  "converted": 115,
+  "converted": 114,
   "cooked": 8,
   "failed": 5,
-  "pending": 9
+  "pending": 10
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T17:38:18Z",
+ "generated_utc": "2026-12-24T18:12:12Z",
  "maps": {
   "CTF-Castle": {
-   "built_utc": "2026-12-24T16:43:48Z",
+   "built_utc": "2026-12-24T17:47:48Z",
    "checks": {
     "collision": null,
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=3",
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -148,11 +149,12 @@
    "status": "failed"
   },
   "FR-AlphainSpain": {
-   "built_utc": "2026-12-24T15:54:59Z",
+   "built_utc": "2026-12-24T18:08:30Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=83",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -162,11 +164,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": "dark scene accepted: dark as authored: two deliberately dark rooms (red-lit attacker spawn, spot-lit cave at the flag); the other 8 shots are fully lit, 0 unbuilt, importance volume valid (dark share max/mean 0.52/0.14)",
-   "status": "cooked"
+   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; map lit correctly after r.SkylightRecapture)",
+   "status": "pending"
   },
   "FR-Aquarium": {
    "built_utc": "2026-12-24T17:34:41Z",
@@ -185,17 +186,18 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "staged"
+    "win": "cooked"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-24T15:41:54Z",
+   "built_utc": "2026-12-24T18:08:30Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -206,7 +208,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.55/0.17; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Ashes01/view/v1/FR-Ashes01/report.html",
+   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; map lit correctly after r.SkylightRecapture)",
    "status": "pending"
   },
   "FR-Avast": {
@@ -247,7 +249,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "staged"
+    "win": "cooked"
    },
    "reason": null,
    "status": "cooked"
@@ -270,11 +272,12 @@
    "status": "failed"
   },
   "FR-Blackstone": {
-   "built_utc": "2026-12-24T08:41:43Z",
+   "built_utc": "2026-12-24T17:55:21Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -285,7 +288,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "converter test map (stock map; not for release)",
+   "reason": "converter test map (stock map; not for release); recooked with per-component BSP collision",
    "status": "pending"
   },
   "FR-Blackstone-UC": {
@@ -383,11 +386,12 @@
    "status": "failed"
   },
   "FR-Canyon_MMT": {
-   "built_utc": "2026-12-24T16:40:09Z",
+   "built_utc": "2026-12-24T17:51:20Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=123",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -398,11 +402,11 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.99/0.61; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.99/0.59; build:   PREP-CHECK FAIL zero_normal_meshes=1 S_Keyhole_Deco_Sign_NoCross(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
    "status": "pending"
   },
   "FR-CastleRush": {
-   "built_utc": "2026-12-24T17:32:30Z",
+   "built_utc": "2026-12-24T18:08:29Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -418,18 +422,30 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.63/0.36; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CastleRush/view/v1/FR-CastleRush/report.html",
+   "reason": "awaiting client skylight-recapture hotfix (Stationary captured-scene SkyLight is black after level load in the 5.9 client; map lit correctly after r.SkylightRecapture)",
    "status": "pending"
   },
   "FR-CastleTest03": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T18:10:47Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-CaveAssault": {
    "built_utc": null,
