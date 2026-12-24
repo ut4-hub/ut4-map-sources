@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 117,
-  "cooked": 6,
-  "failed": 4,
-  "pending": 10
+  "converted": 115,
+  "cooked": 8,
+  "failed": 5,
+  "pending": 9
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T17:01:46Z",
+ "generated_utc": "2026-12-24T17:38:18Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T16:43:48Z",
@@ -90,11 +90,12 @@
    "status": "cooked"
   },
   "DM-Mik14b": {
-   "built_utc": "2026-12-24T16:18:07Z",
+   "built_utc": "2026-12-24T17:24:38Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -105,15 +106,16 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "rebaked with a working importance volume; waiting for a client check against a reference",
+   "reason": "recooked with per-component BSP collision (physics DDC bypass); waiting for a client check against a reference",
    "status": "pending"
   },
   "DM-OrbitalDebris": {
-   "built_utc": "2026-12-24T08:41:42Z",
+   "built_utc": "2026-12-24T17:31:25Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -124,15 +126,16 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "built from the found source; waiting for a client check against a reference",
+   "reason": "recooked with per-component BSP collision (physics DDC bypass); waiting for a client check against a reference",
    "status": "pending"
   },
   "FR-8-Ball-v02": {
-   "built_utc": "2026-12-24T14:30:24Z",
+   "built_utc": "2026-12-24T17:36:18Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=36",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -166,11 +169,12 @@
    "status": "cooked"
   },
   "FR-Aquarium": {
-   "built_utc": "2026-12-24T12:51:15Z",
+   "built_utc": "2026-12-24T17:34:41Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -179,10 +183,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.79/0.24; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aquarium/view/v1/FR-Aquarium/report.html",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Ashes01": {
    "built_utc": "2026-12-24T15:41:54Z",
@@ -225,11 +231,12 @@
    "status": "cooked"
   },
   "FR-Aycombohon": {
-   "built_utc": "2026-12-24T15:09:18Z",
+   "built_utc": "2026-12-24T17:36:47Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -238,10 +245,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.42/0.08; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_FR_Aycombohon_BSP_14(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Aycombohon/view/v1/FR-Aycombohon/report.html",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Basilica-v2": {
    "built_utc": "2026-12-24T16:41:58Z",
@@ -357,14 +366,21 @@
    "status": "converted"
   },
   "FR-CanyonWIP4": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T17:05:39Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_incomplete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.06/0.02; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CanyonWIP4/view/v1/FR-CanyonWIP4/report.html",
+   "status": "failed"
   },
   "FR-Canyon_MMT": {
    "built_utc": "2026-12-24T16:40:09Z",
@@ -386,14 +402,24 @@
    "status": "pending"
   },
   "FR-CastleRush": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T17:32:30Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.63/0.36; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CastleRush/view/v1/FR-CastleRush/report.html",
+   "status": "pending"
   },
   "FR-CastleTest03": {
    "built_utc": null,
