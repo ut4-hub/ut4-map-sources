@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 123,
+  "converted": 122,
   "cooked": 3,
-  "failed": 3,
+  "failed": 4,
   "pending": 8
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T12:36:57Z",
+ "generated_utc": "2026-12-24T13:07:18Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -164,7 +164,7 @@
    "status": "pending"
   },
   "FR-Aquarium": {
-   "built_utc": "2026-12-24T11:01:46Z",
+   "built_utc": "2026-12-24T12:51:15Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -202,14 +202,21 @@
    "status": "pending"
   },
   "FR-Avast": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T12:52:21Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "client check: ut4view FAIL, missing=0, unbuilt=NA, dark max/mean=NA/NA; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Avast/view/v1/FR-Avast/report.html",
+   "status": "failed"
   },
   "FR-Aycombohon": {
    "built_utc": null,
