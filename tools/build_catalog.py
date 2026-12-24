@@ -180,7 +180,8 @@ def scan_mapsrc():
             b = load(os.path.join(gd, name, "mapsrc", "bundle.json"), {})
             a = p.get("audit") or {}
             out[name] = {"version": p.get("mapsrc_version"), "origin": p.get("origin"),
-                         "path": "%s/%s/mapsrc" % (gt, name), "lossless": a.get("roundtrip_lossless"),
+                         "path": "%s/%s/mapsrc" % (gt, name), "folder": gt, "author": p.get("author"), "title": p.get("title"),
+                         "lossless": a.get("roundtrip_lossless"),
                          "source_url": p.get("source_url"),
                          "oracle_score": a.get("oracle_score"), "self_audit": a.get("self_audit"),
                          "bundle": (b.get("oci") or {}).get("ref") if (b.get("oci") or {}).get("published") else None}
@@ -237,6 +238,7 @@ def main():
         m = by_id[mid]
         for name, _ in sorted(hits):
             info = dict(msrc[name], name=name); matched.add(name)
+            if name not in m.setdefault("variants", [m["name"]]): m["variants"].append(name)
             cur = m.get("mapsrc")
             # real uncooked source beats a reconstruction when both exist
             if cur is None or (info["origin"] == "uncooked-source" and cur["origin"] != "uncooked-source"):
@@ -251,7 +253,25 @@ def main():
             continue
         matched.add(name)
         if "mapsrc" not in m: m["mapsrc"] = dict(msrc[name], name=name)
+        if name not in m.setdefault("variants", [m["name"]]): m["variants"].append(name)
         if m["status"] == "todo": m["status"] = "source"
+    # every mapsrc map gets a catalog entry: anything still unmatched becomes its own "repo" entry
+    FOLDER_GT = {"CTF": "CTF", "Deathmatch": "DM", "Duel": "DUEL", "FlagRun": "FR"}
+    added_src = []
+    for name in sorted(set(msrc) - matched):
+        info = msrc[name]
+        gts = gt_from_name(name) or [FOLDER_GT.get(info["folder"], info["folder"].upper())]
+        e = {"name": name, "gametypes": gts, "bucket": "repo", "status": "source",
+             "id": safe_name(name).lower(), "mapsrc": dict(info, name=name)}
+        if info.get("author"): e["author"] = info["author"]
+        if info.get("source_url"):
+            e["note"] = "mapsrc " + ("from original source" if info.get("origin") == "uncooked-source" else "reconstructed from the cooked pak")
+            mm = re.search(r"utcustomcontent\.com/map/(\d+)", info["source_url"])
+            if mm: e["utcc"] = int(mm.group(1))
+        if e["id"] in by_id: e["id"] += "-src"
+        pv = os.path.join(SITE, "previews", safe_name(name) + ".jpg")
+        if os.path.exists(pv): e["preview"] = "previews/" + safe_name(name) + ".jpg"
+        maps.append(e); by_id[e["id"]] = e; matched.add(name); added_src.append(name)
     unmatched_src = sorted(set(msrc) - matched)
 
     maps.sort(key=lambda m: m["name"].lower())
@@ -263,7 +283,7 @@ def main():
             "total": len(maps), "counts": counts, "converted_snapshot": conv["snapshot"],
             "releases_snapshot": rel["snapshot"], "converted_unmatched": sorted(set(conv["maps"]) - {d for v in variants.values() for d, _ in v}),
             "with_preview": sum(1 for m in maps if "preview" in m),
-            "mapsrc_unmatched": unmatched_src,
+            "mapsrc_unmatched": unmatched_src, "mapsrc_added": added_src,
             "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"}
     dump(os.path.join(SITE, "data", "maps.json"), {"meta": meta, "maps": maps})
     dump(os.path.join(SITE, "data", "converted.json"), conv)
