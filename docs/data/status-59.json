@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 128,
+  "converted": 127,
   "cooked": 3,
-  "failed": 1,
+  "failed": 2,
   "pending": 5
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T10:00:50Z",
+ "generated_utc": "2026-12-24T10:03:18Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -126,14 +126,21 @@
    "status": "pending"
   },
   "FR-8-Ball-v02": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T10:01:36Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "client check: ut4view none, missing=15, unbuilt=0; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-8-Ball-v02/view/v1/FR-8-Ball-v02/report.html",
+   "status": "failed"
   },
   "FR-AlphainSpain": {
    "built_utc": null,
