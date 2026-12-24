@@ -5,7 +5,7 @@
 Preserved **source** for UT4 community maps, recovered from cooked `.pak` files whose original
 uncooked assets were lost (UT4 was delisted; Epic's CDN pulled the content; most community sources
 were never published). This archive is the **canonical, engine-independent source of truth** — the
-input for re-cooking these maps to UE 5.8 and any future engine.
+input for re-cooking these maps to Unreal Engine 5.9 (the port in progress; the currently released clients are still UE 5.8) and any future engine.
 
 ## Why this exists
 
@@ -38,9 +38,9 @@ Binary assets (`.umap`, `.uasset`, meshes, textures) are tracked with **Git LFS*
 
 ---
 
-# Map catalog & port backlog (UE 5.8)
+# Map catalog & port backlog (UE 5.9 port; current clients UE 5.8)
 
-_Authoritative tracker of **every known UT4 map** and its UE 5.8 port status. Last updated **2026-08-05**._
+_Authoritative tracker of **every known UT4 map** and its port status ("ported" = in the currently released UE 5.8 clients; maps will be re-cooked for UE 5.9). Last updated **2026-08-05**._
 
 Legend: ✅ ported to UE 5.8 (cooked into the shipped clients or a released map pak) · 📦 source secured in this repo, awaiting the batch 5.8 bake · ⬜ to-do
 
