@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 128,
-  "cooked": 1,
-  "failed": 1,
-  "pending": 7
+  "cooked": 3,
+  "failed": 2,
+  "pending": 4
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T08:42:11Z",
+ "generated_utc": "2026-12-24T09:08:17Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -28,7 +28,28 @@
    "status": "pending"
   },
   "CTF-EyeofRa58": {
-   "built_utc": "2026-12-24T08:41:42Z",
+   "built_utc": "2026-12-24T08:54:34Z",
+   "checks": {
+    "collision": null,
+    "convert": "OK",
+    "lighting": "OK",
+    "lighting_note": "author lighting; 91 lights / 273 primitives unbuilt on 5.9",
+    "nav": "nav_complete",
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
+   "mapsrc_bundle": "sha256:8da6359488c2280433f9c8ba1e2669a7022843307f57c210081e4c18abfdd1eb",
+   "origin": "upgrade-5.8",
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)"
+   },
+   "reason": null,
+   "status": "cooked"
+  },
+  "DM-EKPlayground": {
+   "built_utc": "2026-12-24T08:42:39Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -39,29 +60,10 @@
    },
    "engine": "5.9",
    "mapsrc_bundle": null,
-   "origin": "upgrade-5.8",
-   "platforms": {
-    "linux": "cooked"
-   },
-   "reason": "built and client-checked on Linux; waiting for the lighting comparison (author built data vs rebake) and final pak naming",
-   "status": "pending"
-  },
-  "DM-EKPlayground": {
-   "built_utc": "2026-12-24T08:41:42Z",
-   "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": "OK",
-    "nav": "nav_complete",
-    "qa_gate": null,
-    "self_audit": null
-   },
-   "engine": "5.9",
-   "mapsrc_bundle": null,
    "origin": "uncooked-source",
    "platforms": {},
-   "reason": "built from the found source; waiting for a client check against a reference",
-   "status": "pending"
+   "reason": "awaiting client check",
+   "status": "failed"
   },
   "DM-GD57_Korbin": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -638,23 +640,26 @@
    "status": "converted"
   },
   "FR-Fort5": {
-   "built_utc": "2026-12-24T08:41:42Z",
+   "built_utc": "2026-12-24T08:56:58Z",
    "checks": {
     "collision": null,
     "convert": "OK",
     "lighting": "OK",
+    "lighting_note": "author lighting; 45 lights / 1091 primitives unbuilt on 5.9",
     "nav": "nav_complete",
     "qa_gate": null,
-    "self_audit": null
+    "self_audit": null,
+    "warn": "base-content material MiddleTerrain renders as default (release content fix); /MeshModelingToolsetExp/Materials/GetDisplacementVectorForDepthBias reported missing (also with the author original)"
    },
    "engine": "5.9",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:e077913c9eecc04db4c2bf7aa387b3f5e21ed498576c9cbf84399fcce3117536",
    "origin": "upgrade-5.8",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": "built and client-checked on Linux; waiting for the lighting comparison (author built data vs rebake) and final pak naming",
-   "status": "pending"
+   "reason": null,
+   "status": "cooked"
   },
   "FR-Fortress-V5": {
    "built_utc": null,
