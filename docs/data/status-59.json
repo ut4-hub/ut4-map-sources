@@ -6,7 +6,7 @@
   "pending": 8
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T12:06:36Z",
+ "generated_utc": "2026-12-24T12:36:57Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T08:41:42Z",
@@ -145,7 +145,7 @@
    "status": "failed"
   },
   "FR-AlphainSpain": {
-   "built_utc": "2026-12-24T10:26:50Z",
+   "built_utc": "2026-12-24T12:09:09Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -160,7 +160,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "client check passed, but the terrain mesh baked black (fixed since); rebuild queued",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.52/0.09; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-AlphainSpain/view/v1/FR-AlphainSpain/report.html",
    "status": "pending"
   },
   "FR-Aquarium": {
@@ -1491,20 +1491,20 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-24T10:24:42Z",
+   "built_utc": "2026-12-24T12:12:58Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
     "nav": "nav_complete",
-    "qa_gate": "FAIL",
-    "self_audit": null
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": "build incomplete: convert_rc=15 lighting=- cook=- pak=- FATAL: QA GATE FAILED for FR-andAction",
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-andAction/view/v1/FR-andAction/report.html",
    "status": "failed"
   },
   "FR-citadel": {
