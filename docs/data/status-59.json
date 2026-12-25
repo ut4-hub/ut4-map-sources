@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 84,
+  "converted": 81,
   "cooked": 40,
-  "failed": 2,
-  "pending": 11
+  "failed": 3,
+  "pending": 13
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T02:21:39Z",
+ "generated_utc": "2026-12-25T03:06:20Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -185,12 +185,12 @@
    "status": "cooked"
   },
   "FR-Aquarium": {
-   "built_utc": "2026-12-25T02:07:18Z",
+   "built_utc": "2026-12-25T02:55:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=62",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=60",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -375,12 +375,12 @@
    "status": "cooked"
   },
   "FR-CWLv9d": {
-   "built_utc": "2026-12-24T23:51:08Z",
+   "built_utc": "2026-12-25T02:49:19Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=2 overlapping=17",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=142",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -389,12 +389,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.15/0.04; build: BAKE-CHECK FAIL UV-REGRESSION lightmap UV warnings rose 2+17 -> 2+142 in the 02:37Z rebake (CWLwoodpillar_2016-03-06-10-47-38_N +129, CWLbridge2_N +9): HELD until the author-UV restore is fixed and a rebake shows them gone; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CWLv9d/view/v1/FR-CWLv9d/report.html",
+   "status": "pending"
   },
   "FR-CYA": {
    "built_utc": "2026-12-25T00:50:33Z",
@@ -502,7 +500,27 @@
    "status": "cooked"
   },
   "FR-CaveAssault": {
-   "built_utc": "2026-12-24T20:47:08Z",
+   "built_utc": "2026-12-25T02:58:04Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "failed"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.46/0.23; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
+   "status": "pending"
+  },
+  "FR-CelticCavesV14": {
+   "built_utc": "2026-12-25T02:57:43Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -516,31 +534,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
-   },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.53/0.27; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
-   "status": "pending"
-  },
-  "FR-CelticCavesV14": {
-   "built_utc": "2026-12-24T22:46:42Z",
-   "checks": {
-    "collision": "PASS",
-    "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
-    "nav": "nav_complete",
-    "qa_gate": "PASS",
-    "self_audit": "PASS-WITH-GAPS"
-   },
-   "engine": "5.9",
-   "mapsrc_bundle": null,
-   "origin": "mapsrc",
-   "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "dark scene accepted: reviewed sheet: dark by design (lava-lit cave spawn rooms; dark share max/mean 0.28/0.11)",
+   "reason": "dark scene accepted: reviewed sheet: dark by design (lava-lit cave spawn rooms; 0.11 mean against the 0.10 rule) (dark share max/mean 0.28/0.11)",
    "status": "cooked"
   },
   "FR-Ceres": {
@@ -691,18 +689,18 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-City": {
-   "built_utc": "2026-12-25T02:11:32Z",
+   "built_utc": "2026-12-25T02:59:50Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=3 overlapping=71",
+    "lightmap_uv_warnings": "wrapping=3 overlapping=39",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -711,8 +709,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
-    "mac": "cooked",
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "reason": "dark scene accepted: reviewed against the preview: night map, uniformly dim as authored (0.20 max / 0.18 mean; sun 1.0, cubemap sky light 0.8) (dark share max/mean 0.20/0.16)",
@@ -783,7 +781,7 @@
    "status": "cooked"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-25T01:21:45Z",
+   "built_utc": "2026-12-25T03:01:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -885,7 +883,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1003,7 +1001,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1029,14 +1027,25 @@
    "status": "pending"
   },
   "FR-FFwip7": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T02:54:58Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=39",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "win": "staged"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
   },
   "FR-FaceClassic-v04": {
    "built_utc": "2026-12-25T02:17:46Z",
@@ -1055,7 +1064,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1081,14 +1090,24 @@
    "status": "pending"
   },
   "FR-Fallen-v14": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T02:37:40Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: default material used in game for: M_Shell_Anc_Base_E3 ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v14/view/v1/FR-Fallen-v14/report.html",
+   "status": "pending"
   },
   "FR-Farage": {
    "built_utc": "2026-12-25T02:09:22Z",
@@ -1109,14 +1128,22 @@
    "status": "failed"
   },
   "FR-Flux_UT4": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T02:57:27Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=8 lighting=- cook=- pak=- FATAL: bsp-textured leg failed",
+   "status": "failed"
   },
   "FR-Forever-Beta003": {
    "built_utc": null,
