@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-25",
   "readme_updated": "2026-08-05",
-  "total": 1389,
+  "total": 1390,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1217,
+   "todo": 1218,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -43,7 +43,8 @@
    "FR-Diofra",
    "FR-Double_Loh_Heaven",
    "FR-FFwip7",
-   "FR-FaceClassic-v04"
+   "FR-FaceClassic-v04",
+   "FR-Forever-Beta003"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
@@ -16378,27 +16379,9 @@
    "bucket": "utcc",
    "author": "Heresiarch",
    "utcc": 1577,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-1577",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Forever-Beta003/mapsrc",
-    "folder": "FlagRun",
-    "author": "Heresiarch",
-    "title": "FR-Forever-Beta003",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/1577",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-forever-beta003-v1",
-    "name": "FR-Forever-Beta003"
-   },
-   "variants": [
-    "Forever",
-    "FR-Forever-Beta003"
-   ]
+   "id": "utcc-1577"
   },
   {
    "name": "FR - Sprint",
@@ -17812,6 +17795,30 @@
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-flux_ut4-v1",
     "name": "FR-Flux_UT4"
    }
+  },
+  {
+   "name": "FR-Forever-Beta003",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-forever-beta003",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Forever-Beta003/mapsrc",
+    "folder": "FlagRun",
+    "author": "Heresiarch",
+    "title": "FR-Forever-Beta003",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-forever-beta003-v1",
+    "name": "FR-Forever-Beta003"
+   },
+   "author": "Heresiarch"
   },
   {
    "name": "FR-Fort",
