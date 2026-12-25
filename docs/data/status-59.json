@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 45,
+  "converted": 42,
   "cooked": 35,
-  "failed": 8,
-  "pending": 50
+  "failed": 10,
+  "pending": 51
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T14:31:53Z",
+ "generated_utc": "2026-12-25T16:10:00Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -778,12 +778,12 @@
    "status": "pending"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-25T12:50:57Z",
+   "built_utc": "2026-12-25T15:40:18Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=6",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -791,9 +791,11 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": "client check: ut4view PASS, missing=0, unbuilt=973, dark max/mean=0.65/0.29; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/18 navsys=True navdata=1 off: UTTeamPlayerStart11_6(2825,-7675,1608) UTTeamPlayerStart15(-668,18017,856) UTTeamPlayerStart16(-875,18004,856) UTTeamPlayerStart17(-1077,17964,856) UTTeamPlayerStart18(-259,17964,856; HOLD: hole in a play area: pawn dies at the armor pickup in the Storage area (-1700,3750) and at two path nodes near it; cause not yet traced; set by operator 2026-12-25 on client evidence (floor2 runs f2-dd5..7); remove only after the cause is fixed and a client probe on the rebuilt map; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-D-Day-v3/view/v1/FR-D-Day-v3/report.html",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built; awaiting the client check",
+   "status": "pending"
   },
   "FR-Decimatus-Beta005W": {
    "built_utc": "2026-12-25T13:03:53Z",
@@ -1350,7 +1352,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_TubaWater ; bot match: OK route=yes (kills=4 path=119/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -1372,7 +1374,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "bot match: OK captures=1 (kills=17 path=57/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -1436,7 +1438,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "bot match: OK route=yes (kills=4 path=118/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -1706,7 +1708,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
@@ -1768,7 +1770,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "known client gap: editor plugin material; bot match: OK route=yes (kills=0 path=136/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -1828,7 +1830,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "bot match: FAIL attackers never leave their start (repeated) (kills=0 path=69/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -1846,24 +1848,40 @@
    "status": "converted"
   },
   "FR-MeltDown2025a": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T15:39:03Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "FAILED",
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
+   "status": "failed"
   },
   "FR-MeltDown_wip2": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T15:38:09Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "FAILED",
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
+   "status": "failed"
   },
   "FR-MeltDownpdv2019mai24": {
    "built_utc": null,
@@ -1906,14 +1924,22 @@
    "status": "converted"
   },
   "FR-MoonPatrol": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T15:47:41Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=8 lighting=- cook=- pak=- FATAL: bsp-textured leg failed",
+   "status": "failed"
   },
   "FR-Morbias": {
    "built_utc": null,
