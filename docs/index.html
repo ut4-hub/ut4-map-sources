@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UT4 Map Catalog</title>
-<meta name="description" content="Every known Unreal Tournament 4 map, and which ones are ported (in the current UE 5.8 clients) for the Unreal Engine 5.9 port.">
+<meta name="description" content="Every known Unreal Tournament 4 map and its status for the Unreal Engine 5.9 port: published, converted, pending or not started.">
 <meta name="theme-color" content="#ff7a1a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UT4 Hub">
 <meta property="og:title" content="UT4 Map Catalog">
-<meta property="og:description" content="Every known Unreal Tournament 4 map: 1,380 maps, 48 ported in the current clients (UE 5.8; 5.9 port in progress), 52 converted. Browse previews and request conversions.">
+<meta property="og:description" content="Every known Unreal Tournament 4 map: the 5.9 port status of every map, with previews and conversion requests.">
 <meta property="og:url" content="https://ut4-hub.github.io/ut4-map-sources/">
 <meta property="og:image" content="https://ut4-hub.github.io/ut4-map-sources/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="UT4 Map Catalog: a grid of map screenshots with map counts">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UT4 Map Catalog">
-<meta name="twitter:description" content="Every known Unreal Tournament 4 map: 1,380 maps, 48 ported in the current clients (UE 5.8; 5.9 port in progress), 52 converted.">
+<meta name="twitter:description" content="Every known Unreal Tournament 4 map: the 5.9 port status of every map.">
 <meta name="twitter:image" content="https://ut4-hub.github.io/ut4-map-sources/og-image.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff7a1a'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23111'%3EUT%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -27,10 +27,11 @@
 <header class="top">
   <div class="wrap">
     <h1>UT4 Map Catalog</h1>
-    <p class="lede">Every known Unreal Tournament (2017) map and its port status for the Unreal Engine 5.9 port. The game is moving to UE 5.9: "Ported" means shipped in the UE 5.8 clients, and the 5.9 badges show each map's progress toward 5.9. Community maps mostly survive only as cooked 4.15 paks; the <a href="https://github.com/ut4-hub/ut4-map-converter">map converter</a> rebuilds editable maps from them.</p>
+    <p class="lede">Every known Unreal Tournament (2017) map and its port status for the Unreal Engine 5.9 port. The headline numbers are for UE 5.9 (stock and community maps; each map counts once). The UE 5.8 chips are the older port status, kept as a legacy filter. Community maps mostly survive only as cooked 4.15 paks; the <a href="https://github.com/ut4-hub/ut4-map-converter">map converter</a> rebuilds editable maps from them.</p>
     <p class="links"><a href="https://github.com/ut4-hub/ut4-map-sources">Source repo</a> <a href="https://github.com/ut4-hub/ut4-install">Install</a> <a href="https://github.com/ut4-hub/ut4-map-sources/blob/main/docs/PIPELINE.md">Pipeline</a></p>
     <section id="summary" aria-label="Summary" class="summary"></section>
     <p id="s59" class="s59" hidden></p>
+    <p id="legacy" class="legacy" hidden></p>
   </div>
 </header>
 <main class="wrap">
