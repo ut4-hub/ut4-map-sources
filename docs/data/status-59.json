@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 96,
-  "cooked": 33,
+  "converted": 94,
+  "cooked": 35,
   "failed": 1,
   "pending": 7
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T00:03:28Z",
+ "generated_utc": "2026-12-25T00:43:31Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -391,7 +391,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -665,7 +665,7 @@
    "status": "cooked"
   },
   "FR-ChurchAttackA3": {
-   "built_utc": "2026-12-24T23:26:23Z",
+   "built_utc": "2026-12-25T00:37:38Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -681,7 +681,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: default material used in game for: M_BeretGold ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-ChurchAttackA3/view/v1/FR-ChurchAttackA3/report.html",
+   "reason": "built; awaiting the client check",
    "status": "pending"
   },
   "FR-City": {
@@ -787,7 +787,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -829,20 +829,32 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "staged"
+    "win": "cooked"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-Diofra": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T00:36:55Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=6",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-District-CUP": {
    "built_utc": null,
@@ -855,14 +867,26 @@
    "status": "converted"
   },
   "FR-District-v5": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T00:38:55Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-DormantCoast": {
    "built_utc": null,
