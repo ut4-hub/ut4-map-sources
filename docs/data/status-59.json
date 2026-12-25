@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 70,
-  "cooked": 39,
+  "converted": 67,
+  "cooked": 40,
   "failed": 3,
-  "pending": 26
+  "pending": 28
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T06:21:49Z",
+ "generated_utc": "2026-12-25T07:09:03Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -161,12 +161,12 @@
    "status": "cooked"
   },
   "FR-8-Ball-v02": {
-   "built_utc": "2026-12-24T22:25:19Z",
+   "built_utc": "2026-12-25T06:56:47Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=36",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -179,7 +179,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-AlphainSpain": {
@@ -248,7 +248,7 @@
    "status": "cooked"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-25T05:37:39Z",
+   "built_utc": "2026-12-25T07:01:56Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -263,10 +263,9 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Aycombohon": {
@@ -291,12 +290,12 @@
    "status": "pending"
   },
   "FR-Basilica-v2": {
-   "built_utc": "2026-12-24T22:33:53Z",
+   "built_utc": "2026-12-25T07:01:54Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -305,12 +304,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
-   "status": "cooked"
+   "reason": "built; awaiting the client check",
+   "status": "pending"
   },
   "FR-Blackstone": {
    "built_utc": "2026-12-24T17:55:21Z",
@@ -372,12 +369,12 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": "2026-12-25T06:08:16Z",
+   "built_utc": "2026-12-25T06:59:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=39",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=29",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -386,10 +383,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "attackers die at spawn: the author kill volume covers the red spawn room and the team game volume that exempts it has no collision body in this build (rebake with volume bodies queued)",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.28/0.08; build: HOLD: attackers die at spawn: the author kill volume covers the red spawn room and the team game volume that exempts it has no collision body in this build (rebake with volume bodies queued); set by operator 2026-12-25 (corrects the earlier floor-mesh wording); remove only after a client probe at the red ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
    "status": "pending"
   },
   "FR-CWLv9d": {
@@ -689,12 +685,12 @@
    "status": "cooked"
   },
   "FR-ChurchAttackA3": {
-   "built_utc": "2026-12-25T02:09:26Z",
+   "built_utc": "2026-12-25T06:58:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=24",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=8",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -707,7 +703,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock materials without usage flags replaced by map-local flagged copies; three lift/spline meshes rebuilt with normals; stock Infiltrator statue material does not compile on 5.9 (5.9.1); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-City": {
@@ -904,7 +900,7 @@
    "status": "cooked"
   },
   "FR-District-v5": {
-   "built_utc": "2026-12-25T00:38:55Z",
+   "built_utc": "2026-12-25T07:03:03Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -919,10 +915,9 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-DormantCoast": {
@@ -1402,7 +1397,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "staged"
+    "win": "cooked"
    },
    "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
@@ -1450,34 +1445,66 @@
    "status": "converted"
   },
   "FR-HighRoad-UC": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T07:01:07Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "status": "cooked"
   },
   "FR-Hill": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T07:01:41Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.36/0.12; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Hill/view/v1/FR-Hill/report.html",
+   "status": "pending"
   },
   "FR-Honeycomb": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T06:48:23Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.26/0.05; build: audit HARD: unhandled actor class BP_Generic_Button_InactiveIntermission_C x2; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_HC_C x1; unhandled actor class BloodsplatText_SM_bp_C x1; unhandled actor class CoreBlocker_SM_bp_C x1; unhandled actor class DeliveryColumnSM_bp_C x1; unhandled actor class Health_Medium_honey_C x2; unhandled actor class Health_Small_honey_C x16; unhandled actor class Health_; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Honeycomb/view/v1/FR-Honeycomb/report.html",
+   "status": "pending"
   },
   "FR-HornWood04": {
    "built_utc": null,
@@ -2114,7 +2141,7 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-25T05:55:54Z",
+   "built_utc": "2026-12-25T07:03:04Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2128,10 +2155,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: awaiting check, bot match and one-flag test of the objective-fix pak; set by operator 2026-12-25; remove when the scoring successor reports SCORE-CHECK OK and one flag; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-andAction/view/v1/FR-andAction/report.html",
-   "status": "pending"
+   "reason": "objective actors fixed (one spawner, one delivery point, from the source); nav rebuilt last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "status": "cooked"
   },
   "FR-citadel": {
    "built_utc": "2026-12-24T23:05:02Z",
