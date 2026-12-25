@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 79,
-  "cooked": 27,
+  "converted": 77,
+  "cooked": 26,
   "failed": 2,
-  "pending": 29
+  "pending": 32
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T04:25:16Z",
+ "generated_utc": "2026-12-25T05:04:46Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -205,12 +205,12 @@
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-24T19:58:13Z",
+   "built_utc": "2026-12-25T04:58:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -223,7 +223,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
   },
   "FR-Avast": {
@@ -348,7 +348,7 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": "2026-12-24T22:38:05Z",
+   "built_utc": "2026-12-25T04:51:40Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -363,11 +363,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "attackers spawn on a floor mesh without collision; recycled at KillZ",
+   "status": "pending"
   },
   "FR-CWLv9d": {
    "built_utc": "2026-12-25T03:41:37Z",
@@ -600,13 +599,13 @@
    "status": "pending"
   },
   "FR-Chill_V2": {
-   "built_utc": "2026-12-25T01:33:44Z",
+   "built_utc": "2026-12-25T04:49:36Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=99 overlapping=144",
-    "nav": "nav_incomplete",
+    "lightmap_uv_warnings": "wrapping=99 overlapping=125",
+    "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
@@ -614,10 +613,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "navmesh incomplete (the nav build timed out): bots cannot path. Lighting, packages and client check pass",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: audit HARD: unhandled actor class BP_Bell_C x1; unhandled actor class BP_RoschachMask_C x1; unhandled actor class BP_SiegeBridge_C x11; unhandled actor class BP_SiegeTower_C x1; unhandled actor class ElevatorDoor_C x1; unhandled actor class EyeballHat_C x1; unhandled actor class GreekHelmet_C x1; unhandled actor class PropellerHat_C x1; unhandled actor class Roblox_Head_C x1; unhandled actor class TinFoil_Hat; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Chill_V2/view/v1/FR-Chill_V2/report.html",
    "status": "pending"
   },
   "FR-ChocolateFactory": {
@@ -728,12 +726,12 @@
    "status": "pending"
   },
   "FR-Coastal": {
-   "built_utc": "2026-12-24T23:53:12Z",
+   "built_utc": "2026-12-25T05:00:36Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=37",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -746,7 +744,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "known client gap: editor plugin material; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
   },
   "FR-Crescendo": {
@@ -1111,7 +1109,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
@@ -1151,7 +1149,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1208,30 +1206,50 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "known client gap: editor plugin material; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
    "status": "cooked"
   },
   "FR-Foundry-WIP6": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T04:35:11Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Foundry-WIP6/view/v1/FR-Foundry-WIP6/report.html",
+   "status": "pending"
   },
   "FR-FudgeFactory": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T04:37:49Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.04; build: audit HARD: unhandled actor class BP_ConveyorVolume_C x4; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x2; unhandled actor class TheSmor_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-FudgeFactory/view/v1/FR-FudgeFactory/report.html",
+   "status": "pending"
   },
   "FR-Garden": {
    "built_utc": null,
@@ -1992,12 +2010,12 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-25T03:45:41Z",
+   "built_utc": "2026-12-25T04:32:22Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -2006,10 +2024,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map",
+   "reason": "scoring experiment build (nav rebuilt last); not for publish",
    "status": "pending"
   },
   "FR-citadel": {
