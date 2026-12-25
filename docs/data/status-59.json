@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 38,
-  "cooked": 34,
-  "failed": 12,
-  "pending": 54
+  "converted": 35,
+  "cooked": 36,
+  "failed": 10,
+  "pending": 57
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T16:43:51Z",
+ "generated_utc": "2026-12-25T17:48:57Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -530,12 +530,12 @@
    "status": "pending"
   },
   "FR-CelticCavesV14": {
-   "built_utc": "2026-12-25T12:08:45Z",
+   "built_utc": "2026-12-25T16:54:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -544,10 +544,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "cannot be won: the delivery point (z 1340) is below the converted KillZ (1442; the author set 600) and a pawn dies there",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.20/0.08; build: HOLD: cannot be won: the delivery point (z 1340) is below the converted KillZ (1442; the author set 600) and a pawn dies there; set by operator 2026-12-25 on client evidence (run f3-cel1); remove only after a re-convert with the installed KillZ rule and a client probe at the delivery point; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-CelticCavesV14/view/v1/FR-CelticCavesV14/report.html",
    "status": "pending"
   },
   "FR-Ceres": {
@@ -591,7 +590,7 @@
    "status": "pending"
   },
   "FR-Cheops-v01": {
-   "built_utc": "2026-12-25T12:24:30Z",
+   "built_utc": "2026-12-25T17:09:24Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -609,7 +608,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; bot match: OK captures=1 (kills=14 path=83/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Chill_V2": {
@@ -673,7 +672,7 @@
    "status": "pending"
   },
   "FR-ChurchAttackA3": {
-   "built_utc": "2026-12-25T12:26:32Z",
+   "built_utc": "2026-12-25T16:46:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -691,7 +690,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock materials without usage flags replaced by map-local flagged copies; three lift/spline meshes rebuilt with normals; stock Infiltrator statue material does not compile on 5.9 (5.9.1); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock materials without usage flags replaced by map-local flagged copies; three lift/spline meshes rebuilt with normals; stock Infiltrator statue material does not compile on 5.9 (5.9.1); bot match: OK route=yes (kills=18 path=63/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-City": {
@@ -735,7 +734,7 @@
    "status": "pending"
   },
   "FR-Coastal": {
-   "built_utc": "2026-12-25T09:45:59Z",
+   "built_utc": "2026-12-25T17:06:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -753,7 +752,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "known client gap: editor plugin material; bot match: OK route=yes (kills=6 path=122/138 overlaps=7); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Crescendo": {
@@ -879,7 +878,7 @@
    "status": "cooked"
   },
   "FR-District-v5": {
-   "built_utc": "2026-12-25T12:30:36Z",
+   "built_utc": "2026-12-25T17:18:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -897,7 +896,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); re-converted 2026-12-25: material overrides restored, nav rebuilt last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); re-converted 2026-12-25: material overrides restored, nav rebuilt last; bot match: OK route=yes (kills=5 path=121/138 overlaps=30); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-DormantCoast": {
@@ -941,7 +940,7 @@
    "status": "pending"
   },
   "FR-Downtown-v01": {
-   "built_utc": "2026-12-25T12:32:38Z",
+   "built_utc": "2026-12-25T17:40:21Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -959,18 +958,29 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; bot match: OK route=yes (kills=4 path=123/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Downtown-v02": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T17:29:12Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=6",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "win": "cooked"
+   },
+   "reason": "bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "status": "cooked"
   },
   "FR-Emberstorm": {
    "built_utc": "2026-12-25T10:52:17Z",
@@ -1691,7 +1701,7 @@
    "status": "converted"
   },
   "FR-Loh-IV": {
-   "built_utc": "2026-12-25T12:51:34Z",
+   "built_utc": "2026-12-25T17:44:12Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1709,7 +1719,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "bot match: OK captures=2 (kills=16 path=77/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-LostMemories": {
@@ -1753,7 +1763,7 @@
    "status": "pending"
   },
   "FR-Lucalis": {
-   "built_utc": "2026-12-25T12:53:47Z",
+   "built_utc": "2026-12-25T17:41:15Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1768,11 +1778,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; bot match: OK route=yes (kills=0 path=136/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
-   "status": "cooked"
+   "reason": "PULL: both upper landings of the curved stairs in the defenders' Hall have no floor (z 760, about 195x740 and 155x740 uu); pawns fall 1800 uu to z -1030 (run f5-lu3). Cause: stair rule, fixed in 9b0f43d; re-convert queued",
+   "status": "pending"
   },
   "FR-Mall": {
    "built_utc": "2026-12-25T11:25:18Z",
@@ -1865,12 +1874,12 @@
    "status": "failed"
   },
   "FR-MeltDown_wip2": {
-   "built_utc": "2026-12-25T15:38:09Z",
+   "built_utc": "2026-12-25T17:35:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "FAILED",
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=35",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1878,17 +1887,19 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.00; build: FLOORNODE-CHECK FAIL 2 of 384 author path nodes have no pawn floor: n224.JumpEnd(2074,9806,688) n272.JumpStart(-468,9608,15); audit HARD: unhandled actor class SM_WR_Slope_508_Blueprint_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-MeltDown_wip2/view/v1/FR-MeltDown_wip2/report.html",
+   "status": "pending"
   },
   "FR-MeltDownpdv2019mai24": {
-   "built_utc": "2026-12-25T16:10:12Z",
+   "built_utc": "2026-12-25T17:38:49Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "FAILED",
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=279",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1896,9 +1907,11 @@
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
-   "status": "failed"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 4 of 402 author path nodes have no pawn floor: n192.JumpStart(1950,12936,1080) n247.JumpStart(5976,7956,1360) n33.JumpEnd(2034,-828,1750); HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-MeltDownpdv2019mai24/view/v1/FR-MeltDownpdv2019mai24/report.html",
+   "status": "pending"
   },
   "FR-MeltNite": {
    "built_utc": "2026-12-25T16:14:43Z",
@@ -1919,7 +1932,7 @@
    "status": "failed"
   },
   "FR-Meltup": {
-   "built_utc": "2026-12-25T16:36:29Z",
+   "built_utc": "2026-12-25T16:47:17Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1935,11 +1948,11 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Meltup/view/v1/FR-Meltup/report.html",
    "status": "pending"
   },
   "FR-MiddlePoint": {
-   "built_utc": "2026-12-25T16:42:52Z",
+   "built_utc": "2026-12-25T17:42:07Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1953,10 +1966,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "built; awaiting the client check",
-   "status": "pending"
+   "reason": "stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): Rock_LOH ; bot match: OK route=yes (kills=9 path=101/162); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "status": "cooked"
   },
   "FR-MoonPatrol": {
    "built_utc": "2026-12-25T15:47:41Z",
@@ -1977,14 +1992,26 @@
    "status": "failed"
   },
   "FR-Morbias": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T17:44:19Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
+   "reason": "known client gap: editor plugin material; bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "status": "cooked"
   },
   "FR-Morbias_Gothic": {
    "built_utc": null,
@@ -2007,14 +2034,24 @@
    "status": "converted"
   },
   "FR-NecrisLohBeta": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T17:43:18Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built; awaiting the client check",
+   "status": "pending"
   },
   "FR-NecrisLohBetaoptimized": {
    "built_utc": null,
