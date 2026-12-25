@@ -14,7 +14,7 @@ Optional refresh of the snapshots (needs ssh / gh access, run by hand):
   build_catalog.py --snapshot-nixtop     read-only ssh to nixtop
   build_catalog.py --snapshot-releases   gh release view on ut4-hub/ut4-install
 """
-import json, os, re, subprocess, sys, datetime, urllib.parse
+import glob, json, os, re, subprocess, sys, datetime, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
@@ -190,6 +190,17 @@ def scan_mapsrc():
     return out
 
 # ---------------------------------------------------------------- build
+def scan_index():
+    """extracted source kept in the ut4-mapsrc-* repos: */*/index.json -> {UTCC id: link}"""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "*", "*", "index.json"))):
+        j = load(f, {})
+        src = j.get("source") or {}
+        if not src.get("url"): continue
+        for i in (j.get("utcc") or {}).get("ids") or []:
+            out[str(i)] = {"repo": src.get("repo"), "url": src["url"]}
+    return out
+
 def main():
     if "--snapshot-nixtop" in sys.argv: snapshot_nixtop()
     if "--snapshot-releases" in sys.argv: snapshot_releases()
@@ -277,6 +288,10 @@ def main():
         maps.append(e); by_id[e["id"]] = e; matched.add(name); added_src.append(name)
     unmatched_src = sorted(set(msrc) - matched)
 
+    ext = scan_index()
+    for m in maps:
+        if m.get("utcc") and "mapsrc" not in m and str(m["utcc"]) in ext: m["extracted"] = ext[str(m["utcc"])]
+
     pv_src = load(os.path.join(CACHE, "preview-sources.json"), {})   # written by build_previews.py
     for m in maps:
         if "preview" in m: m["preview_src"] = pv_src.get(safe_name(m["name"]), "utcc")
@@ -284,6 +299,7 @@ def main():
     maps.sort(key=lambda m: m["name"].lower())
     counts = {s: sum(1 for m in maps if m["status"] == s) for s in ("ported", "converted", "source", "todo")}
     counts["mapsrc"] = sum(1 for m in maps if "mapsrc" in m)
+    counts["extracted"] = sum(1 for m in maps if "extracted" in m)
     readme = open(README, encoding="utf-8").read()
     upd = re.search(r"Last updated \*\*([\d-]+)\*\*", readme)
     meta = {"generated": datetime.date.today().isoformat(), "readme_updated": upd.group(1) if upd else None,
