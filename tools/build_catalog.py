@@ -5,6 +5,8 @@ Inputs (all local, no network):
   README.md                      the catalog tables (source of truth)
   tools/cache/converted.json     snapshot of reconstructed maps + audit verdict
   tools/cache/releases.json      snapshot of released map paks per platform
+  tools/cache/utcc-sizes.json    UTCC pak sizes by UTCC id (from the node1 download manifest)
+  tools/cache/preview-sources.json  where each preview came from (build_previews.py)
   tools/cache/previews.json      preview fetch index (written by fetch_previews.py)
   docs/previews/*.jpg            committed thumbnails
 
@@ -196,6 +198,7 @@ def main():
     conv = load(os.path.join(CACHE, "converted.json"), {"snapshot": None, "maps": {}})
     rel = load(os.path.join(CACHE, "releases.json"), {"snapshot": None, "platforms": {}})
     prev_idx = load(os.path.join(CACHE, "previews.json"), {})
+    utcc_sz = load(os.path.join(CACHE, "utcc-sizes.json"), {})   # utcc id -> original UTCC pak bytes (size estimate proxy)
     conv_l = {k.lower(): (k, v) for k, v in conv["maps"].items()}
     rel_l = {p: {k.lower(): v for k, v in d["assets"].items()} for p, d in rel["platforms"].items()}
 
@@ -274,6 +277,10 @@ def main():
         maps.append(e); by_id[e["id"]] = e; matched.add(name); added_src.append(name)
     unmatched_src = sorted(set(msrc) - matched)
 
+    pv_src = load(os.path.join(CACHE, "preview-sources.json"), {})   # written by build_previews.py
+    for m in maps:
+        if "preview" in m: m["preview_src"] = pv_src.get(safe_name(m["name"]), "utcc")
+        if m.get("utcc") and str(m["utcc"]) in utcc_sz: m["utcc_bytes"] = utcc_sz[str(m["utcc"])]
     maps.sort(key=lambda m: m["name"].lower())
     counts = {s: sum(1 for m in maps if m["status"] == s) for s in ("ported", "converted", "source", "todo")}
     counts["mapsrc"] = sum(1 for m in maps if "mapsrc" in m)
