@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 47,
+  "converted": 45,
   "cooked": 35,
-  "failed": 6,
+  "failed": 8,
   "pending": 50
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T13:55:59Z",
+ "generated_utc": "2026-12-25T14:31:53Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -1522,12 +1522,12 @@
    "status": "pending"
   },
   "FR-Horus_WIP03": {
-   "built_utc": "2026-12-25T07:39:54Z",
+   "built_utc": "2026-12-25T13:59:45Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1538,7 +1538,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: PREP-CHECK FAIL zero_normal_meshes=3 Horus_Pillar(100%) Pyramid(100%) Wall(100%); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Horus_WIP03/view/v1/FR-Horus_WIP03/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: FLOORNODE-CHECK FAIL 1 of 210 author path nodes have no pawn floor: n2.JumpEnd(783,-10296,860); HOLEPATCH-CHECK FAIL 1 invisible HolePatch colliders in the map stand in for missing ground: (783,-10296); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Horus_WIP03/view/v1/FR-Horus_WIP03/report.html",
    "status": "pending"
   },
   "FR-Hydrodam": {
@@ -1582,12 +1582,12 @@
    "status": "pending"
   },
   "FR-Kargo-V2": {
-   "built_utc": "2026-12-25T08:36:04Z",
+   "built_utc": "2026-12-25T14:01:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=358",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1598,18 +1598,26 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.62/0.29; build: audit HARD: unhandled actor class UBDynamicAmbientSound_C x7; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Kargo-V2/view/v1/FR-Kargo-V2/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.62/0.29; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (-40,-2979) (1305,-28588); audit HARD: unhandled actor class UBDynamicAmbientSound_C x7; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Kargo-V2/view/v1/FR-Kargo-V2/report.html",
    "status": "pending"
   },
   "FR-Kingscoast01": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T14:02:33Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=8 lighting=- cook=- pak=- FATAL: bsp-textured leg failed",
+   "status": "failed"
   },
   "FR-LavaGiant": {
    "built_utc": "2026-12-25T08:37:14Z",
@@ -1786,14 +1794,22 @@
    "status": "pending"
   },
   "FR-Mars": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T14:24:10Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=22 lighting=- cook=- pak=- FATAL: landscape leg failed",
+   "status": "failed"
   },
   "FR-Megapheus-v01": {
    "built_utc": "2026-12-25T12:55:57Z",
