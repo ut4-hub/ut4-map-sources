@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 67,
-  "cooked": 40,
-  "failed": 3,
-  "pending": 28
+  "converted": 55,
+  "cooked": 38,
+  "failed": 4,
+  "pending": 41
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T07:09:03Z",
+ "generated_utc": "2026-12-25T10:11:08Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -31,12 +31,12 @@
    "status": "cooked"
   },
   "CTF-EyeofRa58": {
-   "built_utc": "2026-12-24T08:54:34Z",
+   "built_utc": "2026-12-25T09:35:52Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": "OK",
-    "lighting_note": "author lighting; 91 lights / 273 primitives unbuilt on 5.9",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": null,
     "self_audit": null
@@ -46,19 +46,18 @@
    "origin": "upgrade-5.8",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 273 primitives unbuilt on 5.9; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "CTF-Face2-UT99_metal-4": {
-   "built_utc": "2026-12-25T05:38:53Z",
+   "built_utc": "2026-12-25T07:51:54Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -69,7 +68,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; build: audit HARD: unhandled actor class Rotating_Skybox_Face2_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/CTF-Face2-UT99_metal-4/view/v1/CTF-Face2-UT99_metal-4/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/CTF-Face2-UT99_metal-4/view/v1/CTF-Face2-UT99_metal-4/report.html",
    "status": "pending"
   },
   "DM-EKPlayground": {
@@ -161,7 +160,7 @@
    "status": "cooked"
   },
   "FR-8-Ball-v02": {
-   "built_utc": "2026-12-25T06:56:47Z",
+   "built_utc": "2026-12-25T09:57:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -176,10 +175,9 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-AlphainSpain": {
@@ -204,12 +202,12 @@
    "status": "pending"
   },
   "FR-Aquarium": {
-   "built_utc": "2026-12-25T02:55:32Z",
+   "built_utc": "2026-12-25T09:33:44Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=60",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -222,7 +220,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "audit HARD accepted: HeatMapDeployer_C (author dev tool, no game effect; accepted by coordinator 2026-12-25); HeatMapLoader_C (author dev tool, no game effect; accepted by coordinator 2026-12-25); HeatMapVisualizer_C (author dev tool, no game effect; accepted by coordinator 2026-12-25); ScreenshotController_BO_C (author; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Ashes01": {
@@ -248,7 +246,7 @@
    "status": "cooked"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-25T07:01:56Z",
+   "built_utc": "2026-12-25T09:35:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -263,6 +261,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
@@ -290,7 +289,7 @@
    "status": "pending"
   },
   "FR-Basilica-v2": {
-   "built_utc": "2026-12-25T07:01:54Z",
+   "built_utc": "2026-12-25T09:37:49Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -304,10 +303,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "built; awaiting the client check",
-   "status": "pending"
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "status": "cooked"
   },
   "FR-Blackstone": {
    "built_utc": "2026-12-24T17:55:21Z",
@@ -469,12 +470,12 @@
    "status": "pending"
   },
   "FR-CastleRush": {
-   "built_utc": "2026-12-24T22:42:31Z",
+   "built_utc": "2026-12-25T09:39:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -487,16 +488,16 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "author graybox: 1083 BSP surfaces carry the engine WorldGridMaterial in the source (reviewed); lit correctly with the skylight recapture client (dark share 0.63/0.36 -> 0.00); stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-CastleTest03": {
-   "built_utc": "2026-12-24T22:44:34Z",
+   "built_utc": "2026-12-25T07:25:36Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -505,20 +506,18 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.08/0.03; build: audit HARD: unhandled actor class BP_TrebuchetSpawn_C x2; unhandled actor class FirePit_BP_C x2; unhandled actor class MapScaler_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CastleTest03/view/v1/FR-CastleTest03/report.html",
+   "status": "pending"
   },
   "FR-CaveAssault": {
-   "built_utc": "2026-12-25T03:08:57Z",
+   "built_utc": "2026-12-25T09:14:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -529,16 +528,16 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.46/0.23; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.46/0.23; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
    "status": "pending"
   },
   "FR-CelticCavesV14": {
-   "built_utc": "2026-12-25T02:57:43Z",
+   "built_utc": "2026-12-25T09:41:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -551,16 +550,16 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "dark scene accepted: reviewed sheet: dark by design (lava-lit cave spawn rooms; 0.11 mean against the 0.10 rule) (dark share max/mean 0.28/0.11)",
+   "reason": "dark scene accepted: reviewed sheet: dark by design (lava-lit cave spawn rooms; 0.11 mean against the 0.10 rule) (dark share max/mean 0.28/0.12)",
    "status": "cooked"
   },
   "FR-Ceres": {
-   "built_utc": "2026-12-24T22:49:03Z",
+   "built_utc": "2026-12-25T08:01:59Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=45",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -569,20 +568,18 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class AddHealthZone_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Ceres/view/v1/FR-Ceres/report.html",
+   "status": "pending"
   },
   "FR-Cheops": {
-   "built_utc": "2026-12-24T22:53:04Z",
+   "built_utc": "2026-12-25T09:43:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -595,16 +592,16 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Cheops-v01": {
-   "built_utc": "2026-12-24T22:51:05Z",
+   "built_utc": "2026-12-25T09:46:30Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -614,10 +611,9 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Chill_V2": {
@@ -641,12 +637,12 @@
    "status": "pending"
   },
   "FR-ChocolateFactory": {
-   "built_utc": "2026-12-24T22:56:38Z",
+   "built_utc": "2026-12-25T08:22:14Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=11",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -655,20 +651,18 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.07; build: audit HARD: unhandled actor class BP_ConveyorBelt_C x1; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x3; unhandled actor class SmorsHat_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-ChocolateFactory/view/v1/FR-ChocolateFactory/report.html",
+   "status": "pending"
   },
   "FR-Chopse": {
-   "built_utc": "2026-12-24T22:58:41Z",
+   "built_utc": "2026-12-25T09:55:56Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -677,12 +671,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: HOLEPATCH-CHECK FAIL 2 invisible HolePatch colliders in the map stand in for missing ground: (-1899,-7200) (-3708,-16344); audit HARD: unhandled actor class BP_ChopseCage_C x1; unhandled actor class BP_Generic_Button_destroy_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x10; unhandled actor class SM_Cave_WarSpoils_Axe_light_C x7; unhandled actor class SM_UT4_Logo_U_move_C x1; unhandled actor class activationC_C x6; unhandled actor class activationCred_C x2; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Chopse/view/v1/FR-Chopse/report.html",
+   "status": "pending"
   },
   "FR-ChurchAttackA3": {
    "built_utc": "2026-12-25T06:58:57Z",
@@ -748,12 +740,12 @@
    "status": "pending"
   },
   "FR-Coastal": {
-   "built_utc": "2026-12-25T05:00:36Z",
+   "built_utc": "2026-12-25T09:45:59Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -766,7 +758,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "reason": "known client gap: editor plugin material; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Crescendo": {
@@ -792,12 +784,12 @@
    "status": "cooked"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-25T03:01:53Z",
+   "built_utc": "2026-12-25T09:15:36Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=2 overlapping=6",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -806,12 +798,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; sun missing until rebuilt",
-   "status": "cooked"
+   "reason": "hole in a play area: pawn dies at the armor pickup in the Storage area (-1700,3750) and at two path nodes near it; cause not yet traced",
+   "status": "pending"
   },
   "FR-Decimatus-Beta005W": {
    "built_utc": "2026-12-24T23:40:01Z",
@@ -878,7 +868,29 @@
    "status": "cooked"
   },
   "FR-District-CUP": {
-   "built_utc": "2026-12-25T02:13:34Z",
+   "built_utc": "2026-12-25T09:48:01Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
+   },
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "status": "cooked"
+  },
+  "FR-District-v5": {
+   "built_utc": "2026-12-25T09:50:05Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -894,27 +906,6 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
-   },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
-   "status": "cooked"
-  },
-  "FR-District-v5": {
-   "built_utc": "2026-12-25T07:03:03Z",
-   "checks": {
-    "collision": "PASS",
-    "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
-    "nav": "nav_complete",
-    "qa_gate": "PASS",
-    "self_audit": "PASS-WITH-GAPS"
-   },
-   "engine": "5.9",
-   "mapsrc_bundle": null,
-   "origin": "mapsrc",
-   "platforms": {
-    "linux": "published+archived",
     "win": "published (not client-tested)"
    },
    "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
@@ -1058,12 +1049,12 @@
    "status": "cooked"
   },
   "FR-FaceClassic-v04": {
-   "built_utc": "2026-12-25T02:17:46Z",
+   "built_utc": "2026-12-25T09:52:07Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -1076,7 +1067,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Fallen-v13": {
@@ -1194,26 +1185,25 @@
    "status": "converted"
   },
   "FR-Fort5": {
-   "built_utc": "2026-12-24T08:56:58Z",
+   "built_utc": "2026-12-25T09:54:52Z",
    "checks": {
     "collision": null,
     "convert": "OK",
-    "lighting": "OK",
-    "lighting_note": "author lighting; 45 lights / 1091 primitives unbuilt on 5.9",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": null,
-    "self_audit": null,
-    "warn": "base-content material MiddleTerrain renders as default (release content fix); /MeshModelingToolsetExp/Materials/GetDisplacementVectorForDepthBias reported missing (also with the author original)"
+    "self_audit": null
    },
    "engine": "5.9",
    "mapsrc_bundle": "sha256:e077913c9eecc04db4c2bf7aa387b3f5e21ed498576c9cbf84399fcce3117536",
-   "origin": "upgrade-5.8",
+   "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": null,
+   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): MiddleTerrain ; authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 1091 primitives unbuilt on 5.9; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-Fortress-V5": {
@@ -1239,12 +1229,12 @@
    "status": "cooked"
   },
   "FR-Foundry-WIP6": {
-   "built_utc": "2026-12-25T04:35:11Z",
+   "built_utc": "2026-12-25T09:21:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1255,7 +1245,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Foundry-WIP6/view/v1/FR-Foundry-WIP6/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLEPATCH-CHECK FAIL 1 invisible HolePatch colliders in the map stand in for missing ground: (-3654,-7686); audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Foundry-WIP6/view/v1/FR-Foundry-WIP6/report.html",
    "status": "pending"
   },
   "FR-FudgeFactory": {
@@ -1319,12 +1309,12 @@
    "status": "pending"
   },
   "FR-Gardens02": {
-   "built_utc": "2026-12-25T05:18:06Z",
+   "built_utc": "2026-12-25T09:28:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1335,7 +1325,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens02/view/v1/FR-Gardens02/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; build: HOLEPATCH-CHECK FAIL 3 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (4914,-762); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Gardens02/view/v1/FR-Gardens02/report.html",
    "status": "pending"
   },
   "FR-Gardens03": {
@@ -1507,64 +1497,126 @@
    "status": "pending"
   },
   "FR-HornWood04": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T08:09:45Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=38",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.04; build: audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-HornWood04/view/v1/FR-HornWood04/report.html",
+   "status": "pending"
   },
   "FR-HornWood05": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T07:29:35Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=38",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-HornWood05/view/v1/FR-HornWood05/report.html",
+   "status": "pending"
   },
   "FR-Horus_WIP03": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T07:39:54Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: PREP-CHECK FAIL zero_normal_meshes=3 Horus_Pillar(100%) Pyramid(100%) Wall(100%); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Horus_WIP03/view/v1/FR-Horus_WIP03/report.html",
+   "status": "pending"
   },
   "FR-Hydrodam": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T07:31:18Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.06/0.02; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Hydrodam/view/v1/FR-Hydrodam/report.html",
+   "status": "pending"
   },
   "FR-Invictus-Beta009W": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T09:57:05Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "status": "cooked"
   },
   "FR-Kargo-V2": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T08:36:04Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=358",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.62/0.29; build: audit HARD: unhandled actor class UBDynamicAmbientSound_C x7; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Kargo-V2/view/v1/FR-Kargo-V2/report.html",
+   "status": "pending"
   },
   "FR-Kingscoast01": {
    "built_utc": null,
@@ -1577,34 +1629,62 @@
    "status": "converted"
   },
   "FR-LavaGiant": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T08:37:14Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-LavaGiant/view/v1/FR-LavaGiant/report.html",
+   "status": "failed"
   },
   "FR-Library": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T09:13:45Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=35",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.29/0.09; build: audit HARD: unhandled actor class HeatMapDeployer_C x1; unhandled actor class HeatMapLoader_C x1; unhandled actor class HeatMapVisualizer_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Library/view/v1/FR-Library/report.html",
+   "status": "pending"
   },
   "FR-Lifted01": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T09:37:50Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=77",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class BP_RallyPointLifted_C x7; unhandled actor class BP_RobotArm02_C x1; unhandled actor class BP_TeamDeco_Sign_C x11; unhandled actor class BP_TreeDynamicEffect_C x6; unhandled actor class BP_auger_C x1; unhandled actor class ExplodingBarrel_C x22; unhandled actor class Generic_Lift_2way_C x1; unhandled actor class MontageTrigger_C x1; unhandled actor class RailTracksSplineMesh_C; default material used in game for: OrangeRubberCable ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Lifted01/view/v1/FR-Lifted01/report.html",
+   "status": "pending"
   },
   "FR-Loh": {
    "built_utc": null,
@@ -1629,14 +1709,24 @@
    "status": "converted"
   },
   "FR-LostMemories": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T09:53:48Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=35",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.21/0.07; build: audit HARD: unhandled actor class GBG_StumpJump_C x2; default material used in game for: carpet_surface ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-LostMemories/view/v1/FR-LostMemories/report.html",
+   "status": "pending"
   },
   "FR-LostTree_Test": {
    "built_utc": null,
@@ -2061,14 +2151,24 @@
    "status": "converted"
   },
   "FR-Station": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T08:27:41Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class MatineeActor x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Station/view/v1/FR-Station/report.html",
+   "status": "pending"
   },
   "FR-SteakIsland": {
    "built_utc": null,
@@ -2111,14 +2211,26 @@
    "status": "converted"
   },
   "FR-Theatre": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T09:59:08Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "status": "cooked"
   },
   "FR-U-Party": {
    "built_utc": null,
