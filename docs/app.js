@@ -9,21 +9,23 @@ const STATUS = {
 const ORDER = ["ported", "converted", "source", "todo"];
 const PLAT = {linux: "Linux", mac: "macOS", win: "Windows"};
 const PAGE = 120;
-// UE 5.9 conversion status (docs/data/status-59.json); optional, the site works without it.
-const S59 = {
-  published: {label: "Published", cls: "p"},
-  cooked:    {label: "Cooked",    cls: "k"},
-  converted: {label: "Converted", cls: "c"},
-  pending:   {label: "Pending",   cls: "w"},
-  failed:    {label: "Failed",    cls: "f"}
+// UE 5.9 state per catalog entry. Derived in match59() from status-59.json (pipeline) and
+// releases-59.json (paks on the maps-*-v2 releases); every entry gets exactly one state.
+const K = {
+  published: {label: "Published",      cls: "p", color: "var(--p59)"},
+  converted: {label: "Converted",      cls: "c", color: "var(--conv)"},
+  pending:   {label: "Pending",        cls: "w", color: "var(--warn)"},
+  failed:    {label: "Failed",         cls: "f", color: "var(--bad)"},
+  source:    {label: "Source in repo", cls: "s", color: "var(--src)"},
+  todo:      {label: "Not started",    cls: "t", color: "var(--todo)"}
 };
-const S59_ORDER = ["published", "cooked", "converted", "pending", "failed"];
+const K_ORDER = ["published", "converted", "pending", "failed", "source", "todo"];
 const S59_PLAT = [["linux", "Linux"], ["win", "Windows"], ["mac", "Mac"]];
-const VERSION_RE = /^(v?\d+[a-z]?|wip\d*|beta\d*[a-z]*|alpha\d*[a-z]*|stock|uc|cup|mmt|ut4|final|fix|test|team|xl|classic)+$/;
-const nkey = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");
+const REC_LABEL = {cooked: "Published", converted: "Converted", pending: "Pending", failed: "Failed"};
+const isPub = v => /^published/i.test(String(v));
 const $ = id => document.getElementById(id);
 const state = {q: "", gt: "", sort: "status", prev: false, status: new Set(), s59: new Set(), shown: PAGE};
-let all = [], meta = {}, list = [], st59 = null, unmatched59 = [];
+let all = [], meta = {}, list = [], has59 = false, unmatched59 = [], n59 = null;
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -40,69 +42,106 @@ function requestUrl(m) {
   return `https://github.com/${REPO}/issues/new?` + p.toString();
 }
 
-// Per status entry: published beats the file's own "cooked" when any platform string starts with "published".
-function s59State(e) {
-  const pl = e.platforms || {};
-  if (Object.values(pl).some(v => /^published/i.test(String(v)))) return "published";
-  return S59[e.status] ? e.status : null;
-}
-
-// Attach status entries to catalog maps. Catalog names are base names ("FR-Cheops") while status keys
-// can be pak/dir names ("FR-Cheops-v01"), so match like tools/build_catalog.py: normalized exact name
-// or catalog "variants", else longest catalog-name prefix followed by a version-like suffix.
-function match59(d) {
-  all.forEach(m => { delete m.s59; });
+// Match status records and release paks to catalog entries. Names match exactly (case-insensitive) against
+// the catalog name or its recorded variants; there is no prefix/suffix guessing. A pak is
+// <Map>-<Plat>NoEditor.pak or <Map>-Recovered-<Plat>NoEditor.pak, so "-Recovered" is dropped from the key.
+// Each name goes to exactly one entry (duplicate catalog names: stock/repo entry first, then non-"todo").
+function match59(st, rel) {
+  all = all.filter(m => !m.synth);
+  all.forEach(m => { delete m.s59; delete m.k59; delete m.stock; });
   unmatched59 = [];
-  if (!d || typeof d.maps !== "object" || !d.maps) return;
-  const byKey = new Map();
-  const add = (k, m) => { if (!byKey.has(k)) byKey.set(k, []); const a = byKey.get(k); if (!a.includes(m)) a.push(m); };
-  all.forEach(m => { add(nkey(m.name), m); (m.variants || []).forEach(v => add(nkey(v), m)); });
-  const prefixKeys = [...byKey.keys()].sort((a, b) => b.length - a.length);
-  for (const [name, e] of Object.entries(d.maps)) {
-    if (!e || typeof e !== "object") continue;
-    const k = nkey(name);
-    let targets = byKey.get(k);
-    if (!targets) {
-      const pk = prefixKeys.find(p => k.startsWith(p) && VERSION_RE.test(k.slice(p.length) || "x"));
-      if (pk) targets = byKey.get(pk);
+  const recs = st && typeof st.maps === "object" && st.maps ? st.maps : null;
+  const pls = rel && typeof rel.platforms === "object" && rel.platforms ? rel.platforms : null;
+  if (!recs && !pls) return false;
+  const by = new Map();
+  const add = (k, m) => { k = k.toLowerCase(); if (!by.has(k)) by.set(k, []); const a = by.get(k); if (!a.includes(m)) a.push(m); };
+  all.forEach(m => { add(m.name, m); (m.variants || []).forEach(v => add(v, m)); });
+  const rank = m => (m.bucket === "epic" || m.bucket === "repo" ? 0 : 2) + (m.status === "todo" ? 1 : 0);
+  const pick = name => { const c = by.get(name.toLowerCase()); return c ? c.slice().sort((a, b) => rank(a) - rank(b))[0] : null; };
+  const info = new Map();
+  const get = m => { if (!info.has(m)) info.set(m, {recs: [], paks: new Map()}); return info.get(m); };
+  if (pls) for (const [plat, p] of Object.entries(pls)) {
+    for (const key of Object.keys((p && p.maps) || {})) {
+      const name = key.replace(/-Recovered$/i, "");
+      let m = pick(name);
+      if (!m) {
+        // a published pak with no catalog entry: list it rather than drop it
+        m = {id: "pak-" + name.toLowerCase(), name, gametypes: [name.split("-")[0].toUpperCase()], bucket: "pak",
+             status: "todo", synth: true, variants: [name], note: "Not in the catalog list; found on the release"};
+        all.push(m); add(name, m);
+      }
+      const e = get(m);
+      if (!e.paks.has(plat)) e.paks.set(plat, new Set());
+      e.paks.get(plat).add(key);
     }
-    const state = s59State(e);
-    if (!targets || !state) { if (!targets) unmatched59.push(name); continue; }
-    targets.forEach(m => (m.s59 = m.s59 || []).push({name, e, state}));
   }
-  all.forEach(m => {
-    if (!m.s59) return;
-    m.s59.sort((a, b) => S59_ORDER.indexOf(a.state) - S59_ORDER.indexOf(b.state));
-    m.s59best = m.s59[0].state;
-  });
+  if (recs) for (const [name, e] of Object.entries(recs)) {
+    if (!e || typeof e !== "object" || !REC_LABEL[e.status]) continue;
+    const m = pick(name);
+    if (!m) { unmatched59.push(name); continue; }
+    get(m).recs.push({name, e});
+  }
+  n59 = {published: 0, converted: 0, pending: 0, failed: 0, source: 0, todo: 0, stock: 0, community: 0};
+  for (const m of all) {
+    const i = info.get(m) || {recs: [], paks: new Map()};
+    const hasPak = pls ? i.paks.size > 0 : i.recs.some(r => Object.values(r.e.platforms || {}).some(isPub));
+    const bad = i.recs.filter(r => r.e.status === "pending" || r.e.status === "failed");
+    const good = i.recs.filter(r => r.e.status === "cooked");
+    const conv = i.recs.filter(r => r.e.status === "converted");
+    let k;
+    if (good.length || (hasPak && !bad.length)) k = "published";
+    else if (conv.length) k = "converted";
+    else if (bad.length) k = bad.some(r => r.e.status === "pending") ? "pending" : "failed";
+    else k = m.mapsrc || m.status === "source" ? "source" : "todo";
+    m.k59 = k;
+    m.stock = m.bucket === "epic" || (m.synth && !i.recs.length);
+    n59[k]++;
+    if (k === "published") n59[m.stock ? "stock" : "community"]++;
+    if (!i.recs.length && !hasPak) continue;
+    // rows for the detail panel: each status record with release platforms overlaid, plus unmatched pak names
+    const rows = i.recs.map(r => ({name: r.name, state: r.e.status, e: {...r.e, platforms: {...(r.e.platforms || {})}}}));
+    for (const [plat, keys] of i.paks) for (const key of keys) {
+      const base = key.replace(/-Recovered$/i, "").toLowerCase();
+      let row = rows.find(r => r.name.toLowerCase() === base);
+      if (!row) { row = {name: key, state: "cooked", e: {platforms: {}}, pak: true}; rows.push(row); }
+      const old = String(row.e.platforms[plat] || "");
+      row.e.platforms[plat] = isPub(old) ? old : "published";
+    }
+    m.s59 = {rows, older: hasPak && k !== "published"};
+  }
+  if (n59.published + n59.converted + n59.pending + n59.failed + n59.source + n59.todo !== all.length)
+    console.warn("5.9 summary does not reconcile", n59, all.length);
+  return true;
 }
 
 function s59Html(m) {
-  if (!m.s59) return {badge: "", detail: ""};
-  const best = m.s59[0], b = S59[m.s59best];
-  const tip = (m.s59best === "pending" || m.s59best === "failed") && best.e.reason ? ` title="${esc(best.e.reason)}" tabindex="0"` : "";
+  if (!has59 || !m.k59 || !m.s59) return {badge: "", detail: "", note: ""};
+  const b = K[m.k59];
+  const badRow = m.s59.rows.find(r => r.state === m.k59 && r.e.reason);
+  const tip = badRow ? ` title="${esc(badRow.e.reason)}" tabindex="0"` : "";
   const badge = `<span class="b59 b59-${b.cls}"${tip}>5.9 ${b.label}</span>`;
-  const rows = m.s59.map(x => {
+  const note = m.s59.older ? `<div class="older59">An older build is published</div>` : "";
+  const rows = m.s59.rows.map(x => {
     const pl = x.e.platforms || {};
     const plats = S59_PLAT.map(([k, label]) => {
       const v = pl[k] != null ? pl[k] : (k === "win" ? pl.windows : undefined);
       const txt = v == null ? "not built" : String(v);
-      const cls = /^published/i.test(txt) ? "ok" : v == null ? "none" : "mid";
+      const cls = isPub(txt) ? "ok" : v == null ? "none" : "mid";
       const nt = /not client-tested/i.test(txt) ? `<span class="nt">not client-tested</span>` : "";
       return `<li class="${cls}"><b>${label}</b> ${esc(txt.replace(/\s*\(not client-tested\)/i, ""))}${nt}</li>`;
     }).join("");
-    const head = m.s59.length > 1 || x.name.toLowerCase() !== m.name.toLowerCase() ? `<div class="v59">${esc(x.name)} &middot; ${S59[x.state].label}</div>` : "";
+    const head = m.s59.rows.length > 1 || x.name.toLowerCase() !== m.name.toLowerCase() ? `<div class="v59">${esc(x.name)} &middot; ${REC_LABEL[x.state]}</div>` : "";
     return `${head}<ul class="pl59">${plats}</ul>` +
       (x.e.reason ? `<div class="r59">${esc(x.e.reason)}</div>` : "") +
       (x.e.origin ? `<div class="r59">Origin: ${esc(x.e.origin)}</div>` : "");
   }).join("");
-  return {badge, detail: `<details class="d59"><summary>UE 5.9: ${b.label}</summary>${rows}</details>`};
+  return {badge, note, detail: `<details class="d59"><summary>UE 5.9: ${b.label}</summary>${rows}</details>`};
 }
 
 function card(m) {
   const s9 = s59Html(m);
   const st = STATUS[m.status];
-  const gts = (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
+  const gts = (m.stock ? `<span class="gt stock">Stock</span>` : "") + (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
   const shot = m.preview
     ? `<img src="${encodeURI(m.preview)}" alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
     : `<div class="ph" role="img" aria-label="No preview available for ${esc(m.name)}">${esc((m.gametypes && m.gametypes[0]) || "UT4")}</div>`;
@@ -127,12 +166,12 @@ function card(m) {
   const act = (m.status === "todo" || (m.status === "converted"))
     ? `<a class="req" href="${esc(requestUrl(m))}" rel="noopener" aria-label="Request conversion of ${esc(m.name)}">${m.status === "todo" ? "Request conversion" : "Request release"}</a>` : "";
   return `<article class="card ${st.cls}" style="--c:${st.color}">
-  <div class="shot">${shot}<span class="badge">${st.label}</span>${s9.badge}</div>
+  <div class="shot">${shot}<span class="badge">${has59 ? "5.8 " : ""}${st.label}</span>${s9.badge}</div>
   <div class="body">
     <h2 class="name">${esc(m.name)}</h2>
     <div class="gts">${gts}</div>
     <div class="meta">${m.author ? "by " + esc(m.author) : "Author unknown"}${m.note ? " &middot; " + esc(m.note.slice(0, 90)) : ""}</div>
-    ${extra}
+    ${s9.note}${extra}
     ${s9.detail}
     <div class="act">${act}<span class="meta">${links.join(" &middot; ")}</span></div>
   </div></article>`;
@@ -142,11 +181,12 @@ function apply() {
   const q = state.q.trim().toLowerCase();
   list = all.filter(m =>
     (!state.status.size || state.status.has(m.status)) &&
-    (!state.s59.size || (m.s59best && state.s59.has(m.s59best))) &&
+    (!state.s59.size || state.s59.has(m.k59)) &&
     (!state.gt || m.gametypes.includes(state.gt)) &&
     (!state.prev || m.preview) &&
     (!q || m.name.toLowerCase().includes(q) || (m.author || "").toLowerCase().includes(q)));
-  if (state.sort === "status") list.sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status) || a.name.localeCompare(b.name));
+  if (state.sort === "status" && has59) list.sort((a, b) => K_ORDER.indexOf(a.k59) - K_ORDER.indexOf(b.k59) || a.name.localeCompare(b.name));
+  else if (state.sort === "status") list.sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status) || a.name.localeCompare(b.name));
   else list.sort((a, b) => a.name.localeCompare(b.name));
   state.shown = PAGE;
   render(true);
@@ -164,36 +204,45 @@ function render(reset) {
 
 function summary() {
   const c = meta.counts, t = meta.total;
-  $("summary").innerHTML = ORDER.map(s => `<button class="stat" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}"><b>${c[s]}</b><span>${STATUS[s].label}</span></button>`).join("") +
-    `<div class="bar" role="img" aria-label="Progress bar">${ORDER.map(s => `<i style="width:${c[s]/t*100}%;background:${STATUS[s].color}"></i>`).join("")}</div>`;
-  $("status").innerHTML = ORDER.map(s => `<button class="chip" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}">${STATUS[s].label}</button>`).join("");
-  $("foot").innerHTML = `${t} maps. Catalog from the <a href="https://github.com/${REPO}#map-catalog--port-backlog-ue-58">README</a> (updated ${esc(meta.readme_updated || "?")}); converted-map snapshot ${esc(meta.converted_snapshot || "n/a")}; release snapshot ${esc(meta.releases_snapshot || "n/a")}. Screenshots are downscaled thumbnails from utcustomcontent.com map pages (${meta.with_preview} available). Request approval is manual (<code>approved</code> label).`;
+  const legacyChips = ORDER.map(s => `<button class="chip" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}">${STATUS[s].label}</button>`).join("");
+  if (has59) {
+    const n = n59, tot = all.length;
+    $("summary").innerHTML = K_ORDER.map(k => `<button class="stat" type="button" data-k="${k}" aria-pressed="${state.s59.has(k)}" style="--c:${K[k].color}"><b>${n[k]}</b><span>${k === "published" ? "UE 5.9 published" : K[k].label}</span>` +
+        (k === "published" ? `<span class="sub">${n.stock} stock + ${n.community} community</span>` : "") + `</button>`).join("") +
+      `<div class="bar" role="img" aria-label="UE 5.9 progress bar">${K_ORDER.map(k => `<i style="width:${n[k] / tot * 100}%;background:${K[k].color}"></i>`).join("")}</div>`;
+    $("status").innerHTML = `<span class="lbl">UE 5.8 (legacy)</span>` + legacyChips;
+    $("legacy").innerHTML = `UE 5.8 (legacy, from the README, updated ${esc(meta.readme_updated || "?")}): ${c.ported} ported &middot; ${c.converted} converted &middot; ${c.source} source in repo &middot; ${c.todo} not started.`;
+    $("legacy").hidden = false;
+  } else {
+    $("summary").innerHTML = ORDER.map(s => `<button class="stat" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}"><b>${c[s]}</b><span>${STATUS[s].label}</span></button>`).join("") +
+      `<div class="bar" role="img" aria-label="Progress bar">${ORDER.map(s => `<i style="width:${c[s]/t*100}%;background:${STATUS[s].color}"></i>`).join("")}</div>`;
+    $("status").innerHTML = legacyChips;
+  }
+  $("foot").innerHTML = `${all.length} maps. Catalog from the <a href="https://github.com/${REPO}#map-catalog--port-backlog-ue-58">README</a> (updated ${esc(meta.readme_updated || "?")}); converted-map snapshot ${esc(meta.converted_snapshot || "n/a")}. ` +
+    (has59 ? `UE 5.9 state comes from the pipeline status file and the published paks on the maps-*-v2 releases; each map counts once. ` : "") +
+    `Screenshots are downscaled thumbnails from utcustomcontent.com map pages (${meta.with_preview} available). Request approval is manual (<code>approved</code> label).`;
 }
 
 function summary59(d) {
   const el = $("s59"), fl = $("f59");
   el.hidden = fl.hidden = true;
-  if (!st59) return;
-  const n = {published: 0, cooked: 0, converted: 0, pending: 0, failed: 0};
-  Object.values(d.maps).forEach(e => { const s = e && typeof e === "object" ? s59State(e) : null; if (s) n[s]++; });
-  let t = `UE ${esc(d.engine || "5.9")}: ${n.published} published &middot; ${n.converted} converted &middot; ${n.pending} pending`;
-  if (n.cooked) t += ` &middot; ${n.cooked} cooked`;
-  if (n.failed) t += ` &middot; ${n.failed} failed`;
-  if (d.generated_utc) {
+  if (!has59) return;
+  const n = n59;
+  let t = `UE ${esc((d && d.engine) || "5.9")}: ${n.published} published (${n.stock} stock + ${n.community} community) &middot; ${n.converted} converted &middot; ${n.pending} pending &middot; ${n.failed} failed &middot; ${n.source} source in repo &middot; ${n.todo} not started = ${all.length} maps`;
+  if (d && d.generated_utc) {
     const g = new Date(d.generated_utc);
     t += ` <span class="gen">(updated ${isNaN(g) ? esc(d.generated_utc) : esc(g.toISOString().slice(0, 16).replace("T", " ")) + " UTC"})</span>`;
   }
   el.innerHTML = t;
-  const present = S59_ORDER.filter(s => n[s]);
-  fl.innerHTML = `<span class="lbl">UE 5.9</span>` + present.map(s => `<button class="chip c59 c59-${S59[s].cls}" type="button" data-s59="${s}" aria-pressed="${state.s59.has(s)}">${S59[s].label} (${n[s]})</button>`).join("");
-  fl.querySelectorAll("[data-s59]").forEach(b => b.addEventListener("click", () => {
-    const s = b.dataset.s59;
-    state.s59.has(s) ? state.s59.delete(s) : state.s59.add(s);
-    b.setAttribute("aria-pressed", state.s59.has(s));
-    apply();
-  }));
+  fl.innerHTML = `<span class="lbl">UE 5.9</span>` + K_ORDER.filter(k => n[k]).map(k => `<button class="chip c59 c59-${K[k].cls}" type="button" data-s59="${k}" aria-pressed="${state.s59.has(k)}">${K[k].label} (${n[k]})</button>`).join("");
   el.hidden = false; fl.hidden = false;
   if (unmatched59.length) console.info(`status-59: ${unmatched59.length} status entries not matched to a catalog map`, unmatched59);
+}
+
+function toggle59(k) {
+  state.s59.has(k) ? state.s59.delete(k) : state.s59.add(k);
+  document.querySelectorAll("[data-s59], #summary [data-k]").forEach(b => b.setAttribute("aria-pressed", state.s59.has(b.dataset.s59 || b.dataset.k)));
+  apply();
 }
 
 function toggleStatus(s) {
@@ -204,39 +253,18 @@ function toggleStatus(s) {
 
 const getJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(() => null);
 
-// status-59.json (pipeline status) + releases-59.json (paks on the maps-*-v2 releases), either may be missing.
-// A published pak sets that platform to "published" and wins over the status file's platform string,
-// except that a "(not client-tested)" note from the status file is kept.
-function merge59(st, rel) {
-  const okSt = st && typeof st.maps === "object" && st.maps;
-  const pls = rel && typeof rel.platforms === "object" && rel.platforms;
-  if (!pls) return okSt ? st : null;
-  const d = okSt ? st : {engine: rel.engine || "5.9", maps: {}};
-  const idx = new Map(Object.keys(d.maps).map(k => [nkey(k), k]));
-  let any = false;
-  for (const [plat, p] of Object.entries(pls)) {
-    for (const name of Object.keys((p && p.maps) || {})) {
-      any = true;
-      let k = idx.get(nkey(name));
-      if (!k) { k = name; idx.set(nkey(name), k); d.maps[k] = {status: "cooked", platforms: {}, origin: "release " + (p.tag || "")}; }
-      const e = d.maps[k]; e.platforms = e.platforms || {};
-      const old = String(e.platforms[plat] || "");
-      e.platforms[plat] = /^published/i.test(old) ? old : "published";
-    }
-  }
-  if (!any && !okSt) return null;
-  d.generated_utc = [st && st.generated_utc, rel.generated_utc].filter(Boolean).sort().pop() || d.generated_utc;
-  return d;
-}
-const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json")]).then(([a, b]) => merge59(a, b)).catch(() => null);
+// status-59.json (pipeline status) + releases-59.json (paks on the maps-*-v2 releases); either may be missing.
+const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json")]);
 
-Promise.all([fetch("data/maps.json").then(r => r.json()), load59()]).then(([d, s9]) => {
+Promise.all([fetch("data/maps.json").then(r => r.json()), load59()]).then(([d, [st, rel]]) => {
   all = d.maps; meta = d.meta;
-  try { st59 = s9; match59(s9); summary59(s9); } catch (e) { st59 = null; all.forEach(m => { delete m.s59; delete m.s59best; }); }
+  try { has59 = match59(st, rel); } catch (e) { has59 = false; all = all.filter(m => !m.synth); all.forEach(m => { delete m.s59; delete m.k59; delete m.stock; }); console.error(e); }
   const gts = [...new Set(all.flatMap(m => m.gametypes))].sort();
   $("gt").insertAdjacentHTML("beforeend", gts.map(g => `<option>${esc(g)}</option>`).join(""));
   summary();
+  try { summary59({engine: (st && st.engine) || (rel && rel.engine), generated_utc: [st && st.generated_utc, rel && rel.generated_utc].filter(Boolean).sort().pop()}); } catch (e) { console.error(e); }
   document.querySelectorAll("#summary [data-s], #status [data-s]").forEach(b => b.addEventListener("click", () => toggleStatus(b.dataset.s)));
+  document.querySelectorAll("#summary [data-k], #f59 [data-s59]").forEach(b => b.addEventListener("click", () => toggle59(b.dataset.k || b.dataset.s59)));
   let t;
   $("q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; apply(); }, 120); });
   $("gt").addEventListener("change", e => { state.gt = e.target.value; apply(); });
