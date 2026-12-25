@@ -14,15 +14,15 @@ const PV_SRC = {"author-screenshot": "Preview: the map's own level-summary scree
 // releases-59.json (paks on the maps-*-v2 releases); every entry gets exactly one state.
 const K = {
   published: {label: "Published",      cls: "p", color: "var(--p59)"},
-  converted: {label: "Converted",      cls: "c", color: "var(--conv)"},
+  converted: {label: "Waiting for final build", cls: "c", color: "var(--conv)"},
   pending:   {label: "Pending",        cls: "w", color: "var(--warn)"},
   failed:    {label: "Failed",         cls: "f", color: "var(--bad)"},
-  source:    {label: "Source in repo", cls: "s", color: "var(--src)"},
+  source:    {label: "Source extracted, not converted", cls: "s", color: "var(--src)"},
   todo:      {label: "Not started",    cls: "t", color: "var(--todo)"}
 };
 const K_ORDER = ["published", "converted", "pending", "failed", "source", "todo"];
 const S59_PLAT = [["linux", "Linux"], ["win", "Windows"], ["mac", "Mac"]];
-const REC_LABEL = {cooked: "Published", converted: "Converted", pending: "Pending", failed: "Failed"};
+const REC_LABEL = {cooked: "Published", converted: "Waiting for final build", pending: "Pending", failed: "Failed"};
 const isPub = v => /^published/i.test(String(v));
 const $ = id => document.getElementById(id);
 const state = {q: "", gt: "", sort: "status", prev: false, status: new Set(), s59: new Set(), shown: PAGE};
@@ -83,7 +83,7 @@ function match59(st, rel) {
     if (!m) { unmatched59.push(name); continue; }
     get(m).recs.push({name, e});
   }
-  n59 = {published: 0, converted: 0, pending: 0, failed: 0, source: 0, todo: 0, stock: 0, community: 0};
+  n59 = {published: 0, converted: 0, pending: 0, failed: 0, source: 0, todo: 0, stock: 0, community: 0, done: 0};
   for (const m of all) {
     const i = info.get(m) || {recs: [], paks: new Map()};
     const hasPak = pls ? i.paks.size > 0 : i.recs.some(r => Object.values(r.e.platforms || {}).some(isPub));
@@ -94,8 +94,10 @@ function match59(st, rel) {
     if (good.length || (hasPak && !bad.length)) k = "published";
     else if (conv.length) k = "converted";
     else if (bad.length) k = bad.some(r => r.e.status === "pending") ? "pending" : "failed";
-    else k = m.mapsrc || m.status === "source" ? "source" : "todo";
+    else k = m.mapsrc || m.extracted || m.status === "source" ? "source" : "todo";
     m.k59 = k;
+    // "total converted": everything past the 5.9 conversion step, whatever its state now (a map that failed AT conversion does not count)
+    if (k === "published" || k === "converted" || k === "pending" || (k === "failed" && bad.some(r => /^OK/.test(String((r.e.checks || {}).convert))))) n59.done++;
     m.stock = m.bucket === "epic" || (m.synth && !i.recs.length);
     n59[k]++;
     if (k === "published") n59[m.stock ? "stock" : "community"]++;
@@ -247,6 +249,7 @@ function card(m) {
   }
   const links = [];
   if (m.mapsrc) links.push(`<a href="https://github.com/${REPO}/tree/main/${m.mapsrc.path.split("/").map(encodeURIComponent).join("/")}">mapsrc</a>`);
+  else if (m.extracted) links.push(`<a href="${esc(m.extracted.url)}">extracted source</a>`);
   if (m.utcc) links.push(`<a href="https://utcustomcontent.com/map/${m.utcc}">UTCC #${m.utcc}</a>`);
   if (m.stevelois_url) links.push(`<a href="${esc(m.stevelois_url)}">stevelois.com</a>`);
   const act = (m.status === "todo" || (m.status === "converted"))
@@ -293,7 +296,8 @@ function summary() {
   const legacyChips = ORDER.map(s => `<button class="chip" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}">${STATUS[s].label}</button>`).join("");
   if (has59) {
     const n = n59, tot = all.length;
-    $("summary").innerHTML = K_ORDER.map(k => `<button class="stat" type="button" data-k="${k}" aria-pressed="${state.s59.has(k)}" style="--c:${K[k].color}"><b>${n[k]}</b><span>${k === "published" ? "UE 5.9 published" : K[k].label}</span>` +
+    $("summary").innerHTML = `<div class="stat total" style="--c:var(--tx)"><b>${n.done}</b><span>Total converted to 5.9</span><span class="sub">of ${tot} maps, in any state below</span></div>` +
+      K_ORDER.map(k => `<button class="stat" type="button" data-k="${k}" aria-pressed="${state.s59.has(k)}" style="--c:${K[k].color}"><b>${n[k]}</b><span>${k === "published" ? "UE 5.9 published" : K[k].label}</span>` +
         (k === "published" ? `<span class="sub">${n.stock} stock + ${n.community} community</span>` : "") + `</button>`).join("") +
       `<div class="bar" role="img" aria-label="UE 5.9 progress bar">${K_ORDER.map(k => `<i style="width:${n[k] / tot * 100}%;background:${K[k].color}"></i>`).join("")}</div>`;
     $("status").innerHTML = ""; $("status").hidden = true; state.status.clear();   // 5.9 only: no old-port status on the page
@@ -314,7 +318,7 @@ function summary59(d) {
   el.hidden = fl.hidden = true;
   if (!has59) return;
   const n = n59;
-  let t = `UE ${esc((d && d.engine) || "5.9")}: ${n.published} published (${n.stock} stock + ${n.community} community) &middot; ${n.converted} converted &middot; ${n.pending} pending &middot; ${n.failed} failed &middot; ${n.source} source in repo &middot; ${n.todo} not started = ${all.length} maps`;
+  let t = `UE ${esc((d && d.engine) || "5.9")}: ${n.done} converted in total &middot; ${n.published} published (${n.stock} stock + ${n.community} community) &middot; ${n.converted} waiting for final build &middot; ${n.pending} pending &middot; ${n.failed} failed &middot; ${n.source} source extracted &middot; ${n.todo} not started = ${all.length} maps`;
   if (d && d.generated_utc) {
     const g = new Date(d.generated_utc);
     t += ` <span class="gen">(updated ${isNaN(g) ? esc(d.generated_utc) : esc(g.toISOString().slice(0, 16).replace("T", " ")) + " UTC"})</span>`;
