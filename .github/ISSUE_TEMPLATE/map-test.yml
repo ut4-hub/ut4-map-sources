@@ -1,0 +1,49 @@
+name: Map test report
+description: Tell us how a UE 5.9 map plays on your computer. Good results help too.
+title: "Test: "
+labels: ["map-test"]
+body:
+  - type: input
+    id: map
+    attributes: {label: Map name, placeholder: FR-Loh-IV}
+    validations: {required: true}
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options: [Works fine, Playable but something is wrong, Broken or not playable, The game crashed]
+    validations: {required: true}
+  - type: dropdown
+    id: os
+    attributes:
+      label: System
+      options: [Windows, macOS (Apple Silicon), Linux]
+    validations: {required: true}
+  - type: input
+    id: gpu
+    attributes: {label: Graphics card, placeholder: "e.g. NVIDIA RTX 3060, AMD RX 6700, Apple M2"}
+  - type: checkboxes
+    id: problems
+    attributes:
+      label: What did you see? (tick all that apply)
+      options:
+        - label: Fell through the floor, stairs or terrain
+        - label: Got stuck, or hit an invisible wall
+        - label: Died for no reason
+        - label: A lift, door, jump pad or teleporter doesn't work
+        - label: Weapons, health or armor are missing or can't be reached
+        - label: The flag or a base is missing or doesn't work
+        - label: Too dark, too bright or wrong lighting
+        - label: Missing, black or wrong textures or objects
+        - label: Bots stand still or ignore the flag
+  - type: textarea
+    id: where
+    attributes:
+      label: Where and what
+      description: Describe the place (for example "red base, second staircase") and drag screenshots in here.
+  - type: textarea
+    id: script
+    attributes:
+      label: Output of the test script (if you ran it)
+      description: Paste the lines it printed. For a crash, also attach game.log from the folder it names.
+      render: text

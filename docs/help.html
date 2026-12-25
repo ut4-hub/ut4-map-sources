@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help build and test maps - UT4 Map Catalog</title>
+<meta name="description" content="How to test Unreal Tournament maps on Unreal Engine 5.9 on Windows, macOS or Linux, run the automatic game test, and help build maps.">
+<meta name="theme-color" content="#ff7a1a">
+<meta property="og:title" content="Help build and test UT4 maps on UE 5.9">
+<meta property="og:description" content="Play a map, run the automatic game test, or help build maps. Windows, macOS and Linux.">
+<meta property="og:image" content="https://ut4-hub.github.io/ut4-map-sources/og-image.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <h1>Help build and test maps</h1>
+  <p class="lede">Every map has to be played before we can trust it. You can help on Windows, macOS or Linux, and you don't need to know how to code.</p>
+  <p class="links"><a href="./">&larr; Map catalog</a> <a href="#play">Play a map</a> <a href="#auto">Automatic test</a> <a href="#build">Build maps</a></p>
+</div></header>
+<main class="wrap help" id="main">
+<div class="chips os" role="group" aria-label="Your system">
+  <span class="lbl">Your system</span>
+  <button class="chip" type="button" data-os="win">Windows</button>
+  <button class="chip" type="button" data-os="mac">macOS</button>
+  <button class="chip" type="button" data-os="linux">Linux</button>
+</div>
+
+<h2 id="play">1. Play a map and tell us</h2>
+<ol>
+<li><p><b>Install the game</b> with all published maps.</p>
+  <div data-for="win"><p>Open PowerShell and paste:</p><pre>irm https://ut4-hub.github.io/ut4-install/install.ps1 | iex</pre></div>
+  <div data-for="mac"><p>Open Terminal and paste. UE 5.9 needs an Apple Silicon Mac for now; on an Intel Mac this installs the older version, which can't test these maps.</p><pre>curl -fsSL https://ut4-hub.github.io/ut4-install/install.command | bash</pre></div>
+  <div data-for="linux"><p>Open a terminal and paste:</p><pre>curl -fsSL https://ut4-hub.github.io/ut4-install/install.sh | bash</pre></div>
+  <p>Run the same line again later to get new maps. It only downloads what changed.</p></li>
+<li><p><b>Pick a map</b> marked <i>Published</i> in the <a href="./">catalog</a>. Blitz maps (names starting with FR-) are the most useful right now.</p></li>
+<li><p><b>Start it with bots.</b> In the game, press the <kbd>~</kbd> key to open the console and type one of these, with your map's name:</p>
+<pre>open /Game/RecoveredMaps/FR-Loh-IV?Game=FlagRun?BotFill=6
+open CTF-Face?Game=CTF?BotFill=6
+open DM-Chill?Game=DM?BotFill=6</pre>
+<p>Rebuilt community maps need <code>/Game/RecoveredMaps/</code> in front. Their download is called <code>&lt;map&gt;-Recovered-&hellip;</code>. The other maps don't need it.</p></li>
+<li><p><b>Try to break it.</b> Five minutes is enough:</p>
+<ul>
+<li>Walk every staircase, ramp and ledge. Do you fall through anywhere?</li>
+<li>Use every lift, door, jump pad and teleporter.</li>
+<li>Pick up the weapons, health and armor.</li>
+<li>In Blitz and CTF, take the flag all the way and score.</li>
+<li>Look for black or missing surfaces and places that are too dark.</li>
+<li>Watch the bots. Do they move, fight and go for the flag?</li>
+</ul></li>
+<li><p><b>Send a report</b>, also when everything works. It takes a free GitHub account.</p>
+<p><a class="req" href="https://github.com/ut4-hub/ut4-map-sources/issues/new?template=map-test.yml">Report a map test</a></p></li>
+</ol>
+
+<h2 id="auto">2. Run the automatic game test</h2>
+<p>This script makes the game play a match between its own bots, then checks the game's own counters: did players get kills, did they die, was the flag picked up, was it captured, did the team get the point? The rules are fixed and written in the script. No AI service judges the result, and nothing is sent anywhere.</p>
+<p>It doesn't need to run in real time. The game advances in fixed steps, as fast as your computer can calculate them, and the rules of the match stay the same.</p>
+<p>It needs the game from step 1 and Python 3.8 or newer<span data-for="win"> (from <a href="https://www.python.org/downloads/">python.org</a>)</span>.</p>
+<div data-for="win"><pre>irm https://raw.githubusercontent.com/ut4-hub/ut4-map-sources/main/tools/gametest/ut4_gametest.py -OutFile ut4_gametest.py
+py ut4_gametest.py --suite smoke
+py ut4_gametest.py --map FR-Loh-IV</pre></div>
+<div data-for="mac linux"><pre>curl -fsSLO https://raw.githubusercontent.com/ut4-hub/ut4-map-sources/main/tools/gametest/ut4_gametest.py
+python3 ut4_gametest.py --suite smoke
+python3 ut4_gametest.py --map FR-Loh-IV</pre></div>
+<p><code>--suite smoke</code> plays one deathmatch, one CTF and one Blitz map that come with the game. If that fails, the problem is the game or your computer, not a community map.</p>
+<div class="tw"><table>
+<tr><th>Result</th><th>Meaning</th></tr>
+<tr><td><b class="v-PASS">PASS</b></td><td>Players fought and died. In CTF and Blitz, a flag was also captured and the team scored.</td></tr>
+<tr><td><b class="v-FAIL">FAIL</b></td><td>Something never happened, and the line says what. Run it again: bots play differently each time. Report it if it fails twice.</td></tr>
+<tr><td><b class="v-PASS-WITH-GAPS">NO VERDICT</b></td><td>The flag was carried but not captured, or your computer was too slow to finish. Try <code>--seconds 480</code>.</td></tr>
+<tr><td><b class="v-FAIL">CRASH</b></td><td>The game stopped or didn't start. Report it and attach <code>game.log</code> from the folder it names.</td></tr>
+</table></div>
+<p>Useful options: <code>--watch</code> shows the match in a window at normal speed, <code>--client FOLDER</code> is for a game installed elsewhere, <code>--help</code> lists the rest. The test uses its own settings folder, so yours stay as they are.</p>
+<p>A PASS means the match works. It can't tell you whether a map looks right or whether one stair has a hole, so playing it yourself still matters.</p>
+<p>All scripts: <a href="https://github.com/ut4-hub/ut4-map-sources/tree/main/tools/gametest">game test and its own checks</a>, <a href="https://github.com/ut4-hub/ut4-map-converter/tree/fidelity-v4">map converter and the checks used on every build</a>.</p>
+
+<h2 id="build">3. Help build maps</h2>
+<h3>Find lost maps (any system)</h3>
+<p>Some old community maps can't be downloaded anywhere any more. If you still have <code>.pak</code> files from the original game, compare them with the maps marked <i>Not started</i> in the catalog and <a href="https://github.com/ut4-hub/ut4-map-sources/issues/new?template=conversion-request.yml">tell us which ones you have</a>.</p>
+<h3>Look into a map's source (any system)</h3>
+<p>The converter turns an old map into plain source files: its objects, meshes, textures and settings. You can download and unpack them without Unreal Engine. You need git, Python 3 and <a href="https://oras.land/docs/installation">oras</a>. Example:</p>
+<pre>git clone --depth 1 -b fidelity-v4 https://github.com/ut4-hub/ut4-map-converter
+git clone --depth 1 --filter=blob:none --sparse https://github.com/ut4-hub/ut4-map-sources
+git -C ut4-map-sources sparse-checkout set FlagRun/FR-Loh-IV
+oras pull -o bundle ghcr.io/ut4-hub/mapsrc:fr-loh-iv-v1
+PYTHON ut4-map-converter/mapsrc.py restore ut4-map-sources/FlagRun/FR-Loh-IV bundle/FR-Loh-IV/FR-Loh-IV.mapsrc-bundle.tar.gz work</pre>
+<p>The <a href="https://github.com/ut4-hub/ut4-map-sources/blob/main/docs/MAPSRC-v1.md">source format</a> is documented.</p>
+<h3>Improve the converter (any system)</h3>
+<p>Most map bugs are fixed in the converter, so one fix can repair many maps. It is written in Python, and many of its checks run without Unreal Engine, for example:</p>
+<pre>cd ut4-map-converter
+PYTHON test_killz_rule.py
+PYTHON test_landscape_xform.py
+PYTHON test_volume_props.py</pre>
+<p>Send changes as a pull request to the <code>fidelity-v4</code> branch.</p>
+<h3>Build a finished map</h3>
+<p><b>This isn't open to everyone yet.</b> A full build needs three things:</p>
+<ul>
+<li><b>Access to the game and engine code.</b> Link your GitHub account to an Epic Games account, then <a href="https://github.com/ut4-hub/ut4-install/issues/new?template=contributor-access.yml">request access</a>.</li>
+<li><b>The original game assets</b> (about 34 GB). Epic no longer offers them and we can't give them out publicly. This is what blocks most people today.</li>
+<li><b>A strong computer:</b> Linux with Docker, about 200 GB of free disk space and 32 GB of memory. The build scripts run on Linux only. Windows and Mac versions of a map are made from the same finished build.</li>
+</ul>
+<p>If you'd like to help with builds anyway, say so in your access request and we'll tell you what is possible. With everything in place, one command builds a map from its source:</p>
+<pre>./build_from_mapsrc.sh ../ut4-map-sources/FlagRun/FR-Loh-IV --engine /path/to/UnrealEngine-5.9 --bundle FR-Loh-IV.mapsrc-bundle.tar.gz --platform Linux</pre>
+</main>
+<footer class="wrap foot"><a href="./">Map catalog</a> &middot; <a href="https://github.com/ut4-hub/ut4-install">Install the game</a> &middot; <a href="https://github.com/ut4-hub/ut4-map-sources/issues">Questions and reports</a></footer>
+<script>
+(() => {
+  const btn = [...document.querySelectorAll("[data-os]")], parts = document.querySelectorAll("[data-for]");
+  const code = [...document.querySelectorAll("pre")].filter(p => p.textContent.includes("PYTHON")).map(p => [p, p.textContent]);
+  const show = os => {
+    btn.forEach(b => b.setAttribute("aria-pressed", b.dataset.os === os));
+    parts.forEach(p => p.hidden = !p.dataset.for.split(" ").includes(os));
+    code.forEach(([p, t]) => p.textContent = t.replaceAll("PYTHON", os === "win" ? "py" : "python3"));
+  };
+  btn.forEach(b => b.onclick = () => show(b.dataset.os));
+  const u = navigator.userAgent;
+  show(/Mac|iPhone|iPad/.test(u) ? "mac" : /Linux|X11/.test(u) && !/Android/.test(u) ? "linux" : "win");
+})();
+</script>
+</body>
+</html>

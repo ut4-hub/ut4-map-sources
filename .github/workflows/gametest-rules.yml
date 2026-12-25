@@ -1,0 +1,24 @@
+name: game test rules
+on:
+  push:
+    branches: [main]
+    paths: ["tools/gametest/**"]
+  pull_request:
+    paths: ["tools/gametest/**"]
+permissions:
+  contents: read
+jobs:
+  rules:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/gametest
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - run: python test_ut4_gametest.py && python ut4_gametest.py --help
+        working-directory: tools/gametest
