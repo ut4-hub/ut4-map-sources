@@ -55,7 +55,7 @@ open DM-Chill?Game=DM?BotFill=6</pre>
 <h2 id="auto">2. Run the automatic game test</h2>
 <p>This script makes the game play a match between its own bots, then checks the game's own counters: did players get kills, did they die, was the flag picked up, was it captured, did the team get the point? The rules are fixed and written in the script. No AI service judges the result, and nothing is sent anywhere.</p>
 <p>It doesn't need to run in real time. The game advances in fixed steps, as fast as your computer can calculate them, and the rules of the match stay the same.</p>
-<p>It needs the game from step 1 and Python 3.8 or newer<span data-for="win"> (from <a href="https://www.python.org/downloads/">python.org</a>)</span>.</p>
+<p>It needs the game from step 1 and a current version of Python 3<span data-for="win"> (from <a href="https://www.python.org/downloads/">python.org</a>)</span>.</p>
 <div data-for="win"><pre>irm https://raw.githubusercontent.com/ut4-hub/ut4-map-sources/main/tools/gametest/ut4_gametest.py -OutFile ut4_gametest.py
 py ut4_gametest.py --suite smoke
 py ut4_gametest.py --map FR-Loh-IV</pre></div>

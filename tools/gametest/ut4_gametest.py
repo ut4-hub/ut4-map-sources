@@ -14,7 +14,7 @@ damage and timers behave as at normal speed. The picture is drawn small and not 
 does not judge how a map looks.
 
 Exit code: 0 all passed, 1 something failed, 2 no verdict (for example no capture in the time), 3 the game crashed or
-did not start. Works with Python 3.8+ on Windows, macOS and Linux; nothing to install.
+did not start. Needs a current Python 3 on Windows, macOS or Linux and no extra packages.
 """
 import argparse, json, os, platform, re, subprocess, sys, tempfile, time
 from pathlib import Path
