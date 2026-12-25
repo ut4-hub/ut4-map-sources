@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 77,
-  "cooked": 26,
-  "failed": 2,
-  "pending": 32
+  "converted": 70,
+  "cooked": 39,
+  "failed": 3,
+  "pending": 26
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T05:04:46Z",
+ "generated_utc": "2026-12-25T06:21:49Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -51,6 +51,26 @@
    },
    "reason": null,
    "status": "cooked"
+  },
+  "CTF-Face2-UT99_metal-4": {
+   "built_utc": "2026-12-25T05:38:53Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; build: audit HARD: unhandled actor class Rotating_Skybox_Face2_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/CTF-Face2-UT99_metal-4/view/v1/CTF-Face2-UT99_metal-4/report.html",
+   "status": "pending"
   },
   "DM-EKPlayground": {
    "built_utc": "2026-12-24T22:19:15Z",
@@ -141,7 +161,7 @@
    "status": "cooked"
   },
   "FR-8-Ball-v02": {
-   "built_utc": "2026-12-25T03:44:28Z",
+   "built_utc": "2026-12-24T22:25:19Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -156,10 +176,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-AlphainSpain": {
    "built_utc": "2026-12-25T03:44:29Z",
@@ -227,7 +248,7 @@
    "status": "cooked"
   },
   "FR-Avast": {
-   "built_utc": "2026-12-25T03:44:30Z",
+   "built_utc": "2026-12-25T05:37:39Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -241,13 +262,15 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Aycombohon": {
-   "built_utc": "2026-12-24T22:31:52Z",
+   "built_utc": "2026-12-25T05:04:34Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -262,14 +285,13 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "delivery point floor (two door Blueprints) missing: players fall into a pit they cannot jump out of",
+   "status": "pending"
   },
   "FR-Basilica-v2": {
-   "built_utc": "2026-12-25T03:44:30Z",
+   "built_utc": "2026-12-24T22:33:53Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -284,10 +306,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Blackstone": {
    "built_utc": "2026-12-24T17:55:21Z",
@@ -310,7 +333,7 @@
    "status": "pending"
   },
   "FR-Blackstone-UC": {
-   "built_utc": "2026-12-25T03:44:31Z",
+   "built_utc": "2026-12-24T22:35:58Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -325,10 +348,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Blackstone-stock": {
    "built_utc": "2026-12-24T08:39:09Z",
@@ -348,7 +372,7 @@
    "status": "failed"
   },
   "FR-BrokenStreet": {
-   "built_utc": "2026-12-25T04:51:40Z",
+   "built_utc": "2026-12-25T06:08:16Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -365,7 +389,7 @@
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)"
    },
-   "reason": "attackers spawn on a floor mesh without collision; recycled at KillZ",
+   "reason": "attackers die at spawn: the author kill volume covers the red spawn room and the team game volume that exempts it has no collision body in this build (rebake with volume bodies queued)",
    "status": "pending"
   },
   "FR-CWLv9d": {
@@ -557,7 +581,7 @@
    "status": "cooked"
   },
   "FR-Cheops": {
-   "built_utc": "2026-12-25T03:44:32Z",
+   "built_utc": "2026-12-24T22:53:04Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -572,13 +596,14 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Cheops-v01": {
-   "built_utc": "2026-12-25T03:44:32Z",
+   "built_utc": "2026-12-24T22:51:05Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -593,10 +618,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Chill_V2": {
    "built_utc": "2026-12-25T04:49:36Z",
@@ -748,7 +774,7 @@
    "status": "cooked"
   },
   "FR-Crescendo": {
-   "built_utc": "2026-12-25T03:44:35Z",
+   "built_utc": "2026-12-25T03:39:28Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -763,13 +789,14 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; sun missing until rebuilt",
+   "status": "cooked"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-25T03:44:36Z",
+   "built_utc": "2026-12-25T03:01:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -784,10 +811,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; sun missing until rebuilt",
+   "status": "cooked"
   },
   "FR-Decimatus-Beta005W": {
    "built_utc": "2026-12-24T23:40:01Z",
@@ -810,7 +838,7 @@
    "status": "pending"
   },
   "FR-Diesel": {
-   "built_utc": "2026-12-25T03:44:37Z",
+   "built_utc": "2026-12-24T23:59:29Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -825,10 +853,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Diofra": {
    "built_utc": "2026-12-25T00:36:55Z",
@@ -853,7 +882,7 @@
    "status": "cooked"
   },
   "FR-District-CUP": {
-   "built_utc": "2026-12-25T03:44:38Z",
+   "built_utc": "2026-12-25T02:13:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -868,13 +897,14 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-District-v5": {
-   "built_utc": "2026-12-25T03:44:39Z",
+   "built_utc": "2026-12-25T00:38:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -889,10 +919,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-DormantCoast": {
    "built_utc": "2026-12-25T00:43:02Z",
@@ -915,7 +946,7 @@
    "status": "pending"
   },
   "FR-Double_Loh_Heaven": {
-   "built_utc": "2026-12-25T01:26:06Z",
+   "built_utc": "2026-12-25T06:19:55Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -930,14 +961,13 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "half of the map has no ground: the source has two Landscape actors (one mirrored, yaw -180) and the converter built both under the first one root; QA nodes_nofloor=276/713",
+   "status": "pending"
   },
   "FR-Downtown-v01": {
-   "built_utc": "2026-12-25T03:44:40Z",
+   "built_utc": "2026-12-25T01:28:10Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -952,10 +982,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Downtown-v02": {
    "built_utc": null,
@@ -1032,7 +1063,7 @@
    "status": "cooked"
   },
   "FR-FaceClassic-v04": {
-   "built_utc": "2026-12-25T03:44:41Z",
+   "built_utc": "2026-12-25T02:17:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1047,10 +1078,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "objectives misplaced (blitz-bases fallback coordinates)",
-   "status": "pending"
+   "reason": "released: extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last",
+   "status": "cooked"
   },
   "FR-Fallen-v13": {
    "built_utc": "2026-12-25T02:16:40Z",
@@ -1252,64 +1284,128 @@
    "status": "pending"
   },
   "FR-Garden": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T05:07:14Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=14",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.61/0.22; build: audit HARD: unhandled actor class BP_CandleHolder_C x36; unhandled actor class ScreenshotController_C x1; unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Garden/view/v1/FR-Garden/report.html",
+   "status": "pending"
   },
   "FR-Gardens01": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T05:16:49Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens01/view/v1/FR-Gardens01/report.html",
+   "status": "pending"
   },
   "FR-Gardens02": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T05:18:06Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens02/view/v1/FR-Gardens02/report.html",
+   "status": "pending"
   },
   "FR-Gardens03": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T05:43:55Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Gardens03/view/v1/FR-Gardens03/report.html",
+   "status": "pending"
   },
   "FR-Grim": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T06:17:54Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=9",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
+   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_TubaWater ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "status": "cooked"
   },
   "FR-H21-Alpha0007W": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T06:19:57Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "status": "cooked"
   },
   "FR-Heist": {
    "built_utc": null,
@@ -1324,14 +1420,22 @@
    "status": "converted"
   },
   "FR-Heist+": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T06:11:09Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "FAILED",
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=11 lighting=FAILED cook=FAILED pak=- ",
+   "status": "failed"
   },
   "FR-HighRoad": {
    "built_utc": null,
@@ -2010,7 +2114,7 @@
    "status": "converted"
   },
   "FR-andAction": {
-   "built_utc": "2026-12-25T04:32:22Z",
+   "built_utc": "2026-12-25T05:55:54Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2026,7 +2130,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "scoring experiment build (nav rebuilt last); not for publish",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: awaiting check, bot match and one-flag test of the objective-fix pak; set by operator 2026-12-25; remove when the scoring successor reports SCORE-CHECK OK and one flag; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-andAction/view/v1/FR-andAction/report.html",
    "status": "pending"
   },
   "FR-citadel": {
