@@ -190,7 +190,8 @@ function sizesHtml() {
     return card(PLAT[p], o, tip);
   }).join("");
   const pri = c => ({CTF: 0, DM: 1, FR: 2}[c] ?? 3);
-  const order = Object.keys(z.byType).sort((a, b) => pri(a) - pri(b) || (z.byType[b].pub + z.byType[b].est) - (z.byType[a].pub + z.byType[a].est));
+  const HIDE = new Set(["OTHER", "U1", "TSD"]);   // not shown as cards (still counted in the totals)
+  const order = Object.keys(z.byType).filter(c => !HIDE.has(String(c).toUpperCase())).sort((a, b) => pri(a) - pri(b) || (z.byType[b].pub + z.byType[b].est) - (z.byType[a].pub + z.byType[a].est));
   const typeCards = order.map(c => card(c, z.byType[c],
     `${c}: ${z.byType[c].n} maps with a pak or a UTCC size, all OSes summed. Estimates scale the original UTCC pak size by the per-OS 5.9/UTCC ratio.`)).join("");
   return `<div class="szrow">${card("Total, all OSes", z.tot, "Published paks plus estimates for unbuilt maps, summed over the OSes. Estimates use the per-OS ratio of 5.9 pak size to original UTCC pak size.", true)}${osCards}</div>` +
