@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 42,
-  "cooked": 35,
-  "failed": 10,
-  "pending": 51
+  "converted": 38,
+  "cooked": 34,
+  "failed": 12,
+  "pending": 54
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T16:10:00Z",
+ "generated_utc": "2026-12-25T16:43:51Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -225,7 +225,7 @@
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-25T04:58:32Z",
+   "built_utc": "2026-12-25T16:24:20Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -239,12 +239,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "published+archived (not client-tested)",
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
-   "status": "cooked"
+   "reason": "PULL: walkable floor missing around the stairs; see hold",
+   "status": "pending"
   },
   "FR-Avast": {
    "built_utc": "2026-12-25T12:20:27Z",
@@ -778,7 +777,7 @@
    "status": "pending"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-25T15:40:18Z",
+   "built_utc": "2026-12-25T16:21:41Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -794,7 +793,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 2 of 281 author path nodes have no pawn floor: n528.JumpEnd(3780,19305,1630) n529.JumpEnd(-1170,19305,1630); HOLD: hole in a play area: pawn dies at the armor pickup in the Storage area (-1700,3750) and at two path nodes near it; cause not yet traced; set by operator 2026-12-25 on client evidence (floor2 runs f2-dd5..7); remove only after the cause is fixed and a client probe on the rebuilt map; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-D-Day-v3/view/v1/FR-D-Day-v3/report.html",
    "status": "pending"
   },
   "FR-Decimatus-Beta005W": {
@@ -1036,7 +1035,7 @@
    "status": "cooked"
   },
   "FR-FaceClassic-v04": {
-   "built_utc": "2026-12-25T12:36:52Z",
+   "built_utc": "2026-12-25T16:39:27Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1054,7 +1053,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "bot match: FAIL flag never picked up (kills=0 path=135/138); extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; bot match: OK captures=1 (kills=7 path=94/138 overlaps=70); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
   },
   "FR-Fallen-v13": {
@@ -1194,7 +1193,7 @@
    "status": "cooked"
   },
   "FR-Fortress-V5": {
-   "built_utc": "2026-12-25T12:43:02Z",
+   "built_utc": "2026-12-25T16:17:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1212,7 +1211,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; bot match: FAIL flag never picked up (kills=0 path=127/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "known client gap: editor plugin material; bot match: FAIL flag never picked up (kills=0 path=124/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Foundry-WIP6": {
@@ -1884,44 +1883,80 @@
    "status": "failed"
   },
   "FR-MeltDownpdv2019mai24": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T16:10:12Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "FAILED",
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
+   "status": "failed"
   },
   "FR-MeltNite": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T16:14:43Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "FAILED",
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
+   "status": "failed"
   },
   "FR-Meltup": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T16:36:29Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=1 overlapping=34",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built; awaiting the client check",
+   "status": "pending"
   },
   "FR-MiddlePoint": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T16:42:52Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=3 overlapping=7",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "built; awaiting the client check",
+   "status": "pending"
   },
   "FR-MoonPatrol": {
    "built_utc": "2026-12-25T15:47:41Z",
