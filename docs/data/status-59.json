@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 81,
-  "cooked": 40,
-  "failed": 3,
+  "converted": 80,
+  "cooked": 42,
+  "failed": 2,
   "pending": 13
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T03:06:20Z",
+ "generated_utc": "2026-12-25T03:48:32Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -375,12 +375,12 @@
    "status": "cooked"
   },
   "FR-CWLv9d": {
-   "built_utc": "2026-12-25T02:49:19Z",
+   "built_utc": "2026-12-25T03:41:37Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=2 overlapping=142",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -391,7 +391,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.15/0.04; build: BAKE-CHECK FAIL UV-REGRESSION lightmap UV warnings rose 2+17 -> 2+142 in the 02:37Z rebake (CWLwoodpillar_2016-03-06-10-47-38_N +129, CWLbridge2_N +9): HELD until the author-UV restore is fixed and a rebake shows them gone; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CWLv9d/view/v1/FR-CWLv9d/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.03; build: audit HARD: unhandled actor class CWLFR_bridge30_Blueprint_C x1; unhandled actor class UTTeamDeco x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CWLv9d/view/v1/FR-CWLv9d/report.html",
    "status": "pending"
   },
   "FR-CYA": {
@@ -415,13 +415,13 @@
    "status": "pending"
   },
   "FR-CanyonWIP4": {
-   "built_utc": "2026-12-25T01:33:48Z",
+   "built_utc": "2026-12-25T03:25:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=172",
-    "nav": "nav_incomplete",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
@@ -429,10 +429,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "navmesh incomplete (the nav build timed out): bots cannot path. Lighting, packages and client check pass",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.02; build: audit HARD: unhandled actor class MatineeActor x2; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CanyonWIP4/view/v1/FR-CanyonWIP4/report.html",
    "status": "pending"
   },
   "FR-Canyon_MMT": {
@@ -500,12 +499,12 @@
    "status": "cooked"
   },
   "FR-CaveAssault": {
-   "built_utc": "2026-12-25T02:58:04Z",
+   "built_utc": "2026-12-25T03:08:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -514,7 +513,7 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "failed"
+    "linux": "cooked"
    },
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.46/0.23; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
    "status": "pending"
@@ -759,12 +758,12 @@
    "status": "cooked"
   },
   "FR-Crescendo": {
-   "built_utc": "2026-12-24T23:55:23Z",
+   "built_utc": "2026-12-25T03:39:28Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=2 overlapping=40",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=6",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1027,7 +1026,7 @@
    "status": "pending"
   },
   "FR-FFwip7": {
-   "built_utc": "2026-12-25T02:54:58Z",
+   "built_utc": "2026-12-25T03:41:41Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1042,9 +1041,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "staged"
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "reason": null,
    "status": "cooked"
   },
   "FR-FaceClassic-v04": {
@@ -1110,22 +1110,25 @@
    "status": "pending"
   },
   "FR-Farage": {
-   "built_utc": "2026-12-25T02:09:22Z",
+   "built_utc": "2026-12-25T03:43:38Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=13",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": "build incomplete: convert_rc=4 lighting=- cook=- pak=- FATAL: faithful_restore failed",
-   "status": "failed"
+   "platforms": {
+    "linux": "published+archived",
+    "win": "staged"
+   },
+   "reason": "checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
   },
   "FR-Flux_UT4": {
    "built_utc": "2026-12-25T02:57:27Z",
@@ -1146,14 +1149,26 @@
    "status": "failed"
   },
   "FR-Forever-Beta003": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T03:43:46Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Fort": {
    "built_utc": null,
