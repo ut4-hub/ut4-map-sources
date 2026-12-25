@@ -9,6 +9,7 @@ const STATUS = {
 const ORDER = ["ported", "converted", "source", "todo"];
 const PLAT = {linux: "Linux", mac: "macOS", win: "Windows"};
 const PAGE = 120;
+const PV_SRC = {"author-screenshot": "Preview: the map's own level-summary screenshot", "ue59-client": "Preview: screenshot from our UE 5.9 client check", "utcc": "Preview: from the utcustomcontent.com map page"};
 // UE 5.9 state per catalog entry. Derived in match59() from status-59.json (pipeline) and
 // releases-59.json (paks on the maps-*-v2 releases); every entry gets exactly one state.
 const K = {
@@ -25,6 +26,7 @@ const REC_LABEL = {cooked: "Published", converted: "Converted", pending: "Pendin
 const isPub = v => /^published/i.test(String(v));
 const $ = id => document.getElementById(id);
 const state = {q: "", gt: "", sort: "status", prev: false, status: new Set(), s59: new Set(), shown: PAGE};
+let sizes59 = null;
 let all = [], meta = {}, list = [], has59 = false, unmatched59 = [], n59 = null;
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -109,9 +111,91 @@ function match59(st, rel) {
     }
     m.s59 = {rows, older: hasPak && k !== "published"};
   }
+  try { sizes59 = computeSizes(all, info, pls); } catch (e) { sizes59 = null; console.error(e); }
   if (n59.published + n59.converted + n59.pending + n59.failed + n59.source + n59.todo !== all.length)
     console.warn("5.9 summary does not reconcile", n59, all.length);
   return true;
+}
+
+// Download-size estimate. Published = exact bytes of the paks on the maps-*-v2 releases. Estimated = for each
+// map with no pak on that OS, its original UTCC pak size times the measured (5.9 pak / UTCC pak) ratio on
+// maps that have both on that OS. Maps with neither a pak nor a UTCC size get no estimate (counted in skipped).
+function computeSizes(maps, info, pls) {
+  if (!pls) return null;
+  const plats = S59_PLAT.map(p => p[0]).filter(p => pls[p] && pls[p].maps);
+  const cat = m => (m.gametypes && m.gametypes[0]) || "Other";
+  const byType = {}, os = {};
+  const typ = c => byType[c] || (byType[c] = {pub: 0, est: 0, n: 0});
+  const key = k => k.replace(/-Recovered$/i, "").toLowerCase();
+  // UTCC bytes by every name a community map is known under (stock maps are excluded: they can share a name with an unrelated community map)
+  const ub = new Map();
+  for (const m of maps) if (m.utcc_bytes && m.bucket !== "epic") for (const n of [m.name, ...(m.variants || [])]) if (!ub.has(n.toLowerCase())) ub.set(n.toLowerCase(), m.utcc_bytes);
+  const stockN = new Set(maps.filter(m => m.bucket === "epic").map(m => m.name.toLowerCase()));
+  for (const n of stockN) ub.delete(n);   // a stock pak may share its name with an unrelated community map
+  const paks = p => { const o = new Map(); for (const [k, v] of Object.entries(pls[p].maps)) o.set(key(k), (o.get(key(k)) || 0) + (+v || 0)); return o; };
+  const P = {}; plats.forEach(p => { P[p] = paks(p); });
+  // ratio = SUM(5.9 pak bytes) / SUM(UTCC bytes) over maps published on that OS that have a UTCC size
+  const own = {};
+  for (const p of plats) {
+    let ps = 0, us = 0, n = 0;
+    for (const [k, v] of P[p]) if (ub.has(k)) { ps += v; us += ub.get(k); n++; }
+    own[p] = {r: us ? ps / us : null, n};
+  }
+  // with few comparable maps on an OS, derive it from Linux x (sum OS / sum Linux over maps published on both)
+  const MIN = 20, base = plats.includes("linux") && own.linux.r != null ? "linux" : null;
+  for (const p of plats) {
+    let r = own[p].r, n = own[p].n, how = "measured on " + n + " maps that have both";
+    if (base && p !== base && n < MIN) {
+      let a = 0, b = 0, c = 0;
+      for (const [k, v] of P[p]) if (P[base].has(k)) { a += v; b += P[base].get(k); c++; }
+      if (b) { r = own[base].r * a / b; how = `derived: Linux ratio ${own[base].r.toFixed(2)} x ${(a / b).toFixed(2)} (${PLAT[p]}/Linux size on ${c} identical maps); only ${n} maps have both`; }
+    } else if (n < MIN) how += " (small sample)";
+    const per = new Map();
+    for (const m of maps) {
+      const keys = (info.get(m) || {paks: new Map()}).paks.get(p);
+      if (!keys) continue;
+      let bt = 0; keys.forEach(k => { bt += +pls[p].maps[k] || 0; });
+      per.set(m, bt);
+    }
+    os[p] = {pub: 0, est: 0, ratio: r, how};
+    for (const [m, bt] of per) { os[p].pub += bt; typ(cat(m)).pub += bt; }
+    for (const m of maps) {
+      if (per.has(m) || !m.utcc_bytes || r == null) continue;
+      const e = m.utcc_bytes * r;
+      os[p].est += e; typ(cat(m)).est += e;
+    }
+  }
+  let skipped = 0;
+  for (const m of maps) {
+    const has = info.get(m) && info.get(m).paks.size;
+    if (!m.utcc_bytes && !has) skipped++;
+    else typ(cat(m)).n++;
+  }
+  const tot = {pub: 0, est: 0};
+  plats.forEach(p => { tot.pub += os[p].pub; tot.est += os[p].est; });
+  return {plats, os, byType, tot, skipped};
+}
+
+function sizesHtml() {
+  const z = sizes59;
+  if (!z || !z.plats.length) return "";
+  const gb = b => (b / 1e9).toFixed(1);
+  const card = (label, v, tip, wide) =>
+    `<div class="sz${wide ? " sz-tot" : ""}" title="${esc(tip)}" tabindex="0"><span class="szl">${esc(label)}</span><b>${gb(v.pub + v.est)} GB</b>` +
+    `<span class="szs">${gb(v.pub)} published + ${gb(v.est)} est.</span></div>`;
+  const osCards = z.plats.map(p => {
+    const o = z.os[p], r = o.ratio;
+    const tip = r == null ? "No UTCC size pairs, so no estimate for this OS." :
+      `Estimate = original UTCC pak size x ${r.toFixed(2)} (5.9 pak / UTCC pak, ${o.how}), for maps not yet published on ${PLAT[p]}.`;
+    return card(PLAT[p], o, tip);
+  }).join("");
+  const pri = c => ({CTF: 0, DM: 1, FR: 2}[c] ?? 3);
+  const order = Object.keys(z.byType).sort((a, b) => pri(a) - pri(b) || (z.byType[b].pub + z.byType[b].est) - (z.byType[a].pub + z.byType[a].est));
+  const typeCards = order.map(c => card(c, z.byType[c],
+    `${c}: ${z.byType[c].n} maps with a pak or a UTCC size, all OSes summed. Estimates scale the original UTCC pak size by the per-OS 5.9/UTCC ratio.`)).join("");
+  return `<div class="szrow">${card("Total, all OSes", z.tot, "Published paks plus estimates for unbuilt maps, summed over the OSes. Estimates use the per-OS ratio of 5.9 pak size to original UTCC pak size.", true)}${osCards}</div>` +
+    `<div class="szrow">${typeCards}</div>` +
+    `<p class="szn">Compressed download sizes. ${z.skipped} maps have neither a published pak nor a known UTCC size and are not estimated.</p>`;
 }
 
 function s59Html(m) {
@@ -143,7 +227,7 @@ function card(m) {
   const st = STATUS[m.status];
   const gts = (m.stock ? `<span class="gt stock">Stock</span>` : "") + (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
   const shot = m.preview
-    ? `<img src="${encodeURI(m.preview)}" alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
+    ? `<img src="${encodeURI(m.preview)}"${m.preview_src && PV_SRC[m.preview_src] ? ` title="${esc(PV_SRC[m.preview_src])}"` : ""} alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
     : `<div class="ph" role="img" aria-label="No preview available for ${esc(m.name)}">${esc((m.gametypes && m.gametypes[0]) || "UT4")}</div>`;
   let extra = "";
   if (m.downloads) {
@@ -218,6 +302,7 @@ function summary() {
       `<div class="bar" role="img" aria-label="Progress bar">${ORDER.map(s => `<i style="width:${c[s]/t*100}%;background:${STATUS[s].color}"></i>`).join("")}</div>`;
     $("status").innerHTML = legacyChips;
   }
+  try { $("sizes").innerHTML = sizesHtml(); } catch (e) { console.error(e); $("sizes").innerHTML = ""; }
   $("foot").innerHTML = `${all.length} maps. Catalog from the <a href="https://github.com/${REPO}#map-catalog--port-backlog-ue-58">README</a> (updated ${esc(meta.readme_updated || "?")}); converted-map snapshot ${esc(meta.converted_snapshot || "n/a")}. ` +
     (has59 ? `UE 5.9 state comes from the pipeline status file and the published paks on the maps-*-v2 releases; each map counts once. ` : "") +
     `Screenshots are downscaled thumbnails from utcustomcontent.com map pages (${meta.with_preview} available). Request approval is manual (<code>approved</code> label).`;
