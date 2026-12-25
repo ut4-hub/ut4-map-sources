@@ -200,7 +200,8 @@ function sizesHtml() {
 }
 
 function s59Html(m) {
-  if (!has59 || !m.k59 || !m.s59) return {badge: "", detail: "", note: ""};
+  if (!has59 || !m.k59) return {badge: "", detail: "", note: ""};
+  if (!m.s59) { const k = K[m.k59]; return {badge: k ? `<span class="b59 b59-${k.cls}">5.9 ${k.label}</span>` : "", detail: "", note: ""}; }
   const b = K[m.k59];
   const badRow = m.s59.rows.find(r => r.state === m.k59 && r.e.reason);
   const tip = badRow ? ` title="${esc(badRow.e.reason)}" tabindex="0"` : "";
@@ -251,7 +252,7 @@ function card(m) {
   const act = (m.status === "todo" || (m.status === "converted"))
     ? `<a class="req" href="${esc(requestUrl(m))}" rel="noopener" aria-label="Request conversion of ${esc(m.name)}">${m.status === "todo" ? "Request conversion" : "Request release"}</a>` : "";
   return `<article class="card ${st.cls}" style="--c:${st.color}">
-  <div class="shot">${shot}<span class="badge">${has59 ? "5.8 " : ""}${st.label}</span>${s9.badge}</div>
+  <div class="shot">${shot}${has59 ? "" : `<span class="badge">${st.label}</span>`}${s9.badge}</div>
   <div class="body">
     <h2 class="name">${esc(m.name)}</h2>
     <div class="gts">${gts}</div>
@@ -295,9 +296,8 @@ function summary() {
     $("summary").innerHTML = K_ORDER.map(k => `<button class="stat" type="button" data-k="${k}" aria-pressed="${state.s59.has(k)}" style="--c:${K[k].color}"><b>${n[k]}</b><span>${k === "published" ? "UE 5.9 published" : K[k].label}</span>` +
         (k === "published" ? `<span class="sub">${n.stock} stock + ${n.community} community</span>` : "") + `</button>`).join("") +
       `<div class="bar" role="img" aria-label="UE 5.9 progress bar">${K_ORDER.map(k => `<i style="width:${n[k] / tot * 100}%;background:${K[k].color}"></i>`).join("")}</div>`;
-    $("status").innerHTML = `<span class="lbl">UE 5.8 (legacy)</span>` + legacyChips;
-    $("legacy").innerHTML = `UE 5.8 (legacy, from the README, updated ${esc(meta.readme_updated || "?")}): ${c.ported} ported &middot; ${c.converted} converted &middot; ${c.source} source in repo &middot; ${c.todo} not started.`;
-    $("legacy").hidden = false;
+    $("status").innerHTML = ""; $("status").hidden = true; state.status.clear();   // 5.9 only: no old-port status on the page
+    $("legacy").hidden = true;
   } else {
     $("summary").innerHTML = ORDER.map(s => `<button class="stat" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}"><b>${c[s]}</b><span>${STATUS[s].label}</span></button>`).join("") +
       `<div class="bar" role="img" aria-label="Progress bar">${ORDER.map(s => `<i style="width:${c[s]/t*100}%;background:${STATUS[s].color}"></i>`).join("")}</div>`;
