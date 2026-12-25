@@ -45,6 +45,12 @@ class Rules(unittest.TestCase):
         self.assertEqual(g.judge("DM", g.read_log([]), 0, 120)[0], "FAIL")
         self.assertEqual(g.judge("DM", g.read_log([]), 127, 120)[0], "CRASH")
 
+    def test_no_graphics_card(self):
+        r = g.read_log(["[x][ 0]LogD3D12RHI: Error: Failed to choose a D3D12 Adapter."])
+        verdict, why = g.judge("DM", r, 0, 120)                              # the game itself exits with 0 here
+        self.assertEqual(verdict, "CRASH")
+        self.assertIn("graphics card", why)
+
     def test_counters_keep_the_highest_value(self):
         r = g.read_log(log([(10, match(4, 6)), (20, match(0, 0))]))          # a player who left or was reset
         self.assertEqual((r["kills"], r["deaths"]), (4, 6))

@@ -62,10 +62,12 @@ def commands(mode, secs, samples):
 
 def read_log(lines):
     """Counters from the `getall` samples in a client log."""
-    r = {"in_progress": 0, "last_game_s": 0, "flag_pickups": 0, "rounds": 0}
+    r = {"in_progress": 0, "last_game_s": 0, "flag_pickups": 0, "rounds": 0, "no_gpu": False}
     best = {"Kills": {}, "Deaths": {}, "FlagCaptures": {}, "Score": {}}
     holder, rounds, active = {}, set(), False
     for line in lines:
+        if "Failed to choose a D3D" in line:
+            r["no_gpu"] = True
         m = re.search(r'CsvExecCommand : getall (.*)" \[Frame (\d+)\]', line)
         if m:
             active = True
@@ -97,6 +99,8 @@ def read_log(lines):
 
 def judge(mode, r, exit_code, secs, min_kills=3):
     """(verdict, reason). Fixed rules on the counters, nothing else."""
+    if r["no_gpu"] and not r["last_game_s"]:
+        return "CRASH", "the game did not start: it found no usable graphics card (update the driver; on a PC without one try --extra -warp)"
     if exit_code == "time limit":
         return "NO VERDICT", "too slow: only %d of %d game seconds before the time limit (--timeout)" % (r["last_game_s"], secs)
     if exit_code != 0:
@@ -129,6 +133,7 @@ def run(exe, cwd, name, mode, a):
         url, "-nosound", "-unattended", "-nosplash", "-nocrashreports", "-NoCrashReportClient",
         "-userdir=" + str(out / "user"), "-abslog=" + str(log), "-csvCaptureFrames=%d" % (a.seconds * FPS),
         "-csvExecCmds=" + commands(mode, a.seconds, a.samples)]
+    cmd += a.extra
     if a.watch:
         cmd += ["-windowed", "-ResX=1280", "-ResY=720", "-UseFixedTimeStep", "-fps=%d" % FPS,
                 "-ExecCmds=t.MaxFPS %d" % FPS]
@@ -154,7 +159,7 @@ def run(exe, cwd, name, mode, a):
     wall = time.time() - t0
     r = read_log(open(log, errors="replace")) if log.exists() else read_log([])
     verdict, why = judge(mode, r, code, a.seconds)
-    if verdict == "CRASH" and not r["last_game_s"]:      # say why it did not start (missing library, blocked by the system...)
+    if verdict == "CRASH" and not r["last_game_s"] and not r["no_gpu"]:      # say why it did not start (missing library, blocked by the system...)
         tail = [t for t in (out / "stdout.txt").read_text(errors="replace").splitlines() if t.strip()][-1:]
         why += ": " + tail[0][:200] if tail else ""
     r.update(map=name, mode=mode, verdict=verdict, reason=why, exit_code=code, seconds_asked=a.seconds,
@@ -180,6 +185,7 @@ def main():
     ap.add_argument("--no-graphics", action="store_true", help="experimental: much faster, but the current client crashes in it")
     ap.add_argument("--watch", action="store_true", help="show the match in a window at normal speed")
     ap.add_argument("--timeout", type=int, help="give up after this many real seconds")
+    ap.add_argument("--extra", nargs=argparse.REMAINDER, default=[], help="extra arguments for the game, e.g. --extra -warp (must come last)")
     ap.add_argument("--out", help="folder for logs and results (default: the system's temp folder)")
     a = ap.parse_args()
     jobs = list(SMOKE) if a.suite else []
