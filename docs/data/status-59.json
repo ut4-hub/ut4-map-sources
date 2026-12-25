@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 88,
-  "cooked": 41,
-  "failed": 1,
-  "pending": 7
+  "converted": 84,
+  "cooked": 40,
+  "failed": 2,
+  "pending": 11
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T01:33:56Z",
+ "generated_utc": "2026-12-25T02:21:39Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -185,12 +185,12 @@
    "status": "cooked"
   },
   "FR-Aquarium": {
-   "built_utc": "2026-12-24T22:29:46Z",
+   "built_utc": "2026-12-25T02:07:18Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=166",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=62",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -417,7 +417,7 @@
    "status": "pending"
   },
   "FR-CanyonWIP4": {
-   "built_utc": "2026-12-24T22:40:31Z",
+   "built_utc": "2026-12-25T01:33:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -432,11 +432,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "navmesh incomplete (the nav build timed out): bots cannot path. Lighting, packages and client check pass",
+   "status": "pending"
   },
   "FR-Canyon_MMT": {
    "built_utc": "2026-12-24T23:13:21Z",
@@ -611,7 +610,7 @@
    "status": "cooked"
   },
   "FR-Chill_V2": {
-   "built_utc": "2026-12-25T01:17:33Z",
+   "built_utc": "2026-12-25T01:33:44Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -626,11 +625,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "mac": "published+archived (not client-tested)"
    },
-   "reason": null,
-   "status": "cooked"
+   "reason": "navmesh incomplete (the nav build timed out): bots cannot path. Lighting, packages and client check pass",
+   "status": "pending"
   },
   "FR-ChocolateFactory": {
    "built_utc": "2026-12-24T22:56:38Z",
@@ -677,7 +675,7 @@
    "status": "cooked"
   },
   "FR-ChurchAttackA3": {
-   "built_utc": "2026-12-25T01:22:59Z",
+   "built_utc": "2026-12-25T02:09:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -692,18 +690,19 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "staged"
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "reason": null,
    "status": "cooked"
   },
   "FR-City": {
-   "built_utc": "2026-12-24T23:01:04Z",
+   "built_utc": "2026-12-25T02:11:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=3 overlapping=127",
+    "lightmap_uv_warnings": "wrapping=3 overlapping=71",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -712,11 +711,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
+    "linux": "cooked",
+    "mac": "cooked",
     "win": "published (not client-tested)"
    },
-   "reason": "dark scene accepted: reviewed against the preview: night map, uniformly dim as authored (0.20 max / 0.18 mean; sun 1.0, cubemap sky light 0.8)",
+   "reason": "dark scene accepted: reviewed against the preview: night map, uniformly dim as authored (0.20 max / 0.18 mean; sun 1.0, cubemap sky light 0.8) (dark share max/mean 0.20/0.16)",
    "status": "cooked"
   },
   "FR-Cliffhanger": {
@@ -870,12 +869,12 @@
    "status": "cooked"
   },
   "FR-District-CUP": {
-   "built_utc": "2026-12-25T01:23:46Z",
+   "built_utc": "2026-12-25T02:13:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -884,9 +883,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "failed",
+    "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "staged"
+    "win": "cooked"
    },
    "reason": null,
    "status": "cooked"
@@ -950,7 +949,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -972,7 +971,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -988,7 +987,7 @@
    "status": "converted"
   },
   "FR-Emberstorm": {
-   "built_utc": "2026-12-25T01:28:08Z",
+   "built_utc": "2026-12-25T02:15:44Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1003,20 +1002,31 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "staged"
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
-   "reason": "stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "reason": null,
    "status": "cooked"
   },
   "FR-EternalCave-V5": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T01:41:10Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=3",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.05; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-EternalCave-V5/view/v1/FR-EternalCave-V5/report.html",
+   "status": "pending"
   },
   "FR-FFwip7": {
    "built_utc": null,
@@ -1029,24 +1039,46 @@
    "status": "converted"
   },
   "FR-FaceClassic-v04": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T02:17:46Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Fallen-v13": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T02:16:40Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: default material used in game for: M_Shell_Anc_Base_E3 ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v13/view/v1/FR-Fallen-v13/report.html",
+   "status": "pending"
   },
   "FR-Fallen-v14": {
    "built_utc": null,
@@ -1059,14 +1091,22 @@
    "status": "converted"
   },
   "FR-Farage": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T02:09:22Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "reason": "build incomplete: convert_rc=4 lighting=- cook=- pak=- FATAL: faithful_restore failed",
+   "status": "failed"
   },
   "FR-Flux_UT4": {
    "built_utc": null,
