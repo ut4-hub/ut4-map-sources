@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 100,
-  "cooked": 30,
+  "converted": 96,
+  "cooked": 33,
   "failed": 1,
-  "pending": 6
+  "pending": 7
  },
  "engine": "5.9",
- "generated_utc": "2026-12-24T23:15:27Z",
+ "generated_utc": "2026-12-25T00:03:28Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -69,7 +69,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "dark scene accepted: reviewed: source has one interior light (static point light, radius 1719) besides the sun and a 0.1 sky light, all present with the same values; the dark start areas lie outside its radius: dark as authored (dark share 0.79 max at the starts, 0.12 at the light)",
    "status": "cooked"
@@ -375,14 +375,26 @@
    "status": "cooked"
   },
   "FR-CWLv9d": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T23:51:08Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=17",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-CYA": {
    "built_utc": "2026-12-24T22:51:11Z",
@@ -427,7 +439,7 @@
    "status": "cooked"
   },
   "FR-Canyon_MMT": {
-   "built_utc": "2026-12-24T20:26:15Z",
+   "built_utc": "2026-12-24T23:13:21Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -443,7 +455,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.98/0.57; build:   PREP-CHECK FAIL zero_normal_meshes=1 MA_lift_stairs_Mesh(100%); report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.98/0.57; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
    "status": "pending"
   },
   "FR-CastleRush": {
@@ -625,7 +637,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -647,13 +659,13 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-ChurchAttackA3": {
-   "built_utc": "2026-12-24T22:42:53Z",
+   "built_utc": "2026-12-24T23:26:23Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -669,7 +681,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build:   PREP-CHECK FAIL zero_normal_meshes=3 SplineCylForLights(100%) Box_Brush345_StaticMesh(100%) Elevator(100%); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-ChurchAttackA3/view/v1/FR-ChurchAttackA3/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: default material used in game for: M_BeretGold ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-ChurchAttackA3/view/v1/FR-ChurchAttackA3/report.html",
    "status": "pending"
   },
   "FR-City": {
@@ -689,7 +701,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "dark scene accepted: reviewed against the preview: night map, uniformly dim as authored (0.20 max / 0.18 mean; sun 1.0, cubemap sky light 0.8)",
    "status": "cooked"
@@ -715,7 +727,7 @@
    "status": "pending"
   },
   "FR-Coastal": {
-   "built_utc": "2026-12-24T22:29:30Z",
+   "built_utc": "2026-12-24T23:53:12Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -730,13 +742,14 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "reason": null,
    "status": "cooked"
   },
   "FR-Crescendo": {
-   "built_utc": "2026-12-24T22:41:45Z",
+   "built_utc": "2026-12-24T23:55:23Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -751,40 +764,75 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "reason": null,
    "status": "cooked"
   },
   "FR-D-Day-v3": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T23:57:24Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=6",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Decimatus-Beta005W": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T23:40:01Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=6",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.40/0.11; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Decimatus-Beta005W/view/v1/FR-Decimatus-Beta005W/report.html",
+   "status": "pending"
   },
   "FR-Diesel": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-24T23:59:29Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=220",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Diofra": {
    "built_utc": null,
@@ -1786,7 +1834,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -1808,7 +1856,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
