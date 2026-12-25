@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-25",
   "readme_updated": "2026-08-05",
-  "total": 1385,
+  "total": 1387,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1213,
+   "todo": 1215,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -39,7 +39,9 @@
    "FR-CanyonWIP4",
    "FR-ChocolateFactory",
    "FR-Chopse",
-   "FR-Diofra"
+   "FR-ChurchAttackA3",
+   "FR-Diofra",
+   "FR-Double_Loh_Heaven"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
@@ -16231,27 +16233,9 @@
    "bucket": "utcc",
    "author": "HELLBNDR",
    "utcc": 869,
-   "status": "source",
+   "status": "todo",
    "category": "Siege (SIEGE)",
-   "id": "utcc-869",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Double_Loh_Heaven/mapsrc",
-    "folder": "FlagRun",
-    "author": "Stuart Fitzsimmons(original) HELLBNDR (mod)",
-    "title": "Double Loh Heaven",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/869",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-double_loh_heaven-v1",
-    "name": "FR-Double_Loh_Heaven"
-   },
-   "variants": [
-    "Double Loh Heaven",
-    "FR-Double_Loh_Heaven"
-   ]
+   "id": "utcc-869"
   },
   {
    "name": "dyd",
@@ -17161,28 +17145,33 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1395,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1395",
-   "preview": "previews/FR-ChurchAttack.jpg",
+   "preview": "previews/FR-ChurchAttack.jpg"
+  },
+  {
+   "name": "FR-ChurchAttackA3",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-churchattacka3",
    "mapsrc": {
     "version": 1,
     "origin": "cooked-pak",
     "path": "FlagRun/FR-ChurchAttackA3/mapsrc",
     "folder": "FlagRun",
-    "author": "unknown (UTCC #1395)",
+    "author": null,
     "title": "FR-ChurchAttack",
     "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/1395",
+    "source_url": null,
     "oracle_score": null,
     "self_audit": null,
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-churchattacka3-v1",
     "name": "FR-ChurchAttackA3"
-   },
-   "variants": [
-    "FR-ChurchAttack",
-    "FR-ChurchAttackA3"
-   ]
+   }
   },
   {
    "name": "FR-Citadel",
@@ -17549,6 +17538,30 @@
     "FR-DormantCoastV1",
     "FR-DormantCoast"
    ]
+  },
+  {
+   "name": "FR-Double_Loh_Heaven",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-double_loh_heaven",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Double_Loh_Heaven/mapsrc",
+    "folder": "FlagRun",
+    "author": "Stuart Fitzsimmons(original) HELLBNDR (mod)",
+    "title": "Double Loh Heaven",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-double_loh_heaven-v1",
+    "name": "FR-Double_Loh_Heaven"
+   },
+   "author": "Stuart Fitzsimmons(original) HELLBNDR (mod)"
   },
   {
    "name": "FR-Downtown",
