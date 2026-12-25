@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "readme_updated": "2026-08-05",
-  "total": 1384,
+  "total": 1385,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1212,
+   "todo": 1213,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -38,7 +38,8 @@
    "FR-Aycombohon",
    "FR-CanyonWIP4",
    "FR-ChocolateFactory",
-   "FR-Chopse"
+   "FR-Chopse",
+   "FR-Diofra"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
@@ -5536,28 +5537,10 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 1392,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-1392",
-   "preview": "previews/Diofra.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Diofra/mapsrc",
-    "folder": "FlagRun",
-    "author": "2d-chris, blitzified by Ployed",
-    "title": "Diofra",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/1392",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-diofra-v1",
-    "name": "FR-Diofra"
-   },
-   "variants": [
-    "Diofra",
-    "FR-Diofra"
-   ]
+   "preview": "previews/Diofra.jpg"
   },
   {
    "name": "DM - The Flame Station",
@@ -17449,6 +17432,30 @@
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-diesel-v1",
     "name": "FR-Diesel"
    }
+  },
+  {
+   "name": "FR-Diofra",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-diofra",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Diofra/mapsrc",
+    "folder": "FlagRun",
+    "author": "2d-chris, blitzified by Ployed",
+    "title": "Diofra",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-diofra-v1",
+    "name": "FR-Diofra"
+   },
+   "author": "2d-chris, blitzified by Ployed"
   },
   {
    "name": "FR-District",
