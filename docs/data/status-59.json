@@ -6,7 +6,7 @@
   "pending": 50
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T13:19:48Z",
+ "generated_utc": "2026-12-25T13:55:59Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -796,12 +796,12 @@
    "status": "failed"
   },
   "FR-Decimatus-Beta005W": {
-   "built_utc": "2026-12-24T23:40:01Z",
+   "built_utc": "2026-12-25T13:03:53Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=6",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -812,7 +812,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.40/0.11; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Decimatus-Beta005W/view/v1/FR-Decimatus-Beta005W/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.40/0.11; build: default material used in game for: M_VentGen_Emissive ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Decimatus-Beta005W/view/v1/FR-Decimatus-Beta005W/report.html",
    "status": "pending"
   },
   "FR-Diesel": {
@@ -920,15 +920,15 @@
    "status": "pending"
   },
   "FR-Double_Loh_Heaven": {
-   "built_utc": "2026-12-25T12:06:21Z",
+   "built_utc": "2026-12-25T13:18:06Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "PASS-WITH-GAPS"
+    "self_audit": "FAIL"
    },
    "engine": "5.9",
    "mapsrc_bundle": null,
@@ -936,7 +936,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: half of the map has no ground: the source has two Landscape actors (one mirrored, yaw -180) and the converter built both under the first one root; QA nodes_nofloor=276/713; set by operator 2026-12-25 on file evidence (client drop pending); remove only after the landscape fix and a client probe on th; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Double_Loh_Heaven/view/v1/FR-Double_Loh_Heaven/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 276 of 713 author path nodes have no pawn floor: n178.JumpStart(4977,-5296,-98) n186.JumpStart(-2547,7155,-228) n1871.JumpStart(-4782,9486,-133); HOLEPATCH-CHECK FAIL 40 invisible HolePatch colliders in the map stand in for missing ground: (-7456,9148) (-6414,20838); HOLD: half of the map has no ground: the source has two Landscape actors (one mirrored, yaw -180) and the converter built both under the first one root; QA nodes_nofloor=276/713; set by operator 2026-12-25 on file evidence (client drop pending); remove only after the landscape fix and a client probe on th; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Double_Loh_Heaven/view/v1/FR-Double_Loh_Heaven/report.html",
    "status": "pending"
   },
   "FR-Downtown-v01": {
@@ -992,12 +992,12 @@
    "status": "pending"
   },
   "FR-EternalCave-V5": {
-   "built_utc": "2026-12-25T01:41:10Z",
+   "built_utc": "2026-12-25T13:24:15Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=3",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1056,12 +1056,12 @@
    "status": "cooked"
   },
   "FR-Fallen-v13": {
-   "built_utc": "2026-12-25T02:16:40Z",
+   "built_utc": "2026-12-25T13:29:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1072,16 +1072,16 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: default material used in game for: M_Shell_Anc_Base_E3 ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v13/view/v1/FR-Fallen-v13/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 5 of 413 author path nodes have no pawn floor: n396.JumpStart(1998,2106,459) n408.JumpEnd(678,3078,459) n502.JumpStart(2079,1881,459); HOLEPATCH-CHECK FAIL 8 invisible HolePatch colliders in the map stand in for missing ground: (-3834,15453) (-102,6300); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v13/view/v1/FR-Fallen-v13/report.html",
    "status": "pending"
   },
   "FR-Fallen-v14": {
-   "built_utc": "2026-12-25T02:37:40Z",
+   "built_utc": "2026-12-25T13:36:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1092,7 +1092,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: default material used in game for: M_Shell_Anc_Base_E3 ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v14/view/v1/FR-Fallen-v14/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 4 of 461 author path nodes have no pawn floor: n496.JumpStart(1998,2106,459) n628.JumpStart(2079,1881,459) n686.JumpEnd(3609,3370,459); HOLEPATCH-CHECK FAIL 6 invisible HolePatch colliders in the map stand in for missing ground: (-3834,15453) (1998,2106); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v14/view/v1/FR-Fallen-v14/report.html",
    "status": "pending"
   },
   "FR-Farage": {
@@ -1234,12 +1234,12 @@
    "status": "pending"
   },
   "FR-FudgeFactory": {
-   "built_utc": "2026-12-25T04:37:49Z",
+   "built_utc": "2026-12-25T13:39:57Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1254,12 +1254,12 @@
    "status": "pending"
   },
   "FR-Garden": {
-   "built_utc": "2026-12-25T05:07:14Z",
+   "built_utc": "2026-12-25T13:43:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=14",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1270,16 +1270,16 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.61/0.22; build: audit HARD: unhandled actor class BP_CandleHolder_C x36; unhandled actor class ScreenshotController_C x1; unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Garden/view/v1/FR-Garden/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.61/0.22; build: FLOORNODE-CHECK FAIL 11 of 661 author path nodes have no pawn floor: n1642.JumpEnd(16938,-16248,273) n1645.JumpEnd(7409,-12150,390) n1863.JumpEnd(26842,-11848,1390); HOLEPATCH-CHECK FAIL 38 invisible HolePatch colliders in the map stand in for missing ground: (16938,-16248) (7409,-12150); audit HARD: unhandled actor class BP_CandleHolder_C x36; unhandled actor class ScreenshotController_C x1; unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Garden/view/v1/FR-Garden/report.html",
    "status": "pending"
   },
   "FR-Gardens01": {
-   "built_utc": "2026-12-25T05:16:49Z",
+   "built_utc": "2026-12-25T13:45:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1290,7 +1290,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens01/view/v1/FR-Gardens01/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (1465,-5368); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens01/view/v1/FR-Gardens01/report.html",
    "status": "pending"
   },
   "FR-Gardens02": {
@@ -1314,12 +1314,12 @@
    "status": "pending"
   },
   "FR-Gardens03": {
-   "built_utc": "2026-12-25T05:43:55Z",
+   "built_utc": "2026-12-25T13:48:08Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1330,7 +1330,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Gardens03/view/v1/FR-Gardens03/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.43; build: HOLEPATCH-CHECK FAIL 3 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (407,-2520); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens03/view/v1/FR-Gardens03/report.html",
    "status": "pending"
   },
   "FR-Grim": {
@@ -1442,12 +1442,12 @@
    "status": "cooked"
   },
   "FR-Hill": {
-   "built_utc": "2026-12-25T07:01:41Z",
+   "built_utc": "2026-12-25T13:52:37Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1458,7 +1458,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.36/0.12; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Hill/view/v1/FR-Hill/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.36/0.12; build: FLOORNODE-CHECK FAIL 2 of 267 author path nodes have no pawn floor: n232.JumpEnd(7566,33048,3845) n486.JumpStart(9450,32652,3845); HOLEPATCH-CHECK FAIL 23 invisible HolePatch colliders in the map stand in for missing ground: (10483,38120) (16391,35982); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Hill/view/v1/FR-Hill/report.html",
    "status": "pending"
   },
   "FR-Honeycomb": {
@@ -1482,12 +1482,12 @@
    "status": "pending"
   },
   "FR-HornWood04": {
-   "built_utc": "2026-12-25T08:09:45Z",
+   "built_utc": "2026-12-25T13:13:18Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=38",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1498,7 +1498,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.04; build: audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-HornWood04/view/v1/FR-HornWood04/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.04; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (1404,-12402) (-2056,-13752); audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-HornWood04/view/v1/FR-HornWood04/report.html",
    "status": "pending"
   },
   "FR-HornWood05": {
@@ -1630,12 +1630,12 @@
    "status": "failed"
   },
   "FR-Library": {
-   "built_utc": "2026-12-25T09:13:45Z",
+   "built_utc": "2026-12-25T13:21:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=35",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2136,7 +2136,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "bot match: OK route=yes (kills=22 path=75/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
    "status": "cooked"
