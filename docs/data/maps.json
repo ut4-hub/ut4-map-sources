@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-25",
   "readme_updated": "2026-08-05",
-  "total": 1388,
+  "total": 1389,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1216,
+   "todo": 1217,
    "mapsrc": 128
   },
   "converted_snapshot": "2026-12-23",
@@ -42,6 +42,7 @@
    "FR-ChurchAttackA3",
    "FR-Diofra",
    "FR-Double_Loh_Heaven",
+   "FR-FFwip7",
    "FR-FaceClassic-v04"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
@@ -17758,6 +17759,30 @@
    }
   },
   {
+   "name": "FR-FFwip7",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-ffwip7",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-FFwip7/mapsrc",
+    "folder": "FlagRun",
+    "author": "GreyNick",
+    "title": "Free Fallin'",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-ffwip7-v1",
+    "name": "FR-FFwip7"
+   },
+   "author": "GreyNick"
+  },
+  {
    "name": "FR-Flux_UT4",
    "gametypes": [
     "FR"
@@ -17941,28 +17966,10 @@
    "bucket": "utcc",
    "author": "Greynick",
    "utcc": 880,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-880",
-   "preview": "previews/FR-Free_Fallin_WIP.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-FFwip7/mapsrc",
-    "folder": "FlagRun",
-    "author": "GreyNick",
-    "title": "Free Fallin'",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/880",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-ffwip7-v1",
-    "name": "FR-FFwip7"
-   },
-   "variants": [
-    "FR-Free_Fallin_WIP",
-    "FR-FFwip7"
-   ]
+   "preview": "previews/FR-Free_Fallin_WIP.jpg"
   },
   {
    "name": "FR-Garden",
