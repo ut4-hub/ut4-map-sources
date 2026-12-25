@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 94,
-  "cooked": 35,
+  "converted": 88,
+  "cooked": 41,
   "failed": 1,
   "pending": 7
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T00:43:31Z",
+ "generated_utc": "2026-12-25T01:33:56Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -397,7 +397,7 @@
    "status": "cooked"
   },
   "FR-CYA": {
-   "built_utc": "2026-12-24T22:51:11Z",
+   "built_utc": "2026-12-25T00:50:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -413,7 +413,7 @@
    "platforms": {
     "linux": "cooked"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.55/0.18; build: PREP-CHECK FAIL zero_normal_meshes=1 SM_Lift1200(100%); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CYA/view/v1/FR-CYA/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.55/0.18; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CYA/view/v1/FR-CYA/report.html",
    "status": "pending"
   },
   "FR-CanyonWIP4": {
@@ -611,14 +611,26 @@
    "status": "cooked"
   },
   "FR-Chill_V2": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T01:17:33Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=99 overlapping=144",
+    "nav": "nav_incomplete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-ChocolateFactory": {
    "built_utc": "2026-12-24T22:56:38Z",
@@ -665,7 +677,7 @@
    "status": "cooked"
   },
   "FR-ChurchAttackA3": {
-   "built_utc": "2026-12-25T00:37:38Z",
+   "built_utc": "2026-12-25T01:22:59Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -679,10 +691,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "staged"
    },
-   "reason": "built; awaiting the client check",
-   "status": "pending"
+   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
   },
   "FR-City": {
    "built_utc": "2026-12-24T23:01:04Z",
@@ -771,7 +784,7 @@
    "status": "cooked"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-24T23:57:24Z",
+   "built_utc": "2026-12-25T01:21:45Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -829,7 +842,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
@@ -851,20 +864,32 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-District-CUP": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T01:23:46Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "failed",
+    "mac": "published+archived (not client-tested)",
+    "win": "staged"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-District-v5": {
    "built_utc": "2026-12-25T00:38:55Z",
@@ -883,40 +908,74 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": null,
    "status": "cooked"
   },
   "FR-DormantCoast": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T00:43:02Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=544",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.26; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-DormantCoast/view/v1/FR-DormantCoast/report.html",
+   "status": "pending"
   },
   "FR-Double_Loh_Heaven": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T01:26:06Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Downtown-v01": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T01:28:10Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
+   },
    "reason": null,
-   "status": "converted"
+   "status": "cooked"
   },
   "FR-Downtown-v02": {
    "built_utc": null,
@@ -929,14 +988,25 @@
    "status": "converted"
   },
   "FR-Emberstorm": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "built_utc": "2026-12-25T01:28:08Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=64",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "published+archived",
+    "win": "staged"
+   },
+   "reason": "stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5",
+   "status": "cooked"
   },
   "FR-EternalCave-V5": {
    "built_utc": null,
