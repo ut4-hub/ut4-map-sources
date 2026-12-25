@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 32,
-  "cooked": 36,
+  "cooked": 38,
   "failed": 10,
-  "pending": 60
+  "pending": 58
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T18:32:27Z",
+ "generated_utc": "2026-12-25T19:09:28Z",
  "maps": {
   "CTF-Castle": {
    "built_utc": "2026-12-24T19:54:09Z",
@@ -203,7 +203,7 @@
    "status": "pending"
   },
   "FR-Aquarium": {
-   "built_utc": "2026-12-25T18:30:56Z",
+   "built_utc": "2026-12-25T18:56:07Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -221,29 +221,29 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "audit HARD accepted: HeatMapDeployer_C (author dev tool, no game effect; accepted by coordinator 2026-12-25); HeatMapLoader_C (author dev tool, no game effect; accepted by coordinator 2026-12-25); HeatMapVisualizer_C (author dev tool, no game effect; accepted by coordinator 2026-12-25); ScreenshotController_BO_C (author; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "released: hold lifted by the main session: the door deaths were a test artifact (pawn teleported into the stock door crush box, run f5-aqw6); all volumes of this pak are dead (36 of 36), stays in the rebuild queue",
    "status": "cooked"
   },
   "FR-Ashes01": {
-   "built_utc": "2026-12-25T16:24:20Z",
+   "built_utc": "2026-12-25T18:55:46Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived (not client-tested)",
-    "mac": "published+archived (not client-tested)"
+    "win": "published (not client-tested)"
    },
-   "reason": "PULL: walkable floor missing around the stairs; see hold",
-   "status": "pending"
+   "reason": "released: re-converted with the fixed stair rule; pawns stand at the 4 lost floor pieces (run c5e-ash2, pak 4c607efca181); 73 volumes, 0 dead in the client; client check PASS and bot match with 2 captures 2026-12-25T18:48Z",
+   "status": "cooked"
   },
   "FR-Avast": {
    "built_utc": "2026-12-25T12:20:27Z",
@@ -528,7 +528,7 @@
    "status": "pending"
   },
   "FR-CelticCavesV14": {
-   "built_utc": "2026-12-25T16:54:46Z",
+   "built_utc": "2026-12-25T18:55:13Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -542,10 +542,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.20/0.08; build: HOLD: cannot be won: the delivery point (z 1340) is below the converted KillZ (1442; the author set 600) and a pawn dies there; set by operator 2026-12-25 on client evidence (run f3-cel1); remove only after a re-convert with the installed KillZ rule and a client probe at the delivery point; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-CelticCavesV14/view/v1/FR-CelticCavesV14/report.html",
-   "status": "pending"
+   "reason": "released: client check passed; tested one by one with a pawn: flag pickup, leaving the attackers room with the flag, standing at the delivery point; the full carry route was not walked; no capture in two 540 s bot matches (attacking bots stay near their start; cause not proven)",
+   "status": "cooked"
   },
   "FR-Ceres": {
    "built_utc": "2026-12-25T12:44:41Z",
@@ -774,7 +775,7 @@
    "status": "pending"
   },
   "FR-D-Day-v3": {
-   "built_utc": "2026-12-25T16:21:41Z",
+   "built_utc": "2026-12-25T19:05:43Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -788,10 +789,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 2 of 281 author path nodes have no pawn floor: n528.JumpEnd(3780,19305,1630) n529.JumpEnd(-1170,19305,1630); HOLD: hole in a play area: pawn dies at the armor pickup in the Storage area (-1700,3750) and at two path nodes near it; cause not yet traced; set by operator 2026-12-25 on client evidence (floor2 runs f2-dd5..7); remove only after the cause is fixed and a client probe on the rebuilt map; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-D-Day-v3/view/v1/FR-D-Day-v3/report.html",
-   "status": "pending"
+   "reason": "released: re-converted with the fixed stair rule (storage floor back); pawn stands at storage (-1700,3750), at nodes n528 and n529 and beside the ammo pickup (run c5f-dd, pak 7bbd70fc8dff); that pickup itself is 74 uu inside a solid wall in the original; 42 volumes, 0 dead; full 540 s bot match OK with 1 capture; client memory peaked at 13.2 GB in that match",
+   "status": "cooked"
   },
   "FR-Decimatus-Beta005W": {
    "built_utc": "2026-12-25T13:03:53Z",
@@ -960,7 +962,7 @@
    "status": "cooked"
   },
   "FR-Downtown-v02": {
-   "built_utc": "2026-12-25T17:29:12Z",
+   "built_utc": "2026-12-25T19:04:58Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -977,7 +979,7 @@
     "linux": "published+archived",
     "win": "published (not client-tested)"
    },
-   "reason": "bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: OK route=yes (kills=4 path=117/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Emberstorm": {
@@ -1991,7 +1993,7 @@
    "status": "failed"
   },
   "FR-Morbias": {
-   "built_utc": "2026-12-25T17:44:19Z",
+   "built_utc": "2026-12-25T18:37:39Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2009,7 +2011,7 @@
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
-   "reason": "known client gap: editor plugin material; bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "known client gap: editor plugin material; bot match: NOTJUDGED client-oom at game second 200 of 240; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
   },
   "FR-Morbias_Gothic": {
@@ -2046,7 +2048,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -2067,7 +2069,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "reason": "bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
    "status": "cooked"
@@ -2263,26 +2265,24 @@
    "status": "converted"
   },
   "FR-Ruination-Beta002": {
-   "built_utc": "2026-12-25T18:09:46Z",
+   "built_utc": "2026-12-25T19:01:28Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "PASS-WITH-GAPS"
+    "self_audit": "FAIL"
    },
    "engine": "5.9",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
-   "reason": "bot match: OK route=yes (kills=22 path=75/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
-   "status": "cooked"
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 1 of 226 author path nodes have no pawn floor: n196.JumpStart(-90,31896,-12985); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Ruination-Beta002/view/v1/FR-Ruination-Beta002/report.html",
+   "status": "pending"
   },
   "FR-Schwanstein": {
    "built_utc": "2026-12-25T12:26:18Z",
