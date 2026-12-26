@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 13,
+  "converted": 9,
   "cooked": 49,
   "failed": 12,
-  "pending": 64
+  "pending": 68
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T00:17:55Z",
+ "generated_utc": "2026-12-26T00:55:31Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -864,7 +864,7 @@
   },
   "FR-City": {
    "author": "GSC",
-   "built_utc": "2026-12-25T23:58:53Z",
+   "built_utc": "2026-12-26T00:28:57Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -882,7 +882,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-City",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.15; build: FLOORNODE-CHECK FAIL 20 of 263 author path nodes have no pawn floor: n483.JumpEnd(-5445,-6435,3830) n495.JumpEnd(5445,9405,3900) n496.JumpEnd(-6561,495,3800); VOLUME-BODIES FAIL mode=staged volumes=135 samples=39 before=0 after_rebuildvolumes=38 after_maprebuild=38 after_reload=38 saved=True t=47s; ; audit HARD: unhandled actor class DigitalClock_C x1; unhandled actor class MatineeActor x1; unhandled actor class Mistic_C x1; unhandled actor class ShowLeaderName_C x1; HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-City/view/v1/FR-City/report.html",
    "source_name": "FR-City",
    "status": "pending",
    "utcc_id": null
@@ -2784,7 +2784,7 @@
   },
   "FR-Pits": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T21:35:20Z",
+   "built_utc": "2026-12-26T00:18:36Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2804,7 +2804,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Pits",
-   "reason": "released: client check WARN 2026-12-25T20:42:07Z; drop rp-Pits-2054, KillZ = -460.000000; volumes 0 dead; looked at: contact sheet viewed 2026-12-25: normal; ScreenshotController_C is the author's camera helper, no part in play; drop: low2 lies in UTGameVolume2_2 (source: TeamIndex 0, bIsTeamSafeVolume) and the pawn belonged to team 1: the game's own base protection killed it; the other two points alive",
+   "reason": "released: client check WARN 2026-12-25T20:42:07Z; drop rp-Pits-2054, KillZ = -460.000000; bots PASS; volumes 0 dead; looked at: WARN is the overview picture only (space map, 97% black, nothing around it); all 8 in-map pictures looked at: orange/grey prototype grid look of the author (as in the published pak), lit, no missing meshes, no black or checker surfaces in play space; drop: low2 (-53352,-14535,212): -875 health within 4 frames = other team's bIsTeamSafeVolume (documented FR-Pits low2, handoff 5th shift), pawn respawned alive at the start; low1 and low3 alive, KillZ -460, volumes 38 dead=0",
    "source_name": "FR-Pits",
    "status": "cooked",
    "utcc_id": null
@@ -2859,7 +2859,7 @@
   },
   "FR-Process": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T23:26:55Z",
+   "built_utc": "2026-12-26T00:23:51Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2879,7 +2879,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Process",
-   "reason": "released: client check WARN 2026-12-25T22:23:16Z; drop rp-Process-2231, KillZ = -2000.000000; volumes 0 dead; looked at: contact sheet looked at 2026-12-25 (coordinator): textures, lights, signs, crates, jump pads and flag spots drawn; only the known editor plugin material",
+   "reason": "released: client check WARN 2026-12-25T22:23:16Z; drop rp-Process-2231, KillZ = -2000.000000; bots WEAK (headless PASS with 8 bots (capture); no capture in 3 of 4 runs, WEAK: retest after the next bot fixes (coordinator decision 00:35Z)); volumes 0 dead; looked at: WARN is the overview picture only (space map); 8 in-map pictures looked at: lit, no missing meshes or checker/black surfaces in play space",
    "source_name": "FR-Process",
    "status": "cooked",
    "utcc_id": null
@@ -3086,7 +3086,7 @@
   },
   "FR-Scrapyard": {
    "author": "GSC",
-   "built_utc": "2026-12-26T00:05:46Z",
+   "built_utc": "2026-12-26T00:38:42Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3104,30 +3104,60 @@
     "linux": "cooked"
    },
    "public_name": "FR-Scrapyard",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.42/0.20; build: FLOORNODE-CHECK FAIL 4 of 103 author path nodes have no pawn floor: n110.JumpEnd(1179,3483,7100) n134.JumpStart(1485,3820,6540) n44.JumpEnd(2385,3987,6415); audit HARD: unhandled actor class DigitalClock_C x1; unhandled actor class Electric_Sparx_C x3; unhandled actor class ShowLeaderName_C x1; unhandled actor class ShowPlayerName_C x2; unhandled actor class SkeletalMeshActor x2; HOLD: first build: drop, look and bot match missing; default material used in game for: brushed_base ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Scrapyard/view/v1/FR-Scrapyard/report.html",
    "source_name": "FR-Scrapyard",
    "status": "pending",
    "utcc_id": null
   },
   "FR-Serenity_UT4": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "madandy",
+   "built_utc": "2026-12-26T00:42:40Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=29",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "madandy",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-Serenity_UT4",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-Serenity_UT4",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-SleepyHoIIow": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "Luuk Sieberichs",
+   "built_utc": "2026-12-26T00:21:50Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Luuk Sieberichs",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-SleepyHoIIow",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-SleepyHoIIow",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-Spacecadet_01": {
    "author": "tidu",
@@ -3217,24 +3247,54 @@
    "status": "converted"
   },
   "FR-TestMap": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "KozAnd",
+   "built_utc": "2026-12-26T00:22:47Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-TestMap",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-TestMap",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-Thatcher_003": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "york_wbu",
+   "built_utc": "2026-12-26T00:45:13Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=12 overlapping=16",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "york_wbu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-Thatcher_003",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-Thatcher_003",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-TheObservatory": {
    "built_utc": null,
@@ -3339,7 +3399,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-citadel",
    "reason": "released: client check PASS 2026-12-25T21:55:11Z; drop rp-citadel-2246, KillZ = -1000.000000; walks wk-citadel-2343; bots PASS; volumes 0 dead; looked at: pictures looked at: prototype look is the author's (15733 of 19406 source BSP faces use WorldGridMaterial, coordinator 23:58Z); the ~40 faces of M_Tut_Environment_Detail_BlueTeam (unresolved) are not visible in any of the 9 pictures; the two black spectator pictures use the author's own UTSpectatorCamera_2 (-366,-148,653) and CameraActor_0 (440,-774,724), outside the play space (y -4000..-29000); KillZ -1000 = source, the PULL reason (shipped -45) is gone; walks wk-citadel-2343 OK",
