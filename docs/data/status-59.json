@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 90,
-  "failed": 6,
-  "pending": 62
+  "failed": 7,
+  "pending": 61
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T19:06:46Z",
+ "generated_utc": "2026-12-26T19:24:45Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1108,7 +1108,7 @@
   },
   "FR-CWLv9d": {
    "author": "Greynick",
-   "built_utc": "2026-12-26T19:00:53Z",
+   "built_utc": "2026-12-26T19:03:49Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1122,13 +1122,11 @@
    "level_author": "GreyNick",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-CWLv9d",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.39/0.22; build: FLOORNODE-CHECK FAIL 1 of 576 author path nodes have no pawn floor: n467.JumpEnd(2034,1776,1460); FLOORNODE-CHECK FAIL 1 of 576 author path nodes have no pawn floor: n467.JumpEnd(2034,1776,1460) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; audit HARD: unhandled actor class UTTeamDeco x1; HOLD: PULL still (main session): tower floor proven in pak 20e09920bf5e, but 18 of 25 PainCausingVolumes are 200 cubes there (author up to 20000 long), players survive outside the map. Not this pak. O; default material used in game for: M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "client check: ut4view FAIL, missing=0, unbuilt=0, dark max/mean=NA/NA; build: FLOORNODE-CHECK FAIL 1 of 576 author path nodes have no pawn floor: n467.JumpEnd(2034,1776,1460); FLOORNODE-CHECK FAIL 1 of 576 author path nodes have no pawn floor: n467.JumpEnd(2034,1776,1460) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; audit HARD: unhandled actor class UTTeamDeco x1; HOLD: PULL still (main session): tower floor proven in pak 20e09920bf5e, but 18 of 25 PainCausingVolumes are 200 cubes there (author up to 20000 long), players survive outside the map. Not this pak. O; default material used in game for: M_ChocolateFlow M_ChocolatePool ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-CWLv9d",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-CYA": {
@@ -2083,7 +2081,7 @@
   },
   "FR-Forever-Beta003": {
    "author": "Heresiarch",
-   "built_utc": "2026-12-26T15:51:55Z",
+   "built_utc": "2026-12-26T19:08:23Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2093,12 +2091,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Heresiarch",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Forever-Beta003",
@@ -2252,7 +2251,32 @@
   },
   "FR-Gardens01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T04:07:16Z",
+   "built_utc": "2026-12-26T19:20:15Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=8",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "tidu",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-Gardens01",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.48; build: BAKE-CHECK FAIL UV-REGRESSION total 0 -> 8 (+8): volcano_steprock +8; MAT-DECISION-CHECK FAIL 2 of 2 decided author materials are still the old stand-in: M_Shell_Grass_Dark2:TWIN M_Shell_Rock2:TWIN; HOLD: WAIT phase3: client pictures show rock meshes black with white speckles (broken material) and near-black start rooms; fault sent; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "source_name": "FR-Gardens01",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "FR-Gardens02": {
+   "author": "tidu",
+   "built_utc": "2026-12-26T19:20:04Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2267,32 +2291,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
-   },
-   "public_name": "FR-Gardens01",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
-   "source_name": "FR-Gardens01",
-   "status": "pending",
-   "utcc_id": null
-  },
-  "FR-Gardens02": {
-   "author": "tidu",
-   "built_utc": "2026-12-26T17:54:45Z",
-   "checks": {
-    "collision": "FAIL",
-    "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
-    "nav": "nav_complete",
-    "qa_gate": "PASS",
-    "self_audit": "FAIL"
-   },
-   "engine": "",
-   "level_author": "tidu",
-   "mapsrc_bundle": null,
-   "origin": "mapsrc",
-   "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Gardens02",
@@ -2318,7 +2318,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Gardens03",
    "reason": "released: client check WARN 2026-12-26T18:32:08Z; client check of 2026-12-26T18:32:08Z on host-b, pictures batch59check/FR-Gardens03/view/; drop al-Gardens03-1831 (host host-b), KillZ = -6519.999023; walks al-Gardens03-1831; gates PASS for this pak (131a58e48996); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 25 unresolved refs, from this pak index: 17 shipped under their own name, 5 as relocated _N copies, 3 not found by name: M_Glass_3 (material), UTDmg_FellNoGib (damage type class), SM_RallyPad_Clean (mesh of a rally pad from another map); same list as Gardens02; gate: no real or cosmetic loss; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 18:32Z (host-b): every rock and cave surface is solid black with white specks, blue start room 97 percent near-black, red start 72, flag spawner 41; sunlit buildings and sand fine, delivery 46; faults of the look go out as sentences by order of Pick; sentences: many rocks are black. the blue start room is very dark. you can get stuck in a pit near the blue start: use the suicide command to get out. (pit confirmed by coordinator pawn test at (-4421,-17737), same 48 author meshes as Gardens02, main pit rule)",
