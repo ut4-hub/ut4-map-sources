@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 69,
-  "failed": 7,
-  "pending": 73
+  "cooked": 68,
+  "failed": 6,
+  "pending": 76
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T10:49:50Z",
+ "generated_utc": "2026-12-26T11:05:45Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -57,6 +57,31 @@
    "public_name": "CTF-Central-Point",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.23/0.12; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-Central-Point",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-CheckMate-Beta9": {
+   "author": "DarkHell",
+   "built_utc": "2026-12-26T11:02:24Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "DarkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-CheckMate-Beta9",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.01/0.01; build: BSP-MATERIAL-CHECK FAIL 4838 of 4838 polys that name an author material (100.0%, limit 2.0%) fell back to M_Shell_Anc_DesertWall_A: AbaddonArchitecture_Base_bas21go_Mat=3291 CTF-CheckMate-CWL_Cubes_sl; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "source_name": "CTF-CheckMate-Beta9",
    "status": "pending",
    "utcc_id": null
   },
@@ -620,12 +645,12 @@
   },
   "FR-AlphainSpain": {
    "author": "MadeinSpain",
-   "built_utc": "2026-12-26T04:28:56Z",
+   "built_utc": "2026-12-26T10:55:22Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -715,7 +740,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "staged"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Avast",
    "reason": "released: client check PASS 2026-12-26T10:26:53Z; client check of 2026-12-26T10:26:53Z on host-a, pictures batch59check-n3/FR-Avast/view/; drop al-Avast-1014-r2 (host host-b, provisional), KillZ = -1620.000000; walks al-Avast-1014-r2; bots PASS; killz-reach OK; volumes 0 dead; looked at: sheet 0c3bf1c9c7f2 10:26Z viewed by reviewer: readable (mean 88.9), walls textured, floors grid = author own material (a481 accepted, 0 of 23410 polygons on a stand-in); near-black pillar = Avast3 ColorBG 343434 as authored; walks: nav1215 (2890,-6418,883): cavity 150 high between floor 750 and slab 900 in the author BSP, too low for a pawn; walks av_n1 and av_n2 cannot enter on foot and do not fall; the FELL line is a node inside geometry, no fault (coordinator, a481); drops alive, volumes 14/14",
@@ -1091,7 +1116,7 @@
   },
   "FR-Ceres": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T10:27:48Z",
+   "built_utc": "2026-12-26T10:43:22Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1109,14 +1134,14 @@
     "linux": "cooked"
    },
    "public_name": "FR-Ceres",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class AddHealthZone_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Ceres",
    "status": "pending",
    "utcc_id": null
   },
   "FR-Cheops": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T10:30:08Z",
+   "built_utc": "2026-12-26T10:45:42Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1134,7 +1159,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Cheops",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Cheops",
    "status": "pending",
    "utcc_id": null
@@ -1374,7 +1399,7 @@
   },
   "FR-D-Day-v3": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T09:54:14Z",
+   "built_utc": "2026-12-26T10:48:13Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1392,7 +1417,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-D-Day-v3",
-   "reason": "built; awaiting the client check",
+   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): known client gap: editor plugin material; floor findings accepted: blue pawn stands at both nodes (3780,19305) and (-1170,19305), run c5f-dd, pak 7bbd70fc8dff (FLOORNODE 2 of 281); bot match: judged by the headless server (pass), not played again in the client; extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; sun missing until rebuilt; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-D-Day-v3",
    "status": "pending",
    "utcc_id": null
@@ -1924,7 +1949,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Fortress-V5",
    "reason": "released: client check PASS 2026-12-26T08:52:10Z; client check of 2026-12-26T08:52:10Z on host-b, pictures batch59check/FR-Fortress-V5/view/; drop al-FortressV5-0938 (host host-b, provisional), KillZ = 0.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: sheet 5f82c5a7d962 08:52Z viewed by reviewer: readable, mean 66.5, start rooms dark but doors/flag/delivery visible, no black flag, no checker; hand-off STAGED 08:45:11Z per a42 (stale HANDOFF-CHECK text in record)",
@@ -1950,7 +1975,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "staged"
+    "win": "cooked"
    },
    "public_name": "FR-Foundry-WIP6",
    "reason": "released: client check PASS 2026-12-26T10:28:43Z; client check of 2026-12-26T10:28:43Z on host-a, pictures batch59check-n3/FR-Foundry-WIP6/view/; drop rx-FoundryWIP6-1018 (host host-d, provisional), KillZ = -3800.000000; walks al-FoundryWIP6-1023; bots PASS; killz-reach OK; volumes 0 dead; looked at: sheet 4e7e42072b45 10:24Z/10:28Z viewed by reviewer: bright (mean 109), clean; PotPath decoration not a visible fault; n90 stands z 310 (fo_n90 and al-FoundryWIP6-1023); drop: low3 = the pit drop at (-7000,-14800) which must kill: dies in the pit by design (coordinator); n90 stands health 100; corner at (-6100,-14300) accepted by main: octagon vs box, 212 uu, corner costs 20 health, pawn walks off alive; no author node in the four corner triangles (floorcheck.tsv, coordinator)",
@@ -2083,24 +2108,27 @@
   },
   "FR-Grim": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T10:17:04Z",
+   "built_utc": "2026-12-26T10:58:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "FAILED",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=9",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "RicSim",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Grim",
-   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.45/0.15; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; default material used in game for: M_ChocolatePool ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Grim",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-H21-Alpha0007W": {
@@ -2557,7 +2585,7 @@
   },
   "FR-LostMemories": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T07:36:33Z",
+   "built_utc": "2026-12-26T10:58:46Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2572,14 +2600,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-LostMemories",
-   "reason": "released: client check PASS 2026-12-26T04:58:53Z; drop rl-LostMemories-0539, KillZ = -6000.000000; walks rl-LostMemories-0543; volumes 0 dead; looked at: contact sheet of exactly this pak viewed by the reviewer (host-a loop host-a, client row 2026-12-26T04:58:53Z PASS dark 0.26/0.06, 10 shots): wooden tavern start rooms, sandstone canyon, textured and lit, landscape coloured (no checker), key places visible, sky ok; author walls: M_LMRock_Sandstone dark/light 28%, M_Chill_StoneWall_05 12%, WorldGrid 14% (author); bots PASS for exactly this pak (headless); drop rl-LostMemories-0539 and walks host-d, provisional (repeat on host-b queued); walks: rl-LostMemories-0541 host-d provisional WALK-CHECK OK died=0 of 10 (BV165 -Y, BV198 +Y, HOLE nav668/669 and 6 plug drops all alive)",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-LostMemories",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-LostTree_Test": {
@@ -2956,7 +2982,7 @@
   },
   "FR-Morphine-Beta006": {
    "author": "EnticingBanana",
-   "built_utc": "2026-12-26T10:34:24Z",
+   "built_utc": "2026-12-26T10:49:39Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2974,7 +3000,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Morphine-Beta006",
-   "reason": "built; awaiting the client check",
+   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Morphine-Beta006",
    "status": "pending",
    "utcc_id": null
@@ -3292,7 +3318,7 @@
   },
   "FR-Process": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T10:26:02Z",
+   "built_utc": "2026-12-26T10:47:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3310,7 +3336,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Process",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: FLOORNODE-CHECK FAIL 2 of 276 author path nodes have no pawn floor: n228.JumpEnd(1894,-14044,4924) n28.JumpEnd(2118,-8082,4675); HOLD: 2026-12-26T10:46Z pak c9eef05741dd: walk from author path node n228 (1894,-14044,5026) falls to z 3270 and dies, kill height is -2000. Cause open.; default material used in game for: SimpleGray ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Process",
    "status": "pending",
    "utcc_id": null
