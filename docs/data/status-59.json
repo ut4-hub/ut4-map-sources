@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 91,
+  "cooked": 90,
   "failed": 6,
-  "pending": 61
+  "pending": 62
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T18:47:42Z",
+ "generated_utc": "2026-12-26T19:06:46Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1108,12 +1108,12 @@
   },
   "FR-CWLv9d": {
    "author": "Greynick",
-   "built_utc": "2026-12-26T17:48:00Z",
+   "built_utc": "2026-12-26T19:00:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1126,7 +1126,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CWLv9d",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.39/0.22; build: FLOORNODE-CHECK FAIL 2 of 576 author path nodes have no pawn floor: n323.JumpStart(-4980,6582,220) n467.JumpEnd(2034,1776,1460); VOLUME-SET-CHECK FAIL expected=0+25 skipped=0 in_level=25: Recon_Vol_PainCausingVolume_0: covers only 0 percent of the authors zone (need 90); Recon_Vol_PainCausingVolume_1: covers only 0 percent of the authors zone (need 90); Recon_Vol_PainCausingVolume_10: covers only 0 percent of the authors z; FLOORNODE-CHECK FAIL 2 of 576 author path nodes have no pawn floor: n323.JumpStart(-4980,6582,220) n467.JumpEnd(2034,1776,1460) (STALE: this collision check ran before the volume bodies step of the sa; audit HARD: unhandled actor class UTTeamDeco x1; HOLD: PULL 2026-12-26T11:33Z (main session): public pak 2fcbeeb29e69 has no floor inside the tower at (-4980,6582), author floor z 212 (SM_Tuba_Tower_TopBit) with a path node; pawn falls to the pit at z -134, author damage area. Remove after a build with the floor, drop there standing at about 212.; default material used in game for: M_ChocolateFlow M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.39/0.22; build: FLOORNODE-CHECK FAIL 1 of 576 author path nodes have no pawn floor: n467.JumpEnd(2034,1776,1460); FLOORNODE-CHECK FAIL 1 of 576 author path nodes have no pawn floor: n467.JumpEnd(2034,1776,1460) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; audit HARD: unhandled actor class UTTeamDeco x1; HOLD: PULL still (main session): tower floor proven in pak 20e09920bf5e, but 18 of 25 PainCausingVolumes are 200 cubes there (author up to 20000 long), players survive outside the map. Not this pak. O; default material used in game for: M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-CWLv9d",
    "status": "pending",
    "utcc_id": null
@@ -1401,7 +1401,7 @@
   },
   "FR-Chill_V2": {
    "author": "Mogno",
-   "built_utc": "2026-12-26T18:38:01Z",
+   "built_utc": "2026-12-26T18:45:46Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1419,7 +1419,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Chill_V2",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.13/0.07; build: FLOORNODE-CHECK FAIL 1 of 213 author path nodes have no pawn floor: n622.JumpEnd(4212,-10213,1920); DOOR-SET-CHECK FAIL 1 problem(s) in 1 doors: ElevatorDoor_157: author class ElevatorDoor_C, ours a plain Actor: no door function, no stock class stands in; FLOORNODE-CHECK FAIL 1 of 213 author path nodes have no pawn floor: n622.JumpEnd(4212,-10213,1920) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.; HOLD: WAIT for checks of pak ed93b46acde6 (18:38Z, full build): pawn at (-10481,-2302) and (-11256,-2286), both must stand at z 380 (the old pak 0fc0badfb3d5 had no floor at the first and a floor 120 ; elevator door ElevatorDoor_157 at (2880,-7070,730) has no function in ours, does i; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Chill_V2",
    "status": "pending",
    "utcc_id": null
@@ -1775,7 +1775,7 @@
   },
   "FR-DormantCoast": {
    "author": "GenesisLozenge",
-   "built_utc": "2026-12-26T15:42:38Z",
+   "built_utc": "2026-12-26T18:47:49Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1785,12 +1785,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "GenesisLozenge",
    "mapsrc_bundle": "sha256:6e33aad2a2d4d5763950810247b23fb527c62039a7b713c28a4a5c7a0dd1953d",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-DormantCoast",
@@ -1930,7 +1931,7 @@
   },
   "FR-FFwip7": {
    "author": "GreyNick",
-   "built_utc": "2026-12-26T14:04:31Z",
+   "built_utc": "2026-12-26T18:56:05Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1940,12 +1941,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "GreyNick",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-FFwip7",
@@ -2029,7 +2031,7 @@
   },
   "FR-Farage": {
    "author": "york_wbu",
-   "built_utc": "2026-12-26T15:25:05Z",
+   "built_utc": "2026-12-26T19:02:09Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2039,12 +2041,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "york_wbu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Farage",
@@ -2172,7 +2175,7 @@
   },
   "FR-Foundry-WIP6": {
    "author": "NATO",
-   "built_utc": "2026-12-26T11:35:08Z",
+   "built_utc": "2026-12-26T18:52:56Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2187,14 +2190,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-Foundry-WIP6",
-   "reason": "released: client check PASS 2026-12-26T10:28:43Z; client check of 2026-12-26T10:28:43Z on host-a, pictures batch59check-n3/FR-Foundry-WIP6/view/; drop rx-FoundryWIP6-1018 (host host-d, provisional), KillZ = -3800.000000; walks al-FoundryWIP6-1023; bots PASS; killz-reach OK; volumes 0 dead; looked at: sheet 4e7e42072b45 10:24Z/10:28Z viewed by reviewer: bright (mean 109), clean; PotPath decoration not a visible fault; n90 stands z 310 (fo_n90 and al-FoundryWIP6-1023); drop: low3 = the pit drop at (-7000,-14800) which must kill: dies in the pit by design (coordinator); n90 stands health 100; corner at (-6100,-14300) accepted by main: octagon vs box, 212 uu, corner costs 20 health, pawn walks off alive; no author node in the four corner triangles (floorcheck.tsv, coordinator)",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 1 of 233 author path nodes have no pawn floor: n90.JumpEnd(-3654,-7686,210) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Foundry-WIP6",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-FudgeFactory": {
@@ -2317,7 +2318,7 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Gardens03",
    "reason": "released: client check WARN 2026-12-26T18:32:08Z; client check of 2026-12-26T18:32:08Z on host-b, pictures batch59check/FR-Gardens03/view/; drop al-Gardens03-1831 (host host-b), KillZ = -6519.999023; walks al-Gardens03-1831; gates PASS for this pak (131a58e48996); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 25 unresolved refs, from this pak index: 17 shipped under their own name, 5 as relocated _N copies, 3 not found by name: M_Glass_3 (material), UTDmg_FellNoGib (damage type class), SM_RallyPad_Clean (mesh of a rally pad from another map); same list as Gardens02; gate: no real or cosmetic loss; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 18:32Z (host-b): every rock and cave surface is solid black with white specks, blue start room 97 percent near-black, red start 72, flag spawner 41; sunlit buildings and sand fine, delivery 46; faults of the look go out as sentences by order of Pick; sentences: many rocks are black. the blue start room is very dark. you can get stuck in a pit near the blue start: use the suicide command to get out. (pit confirmed by coordinator pawn test at (-4421,-17737), same 48 author meshes as Gardens02, main pit rule)",
@@ -4087,7 +4088,7 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T17:38:57Z",
+   "built_utc": "2026-12-26T18:52:05Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4105,7 +4106,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Villa",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.79/0.19; build: HOLD: WAIT phase3: start rooms and flag spawner near black in client pictures (pak mtime before pictures, host-a loop 03:51/03:54Z); converter damped author interior lights to <=400 (restore_sky); fault sent to coordinator; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.79/0.19; build: HOLD: WAIT for checks of pak 0da6a4a38c32 (volume repair, allowed once by main): river water coverage, gates G4 G5 G8, bots, look, one pawn run out of the river bed. Stuck again = PARKED: you can get ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Villa",
    "status": "pending",
    "utcc_id": null
