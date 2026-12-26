@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 89,
+  "cooked": 90,
   "failed": 4,
-  "pending": 65
+  "pending": 64
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T17:26:34Z",
+ "generated_utc": "2026-12-26T17:49:17Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1108,12 +1108,12 @@
   },
   "FR-CWLv9d": {
    "author": "Greynick",
-   "built_utc": "2026-12-26T07:28:13Z",
+   "built_utc": "2026-12-26T17:39:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=2 overlapping=4",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1123,11 +1123,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-CWLv9d",
-   "reason": "HOLD: PULL 2026-12-26T11:33Z (main session): public pak 2fcbeeb29e69 has no floor inside the tower at (-4980,6582), author floor z 212 (SM_Tuba_Tower_TopBit) with a path node; pawn falls to the pit at z -134, author damage area. Remove after a build with the floor, drop there standing at about 212.",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-CWLv9d",
    "status": "pending",
    "utcc_id": null
@@ -2060,12 +2059,12 @@
   },
   "FR-Flux_UT4": {
    "author": "madandy",
-   "built_utc": "2026-12-26T16:53:12Z",
+   "built_utc": "2026-12-26T17:45:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=27",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2078,7 +2077,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Flux_UT4",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.52/0.26; build: COMP-MESH-CHECK FAIL 14 StaticMeshActor(s) without a mesh (invisible): RESTORED_SM_Fan_Blades_102(BP_Rotate_Mesh_C_0) RESTORED_SM_Fan_Blades_63(BP_Rotate_Mesh_C_1) RESTORED_SM_Fan_Blades_66(BP_Rotate_; VOLUME-EXTENT-CHECK FAIL volumes=191 probed=191 grown=2: BlockingVolume46(BlockingVolume) body reaches 32 uu outside its authored hull bounds; BlockingVolume_1(BlockingVolume) body reaches 46 uu outside its authored hull bounds; FLOORNODE-CHECK FAIL 48 of 262 author path nodes have no pawn floor: n1648.JumpStart(4482,5206,1894) n1653.JumpStart(-3954,5634,1161) n1654.JumpEnd(3465,5607,1904) (STALE: this collision check ran bef; NOMESH-CHECK FAIL 203 of 2030 StaticMeshActors have no mesh (invisible): Crate_A10 Crate_A11 Crate_A12 Crate_A5_1528 Crate_A6_1558 Crate_A7 Crate_A8 Crate_A9 ... (covered by a Recon_ proxy: 0, no mesh; audit HARD: unhandled actor class MatineeActor x5; HOLD: WAIT phase3: 5 MatineeActor UNHANDLED-CLASS in accounting (what they drive is not known); vismesh done fails=14 (FAIL-COMP-NOMESH RESTORED_SM_Fan_Blades_* BP_Rotate_Mesh_C: StaticMeshActor with no mesh); bsptex log of 18:06 ends Exiting abnormally rc=1 (stale claims/fatal from 12-24). Sent to coordi; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.12/0.06; build: FLOORNODE-CHECK FAIL 4 of 262 author path nodes have no pawn floor: n1690.JumpStart(-5265,4455,1064) n1693.JumpEnd(-5568,4164,-126) n1703.JumpStart(-5568,1812,-126); VOLUME-EXTENT-CHECK FAIL volumes=191 probed=191 grown=2: BlockingVolume46(BlockingVolume) body reaches 32 uu outside its authored hull bounds; BlockingVolume_1(BlockingVolume) body reaches 46 uu outside its authored hull bounds; FLOORNODE-CHECK FAIL 4 of 262 author path nodes have no pawn floor: n1690.JumpStart(-5265,4455,1064) n1693.JumpEnd(-5568,4164,-126) n1703.JumpStart(-5568,1812,-126) (STALE: this collision check ran be; audit HARD: unhandled actor class MatineeActor x5; HOLD: WAIT for checks of pak b11b92570f6b (17:39Z, last build): 4 of 262 author nodes without floor to judge, 5 MatineeActor (what they drive is not known), bots, look, drop, walk. 14 missing fan mesh; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Flux_UT4",
    "status": "pending",
    "utcc_id": null
@@ -2281,7 +2280,7 @@
   },
   "FR-Gardens02": {
    "author": "tidu",
-   "built_utc": "2026-12-26T17:13:20Z",
+   "built_utc": "2026-12-26T17:38:29Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2291,7 +2290,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -2299,9 +2298,9 @@
     "linux": "cooked"
    },
    "public_name": "FR-Gardens02",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.48; build: MAT-DECISION-CHECK FAIL 2 of 2 decided author materials are still the old stand-in: M_Shell_Grass_Dark2:TWIN M_Shell_Rock2:TWIN; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check WARN 2026-12-26T17:13:20Z; client check of 2026-12-26T17:13:20Z on host-b, pictures batch59check/FR-Gardens02/view/; drop al-Gardens02-1712 (host host-b), KillZ = -6519.999023; walks al-Gardens02-1712; gates PASS for this pak (c33f9abbfd29); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 25 unresolved refs: 17 shipped under their own name in the pak, 5 as relocated _N copies, 3 not found by name: M_Glass_3 (material), UTDmg_FellNoGib (damage type class: fall-out death without gibs), SM_RallyPad_Clean (mesh of a rally pad from another map); gate: missing 0, no real or cosmetic loss; the loss list entry StaticMeshActor_532 was not traced by me; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 17:13Z (host-b): every rock and cave surface is solid black with white specks (generic parent material of M_Shell_Rock2 / Grass_Dark2 instances missing), blue start room 97 percent near-black, red start 72, flag spawner 42; sunlit buildings and sand fine, delivery 46; faults of the look go out as sentences by order of Pick; sentences: many rocks are black. the blue start room is very dark.; walks: lane walk al-Gardens02-1712 OK 2 of 2; a593c8a897a01a338 host-d: both stairs climb smoothly from one side with no sticking; no way out of the start rooms was found on straight lines only (blocked on my lines at (91,-17840) and (-5540,-17900)), bots leave both start rooms in 2 of 2 matches with captures",
    "source_name": "FR-Gardens02",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Gardens03": {
@@ -2824,7 +2823,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-LostMemories",
    "reason": "released: client check PASS 2026-12-26T15:58:19Z; client check of 2026-12-26T15:58:19Z on host-a, pictures batch59check-n3/FR-LostMemories/view/; drop al-LostMemories-1602 (host host-b), KillZ = -6000.000000; walks al-LostMemories-1602; gates PASS for this pak (4115a58b8b50); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 147 unresolved refs: 38 shipped under their own path, 98 carried by name (relocated _N copies or same name in another folder; 97 are the author's own mmGBGSet items), 11 not found by name in the pak index: 7 are substituted materials (M_LMRock_Sandstone/M_Chill_StoneWall_05 etc. -> M_Shell_Anc_DesertWall_A, covered by the stand-in sentence), M_Metal exists under another path, UDamage name is a class reference and a481's account finds no lost pickup, FR_LMSand/Dirt_LayerInfo/GBG_StumpJump looks only; gate: missing 0, no real or cosmetic loss; stairs_fail=4 in cqa not counted by G4/G5 (both PASS), walk clean; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 15:58Z: wood interiors, sandstone canyon, delivery and flag rooms textured and readable; 64 percent of BSP polys (3418 of 5304) on the stand-in M_Shell_Anc_DesertWall_A (sandstone) and 16 percent on the engine grid (author has grid on 201 of 1434 surfaces, not visible on my sheet); sentence: some walls and floors show a stand-in material. Pull points checked by a199aafb503522743 16:15Z: (2904,-2670) z 216 and (3798,-1850) z 167 stand 60 s, control in the real water swims without damage",
@@ -2849,7 +2849,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-LostTree_Test",
    "reason": "released: client check WARN 2026-12-26T16:23:33Z; client check of 2026-12-26T16:23:33Z on host-b, pictures batch59check/FR-LostTree_Test/view/; drop al-LostTreeTest-1618 (host host-b), KillZ = -2000.000000; walks al-LostTreeTest-1618; gates PASS for this pak (58fec6cd7e1a); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 1 unresolved ref: /Game/Maps/TreeLevel/shot_tree, the author's own menu screenshot texture (level summary Screenshot field, not scene content, not shipped); gate: no play object lost, missing 0; level account by a481217a0165d1e00: 33 objects converted, only editor-only nav data, fog (to SkyAtmosphere) and BSP (to 10 BSP meshes) replaced; bots PASS (PASS 2/2); killz-reach OK; volumes 0 dead; looked at: viewed sheet 16:23Z: dark but readable (red start luma 12.6, flag room 14.1, pawn/flag/door visible), black shadow faces against bright snow, no stand-in; lamps and exposure equal to the author's per a93a56392836dabc9 (nearest lamp 1780 uu from the red start); sentence: some areas are dark.",
@@ -3171,7 +3172,7 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Morbias",
    "reason": "released: client check PASS 2026-12-26T16:41:29Z; client check of 2026-12-26T16:41:29Z on host-a, pictures batch59check-n3/FR-Morbias/view/; drop al-Morbias-1642 (host host-b), KillZ = 230.250107; walks al-Morbias-1642; gates PASS for this pak (396965683912); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 FAIL waived: only the attackers' start doors BP_TeamDoor9, 10, 11, 12 differ (ours start unlocked, author's locked, unlocked on purpose so nobody is locked in); the gate file lists exactly these four; waiver by main for exactly this pak; gate G8 SOFT waived: 7 unresolved references read against the client base list and the pak listing: 6 in the pak (M_Emissive_ShieldBelt_Inst2_Inst, M_Grey_Floor2, M_Liandri_Floor1, SM_Liandri_Wall_Light_Base, SM_Cylinder_1, SM_Liandri_WallA_Crate), 1 in neither: Screenshot_2025-01-15_005016 (map screenshot asset); looks only, no lift, door, pad, pickup or lamp group; bots NO-CAPTURE (exception named by main in exception_named.tsv: bots do not use the rally point that opens the middle doors; a pawn with the flag opened them and walked through; all 5 attackers left their start in all 4 bot runs, both rounds); kill height accepted for this pak: all 140 bsp_down faces lie at z -250, each has an up-facing top straight above (space between solid: undersides of slabs); the lowest up-facing BSP floor of the map is at z 300, above kill height 230.25 (ours: lowest floor minus 120; the author has none); no place to stand below it (measured by the coordinator); volumes 0 dead; looked at: sheet 16:41Z bright blue-white station: red 131, blue 108, delivery 133, spawner 131; overview dark only because it shows black space; no dark/stand-in/holes; drop: al-Morbias-1642: low1-3 stand, volumes 105 dead 0, KillZ 230.25 (ours: lowest floor minus 120); walks: al-Morbias-1642 died 0 of 4",
@@ -3181,7 +3182,7 @@
   },
   "FR-Morbias_Gothic": {
    "author": "madandy",
-   "built_utc": "2026-12-26T16:24:36Z",
+   "built_utc": "2026-12-26T17:29:23Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3199,7 +3200,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Morbias_Gothic",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.04; build: PPV-CHECK FAIL the leg did not finish (see [path]); FLOORNODE-CHECK FAIL 157 of 641 author path nodes have no pawn floor: n101.JumpEnd(-9882,-40,942) n1010.JumpEnd(-13918,544,855) n1019.JumpEnd(-3924,-3000,306) (STALE: this collision check ran before t; audit HARD: unhandled actor class MatineeActor x3; HOLD: WAIT for checks of pak 9245cb56f050 (repair of 16:21Z): gates (G8 FAIL, G4/G5 open), coverage, bots, look, drop, walk; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.04; build: FLOORNODE-CHECK FAIL 157 of 641 author path nodes have no pawn floor: n101.JumpEnd(-9882,-40,942) n1010.JumpEnd(-13918,544,855) n1019.JumpEnd(-3924,-3000,306) (STALE: this collision check ran before t; VOLUME-BODIES FAIL mode=staged volumes=234 samples=36 before=35 after_rebuildvolumes=35 after_maprebuild=35 after_reload=35 saved=True t=43s; audit HARD: unhandled actor class MatineeActor x3; HOLD: WAIT for checks of pak 9245cb56f050 (repair of 16:21Z): gates (G8 FAIL, G4/G5 open), coverage, bots, look, drop, walk; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Morbias_Gothic",
    "status": "pending",
    "utcc_id": null
@@ -3274,7 +3275,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-NecrisLohBetaoptimized",
    "reason": "released: client check PASS 2026-12-26T16:44:05Z; client check of 2026-12-26T16:44:05Z on host-a, pictures batch59check-n3/FR-NecrisLohBetaoptimized/view/; drop al-NecrisLohBetao-1644 (host host-b), KillZ = -3500.000000; walks al-NecrisLohBetao-1644; gates PASS for this pak (fcff4977ac1d); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 5 unresolved references read against the client base list and the pak listing: 2 in the pak (Blank_concrete3, M_Tech_Hex_Tile); 3 in neither: Jean_Michel_Jarre_-_Oxygen_II (music track) and MI_Decal_StainR_Water2 (water-stain decal), named in the sentence; TempleWall_Gray1 (wall material): not checked where it's used, no stand-in on the sheet; no lift, door, pad, pickup or lamp group; bots PASS (PASS 2 of 2); killz-reach OK; volumes 0 dead; looked at: sheet 16:44Z readable: start red 129, blue 108, delivery 114, spawner 162, no dark/stand-in/holes; drop: al-NecrisLohBetao-1644: low1-3 stand, volumes 28 dead 0, KillZ -3500; walks: al-NecrisLohBetao-1644 died 0 of 2",
@@ -4086,12 +4088,12 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T16:55:51Z",
+   "built_utc": "2026-12-26T17:38:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -4104,7 +4106,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Villa",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.95/0.65; build: NAV-LINKS-CHECK FAIL doors=6 team_links=23 pads=7 pad_links=0 lifts=3 lift_links=0 nodes=194 the original had 5 pad links and 18 lift links, ours has 0 (ours/original: team 23/28 pad 0/5 lift 0/18); jump links: 105 of 194 nodes, pass reached 98 %; HOLD: WAIT phase3: start rooms and flag spawner near black in client pictures (pak mtime before pictures, host-a loop 03:51/03:54Z); converter damped author interior lights to <=400 (restore_sky); fault sent to coordinator; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.79/0.19; build: HOLD: WAIT phase3: start rooms and flag spawner near black in client pictures (pak mtime before pictures, host-a loop 03:51/03:54Z); converter damped author interior lights to <=400 (restore_sky); fault sent to coordinator; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Villa",
    "status": "pending",
    "utcc_id": null
