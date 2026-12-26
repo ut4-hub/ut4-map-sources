@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 16,
-  "cooked": 46,
+  "converted": 13,
+  "cooked": 49,
   "failed": 12,
   "pending": 64
  },
  "engine": "5.9",
- "generated_utc": "2026-12-25T23:35:38Z",
+ "generated_utc": "2026-12-26T00:17:55Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -355,7 +355,7 @@
   },
   "FR-Basilica-v2": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T23:03:06Z",
+   "built_utc": "2026-12-26T00:14:02Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -373,7 +373,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Basilica-v2",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Basilica-v2/view/v1/FR-Basilica-v2/report.html",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Basilica-v2",
    "status": "pending",
    "utcc_id": null
@@ -631,7 +631,7 @@
   },
   "FR-CaveAssault": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T12:33:00Z",
+   "built_utc": "2026-12-26T00:11:21Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -642,7 +642,7 @@
     "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Renato Civadelic",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
@@ -864,25 +864,25 @@
   },
   "FR-City": {
    "author": "GSC",
-   "built_utc": "2026-12-25T12:31:30Z",
+   "built_utc": "2026-12-25T23:58:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=31",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "GSC",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-City",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.20/0.15; build: FLOORNODE-CHECK FAIL 20 of 263 author path nodes have no pawn floor: n483.JumpEnd(-5445,-6435,3830) n495.JumpEnd(5445,9405,3900) n496.JumpEnd(-6561,495,3800); audit HARD: unhandled actor class Actuator_C x5; unhandled actor class BP_Cable_C x6; unhandled actor class BP_TeamDeco_Panel_B_C x2; unhandled actor class Broken_button_C x1; unhandled actor class DigitalClock_C x1; unhandled actor class MatineeActor x1; unhandled actor class Mistic_C x1; unhandled actor class ShowLeaderName_C x1; unhandled actor class WallClock_C x1; HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-City/view/v1/FR-City/report.html",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-City",
    "status": "pending",
    "utcc_id": null
@@ -1172,7 +1172,7 @@
   },
   "FR-Downtown-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T22:53:57Z",
+   "built_utc": "2026-12-26T00:11:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1187,12 +1187,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Downtown-v01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Downtown-v01/view/v1/FR-Downtown-v01/report.html",
+   "reason": "released: client check PASS 2026-12-25T22:53:58Z; drop rp-Downtownv01-2318, KillZ = -1000.000000; walks wk-Downtownv01-2337; bots PASS; volumes 0 dead; looked at: client pictures of this pak looked at (22:53Z): no missing meshes, no black or checker surfaces, sky and lighting fine, not dark; no build finding in claims/buildwarn; drops at lowest nodes alive, KillZ -1000, walks of the old death places alive on node2 (wk-Downtownv01-2337)",
    "source_name": "FR-Downtown-v01",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Downtown-v02": {
@@ -2928,7 +2930,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-RAILROADS",
    "reason": "released: client check PASS 2026-12-25T22:39:01Z; drop rp-RAILROADS-2240, KillZ = -5000.000000; volumes 0 dead",
@@ -2938,7 +2940,7 @@
   },
   "FR-RicSim_Bathroom-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T23:02:54Z",
+   "built_utc": "2026-12-25T23:34:44Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2956,14 +2958,14 @@
     "linux": "cooked"
    },
    "public_name": "FR-RicSim_Bathroom-v01",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 10 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3849.JumpEnd(8212,-680,1000); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-RicSim_Bathroom-v01/view/v1/FR-RicSim_Bathroom-v01/report.html",
    "source_name": "FR-RicSim_Bathroom-v01",
    "status": "pending",
    "utcc_id": null
   },
   "FR-RiverCity": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T23:10:52Z",
+   "built_utc": "2026-12-25T23:44:10Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2981,7 +2983,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RiverCity",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: first build: drop, look and bot match missing; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-RiverCity/view/v1/FR-RiverCity/report.html",
    "source_name": "FR-RiverCity",
    "status": "pending",
    "utcc_id": null
@@ -3010,14 +3012,29 @@
    "utcc_id": null
   },
   "FR-RuinCombat_FlagRun_Demo": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "Sleepingcj",
+   "built_utc": "2026-12-25T23:53:38Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=35",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Sleepingcj",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-RuinCombat_FlagRun_Demo",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-RuinCombat_FlagRun_Demo/view/v1/FR-RuinCombat_FlagRun_Demo/report.html",
+   "source_name": "FR-RuinCombat_FlagRun_Demo",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-Ruination-Beta002": {
    "author": "Heresiarch",
@@ -3068,14 +3085,29 @@
    "utcc_id": null
   },
   "FR-Scrapyard": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "GSC",
+   "built_utc": "2026-12-26T00:05:46Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=25",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "GSC",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-Scrapyard",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-Scrapyard",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-Serenity_UT4": {
    "built_utc": null,
@@ -3098,14 +3130,29 @@
    "status": "converted"
   },
   "FR-Spacecadet_01": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "tidu",
+   "built_utc": "2026-12-26T00:14:47Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-Spacecadet_01",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-Spacecadet_01",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-Sprint": {
    "author": "UnrealPUGs",
@@ -3248,7 +3295,7 @@
   },
   "FR-andAction": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T22:21:53Z",
+   "built_utc": "2026-12-26T00:13:27Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3263,17 +3310,19 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-andAction",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-andAction/view/v1/FR-andAction/report.html",
+   "reason": "released: client check PASS 2026-12-25T22:21:53Z; drop rp-andAction-2256, KillZ = -1000.000000; bots PASS; volumes 0 dead; looked at: client pictures of this pak (22:21Z) looked at: no missing meshes, no black/checker surfaces, lit, not dark; no build finding in claims/buildwarn; drop: low1 = (608,6921,362) lies in UTGameVolume_2 'Attacker Spawn' (bIsTeamSafeVolume, TeamIndex 0, centre -1200,6700,650): the defender pawn gets -875 within 4 frames by design (digest f1830/f2030 -875, then respawned alive); low2 (225,6282) and low3 (-729,6408) alive, no fall; KillZ -1000, volumes 5 dead=0",
    "source_name": "FR-andAction",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-citadel": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T21:55:11Z",
+   "built_utc": "2026-12-26T00:15:12Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3288,12 +3337,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
    "public_name": "FR-citadel",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: PULL: KILLZ above walkable floor: shipped -45, source -1000; 30 of 1328 nodes die crouched or sliding, z -125 (author path nodes against the shipped value, data only, 2026-12-25T19:34:15Z); remove only after a rebuild whose KillZ is below every author path node; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-citadel/view/v1/FR-citadel/report.html",
+   "reason": "released: client check PASS 2026-12-25T21:55:11Z; drop rp-citadel-2246, KillZ = -1000.000000; walks wk-citadel-2343; bots PASS; volumes 0 dead; looked at: pictures looked at: prototype look is the author's (15733 of 19406 source BSP faces use WorldGridMaterial, coordinator 23:58Z); the ~40 faces of M_Tut_Environment_Detail_BlueTeam (unresolved) are not visible in any of the 9 pictures; the two black spectator pictures use the author's own UTSpectatorCamera_2 (-366,-148,653) and CameraActor_0 (440,-774,724), outside the play space (y -4000..-29000); KillZ -1000 = source, the PULL reason (shipped -45) is gone; walks wk-citadel-2343 OK",
    "source_name": "FR-citadel",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   }
  }
