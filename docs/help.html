@@ -81,14 +81,16 @@ python3 ut4_gametest.py --map FR-Loh-IV</pre></div>
 <h3>Look into a map's source (any system)</h3>
 <p>The converter turns an old map into plain source files: its objects, meshes, textures and settings. You can download and unpack them without Unreal Engine. You need git, Python 3 and <a href="https://oras.land/docs/installation">oras</a>. Example:</p>
 <pre>git clone --depth 1 -b fidelity-v4 https://github.com/ut4-hub/ut4-map-converter
+bash ut4-map-converter/runtime.sh converter
 git clone --depth 1 --filter=blob:none --sparse https://github.com/ut4-hub/ut4-map-sources
 git -C ut4-map-sources sparse-checkout set FlagRun/FR-Loh-IV
 oras pull -o bundle ghcr.io/ut4-hub/mapsrc:fr-loh-iv-v1
-PYTHON ut4-map-converter/mapsrc.py restore ut4-map-sources/FlagRun/FR-Loh-IV bundle/FR-Loh-IV/FR-Loh-IV.mapsrc-bundle.tar.gz work</pre>
-<p>The <a href="https://github.com/ut4-hub/ut4-map-sources/blob/main/docs/MAPSRC-v1.md">source format</a> is documented.</p>
+PYTHON converter/mapsrc.py restore ut4-map-sources/FlagRun/FR-Loh-IV bundle/FR-Loh-IV/FR-Loh-IV.mapsrc-bundle.tar.gz work</pre>
+<p><code>runtime.sh</code> puts all scripts into one folder, because they call each other. On Windows, run that line in Git Bash (it comes with Git). The <a href="https://github.com/ut4-hub/ut4-map-sources/blob/main/docs/MAPSRC-v1.md">source format</a> is documented.</p>
 <h3>Improve the converter (any system)</h3>
 <p>Most map bugs are fixed in the converter, so one fix can repair many maps. It is written in Python, and many of its checks run without Unreal Engine, for example:</p>
-<pre>cd ut4-map-converter
+<pre>bash ut4-map-converter/runtime.sh converter-test
+cd converter-test
 PYTHON test_killz_rule.py
 PYTHON test_landscape_xform.py
 PYTHON test_volume_props.py</pre>
