@@ -6,7 +6,7 @@
   "pending": 68
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T04:54:02Z",
+ "generated_utc": "2026-12-26T05:17:59Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -479,24 +479,25 @@
   },
   "FR-CWLv9d": {
    "author": "Greynick",
-   "built_utc": "2026-12-26T03:13:02Z",
+   "built_utc": "2026-12-26T04:54:08Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "GreyNick",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-CWLv9d",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.22/0.06; build: FLOORNODE-CHECK FAIL 2 of 576 author path nodes have no pawn floor: n323.JumpStart(-4980,6582,220) n467.JumpEnd(2034,1776,1460); audit HARD: unhandled actor class UTTeamDeco x1; HOLD: PULL 2026-12-26T04:39Z: public paks (Linux 6fbfdeaa4124) have kill height -551.9, author -8050.3; lowest walkable place is z -562, so players die standing on the floor. Remove after the new pak 2fcbeeb29e69 (kill height as the author, bots PASS) has a clean look, volume check and drop; default material used in game for: M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-CWLv9d",
    "status": "pending",
    "utcc_id": null
@@ -989,7 +990,7 @@
   },
   "FR-Decimatus-Beta005W": {
    "author": "bezy-boomsa",
-   "built_utc": "2026-12-26T04:22:35Z",
+   "built_utc": "2026-12-26T05:04:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1007,14 +1008,14 @@
     "linux": "cooked"
    },
    "public_name": "FR-Decimatus-Beta005W",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.40/0.11; build: HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (769e7d3f660c: None); set by coordinator because the look loop set such maps ready; lift when the verdict is there; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (769e7d3f660c: None); set by coordinator because the look loop set such maps ready; lift when the verdict is there; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Decimatus-Beta005W",
    "status": "pending",
    "utcc_id": null
   },
   "FR-Diesel": {
    "author": "Hwy645Hitman",
-   "built_utc": "2026-12-25T22:58:15Z",
+   "built_utc": "2026-12-26T05:11:50Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1029,12 +1030,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Diesel",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-25T22:58:15Z; drop rp-Diesel-0454, KillZ = -1000.000000; walks rl-Diesel-0455; volumes 0 dead; looked at: contact sheet of exactly this pak viewed by the reviewer (host-b host-b check loop, client row 2026-12-25T22:58Z, 8 shots): textured, lit, own teal/green start rooms and desert refinery, no checker, grey or black surfaces, sky ok; bots PASS 2 of 2 (headless judged) and client SCORE-CHECK OK captures=1; kill height -1000 from source; HolePatch 23 colliders accepted by coordinator 2026-12-25; size of the safe volume not measured in our level; walks: walk run on host-d, provisional (repeat on host-b queued); walk BV39 +X from (650,-13400,1210) failed only because its start lies inside the author's own attacker safe volume UTGameVolume_3 (x -925..925, y -15650..-13050, z 0..2100; team-safe: other team dies, next pawn respawned at the defender spawn); BV39 holding not walked (volume check: BV39 has a body, 50 volumes dead=0); -X follow-up walk from (1150,-13400,1210) queued as follow-up; BV4 and warm alive",
    "source_name": "FR-Diesel",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Diofra": {
@@ -1406,25 +1409,24 @@
   },
   "FR-Flux_UT4": {
    "author": "madandy",
-   "built_utc": "2026-12-26T03:08:16Z",
+   "built_utc": "2026-12-26T05:05:58Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=22",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": "madandy",
+   "level_author": null,
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Flux_UT4",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.21; build: FLOORNODE-CHECK FAIL 48 of 262 author path nodes have no pawn floor: n1648.JumpStart(4482,5206,1894) n1653.JumpStart(-3954,5634,1161) n1654.JumpEnd(3465,5607,1904); audit HARD: unhandled actor class MatineeActor x5; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Flux_UT4",
    "status": "pending",
    "utcc_id": null
@@ -1849,7 +1851,7 @@
   },
   "FR-HornWood04": {
    "author": "tidu",
-   "built_utc": "2026-12-26T04:01:45Z",
+   "built_utc": "2026-12-26T05:00:12Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1867,7 +1869,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-HornWood04",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.10/0.04; build: FLOORNODE-CHECK FAIL 8 of 316 author path nodes have no pawn floor: n1000.JumpEnd(1404,-12402,380) n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93); PREP-CHECK FAIL zero_normal_meshes=1 HW_RallyPoint(100%)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; audit HARD: unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-HornWood04",
    "status": "pending",
    "utcc_id": null
@@ -1999,7 +2001,7 @@
   },
   "FR-Kingscoast01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T04:21:00Z",
+   "built_utc": "2026-12-26T05:11:06Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2017,7 +2019,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Kingscoast01",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.83/0.24; build: default material used in game for: M_ChocolatePool ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Kingscoast01",
    "status": "pending",
    "utcc_id": null
@@ -2074,7 +2076,7 @@
   },
   "FR-Lifted01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T03:54:31Z",
+   "built_utc": "2026-12-26T04:55:05Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2092,7 +2094,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Lifted01",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.05; build: FLOORNODE-CHECK FAIL 3 of 174 author path nodes have no pawn floor: n1106.JumpStart(-1304,-1912,790) n883.JumpStart(800,-9808,1770) n974.JumpStart(-1643,-1045,847)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; audit HARD: unhandled actor class BP_RallyPointLifted_C x7; unhandled actor class BP_RobotArm02_C x1; unhandled actor class RailTracksSplineMesh_C x1; unhandled actor class RampSplineMesh_C x23; unhandled actor class SkeletalMeshActor x3; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (6dbc564f2233: None); set by coordinator because the look loop set such maps ready; lift when the verdict is there; default material used in game for: OrangeRubberCable ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Lifted01",
    "status": "pending",
    "utcc_id": null
@@ -2138,7 +2140,7 @@
   },
   "FR-LostMemories": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T04:01:45Z",
+   "built_utc": "2026-12-26T04:58:52Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2156,7 +2158,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-LostMemories",
-   "reason": "built; awaiting the client check",
+   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): MI_Glass M_City_Statue_Master M_Glass ; bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-LostMemories",
    "status": "pending",
    "utcc_id": null
@@ -2211,12 +2213,11 @@
   },
   "FR-Mall": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T11:25:18Z",
+   "built_utc": "2026-12-26T05:01:07Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -2229,7 +2230,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Mall",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.89/0.29; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Mall",
    "status": "pending",
    "utcc_id": null
@@ -2259,7 +2260,7 @@
   },
   "FR-Megapheus-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T18:09:35Z",
+   "built_utc": "2026-12-26T05:09:38Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2274,14 +2275,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-Megapheus-v01",
-   "reason": "bot match: FAIL attackers never leave their start (repeated) (kills=0 path=69/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Megapheus-v01",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-MeltDown": {
@@ -2396,7 +2395,7 @@
   },
   "FR-Meltup": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-25T22:22:14Z",
+   "built_utc": "2026-12-26T05:06:08Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2414,7 +2413,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Meltup",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: built on host-d with the old objective, KillZ and landscape legs: its nav check looked for the flag bases at (0,9500,1500) and (0,-8400,512), the source has them at (-1000,18250,1500) and (0,-5000,1300); re-convert with the current legs, then check + bot match (2026-12-25); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Meltup",
    "status": "pending",
    "utcc_id": null
@@ -3250,7 +3249,7 @@
   },
   "FR-SteakIsland": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T01:15:50Z",
+   "built_utc": "2026-12-26T04:53:52Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3300,7 +3299,7 @@
   },
   "FR-Thatcher_003": {
    "author": "york_wbu",
-   "built_utc": "2026-12-26T04:07:19Z",
+   "built_utc": "2026-12-26T05:02:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3318,7 +3317,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Thatcher_003",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.03; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Thatcher_003",
    "status": "pending",
    "utcc_id": null
