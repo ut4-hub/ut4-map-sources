@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 70,
   "failed": 6,
-  "pending": 79
+  "pending": 80
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T13:35:20Z",
+ "generated_utc": "2026-12-26T13:51:20Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -359,6 +359,31 @@
    "public_name": "CTF-LostCaves-UT99",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: PPV-CHECK FAIL the leg did not finish (see [path]); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-LostCaves-UT99",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Lucius": {
+   "author": "Hanzo48",
+   "built_utc": "2026-12-26T13:46:38Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Lucius",
+   "reason": "built on the lent laptop; awaiting the client check",
+   "source_name": "CTF-Lucius",
    "status": "pending",
    "utcc_id": null
   },
@@ -1246,7 +1271,7 @@
   },
   "FR-Ceres": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T13:20:33Z",
+   "built_utc": "2026-12-26T13:36:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1264,7 +1289,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Ceres",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class AddHealthZone_C x1; HOLD: WAIT build cache (not a pull; what is public stays up): pak built after 2026-12-26 03:29Z with the shared cache that returned wrong collision data; no release until the cook question is answered (order of main 13:15Z); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Ceres",
    "status": "pending",
    "utcc_id": null
@@ -3171,7 +3196,7 @@
   },
   "FR-NecrisLohBetaoptimized": {
    "author": "krogtomarka",
-   "built_utc": "2026-12-26T13:32:24Z",
+   "built_utc": "2026-12-26T13:35:44Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3189,7 +3214,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBetaoptimized",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.86/0.38; build: HOLD: WAIT build cache + light rotation (not a pull; never public): pak b76f5a072af3 built 13:32Z with the shared collision cache and the old light rotation; no release until the cache answer and a look. Earlier hold (pak ebde82047570): hold.prev-1334; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-NecrisLohBetaoptimized",
    "status": "pending",
    "utcc_id": null
