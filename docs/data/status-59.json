@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 67,
-  "failed": 6,
-  "pending": 73
+  "failed": 7,
+  "pending": 72
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T08:58:06Z",
+ "generated_utc": "2026-12-26T09:19:31Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -904,27 +904,26 @@
   },
   "FR-CastleRush": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T21:21:24Z",
+   "built_utc": "2026-12-26T09:10:30Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "David van der Waals",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-CastleRush",
-   "reason": "released: kill height -720 (0 of 717 author path nodes below); client check PASS 2026-12-25T19:42Z; pawns stand and crouch alive at the three lowest nodes (run kz-crush); volumes 0 dead",
+   "reason": "released: client check PASS 2026-12-26T09:08:33Z; client check of 2026-12-26T09:08:33Z on host-a, pictures batch59check-n3/FR-CastleRush/view/; drop v1-host-a (host host-a, provisional), KillZ = -720.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed host-a sheet 09:08Z: author graybox (grey grid lit), readable; blue start room dim (mean 24/255, 76 percent under 30) but door, ceiling edge and floor seams visible; repair without bake so light is that of the public pak (coordinator); known issue: the blue start room is dark.",
    "source_name": "FR-CastleRush",
    "status": "cooked",
    "utcc_id": null
@@ -1242,7 +1241,7 @@
   },
   "FR-Coastal": {
    "author": "RicSim",
-   "built_utc": "2026-12-25T20:54:50Z",
+   "built_utc": "2026-12-26T09:11:28Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1252,17 +1251,18 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "RicSim",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
    "public_name": "FR-Coastal",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-25T20:54:50Z; client check of 2026-12-25T20:54:50Z on host-b, pictures batch59check/FR-Coastal/view/; drop rp-Coastal-2104, KillZ = -2620.000000; walks cw1-0845; bots WEAK (WEAK with 1 capture in 4 runs, route exists (coordinator: no obstacle if look, drop and walk are clean)); killz-reach OK; volumes 0 dead; looked at: viewed host-b sheet 20:52Z: walls without texture are the author (BSP WorldGridMaterial: ray cast 375 of 810 rays, 372 BSP); smooth dark rocks SM_Shell_Rock_F and S_Shell_Rock not compared (mesh files not in the bundle); known client gap editor plugin material is no effect; walks: warm pawn died in the red start = the other team safe volume (red pawn run co_red alive at (827,14909,842) 7 s); probes 1233_111/218_99/714_115 -Y are FELL but alive: two end Walking at z -2390 on the sea floor outside the author water volume (x -1583..5567, y 4077..15227, z -2500..-550), one stands at z 1360; host-d provisional",
    "source_name": "FR-Coastal",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Crescendo": {
@@ -1767,27 +1767,24 @@
   },
   "FR-Forever-Beta003": {
    "author": "Heresiarch",
-   "built_utc": "2026-12-26T08:30:08Z",
+   "built_utc": "2026-12-26T09:09:49Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "FAILED",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
-   "level_author": "Heresiarch",
+   "engine": "5.9",
+   "level_author": null,
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-Forever-Beta003",
-   "reason": "needs full build: much darker than the pak before (near-black 0 to 21.7 percent), red start nearly black",
+   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
    "source_name": "FR-Forever-Beta003",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-Fort": {
@@ -1873,7 +1870,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "win": "cooked"
    },
    "public_name": "FR-Foundry-WIP6",
    "reason": "released: client check PASS 2026-12-26T03:21:11Z; drop rp-FoundryWIP6-0333, KillZ = -3800.000000; walks rl-FoundryWIP6-0617; volumes 0 dead; looked at: contact sheet of this pak viewed by the reviewer earlier (clean, no checker/black); bots PASS (2/2); FLOORNODE-CHECK n90 (-3654,-7686,210): my drop at n90 alive at z 310 (03:39Z) and again in rl-FoundryWIP6-0617; HOLE nodes nav2267-2271/2341/2346/2347 alive (host-d provisional rl-FoundryWIP6-0617 WALK-CHECK OK died=0 of 11, volumes 118 dead=0, KillZ -3800); audit HARD BP_Foundry_PotPath_C x1: per class dump (a481217a0165d1e00, names only, no bytecode) it spawns a Pot actor that follows the flag carrier along a spline (no damage, launch, kill or door function), likely cosmetic; not verified: whether the Pot is a platform players stand on",
@@ -2908,12 +2905,12 @@
   },
   "FR-NecrisLohBeta": {
    "author": "krogtomarka",
-   "built_utc": "2026-12-25T19:42:30Z",
+   "built_utc": "2026-12-26T09:04:18Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -2923,14 +2920,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBeta",
-   "reason": "bot match: OK route=yes (kills=9 path=36/54, client killed before the end); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.01; build: HOLD: PULL 2026-12-26T07:49Z: public pak 3fc23d5c89e2 has kill height -2730 (author -3500), terrain down to -3202 inside the play box can be reached (KILLZ-REACH FAIL). Do not remove before a pak with; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-NecrisLohBeta",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-NecrisLohBetaoptimized": {
@@ -3434,7 +3429,7 @@
   },
   "FR-Schwanstein": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T08:50:23Z",
+   "built_utc": "2026-12-26T08:56:46Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3452,7 +3447,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Schwanstein",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=1.00/0.29; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Schwanstein",
    "status": "pending",
    "utcc_id": null
@@ -3739,7 +3734,7 @@
   },
   "FR-U-Party": {
    "author": "GSC",
-   "built_utc": "2026-12-26T08:39:49Z",
+   "built_utc": "2026-12-26T09:01:21Z",
    "checks": {
     "collision": null,
     "convert": "OK",
