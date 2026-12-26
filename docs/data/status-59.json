@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 90,
-  "failed": 7,
-  "pending": 61
+  "cooked": 89,
+  "failed": 5,
+  "pending": 64
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T19:47:48Z",
+ "generated_utc": "2026-12-26T20:06:30Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1983,12 +1983,12 @@
   },
   "FR-Fallen-v13": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T17:52:51Z",
+   "built_utc": "2026-12-26T20:01:14Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=14",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1997,21 +1997,23 @@
    "level_author": "BloodK1nG",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Fallen-v13",
-   "reason": "build incomplete: convert_rc=1 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.15/0.03; build: NAV-LINKS-CHECK FAIL doors=5 team_links=36 pads=2 pad_links=10 lifts=1 lift_links=2 nodes=930 under half of the originals lift links (ours/original: team 36/40 pad 10/13 lift 2/6); jump links: 504 of 930 nodes, pass reached 100 %; HOLD: WAIT for checks of pak a476d5daa478 (full build 19:56Z): G5 1 of 1026, G6 8 team doors instead of 5 (3 are shields), link repair queued by the loop, hand-off to stage again, bots, look, drop, wa; default material used in game for: M_Shell_Anc_Base_E3 ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Fallen-v13",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Fallen-v14": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T17:54:00Z",
+   "built_utc": "2026-12-26T19:47:31Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=22",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2020,11 +2022,13 @@
    "level_author": "BloodK1nG",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Fallen-v14",
-   "reason": "build incomplete: convert_rc=1 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.16/0.03; build: BAKE-CHECK FAIL UV-REGRESSION total 4 -> 22 (+18): Woman_Nude_Statue-3_N +8, Woman_Nude_Statue-5_N +4, Woman_Nude_Statue-1_N +4; HOLD: WAIT for checks of pak c7cbaa3d7b6d (full build 19:45Z): G5 1 of 1032, G6 8 team doors instead of 5, hand-off to stage again, bots, look, drop, walk.; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Fallen-v14",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Farage": {
@@ -2643,25 +2647,25 @@
   },
   "FR-Kargo-V2": {
    "author": "unrealxtx",
-   "built_utc": "2026-12-25T14:01:11Z",
+   "built_utc": "2026-12-26T19:55:30Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=357",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Epic Games",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Kargo-V2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.62/0.29; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (-40,-2979) (1305,-28588); audit HARD: unhandled actor class UBDynamicAmbientSound_C x7; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.65/0.31; build: FLOOR-CHECK FAIL fall=0 deep=4 high=0 of 4156 [nav:4]: NAV:nav1995(-3590,-21508,-419)deep2853 NAV:nav2012(-3590,-5530,-419)deep2852 NAV:nav2041(-3390,-21508,-423)deep2848 NAV:nav2097(-3190,-5530,-432); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Kargo-V2",
    "status": "pending",
    "utcc_id": null
@@ -2809,7 +2813,7 @@
   },
   "FR-LostMemories": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T16:40:11Z",
+   "built_utc": "2026-12-26T19:50:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2819,23 +2823,23 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "m-mouse",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-LostMemories",
-   "reason": "released: client check PASS 2026-12-26T15:58:19Z; client check of 2026-12-26T15:58:19Z on host-a, pictures batch59check-n3/FR-LostMemories/view/; drop al-LostMemories-1602 (host host-b), KillZ = -6000.000000; walks al-LostMemories-1602; gates PASS for this pak (4115a58b8b50); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 147 unresolved refs: 38 shipped under their own path, 98 carried by name (relocated _N copies or same name in another folder; 97 are the author's own mmGBGSet items), 11 not found by name in the pak index: 7 are substituted materials (M_LMRock_Sandstone/M_Chill_StoneWall_05 etc. -> M_Shell_Anc_DesertWall_A, covered by the stand-in sentence), M_Metal exists under another path, UDamage name is a class reference and a481's account finds no lost pickup, FR_LMSand/Dirt_LayerInfo/GBG_StumpJump looks only; gate: missing 0, no real or cosmetic loss; stairs_fail=4 in cqa not counted by G4/G5 (both PASS), walk clean; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 15:58Z: wood interiors, sandstone canyon, delivery and flag rooms textured and readable; 64 percent of BSP polys (3418 of 5304) on the stand-in M_Shell_Anc_DesertWall_A (sandstone) and 16 percent on the engine grid (author has grid on 201 of 1434 surfaces, not visible on my sheet); sentence: some walls and floors show a stand-in material. Pull points checked by a199aafb503522743 16:15Z: (2904,-2670) z 216 and (3798,-1850) z 167 stand 60 s, control in the real water swims without damage",
+   "reason": "HOLD: WAIT hand-off lacks the map own files under RestrictedAssets (main, 2026-12-26 19:30Z): no Mac/Windows cook or upload until it is staged again",
    "source_name": "FR-LostMemories",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-LostTree_Test": {
    "author": "MrH and Aurico the Idiot",
-   "built_utc": "2026-12-26T16:56:00Z",
+   "built_utc": "2026-12-26T19:56:25Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2845,12 +2849,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "MrH and Aurico the Idiot",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-LostTree_Test",
@@ -4091,7 +4096,7 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T19:29:52Z",
+   "built_utc": "2026-12-26T19:59:25Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4109,7 +4114,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Villa",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.79/0.19; build: HOLD: WAIT for checks of pak 0da6a4a38c32 (volume repair, allowed once by main): river water coverage, gates G4 G5 G8, bots, look, one pawn run out of the river bed. Stuck again = PARKED: you can get ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.79/0.19; build: HOLD: WAIT for main: river in the playing area is fine (pawn and bots get out); closed pocket at its western end behind a wall, pawn put there finds no way out, nobody was ever seen there. Release or PARKED? Numbers in river-evidence.txt.; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Villa",
    "status": "pending",
    "utcc_id": null
