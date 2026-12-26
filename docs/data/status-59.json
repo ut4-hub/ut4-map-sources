@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 7,
-  "cooked": 53,
-  "failed": 5,
+  "cooked": 54,
+  "failed": 4,
   "pending": 73
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T02:37:10Z",
+ "generated_utc": "2026-12-26T03:00:32Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -1807,7 +1807,7 @@
   },
   "FR-Hill": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T13:52:37Z",
+   "built_utc": "2026-12-26T02:36:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1818,14 +1818,14 @@
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Bram Simonis || Bram / Rook#7359 ",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Hill",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.36/0.12; build: FLOORNODE-CHECK FAIL 2 of 267 author path nodes have no pawn floor: n232.JumpEnd(7566,33048,3845) n486.JumpStart(9450,32652,3845); HOLEPATCH-CHECK FAIL 23 invisible HolePatch colliders in the map stand in for missing ground: (10483,38120) (16391,35982); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Hill",
    "status": "pending",
    "utcc_id": null
@@ -2034,25 +2034,27 @@
   },
   "FR-LavaGiant": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T08:37:14Z",
+   "built_utc": "2026-12-26T02:39:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "BloodK1nG",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-LavaGiant",
-   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-LavaGiant",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Library": {
@@ -2719,12 +2721,12 @@
   },
   "FR-Nova_WIP2": {
    "author": "RicSim",
-   "built_utc": "2026-12-25T20:35:16Z",
+   "built_utc": "2026-12-26T02:55:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=4 overlapping=29",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2737,14 +2739,14 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nova_WIP2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 11 of 228 author path nodes have no pawn floor: n714.JumpEnd(1552,-8622,1100) n798.JumpStart(-543,-10749,1060) n798.JumpEnd(-828,-10436,1260); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Nova_WIP2",
    "status": "pending",
    "utcc_id": null
   },
   "FR-Oudegracht": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T01:40:38Z",
+   "built_utc": "2026-12-26T02:51:58Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2762,7 +2764,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Oudegracht",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.37/0.15; build: T3D-IMPORT FAIL written=45 missing=2 save=True: Actor Actor2_4, Actor Actor_2; ACTOR-CHECK FAIL source=667 true_class=651 stand_in=6 by_rule=2 missing=8 lost_in_import=2: Actor Actor2_4, Actor Actor_2, BP_SharkArea_C BP_SharkArea2, BP_SharkArea_C BP_SharkArea3, BP_SharkArea_C BP; audit HARD: unhandled actor class Actor x2; unhandled actor class BP_SharkArea_C x6; HOLD: WAIT phase3: lift position/travel (getall Generic_Lift_C vs +820/+760/+650) and the client check/drop of this pak not yet in (coord5 2026-12-26); lifts are NOT missing (accounting.json restored as Generic_Lift_C); default material used in game for: M_Tut_Environment_Wall_C ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Oudegracht",
    "status": "pending",
    "utcc_id": null
@@ -2848,7 +2850,7 @@
   },
   "FR-Poundhouse01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T01:54:52Z",
+   "built_utc": "2026-12-26T02:53:21Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3078,7 +3080,7 @@
   },
   "FR-Schwanstein": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T01:37:11Z",
+   "built_utc": "2026-12-26T02:46:57Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3096,7 +3098,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Schwanstein",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=1.00/0.29; build: FLOOR-CHECK FAIL fall=0 deep=3 high=0 of 2018 [nav:3]: NAV:nav1642(11951,-57,3323)deep1775 NAV:nav1657(12100,-57,3292)deep1721 NAV:nav1668(12300,-57,3251)deep1635 (start=10 obj=2 pickup=70 nav=1936) t; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Schwanstein",
    "status": "pending",
    "utcc_id": null
@@ -3180,7 +3182,7 @@
   },
   "FR-Spacecadet_01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T02:34:13Z",
+   "built_utc": "2026-12-26T02:55:07Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3196,7 +3198,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Spacecadet_01",
    "reason": "4 conveyor belts in the spawn area do not move players; walkable",
@@ -3233,7 +3236,7 @@
   },
   "FR-Station": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T01:06:45Z",
+   "built_utc": "2026-12-26T02:56:51Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3248,12 +3251,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
    "public_name": "FR-Station",
-   "reason": "built; awaiting the client check",
+   "reason": "released: client check PASS 2026-12-26T02:39:03Z; drop rp-Station-0233, KillZ = -1000.000000; bots PASS; volumes 0 dead; looked at: pictures of this pak looked at (10 shots): grey prototype test level of the author, lit, no missing meshes, no black or checker surfaces in play space; MatineeActor_0 (unhandled) drives only CameraActor_0 and a director group (camera cinematic, read from source map.json, same as accepted for FR-citadel); drop rp-Station-0233 alive",
    "source_name": "FR-Station",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-SteakIsland": {
