@@ -24,8 +24,9 @@ const K_ORDER = ["published", "converted", "pending", "failed", "source", "todo"
 const S59_PLAT = [["linux", "Linux"], ["win", "Windows"], ["mac", "Mac"]];
 const REC_LABEL = {cooked: "Published", converted: "Waiting for final build", pending: "Pending", failed: "Failed"};
 const isPub = v => /^published/i.test(String(v));
+const ORIG_TIP = {epic: "Epic's own editable source exists (Unreal Tournament editor)", community: "The author's own editable source was found"};
 const $ = id => document.getElementById(id);
-const state = {q: "", gt: "", sort: "status", prev: false, status: new Set(), s59: new Set(), shown: PAGE};
+const state = {q: "", gt: "", sort: "status", prev: false, orig: false, status: new Set(), s59: new Set(), shown: PAGE};
 let sizes59 = null;
 let all = [], meta = {}, list = [], has59 = false, unmatched59 = [], n59 = null;
 
@@ -230,7 +231,7 @@ function s59Html(m) {
 function card(m) {
   const s9 = s59Html(m);
   const st = STATUS[m.status];
-  const gts = (m.stock ? `<span class="gt stock">Stock</span>` : "") + (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
+  const gts = (m.stock ? `<span class="gt stock">Stock</span>` : "") + (m.orig ? `<span class="gt orig" title="${esc(ORIG_TIP[m.orig.by] || "")}">Original source</span>` : "") + (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
   const shot = m.preview
     ? `<img src="${encodeURI(m.preview)}"${m.preview_src && PV_SRC[m.preview_src] ? ` title="${esc(PV_SRC[m.preview_src])}"` : ""} alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
     : `<div class="ph" role="img" aria-label="No preview available for ${esc(m.name)}">${esc((m.gametypes && m.gametypes[0]) || "UT4")}</div>`;
@@ -251,6 +252,7 @@ function card(m) {
   const links = [];
   if (m.mapsrc) links.push(`<a href="https://github.com/${REPO}/tree/main/${m.mapsrc.path.split("/").map(encodeURIComponent).join("/")}">mapsrc</a>`);
   else if (m.extracted) links.push(`<a href="${esc(m.extracted.url)}">extracted source</a>`);
+  if (m.orig && m.orig.path) links.push(`<a href="https://github.com/${REPO}/tree/main/${m.orig.path.split("/").map(encodeURIComponent).join("/")}">original source</a>`);
   if (m.utcc) links.push(`<a href="https://utcustomcontent.com/map/${m.utcc}">UTCC #${m.utcc}</a>`);
   if (m.stevelois_url) links.push(`<a href="${esc(m.stevelois_url)}">stevelois.com</a>`);
   const act = (m.status === "todo" || (m.status === "converted"))
@@ -274,6 +276,7 @@ function apply() {
     (!state.s59.size || state.s59.has(m.k59)) &&
     (!state.gt || m.gametypes.includes(state.gt)) &&
     (!state.prev || m.preview) &&
+    (!state.orig || m.orig) &&
     (!q || m.name.toLowerCase().includes(q) || (m.author || "").toLowerCase().includes(q)));
   if (state.sort === "status" && has59) list.sort((a, b) => K_ORDER.indexOf(a.k59) - K_ORDER.indexOf(b.k59) || a.name.localeCompare(b.name));
   else if (state.sort === "status") list.sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status) || a.name.localeCompare(b.name));
@@ -294,10 +297,12 @@ function render(reset) {
 
 function summary() {
   const c = meta.counts, t = meta.total;
+  const oe = all.filter(m => m.orig && m.orig.by === "epic").length, oc = all.filter(m => m.orig && m.orig.by !== "epic").length;
+  const origCard = oe + oc ? `<button class="stat" type="button" data-orig aria-pressed="${state.orig}" title="Maps whose author's own editable source exists, not rebuilt from the released pak" style="--c:var(--orig)"><b>${oe + oc}</b><span>Original source found</span><span class="sub">${oe} Epic + ${oc} community</span></button>` : "";
   const legacyChips = ORDER.map(s => `<button class="chip" type="button" data-s="${s}" aria-pressed="false" style="--c:${STATUS[s].color}">${STATUS[s].label}</button>`).join("");
   if (has59) {
     const n = n59, tot = all.length;
-    $("summary").innerHTML = `<div class="stat total" style="--c:var(--src)"><b>${n.src}</b><span>Converted to source code</span><span class="sub">first pass, ${Math.round(n.src / tot * 100)}% of ${tot} maps</span></div>` +
+    $("summary").innerHTML = `<div class="stat total" style="--c:var(--src)"><b>${n.src}</b><span>Converted to source code</span><span class="sub">first pass, ${Math.round(n.src / tot * 100)}% of ${tot} maps</span></div>` + origCard +
       `<div class="stat total" style="--c:var(--tx)"><b>${n.done}</b><span>Rebuilt for UE 5.9</span><span class="sub">second pass, in any state below</span></div>` +
       K_ORDER.map(k => `<button class="stat" type="button" data-k="${k}" aria-pressed="${state.s59.has(k)}" style="--c:${K[k].color}"><b>${n[k]}</b><span>${k === "published" ? "UE 5.9 published" : K[k].label}</span>` +
         (k === "published" ? `<span class="sub">${n.stock} stock + ${n.community} community</span>` : "") + `</button>`).join("") +
@@ -362,6 +367,13 @@ Promise.all([fetch("data/maps.json").then(r => r.json()), load59()]).then(([d, [
   $("gt").addEventListener("change", e => { state.gt = e.target.value; apply(); });
   $("sort").addEventListener("change", e => { state.sort = e.target.value; apply(); });
   $("prev").addEventListener("change", e => { state.prev = e.target.checked; apply(); });
+  const setOrig = v => {
+    state.orig = v; $("orig").checked = v;
+    document.querySelectorAll("#summary [data-orig]").forEach(b => b.setAttribute("aria-pressed", v));
+    apply();
+  };
+  $("orig").addEventListener("change", e => setOrig(e.target.checked));
+  document.querySelectorAll("#summary [data-orig]").forEach(b => b.addEventListener("click", () => setOrig(!state.orig)));
   $("more").addEventListener("click", () => { state.shown += PAGE; render(false); });
   new IntersectionObserver(es => { if (es[0].isIntersecting && !$("more").hidden) { state.shown += PAGE; render(false); } },
     {rootMargin: "600px"}).observe($("more"));

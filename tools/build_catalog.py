@@ -189,6 +189,23 @@ def scan_mapsrc():
                          "bundle": (b.get("oci") or {}).get("ref") if (b.get("oci") or {}).get("published") else None}
     return out
 
+def mark_original_source(maps):
+    """m["orig"] = {"by": "epic"|"community", "path"?: folder in this repo}: the author's own editable
+    (uncooked) source exists. Not set for source that was reconstructed from a cooked pak."""
+    folders = {}
+    for d in sorted(glob.glob(os.path.join(ROOT, "*", "*", "found-*")) + glob.glob(os.path.join(ROOT, "*", "*", "epic-editor-*"))):
+        folders.setdefault(os.path.basename(os.path.dirname(d)), os.path.relpath(d, ROOT).replace(os.sep, "/"))
+    for m in maps:
+        if m["bucket"] == "epic":
+            if m.get("note", "").startswith("Retail-only"): continue   # only the cooked pak survives
+            by = "epic"
+        elif (m.get("mapsrc") or {}).get("origin") == "uncooked-source" or m["name"] in folders:
+            by = "community"
+        else:
+            continue
+        m["orig"] = {"by": by}
+        if m["name"] in folders: m["orig"]["path"] = folders[m["name"]]
+
 # ---------------------------------------------------------------- build
 def scan_index():
     """extracted source kept in the ut4-mapsrc-* repos: */*/index.json -> {UTCC id: link}"""
@@ -291,6 +308,8 @@ def main():
     for m in maps:
         if m.get("utcc") and "mapsrc" not in m and str(m["utcc"]) in ext: m["extracted"] = ext[str(m["utcc"])]
 
+    mark_original_source(maps)
+
     pv_src = load(os.path.join(CACHE, "preview-sources.json"), {})   # written by build_previews.py
     for m in maps:
         if "preview" in m: m["preview_src"] = pv_src.get(safe_name(m["name"]), "utcc")
@@ -299,6 +318,7 @@ def main():
     counts = {s: sum(1 for m in maps if m["status"] == s) for s in ("ported", "converted", "source", "todo")}
     counts["mapsrc"] = sum(1 for m in maps if "mapsrc" in m)
     counts["extracted"] = sum(1 for m in maps if "extracted" in m)
+    counts["original"] = sum(1 for m in maps if "orig" in m)
     readme = open(README, encoding="utf-8").read()
     upd = re.search(r"Last updated \*\*([\d-]+)\*\*", readme)
     meta = {"generated": datetime.date.today().isoformat(), "readme_updated": upd.group(1) if upd else None,

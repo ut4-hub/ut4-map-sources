@@ -40,7 +40,7 @@ Binary assets (`.umap`, `.uasset`, meshes, textures) are tracked with **Git LFS*
 
 # Map catalog & port backlog (UE 5.9 port; current clients UE 5.8)
 
-_Authoritative tracker of **every known UT4 map** and its port status ("ported" = in the currently released UE 5.8 clients; maps will be re-cooked for UE 5.9). Last updated **2026-08-05**._
+_Authoritative tracker of **every known UT4 map** and its port status ("ported" = in the currently released UE 5.8 clients; maps will be re-cooked for UE 5.9). Last updated **2026-12-25**._
 
 Legend: ✅ ported to UE 5.8 (cooked into the shipped clients or a released map pak) · 📦 source secured in this repo, awaiting the batch 5.8 bake · ⬜ to-do
 
@@ -49,8 +49,8 @@ Legend: ✅ ported to UE 5.8 (cooked into the shipped clients or a released map 
 | Epic (retail + editor tree) | 46 | 4 | 7 | 57 |
 | Community — this repo | 2 | 0 | 0 | 2 |
 | Community — stevelois.com (not also on UTCC) | 0 | 0 | 27 | 27 |
-| Community — UTCC (utcustomcontent.com) | 0 | 0 | 1290 | 1290 |
-| **Total** | **48** | **4** | **1324** | **1376** |
+| Community — UTCC (utcustomcontent.com) | 0 | 0 | 1271 | 1271 |
+| **Total** | **48** | **4** | **1305** | **1357** |
 
 Source-availability classes (drives how a port is done):
 
@@ -227,16 +227,13 @@ found source: `CTF/CTF-Castle/found-feikovandijk-github` (12 map versions, 4.15-
 
 ## Community maps — UTCC (utcustomcontent.com)
 
-Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?type=MAP` (1358 entries → 1290 unique community maps after dropping 37 stock/Epic entries and folding 31 duplicate names). All downloads are cooked 4.15 paks → **cooked-4.15-only** (bridge required). Per-map page: `https://utcustomcontent.com/map/<id>` (download + metadata). Grouped by primary gametype; a map tagged with several gametypes appears once, all tags shown.
+Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?type=MAP` (1358 entries → 1290 unique community maps after dropping 37 stock/Epic entries and folding 31 duplicate names; 19 more entries that are not maps, such as empty uploads, file collections and a mod, were removed on 2026-12-25, leaving 1271). All downloads are cooked 4.15 paks → **cooked-4.15-only** (bridge required). Per-map page: `https://utcustomcontent.com/map/<id>` (download + metadata). Grouped by primary gametype; a map tagged with several gametypes appears once, all tags shown.
 
 <details>
-<summary><b>Deathmatch (DM)</b> — 372 maps, all ⬜</summary>
+<summary><b>Deathmatch (DM)</b> — 364 maps, all ⬜</summary>
 
 | Map | Gametypes | Creator | UTCC | Status |
 |---|---|---|---|---|
-| 99 | DM | Rich0398 | [#2047](https://utcustomcontent.com/map/2047) | ⬜ |
-| aaa | DM | niver | [#1445](https://utcustomcontent.com/map/1445) | ⬜ |
-| aaaa | DM | niver | [#1453](https://utcustomcontent.com/map/1453) | ⬜ |
 | Above | DM | dc | [#1677](https://utcustomcontent.com/map/1677) | ⬜ |
 | CastleStrike | DM | Lou88 | [#1412](https://utcustomcontent.com/map/1412) | ⬜ |
 | Confinement | DM/DUEL | Shaddycat | [#1232](https://utcustomcontent.com/map/1232) | ⬜ |
@@ -571,11 +568,8 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | DM-YellowArena3 | DM | Genesislozenge | [#357](https://utcustomcontent.com/map/357) | ⬜ |
 | DM-YihaoHe | DM/TDM | aaronsolon | [#1514](https://utcustomcontent.com/map/1514) | ⬜ |
 | DM-Zebulon-Abs | DM/TDM/ELI | ransom | [#493](https://utcustomcontent.com/map/493) | ⬜ |
-| DM_Brandon_test | DM/SD/CTF/iCTF/TDM | Bcreekmore11@gmail.com | [#1272](https://utcustomcontent.com/map/1272) | ⬜ |
 | DM_Reactor | DM | jesperom | [#723](https://utcustomcontent.com/map/723) | ⬜ |
-| dyd | DM | Zaphod54 | [#1899](https://utcustomcontent.com/map/1899) | ⬜ |
 | Facemash | DM | — | [#1029](https://utcustomcontent.com/map/1029) | ⬜ |
-| fsffas | DM | Zaphod54 | [#1910](https://utcustomcontent.com/map/1910) | ⬜ |
 | Heatmap test build | DM | BUAS Y2 D&P | [#1626](https://utcustomcontent.com/map/1626) | ⬜ |
 | Hitscan Simulator | DM | irridium77 | [#94](https://utcustomcontent.com/map/94) | ⬜ |
 | Jewel | DM/TDM/DUEL | MikaelMagick | [#321](https://utcustomcontent.com/map/321) | ⬜ |
@@ -600,17 +594,15 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | Sunny Desert | DM/AS/SD/DUEL | Konradkh | [#739](https://utcustomcontent.com/map/739) | ⬜ |
 | Tech Marauders | DM | Tigrah2k | [#516](https://utcustomcontent.com/map/516) | ⬜ |
 | Temple SDOM | DM/DOM | cafe | [#470](https://utcustomcontent.com/map/470) | ⬜ |
-| test | DM | JAKMC | [#1870](https://utcustomcontent.com/map/1870) | ⬜ |
 | TestMap | DM | Danos | [#1389](https://utcustomcontent.com/map/1389) | ⬜ |
 | Throne Room | DM | Formosan.Lost | [#1317](https://utcustomcontent.com/map/1317) | ⬜ |
 | TrainingDay | DM | MoxNix | [#620](https://utcustomcontent.com/map/620) | ⬜ |
 | UTBR-TestMap | DM | Jwells | [#1355](https://utcustomcontent.com/map/1355) | ⬜ |
-| xsd | DM/DUEL | 87swr87 | [#308](https://utcustomcontent.com/map/308) | ⬜ |
 
 </details>
 
 <details>
-<summary><b>Team Deathmatch (TDM)</b> — 157 maps, all ⬜</summary>
+<summary><b>Team Deathmatch (TDM)</b> — 155 maps, all ⬜</summary>
 
 | Map | Gametypes | Creator | UTCC | Status |
 |---|---|---|---|---|
@@ -760,7 +752,6 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | DM-Wasteworks_01 | TDM/DM | Wulf | [#1622](https://utcustomcontent.com/map/1622) | ⬜ |
 | DM-Zeto-UT99 | TDM/DM | Metalfist | [#594](https://utcustomcontent.com/map/594) | ⬜ |
 | Facility17 | TDM/DUEL/DM | jdbener | [#196](https://utcustomcontent.com/map/196) | ⬜ |
-| ff | TDM | UnrealPUGs | [#249](https://utcustomcontent.com/map/249) | ⬜ |
 | HelmesField Palace | TDM/DM | Red3emerdude | [#2009](https://utcustomcontent.com/map/2009) | ⬜ |
 | Hitscan simulator | TDM | — | [#1757](https://utcustomcontent.com/map/1757) | ⬜ |
 | Inpost23 | TDM/DM/DUEL | KozAnd | [#1218](https://utcustomcontent.com/map/1218) | ⬜ |
@@ -770,12 +761,11 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | SpaceWarshipNo.7 | TDM/DM | Jrprank | [#892](https://utcustomcontent.com/map/892) | ⬜ |
 | StalwartXL | TDM/DM/ELI | dc | [#1146](https://utcustomcontent.com/map/1146) | ⬜ |
 | TDM-Khonox | TDM | BUAS Y2 D&P | [#1611](https://utcustomcontent.com/map/1611) | ⬜ |
-| Test_map | TDM/DUEL/DM | UnrealPUGs | [#58](https://utcustomcontent.com/map/58) | ⬜ |
 
 </details>
 
 <details>
-<summary><b>Duel (DUEL)</b> — 85 maps, all ⬜</summary>
+<summary><b>Duel (DUEL)</b> — 84 maps, all ⬜</summary>
 
 | Map | Gametypes | Creator | UTCC | Status |
 |---|---|---|---|---|
@@ -813,7 +803,6 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | DM-Erase_V2 | DUEL/ELI | Flikswich | [#902](https://utcustomcontent.com/map/902) | ⬜ |
 | DM-Fervor | DUEL | Flikswich | [#229](https://utcustomcontent.com/map/229) | ⬜ |
 | DM-Gestalt | DUEL/ELI/TDM/DM | madandy | [#2017](https://utcustomcontent.com/map/2017) | ⬜ |
-| DM-Goop! | DUEL/DM/TDM | Wackemall | [#1796](https://utcustomcontent.com/map/1796) | ⬜ |
 | DM-Grendel | DUEL/DM/TDM/ELI | niver | [#1633](https://utcustomcontent.com/map/1633) | ⬜ |
 | DM-Grendelkeep | DUEL/DM | Manta | [#1856](https://utcustomcontent.com/map/1856) | ⬜ |
 | DM-Hackfire | DUEL | the_hack | [#449](https://utcustomcontent.com/map/449) | ⬜ |
@@ -981,7 +970,7 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 </details>
 
 <details>
-<summary><b>Capture the Flag (CTF)</b> — 226 maps, all ⬜</summary>
+<summary><b>Capture the Flag (CTF)</b> — 224 maps, all ⬜</summary>
 
 | Map | Gametypes | Creator | UTCC | Status |
 |---|---|---|---|---|
@@ -1164,7 +1153,6 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | CTF-Talya | CTF | — | [#260](https://utcustomcontent.com/map/260) | ⬜ |
 | CTF-Terra | CTF | cafe | [#78](https://utcustomcontent.com/map/78) | ⬜ |
 | CTF-Terra-IV | CTF | KozAnd | [#1685](https://utcustomcontent.com/map/1685) | ⬜ |
-| CTF-Test | CTF | Sarblade | [#1086](https://utcustomcontent.com/map/1086) | ⬜ |
 | CTF-TestingGround180686 | CTF/TDM/DM | BUAS Y2 D&P | [#1040](https://utcustomcontent.com/map/1040) | ⬜ |
 | CTF-ThornsClassic | CTF | — | [#804](https://utcustomcontent.com/map/804) | ⬜ |
 | CTF-Titanpass_Shell | CTF | cafe | [#88](https://utcustomcontent.com/map/88) | ⬜ |
@@ -1201,7 +1189,6 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | DM-CastleStrike | CTF | Danos | [#1415](https://utcustomcontent.com/map/1415) | ⬜ |
 | Feel Good Inc | CTF | Narayana | [#1229](https://utcustomcontent.com/map/1229) | ⬜ |
 | Flakspamtest | CTF | supsun | [#444](https://utcustomcontent.com/map/444) | ⬜ |
-| FR-MeltDown Texture Fix | CTF | Rafale9 | [#1347](https://utcustomcontent.com/map/1347) | ⬜ |
 | Fr-MeltdownPG | CTF/FR | Ue4adept | [#893](https://utcustomcontent.com/map/893) | ⬜ |
 | FS-ConeJump | CTF | supsun | [#442](https://utcustomcontent.com/map/442) | ⬜ |
 | MyFirstMap | CTF | Ruby27 | [#1675](https://utcustomcontent.com/map/1675) | ⬜ |
@@ -1215,15 +1202,13 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 </details>
 
 <details>
-<summary><b>Instagib CTF (iCTF)</b> — 56 maps, all ⬜</summary>
+<summary><b>Instagib CTF (iCTF)</b> — 52 maps, all ⬜</summary>
 
 | Map | Gametypes | Creator | UTCC | Status |
 |---|---|---|---|---|
 | BBurner | iCTF | Narayana | [#1270](https://utcustomcontent.com/map/1270) | ⬜ |
 | Coret UT4 Remake | iCTF/CTF | CoL_FuZi0 | [#1402](https://utcustomcontent.com/map/1402) | ⬜ |
 | CrazyLadysLilPets | iCTF/BR | Narayana | [#1123](https://utcustomcontent.com/map/1123) | ⬜ |
-| CTF Anfra files | iCTF | garuDa | [#1952](https://utcustomcontent.com/map/1952) | ⬜ |
-| CTF LavaFury files | iCTF | garuDa | [#1951](https://utcustomcontent.com/map/1951) | ⬜ |
 | CTF-1on1-Hourglass | iCTF/CTF | supsun | [#934](https://utcustomcontent.com/map/934) | ⬜ |
 | CTF-2on2-SpaceLego | iCTF/CTF | DarkHell | [#1898](https://utcustomcontent.com/map/1898) | ⬜ |
 | CTF-Access | iCTF | — | [#1138](https://utcustomcontent.com/map/1138) | ⬜ |
@@ -1259,14 +1244,12 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 | CTF-Rush | iCTF | barsam2 | [#1901](https://utcustomcontent.com/map/1901) | ⬜ |
 | CTF-SpaceLego | iCTF/CTF | DarkHell | [#392](https://utcustomcontent.com/map/392) | ⬜ |
 | CTF-Sprinta | iCTF | barsam2 | [#1959](https://utcustomcontent.com/map/1959) | ⬜ |
-| CTF-Switchback files | iCTF | garuDa | [#1949](https://utcustomcontent.com/map/1949) | ⬜ |
 | CTF-Switchback-PRO | iCTF | — | [#1136](https://utcustomcontent.com/map/1136) | ⬜ |
 | CTF-Switchback-PRO2 | iCTF | garuDa | [#1945](https://utcustomcontent.com/map/1945) | ⬜ |
 | CTF-TOMBS | iCTF/CTF | DarkHell | [#1121](https://utcustomcontent.com/map/1121) | ⬜ |
 | CTF-Turbo | iCTF | garuDa | [#742](https://utcustomcontent.com/map/742) | ⬜ |
 | CTF-w00t | iCTF | Nitro | [#2052](https://utcustomcontent.com/map/2052) | ⬜ |
 | CTFw00t-v9 | iCTF | — | [#1642](https://utcustomcontent.com/map/1642) | ⬜ |
-| Elite Movements (Only) | iCTF/CTF/DUEL/ELI/TDM | MasterPlayerLoRD. | [#1849](https://utcustomcontent.com/map/1849) | ⬜ |
 | Halloween'08 | iCTF | Narayana | [#768](https://utcustomcontent.com/map/768) | ⬜ |
 | ICTF-Anfractuous | iCTF | garuDa | [#751](https://utcustomcontent.com/map/751) | ⬜ |
 | ICTF-Bleak | iCTF | UnrealBattles | [#750](https://utcustomcontent.com/map/750) | ⬜ |
@@ -1575,14 +1558,12 @@ Full dump of the UTCC map database via `https://utcustomcontent.com/content/all?
 </details>
 
 <details>
-<summary><b>No gametype tagged (NONE)</b> — 81 map, ⬜</summary>
+<summary><b>No gametype tagged (NONE)</b> — 79 maps, ⬜</summary>
 
 | Map | Gametypes | Creator | UTCC | Status |
 |---|---|---|---|---|
-| Broken File | — | AOClan | [#1813](https://utcustomcontent.com/map/1813) | ⬜ |
-| Broken Map | — | AOClan | [#1812](https://utcustomcontent.com/map/1812) | ⬜ |
+| DM-Repent | DM | AOClan | [#1812](https://utcustomcontent.com/map/1812) | ⬜ |
 | Courtyard Deathmatch | — | Guadsquad777 | [#1792](https://utcustomcontent.com/map/1792) | ⬜ |
-| CTF Talya files | — | garuDa | [#1950](https://utcustomcontent.com/map/1950) | ⬜ |
 | CTF-Abreez-SE-UT99 | — | MetalFist | [#1752](https://utcustomcontent.com/map/1752) | ⬜ |
 | CTF-Acrony | — | barsam2 | [#1948](https://utcustomcontent.com/map/1948) | ⬜ |
 | CTF-Ahead | — | Stevelois | [#1745](https://utcustomcontent.com/map/1745) | ⬜ |
