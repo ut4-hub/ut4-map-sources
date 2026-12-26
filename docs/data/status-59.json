@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 70,
+  "cooked": 74,
   "failed": 6,
-  "pending": 80
+  "pending": 77
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T13:51:20Z",
+ "generated_utc": "2026-12-26T14:07:21Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -337,6 +337,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-KyotoTower": {
+   "author": "Danos",
+   "built_utc": "2026-12-26T13:59:46Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "BlakeS",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-KyotoTower",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.13/0.05; build: audit HARD: unhandled actor class SkeletalMeshActor x2; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "source_name": "CTF-KyotoTower",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-LostCaves-UT99": {
    "author": "UnrealPUGs",
    "built_utc": "2026-12-26T07:26:37Z",
@@ -364,7 +389,7 @@
   },
   "CTF-Lucius": {
    "author": "Hanzo48",
-   "built_utc": "2026-12-26T13:46:38Z",
+   "built_utc": "2026-12-26T13:49:30Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -382,7 +407,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Lucius",
-   "reason": "built on the lent laptop; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); audit HARD: unhandled actor class UTCustomPhysicsVolume x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "CTF-Lucius",
    "status": "pending",
    "utcc_id": null
@@ -1880,7 +1905,7 @@
   },
   "FR-FFwip7": {
    "author": "GreyNick",
-   "built_utc": "2026-12-26T11:48:38Z",
+   "built_utc": "2026-12-26T13:56:12Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1890,17 +1915,18 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "GreyNick",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "cooked",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-FFwip7",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.22/0.07; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2026-12-26T11:48:39Z; client check of 2026-12-26T11:48:39Z on host-a, pictures batch59check-n3/FR-FFwip7/view/; drop rl-FFwip7-1347 (host host-d), KillZ = -10000.000000; walks rl-FFwip7-1348; bots NO-CAPTURE (bots cannot finish this map: NO-CAPTURE in all four runs, route exists; sentence: bots cannot finish this map.); killz-reach OK; volumes 0 dead; looked at: sheet viewed: readable dim green tomb rooms and sky-box tops, no black or broken surfaces; stand-in under 5 percent (2.3 before material fix)",
    "source_name": "FR-FFwip7",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-FaceClassic-v04": {
@@ -2093,7 +2119,7 @@
   },
   "FR-Fortress-V5": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T13:06:28Z",
+   "built_utc": "2026-12-26T13:56:05Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2103,18 +2129,19 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Frits de Laat",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked"
+    "mac": "cooked",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Fortress-V5",
-   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): known client gap: editor plugin material; bot match: queued (runs on another check host); checked with client exe:a546b4fa30cd/manifest:a6a6acd2a683 on host-a",
+   "reason": "released: client check PASS 2026-12-26T13:04:57Z; client check of 2026-12-26T13:04:57Z on host-a, pictures batch59check-n3/FR-Fortress-V5/view/; drop rl-FortressV5-1230 (host host-d), KillZ = 0.000000; bots PASS (PASS 6b and 8b); killz-reach OK; volumes 0 dead; looked at: same as public: author grid, dark start rooms; sentence: the start rooms are dark.",
    "source_name": "FR-Fortress-V5",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Foundry-WIP6": {
@@ -2161,7 +2188,7 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
+    "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
@@ -3527,7 +3554,7 @@
   },
   "FR-RAILROADS": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T12:32:36Z",
+   "built_utc": "2026-12-26T13:49:11Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3543,12 +3570,13 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked",
-    "mac": "cooked"
+    "mac": "cooked",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-RAILROADS",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.13/0.04; build: VOLUME-SET-CHECK FAIL expected=0+1 skipped=0 in_level=1: Recon_Vol_PainCausingVolume_1: bWaterVolume False, the authors True (the pawn does not swim); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2026-12-26T12:20:34Z; client check of 2026-12-26T12:20:34Z on host-a, pictures batch59check-n3/FR-RAILROADS/view/; drop rl-RAILROADS-1327 (host host-d), KillZ = -5000.000000; walks rl-RAILROADS-1328; bots PASS; killz-reach OK; volumes 0 dead; looked at: client sheet of this pak (host-a 12:20Z, after the pak 12:13Z): start red 107, blue 30 (door readable), spawner 115, delivery 29, overview 195, nothing black or missing; walls/floors look orange: a481 read the cooked bytes, MM_Walls/MM_Floors/MM_InWall colours are exactly the author's (3F3235, 676767, 565457), the orange is lighting (sun F8C0A0 as the author's, our sky/exposure); 15192 polys on the engine grid material are the author's own assignment; VOLUME-SET-CHECK line: PainCausingVolume class default bWaterVolume is false, ours matches the author's (a9e8, confirmed in source, old check false alarm); collision_ok.tsv: complete for this sha256; drop: rl-RAILROADS-1327 (host-d, md5 b49a79a46ae5): 3 low points stand health 100, volumes 19 dead 0, KillZ -5000; walks: rl-RAILROADS-1328 (same md5): WALK-CHECK OK died 0 of 5",
    "source_name": "FR-RAILROADS",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-RicSim_Bathroom-v01": {
@@ -4074,7 +4102,7 @@
   },
   "FR-citadel": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T12:40:05Z",
+   "built_utc": "2026-12-26T13:56:04Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4084,18 +4112,19 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Jort",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked",
-    "mac": "cooked"
+    "mac": "cooked",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-citadel",
-   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_86D_Robot_Head M_86D_Robot_Legs M_86D_Robot_Visor ; audit HARD accepted: MatineeActor (drives CameraActor_0 and a director track only (camera cinematic); reviewed from source 2026-12-25); bot match: queued (runs on another check host); checked with client exe:a546b4fa30cd/manifest:a6a6acd2a683 on host-a",
+   "reason": "released: client check PASS 2026-12-26T12:34:29Z; client check of 2026-12-26T12:34:29Z on host-a, pictures batch59check-n3/FR-citadel/view/; drop rl-citadel-1330 (host host-d), KillZ = -1000.000000; walks rl-citadel-1331; bots PASS (8b PASS, 10b PASS (6b NO-CAPTURE), 2/3); killz-reach OK; volumes 0 dead; looked at: sheet viewed: author checker/whitebox walls readable, stand-in 1.8 percent, two black frames are author map cameras in the void; no sentence",
    "source_name": "FR-citadel",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   }
  }
