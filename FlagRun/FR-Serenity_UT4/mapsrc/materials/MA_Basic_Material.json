@@ -1,12 +1,10 @@
 {
   "name": "MA_Basic_Material",
-  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material",
+  "target": "/Game/madandy/Materials/MA_Basic_Material",
   "type": "Material",
   "textureRefs": [
-    "/Game/madandy/Textures/GameBasics_Normals_2.GameBasics_Normals_2",
-    "/Game/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/NEC_Deco_SM_Materials_T_NEC_Deco_SM_Statue_Angel01_Plinth_D.NEC_Deco_SM_Materials_T_NEC_Deco_SM_Statue_Angel01_Plinth_D",
-    "/Game/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/NEC_Deco_SM_Materials_T_NEC_Deco_SM_Statue_Angel01_Plinth_D_DISP.NEC_Deco_SM_Materials_T_NEC_Deco_SM_Statue_Angel01_Plinth_D_DISP",
-    "/Game/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/NEC_Deco_SM_Materials_T_NEC_Deco_SM_Statue_Angel01_Plinth_D_NORM.NEC_Deco_SM_Materials_T_NEC_Deco_SM_Statue_Angel01_Plinth_D_NORM",
+    "/Game/madandy/Textures/MA_UT_Decal_01.MA_UT_Decal_01",
+    "/Game/madandy/Textures/MA_UT_Decal_nrm.MA_UT_Decal_nrm",
     "/Game/Textures/T_MacroVariation.T_MacroVariation"
   ],
   "properties": {
@@ -42,20 +40,20 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
         "UseConstant": false,
         "Constant": 0.0
       },
       "Specular": {
         "Expression": null,
-        "OutputIndex": 0,
+        "OutputIndex": 1,
         "InputName": "",
-        "Mask": 0,
-        "MaskR": 0,
+        "Mask": 1,
+        "MaskR": 1,
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionMultiply_0",
+        "ExpressionName": "None",
         "UseConstant": false,
         "Constant": 0.5
       },
@@ -68,7 +66,7 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
         "UseConstant": false,
         "Constant": 0.5
       },
@@ -76,12 +74,12 @@
         "Expression": null,
         "OutputIndex": 0,
         "InputName": "",
-        "Mask": 0,
-        "MaskR": 0,
-        "MaskG": 0,
-        "MaskB": 0,
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionAdd_4",
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_8",
         "UseConstant": false,
         "Constant": {
           "X": 0.0,
@@ -123,20 +121,20 @@
       },
       "OpacityMask": {
         "Expression": null,
-        "OutputIndex": 4,
+        "OutputIndex": 6,
         "InputName": "",
         "Mask": 1,
-        "MaskR": 0,
-        "MaskG": 0,
-        "MaskB": 0,
-        "MaskA": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
         "ExpressionName": "None",
         "UseConstant": false,
         "Constant": 1.0
       },
       "WorldPositionOffset": {
         "Expression": null,
-        "OutputIndex": 0,
+        "OutputIndex": 8,
         "InputName": "",
         "Mask": 1,
         "MaskR": 1,
@@ -153,14 +151,14 @@
       },
       "WorldDisplacement": {
         "Expression": null,
-        "OutputIndex": 0,
+        "OutputIndex": 9,
         "InputName": "",
         "Mask": 1,
         "MaskR": 1,
         "MaskG": 1,
         "MaskB": 1,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "ExpressionName": "None",
         "UseConstant": false,
         "Constant": {
           "X": 0.0,
@@ -228,102 +226,90 @@
       },
       "bUsedWithSkeletalMesh": true,
       "bUsedWithStaticLighting": true,
-      "EditorX": -112,
-      "EditorY": -48,
+      "EditorX": 352,
+      "EditorY": 32,
       "Expressions": [
         null,
         {
-          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_8'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.6"
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.1"
         },
         null,
         {
-          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_9'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.7"
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Basic_Material:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.12"
         },
-        null,
         {
-          "ObjectName": "MaterialExpressionTextureSample'MA_Basic_Material:MaterialExpressionTextureSample_3'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.8"
+          "ObjectName": "MaterialExpressionTextureSample'MA_Basic_Material:MaterialExpressionTextureSample_81'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.9"
         },
-        null,
-        null,
-        {
-          "ObjectName": "MaterialExpressionTextureSample'MA_Basic_Material:MaterialExpressionTextureSample_4'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.9"
-        },
-        null,
         null,
         null,
         {
-          "ObjectName": "MaterialExpressionTextureSample'MA_Basic_Material:MaterialExpressionTextureSample_5'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.10"
+          "ObjectName": "MaterialExpressionTextureSample'MA_Basic_Material:MaterialExpressionTextureSample_82'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_Basic_Material:MaterialExpressionTextureSample_83'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.11"
         },
         null,
         null,
         null,
         null,
         null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.3"
+        },
         null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Basic_Material:MaterialExpressionTextureSampleParameter2D_9'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.14"
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.13"
         },
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_4'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.3"
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.4"
         },
         null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MA_Basic_Material:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.14"
+        },
         {
           "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_5'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.4"
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.5"
         },
-        null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_6'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.5"
-        },
-        null,
-        {
-          "ObjectName": "MaterialExpressionVectorParameter'MA_Basic_Material:MaterialExpressionVectorParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.15"
-        },
-        {
-          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_3'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.2"
-        },
-        null,
-        {
-          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Basic_Material:MaterialExpressionTextureSampleParameter2D_5'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.12"
-        },
-        {
-          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Basic_Material:MaterialExpressionTextureSampleParameter2D_8'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.13"
-        },
-        null,
-        null,
-        null,
-        {
-          "ObjectName": "MaterialExpressionVectorParameter'MA_Basic_Material:MaterialExpressionVectorParameter_2'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.16"
-        },
-        {
-          "ObjectName": "MaterialExpressionVectorParameter'MA_Basic_Material:MaterialExpressionVectorParameter_3'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.17"
-        },
-        {
-          "ObjectName": "MaterialExpressionScalarParameter'MA_Basic_Material:MaterialExpressionScalarParameter_10'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.1"
-        },
-        {
-          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_Basic_Material:MaterialExpressionTextureSampleParameter2D_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Sentinel-UT3/MA_Basic_Material.11"
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_Basic_Material.6"
         }
       ],
       "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "51E2DA31-46ED7D30-C2453FAC-8AB352AE"
+      "StateId": "8F9D099B-4ECFA11E-A6386E86-C899A6D5"
     }
   }
 }
