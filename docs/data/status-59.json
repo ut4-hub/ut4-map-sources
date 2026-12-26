@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 6,
-  "cooked": 53,
-  "failed": 9,
-  "pending": 70
+  "cooked": 54,
+  "failed": 10,
+  "pending": 68
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T04:33:47Z",
+ "generated_utc": "2026-12-26T04:54:02Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -405,7 +405,7 @@
   },
   "FR-Blackstone-UC": {
    "author": "MauL",
-   "built_utc": "2026-12-26T04:31:51Z",
+   "built_utc": "2026-12-26T04:50:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -420,12 +420,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Blackstone-UC",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: PULL: floor missing at the stair corners (old stair rule); pawns dropped on the published Linux pak (md5 59622f895119) fall to their death at 3 of the 4 lost floors (0.5M+0.5M+0.1M sq uu; the 4th, 0.42M, is solid) (run c5d-black). Fixed in 9b0f43d; re-convert queued; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-26T04:31:51Z; drop rp-BlackstoneUC-0242, KillZ = -1300.000000; walks wk-BlackstoneUC-0306; volumes 0 dead; looked at: pictures of this pak looked at (contact sheet 10 shots): snow castle, textured and lit, both starts, delivery point and flag spawner visible, no checker, grey default or black surfaces, sky ok; bots PASS 2 of 3 runs, judged by the headless server; path graph OK; original fault (old stair rule, floor missing at stair corners) proven on this pak by walk of the volrisk positions n6317 n6316 n4283 n4127 n5685 WALK-CHECK OK died=0 of 5 (wk-BlackstoneUC-0306) and lowest-node drop rp-BlackstoneUC-0242 all alive; walks: wk-BlackstoneUC-0306 died=0 of 5",
    "source_name": "FR-Blackstone-UC",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Blackstone-stock": {
@@ -808,7 +810,7 @@
   },
   "FR-Chopse": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T02:59:51Z",
+   "built_utc": "2026-12-26T04:39:26Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -826,7 +828,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Chopse",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_ChopseCage_C x1; unhandled actor class BP_Generic_Button_destroy_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x10; unhandled actor class SM_Cave_WarSpoils_Axe_light_C x7; unhandled actor class SM_UT4_Logo_U_move_C x1; unhandled actor class activationC_C x6; unhandled actor class activationCred_C x2; HOLD: PULL: dead blocking volume at a deadly edge: from the deck over the attackers start (author path node (1485,-25965,1110) 178 uu away) a pawn walks through BlockingVolume26 (x 800..2500, y -26550; remove o; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Chopse",
    "status": "pending",
    "utcc_id": null
@@ -935,7 +937,7 @@
   },
   "FR-Crescendo": {
    "author": "nimatode",
-   "built_utc": "2026-12-26T03:39:47Z",
+   "built_utc": "2026-12-26T04:41:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -953,7 +955,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Crescendo",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.02/0.00; build: HOLD: WAIT: repeat of the two walks that killed players in the pulled pak is missing: (-728,1335,960) walking +X, and at BlockingVolume31_26; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Crescendo",
    "status": "pending",
    "utcc_id": null
@@ -2186,7 +2188,7 @@
   },
   "FR-Lucalis": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T03:53:29Z",
+   "built_utc": "2026-12-26T04:35:17Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2200,13 +2202,11 @@
    "level_author": "m-mouse",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-Lucalis",
-   "reason": "built on the lent laptop; awaiting the client check",
+   "reason": "client check: ut4view WARN, missing=0, unbuilt=4, dark max/mean=0.81/0.30; build: FLOORNODE-CHECK FAIL 1 of 475 author path nodes have no pawn floor: n128.JumpEnd(7830,24930,3110); HOLD: auto hold 2026-12-26: pak 08da33c3d67f built with an old script set (liquid steps missing, stairs_fail=23); set by coordinator; lift when the next full build passes; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Lucalis",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-Mall": {
@@ -2276,7 +2276,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "win": "cooked"
    },
    "public_name": "FR-Megapheus-v01",
    "reason": "bot match: FAIL attackers never leave their start (repeated) (kills=0 path=69/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
@@ -2448,7 +2448,7 @@
   },
   "FR-MoonPatrol": {
    "author": "GSC",
-   "built_utc": "2026-12-26T03:57:56Z",
+   "built_utc": "2026-12-26T04:49:44Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2466,7 +2466,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-MoonPatrol",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.01; build: FLOORNODE-CHECK FAIL 6 of 415 author path nodes have no pawn floor: n220.JumpEnd(7668,-11243,1170) n266.JumpStart(-336,-11316,1110) n290.JumpStart(-4524,9231,1465); audit HARD: unhandled actor class DayNight_C x1; unhandled actor class MatineeActor x1; HOLD: WAIT phase3: ground (landscape) renders as the checker texture in the client pictures (shots 02,04,05,06,07,08 of pak 96b77267baae); editor plugin material gap; fault sent to coordinator; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-MoonPatrol",
    "status": "pending",
    "utcc_id": null
