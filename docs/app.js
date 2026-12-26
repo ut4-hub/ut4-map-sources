@@ -16,11 +16,12 @@ const K = {
   published: {label: "Published",      cls: "p", color: "var(--p59)"},
   converted: {label: "Waiting for final build", cls: "c", color: "var(--conv)"},
   pending:   {label: "Pending",        cls: "w", color: "var(--warn)"},
+  broken:    {label: "Broken, fixing later", cls: "b", color: "var(--broken)"},
   failed:    {label: "Failed",         cls: "f", color: "var(--bad)"},
   source:    {label: "Source ready, 5.9 build not started", cls: "s", color: "var(--src)"},
   todo:      {label: "Not started",    cls: "t", color: "var(--todo)"}
 };
-const K_ORDER = ["published", "converted", "pending", "failed", "source", "todo"];
+const K_ORDER = ["published", "converted", "pending", "broken", "failed", "source", "todo"];
 const S59_PLAT = [["linux", "Linux"], ["win", "Windows"], ["mac", "Mac"]];
 const REC_LABEL = {cooked: "Published", converted: "Waiting for final build", pending: "Pending", failed: "Failed"};
 const isPub = v => /^published/i.test(String(v));
@@ -84,7 +85,7 @@ function match59(st, rel) {
     if (!m) { unmatched59.push(name); continue; }
     get(m).recs.push({name, e});
   }
-  n59 = {published: 0, converted: 0, pending: 0, failed: 0, source: 0, todo: 0, stock: 0, community: 0, done: 0, src: 0};
+  n59 = {published: 0, converted: 0, pending: 0, broken: 0, failed: 0, source: 0, todo: 0, stock: 0, community: 0, done: 0, src: 0};
   for (const m of all) {
     const i = info.get(m) || {recs: [], paks: new Map()};
     const hasPak = pls ? i.paks.size > 0 : i.recs.some(r => Object.values(r.e.platforms || {}).some(isPub));
@@ -96,10 +97,13 @@ function match59(st, rel) {
     else if (conv.length) k = "converted";
     else if (bad.length) k = bad.some(r => r.e.status === "pending") ? "pending" : "failed";
     else k = m.mapsrc || m.extracted || m.status === "source" ? "source" : "todo";
+    // parked on purpose (broken-59.json): a known fault, picked up again later; a map that got published is never shown as broken
+    delete m.broken59;
+    if (k !== "published") { const t = [m.name, ...(m.variants || [])].map(v => broken[v.toLowerCase()]).find(Boolean); if (t) { k = "broken"; m.broken59 = t; } }
     m.k59 = k;
     if (m.mapsrc || m.extracted || m.status === "source") n59.src++;   // first pass: editable source recovered, whatever came after
     // "total converted": everything past the 5.9 conversion step, whatever its state now (a map that failed AT conversion does not count)
-    if (k === "published" || k === "converted" || k === "pending" || (k === "failed" && bad.some(r => /^OK/.test(String((r.e.checks || {}).convert))))) n59.done++;
+    if (k === "published" || k === "converted" || k === "pending" || ((k === "failed" || k === "broken") && bad.some(r => /^OK/.test(String((r.e.checks || {}).convert))))) n59.done++;
     m.stock = m.bucket === "epic" || (m.synth && !i.recs.length);
     n59[k]++;
     if (k === "published") n59[m.stock ? "stock" : "community"]++;
@@ -116,7 +120,7 @@ function match59(st, rel) {
     m.s59 = {rows, older: hasPak && k !== "published"};
   }
   try { sizes59 = computeSizes(all, info, pls); } catch (e) { sizes59 = null; console.error(e); }
-  if (n59.published + n59.converted + n59.pending + n59.failed + n59.source + n59.todo !== all.length)
+  if (n59.published + n59.converted + n59.pending + n59.broken + n59.failed + n59.source + n59.todo !== all.length)
     console.warn("5.9 summary does not reconcile", n59, all.length);
   return true;
 }
@@ -208,11 +212,11 @@ function s59Html(m) {
   if (!m.s59) { const k = K[m.k59]; return {badge: k ? `<span class="b59 b59-${k.cls}">5.9 ${k.label}</span>` : "", detail: "", note: ""}; }
   const b = K[m.k59];
   const badRow = m.s59.rows.find(r => r.state === m.k59 && r.e.reason);
-  const tip = badRow ? ` title="${esc(badRow.e.reason)}" tabindex="0"` : "";
+  const tip = m.broken59 ? ` title="${esc(m.broken59)}" tabindex="0"` : badRow ? ` title="${esc(badRow.e.reason)}" tabindex="0"` : "";
   const badge = `<span class="b59 b59-${b.cls}"${tip}>5.9 ${b.label}</span>`;
   const known = m.k59 === "published" ? [...new Set(m.s59.rows.map(x => issues[String(x.name).replace(/-Recovered$/i, "").toLowerCase()]).filter(Boolean))] : [];
   const note = (m.s59.older ? `<div class="older59">An older build is published</div>` : "") +
-    known.map(t => `<div class="known59">Known issue: ${esc(t)}</div>`).join("");
+    (m.broken59 ? `<div class="known59">Not playable yet: ${esc(m.broken59)}</div>` : "") + known.map(t => `<div class="known59">Known issue: ${esc(t)}</div>`).join("");
   const rows = m.s59.rows.map(x => {
     const pl = x.e.platforms || {};
     const plats = S59_PLAT.map(([k, label]) => {
@@ -327,7 +331,7 @@ function summary59(d) {
   el.hidden = fl.hidden = true;
   if (!has59) return;
   const n = n59;
-  let t = `UE ${esc((d && d.engine) || "5.9")}: ${n.src} converted to source code &middot; ${n.done} rebuilt for 5.9 &middot; ${n.published} published (${n.stock} stock + ${n.community} community) &middot; ${n.converted} waiting for final build &middot; ${n.pending} pending &middot; ${n.failed} failed &middot; ${n.source} source ready &middot; ${n.todo} not started (${all.length} maps)`;
+  let t = `UE ${esc((d && d.engine) || "5.9")}: ${n.src} converted to source code &middot; ${n.done} rebuilt for 5.9 &middot; ${n.published} published (${n.stock} stock + ${n.community} community) &middot; ${n.converted} waiting for final build &middot; ${n.pending} pending &middot; ${n.broken} broken, fixing later &middot; ${n.failed} failed &middot; ${n.source} source ready &middot; ${n.todo} not started (${all.length} maps)`;
   if (d && d.generated_utc) {
     const g = new Date(d.generated_utc);
     t += ` <span class="gen">(updated ${isNaN(g) ? esc(d.generated_utc) : esc(g.toISOString().slice(0, 16).replace("T", " ")) + " UTC"})</span>`;
@@ -356,7 +360,12 @@ const getJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); 
 // known-issues.json: {"<map name>": "<plain sentence>"}, shown on the card once the map is published for 5.9.
 let issues = {};
 getJson("data/known-issues.json").then(d => { issues = Object.fromEntries(Object.entries(d || {}).map(([k, v]) => [k.toLowerCase(), String(v)])); if (all.length) apply(); });
-const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json")]);
+// broken-59.json: {"<map name>": "<plain sentence>"}, maps set aside with a known fault.
+let broken = {};
+const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json"), getJson("data/broken-59.json")]).then(([st, rel, br]) => {
+  if (br) broken = Object.fromEntries(Object.entries(br).map(([k, v]) => [k.toLowerCase(), String(v)]));
+  return [st, rel];
+});
 
 Promise.all([fetch("data/maps.json").then(r => r.json()), load59()]).then(([d, [st, rel]]) => {
   all = d.maps; meta = d.meta;
