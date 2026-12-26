@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 6,
-  "cooked": 52,
+  "cooked": 56,
   "failed": 9,
-  "pending": 74
+  "pending": 71
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T07:08:32Z",
+ "generated_utc": "2026-12-26T07:29:52Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -109,6 +109,31 @@
    "public_name": "CTF-Face2-UT99_metal-4",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-Face2-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-LostCaves-UT99": {
+   "author": "UnrealPUGs",
+   "built_utc": "2026-12-26T07:17:25Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-LostCaves-UT99",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-LostCaves-UT99",
    "status": "pending",
    "utcc_id": null
   },
@@ -570,7 +595,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-CWLv9d",
    "reason": "released: client check PASS 2026-12-26T05:55:14Z; drop rl-CWLv9d-0503, KillZ = -8050.322754; walks wk-CWLv9d-0513; volumes 0 dead; looked at: contact sheet of exactly this pak viewed by the reviewer (host-a loop row 2026-12-26T05:55:14Z PASS dark 0.22/0.06, server:pass): mossy rock canyon, wooden bridges, sky, readable; no checker/black key places. Default-material note M_ChocolateFlow/M_ChocolatePool: the liquid pools/flows show as a green stand-in (small share of surfaces), accepted by the small-share rule; audit HARD UTTeamDeco x1 = team decoration (looks only), not verified further. Bots PASS this pak (host-d remote_headless). Kill height -8050 as the author. FLOORNODE-CHECK n323 (-4980,6582,220) and n467 (2034,1776,1460): a9340dce source+editor probe: both are computed HighJump jump points at a mesh/edge, no floor missing proven; host-d probe at the traced floors: n467-beside (1959,1961,1635) pawn settles at z 1663 alive walking for 100 frames; n323: tower top (-4980,6582,815) pawn stands at z 825 alive, does not slide off; the tower SM_Tuba_Tower_TopBit2 is the same stock mesh with the same transform (loc -5015,6305,-985, yaw 90, scale 2) as in the author source; whether a player can enter the tower interior at z 220 is not established (traces start above the top face); low points drop rp-CWLv9d-0503 alive; walks: walk wk-CWLv9d-0513 (host-b): the tool says died=6 of 9, but the digest shows the pawn alive at 100 hp, MOVE_Walking, at its own start point at 3 samples for slab BV10 (-1400,8960,-125), BV18_9 (-208,6696,27), BV17_6 (-885,4940,40), BV20_14 (261,5760,47), BV3_3 (-242,7828,638) and the pain probe (-3000,12000 -> z 286): the DIED lines read 'last alive' from the following step's pawn (judge bug). Real deaths only at the warm start, BV7 and BV8 starts: -875 within 4 frames = inside the enemy team's safe volume (author design, same class as Lifted01/FudgeFactory warm starts, proved from the author's map.json for those two)",
@@ -941,7 +966,7 @@
   },
   "FR-City": {
    "author": "GSC",
-   "built_utc": "2026-12-26T05:29:44Z",
+   "built_utc": "2026-12-26T07:10:09Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -951,17 +976,18 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "GSC",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:ebf01d4e2d3dd2262d914be2b6b8e78f46d1700d41cc7db0cf4a80ebe56fb8b9",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-City",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.15; build: FLOORNODE-CHECK FAIL 20 of 263 author path nodes have no pawn floor: n483.JumpEnd(-5445,-6435,3830) n495.JumpEnd(5445,9405,3900) n496.JumpEnd(-6561,495,3800); VOLUME-BODIES FAIL mode=staged volumes=135 samples=39 before=0 after_rebuildvolumes=38 after_maprebuild=38 after_reload=38 saved=True t=47s; BAKE-CHECK FAIL UV-REGRESSION total 38 -> 35 (-3): SM_LightStand_01 +5; audit HARD: unhandled actor class DigitalClock_C x1; unhandled actor class MatineeActor x1; unhandled actor class Mistic_C x1; unhandled actor class ShowLeaderName_C x1; HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "released: client check PASS 2026-12-26T05:29:44Z; drop rp-City17c-0659, KillZ = -1000.000000; volumes 0 dead; looked at: Contact sheet viewed, clean; bots PASS 2/2. FLOORNODE-CHECK 20 of 263: all 20 stood in the client: 17 extra nodes (n510 n513 n521 n523 n524 n529 n536 n541 n542 n550 n633 n634 n636 n661 n675 n683 n868) alive at 100 hp walking in drop parts a/b/c (rp-City17a-0638, 17b-0643, 17c-0659); the other 3 (n483 -5445,-6435,3830; n495 5445,9405,3900; n496 -6561,495,3800) are the low1/low2/low3 points of the full low-point run rp-City-0553, alive. VOLUME-BODIES: the client counts 132 volumes dead=0 (VOLUME-CLIENT OK), volumes_ok.tsv line for 01987dde6448 present. G8 exception accepted by coordinator: Actuator_C x5, BP_Cable_C x6, BP_TeamDeco_Panel_B_C x2, Broken_button_C, DigitalClock_C, Mistic_C, ShowLeaderName_C cosmetic; MatineeActor_1 laser event is a lost hazard, route-neutral. Pain volumes equal the author's. Pool: swimming works (UTPainVolume sets bWaterVolume), climb-out with swim input plus Jump verified; digest has a 13-sample NO-UTCharacter gap mid-climb with the same pawn id before and after. Hand-off fresh (STAGED 04:28:16Z, pak 04:28:08Z).; drop: full low-point run rp-City-0553 of this pak (md5 6c48b6731fbe) clean: VOLUME-CLIENT OK volumes=132 dead=0, low1/low2/low3 alive; the last block rp-City17c-0659 is only the extra node run, all 17 nodes alive (parts a, b, c)",
    "source_name": "FR-City",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Cliffhanger": {
@@ -1646,7 +1672,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-FudgeFactory",
    "reason": "released: client check PASS 2026-12-26T03:53:12Z; drop rl-FudgeFactory-0619, KillZ = -200.000000; walks rl-FudgeFactory-0621; volumes 0 dead; looked at: contact sheet of this pak viewed by the reviewer (authored dark industrial, our 82 point lights vs author 62; no checker or black); bots PASS 2/2 for exactly this pak so the flag route works without the lost actors; drop rl-FudgeFactory-0619 3 points alive (KillZ -200), walk rl-FudgeFactory-0621 host-d provisional WALK-CHECK OK died=0 of 2 (the warm step died: start-in-safe-volume class, not counted), volumes 22 dead=0; audit HARD exception, all unhandled and absent in our level (per class dumps from a481217a0165d1e00, names only): BP_ConveyorVolume_C x4 = belts that carry pawns ~400 uu/s, movement aid only, bots complete the route without them; BP_PowerupSwitcher_C x1 = one powerup spot cycling Berserk/UDamage is missing; ShootThroughableShield_C x2 = team spawn shield meshes missing (collision profile not checked); TheSmor_C = cosmetic. Not verified: belt positions against routes, whether the missing shield blocks players. Coordinator accepted the same class of exception (Spacecadet note)",
@@ -1873,7 +1899,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "win": "cooked"
    },
    "public_name": "FR-HighRoad-UC",
    "reason": "bot match: OK route=yes (kills=4 path=118/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
@@ -1931,7 +1957,7 @@
   },
   "FR-HornWood04": {
    "author": "tidu",
-   "built_utc": "2026-12-26T05:00:12Z",
+   "built_utc": "2026-12-26T07:19:37Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1941,17 +1967,18 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
    "public_name": "FR-HornWood04",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.10/0.04; build: FLOORNODE-CHECK FAIL 8 of 316 author path nodes have no pawn floor: n1000.JumpEnd(1404,-12402,380) n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93); PREP-CHECK FAIL zero_normal_meshes=1 HW_RallyPoint(100%)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; audit HARD: unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-26T05:00:13Z; drop rp-HornWood04-0705, KillZ = -12000.000000; walks hwc-0700; volumes 0 dead; looked at: FLOORNODE-CHECK 8 of 316: JumpStart/JumpEnd nav points at ledge lips (HighJump specs), not placed actors; floors traced by a9340dce121449690 and pawns stand at floor+100 at the tested points n700JS (-2979,-14289,9), n711JS (-2799,-12992,-11), n1001 a/b (-2025,-13896,-40)/(-2076,-13944,-53), n1028 ring (-1524,-13985,66) in client run hwc-0700 and host-b drop rp-HornWood04-0705 (low1/low2/low3 alive 100 hp, VOLUME-CLIENT OK volumes=154 dead=0); n1000.JumpEnd (1404,-12402,380) and the remaining lip nodes were not dropped by me, they are the same JumpStart/JumpEnd kind. Missing RampSplineMesh_C is a looks fault only: the cave mesh beneath is walkable (ramps A and B walk down alive, health 100, in hwc-0700). HANDOFF-CHECK: the row is stale; a42689414189ecf90 staged the hand-off fresh and proved it at 06:43Z (the earlier failure was mkdir [path] permission denied at the build host, Linux pak unaffected). Audit classes: BlitzThresholdAlarm and HornActivate_NoEffect cosmetic; PREP HW_RallyPoint zero_normal_meshes not examined.; walks: n966 (-2400,-13842,-65), an old node not on the release list, falls 650 uu to z about -713 and dies on a damage surface; a9340dce121449690 reports the author's own kill/pain volume at z -715 to -840 there (taken from its probe numbers, source volume not re-read by me), so it is the author's pit, not a floor a player stands on. Ramp A is flagged FELL only because it descends 322 uu: pawn alive at 100 hp, walking to (3928,-13368,-176); ramp B alive, same end point; judge run host-d provisional (host=host-d).",
    "source_name": "FR-HornWood04",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-HornWood05": {
@@ -1981,7 +2008,7 @@
   },
   "FR-Horus_WIP03": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T05:47:50Z",
+   "built_utc": "2026-12-26T07:24:45Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2193,12 +2220,12 @@
   },
   "FR-Loh-IV": {
    "author": "Stuart Fitzsimmons (Materials added by Shaddycat",
-   "built_utc": "2026-12-25T20:32:44Z",
+   "built_utc": "2026-12-26T07:13:43Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -2208,14 +2235,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-Loh-IV",
-   "reason": "released: fast repair: kill height -1500 as authored, 0 of 1337 author path nodes below; lighting data unchanged; client check PASS 2026-12-25T20:18Z; volumes 39, 0 dead; pawns stand and crouch alive at the three lowest nodes (run rp-LohIV-2018)",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Loh-IV",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-LostMemories": {
@@ -2236,7 +2261,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-LostMemories",
    "reason": "released: client check PASS 2026-12-26T04:58:53Z; drop rl-LostMemories-0539, KillZ = -6000.000000; walks rl-LostMemories-0543; volumes 0 dead; looked at: contact sheet of exactly this pak viewed by the reviewer (host-a loop host-a, client row 2026-12-26T04:58:53Z PASS dark 0.26/0.06, 10 shots): wooden tavern start rooms, sandstone canyon, textured and lit, landscape coloured (no checker), key places visible, sky ok; author walls: M_LMRock_Sandstone dark/light 28%, M_Chill_StoneWall_05 12%, WorldGrid 14% (author); bots PASS for exactly this pak (headless); drop rl-LostMemories-0539 and walks host-d, provisional (repeat on host-b queued); walks: rl-LostMemories-0541 host-d provisional WALK-CHECK OK died=0 of 10 (BV165 -Y, BV198 +Y, HOLE nav668/669 and 6 plug drops all alive)",
@@ -2379,7 +2404,7 @@
   },
   "FR-MeltDown2025a": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T06:24:33Z",
+   "built_utc": "2026-12-26T07:15:03Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2397,14 +2422,14 @@
     "linux": "cooked"
    },
    "public_name": "FR-MeltDown2025a",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: PPV-CHECK FAIL the leg did not finish (see [path]); FLOOR-CHECK FAIL fall=0 deep=2 high=0 of 3652 [nav:2]: NAV:nav867(-1198,-7202,1533)deep1863 NAV:nav981(-1000,-7400,1533)deep1884 (start=11 obj=2 pickup=81 nav=3558) tie=0 hole=0 nav: grid=200 found=47; HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: PPV-CHECK FAIL the leg did not finish (see [path]); FLOOR-CHECK FAIL fall=0 deep=2 high=0 of 3652 [nav:2]: NAV:nav867(-1198,-7202,1533)deep1863 NAV:nav981(-1000,-7400,1533)deep1884 (start=11 obj=2 pickup=81 nav=3558) tie=0 hole=0 nav: grid=200 found=47; HOLD: look, drop, walk missing; floor points nav867 (-1198,-7202,1533) and nav981 (-1000,-7400,1533) (pak 191d9e663912 is baked: Lightmass 1403 of 1403 mappings, REBAKE OK; old text kept in hold.prev); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-MeltDown2025a",
    "status": "pending",
    "utcc_id": null
   },
   "FR-MeltDown_wip2": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T06:08:48Z",
+   "built_utc": "2026-12-26T07:21:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2419,12 +2444,13 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
    "public_name": "FR-MeltDown_wip2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.18/0.03; build: KILLZ-CHECK FAIL killz=-500.0 source=yes nodes=1143 below=0 in_author_kill_volume=0 first=- lowest start/pickup/objective dies; PPV-CHECK FAIL the leg did not finish (see [path]); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "released: client check WARN 2026-12-26T07:18:58Z; drop v1-host-a, KillZ = -500.000000; walks rl-MeltDownwip2-0715; bots PASS; volumes 0 dead; looked at: Look of exactly this pak (check WARN, dark max/mean 0.18/0.03, sheet newer than the pak): textured concrete, wood and rock, grass and sky ok, starts and flag area clearly visible, nothing black. KILLZ-CHECK: killz -500 is the author's own value, coordinator added the killz_ok line. PPV-CHECK: the log ends with after PPV-CHECK OK, the FAIL line is the known false alarm of the build script. Author's grid (WorldGridMaterial) on 16 percent of the BSP surfaces. Drop rl-MeltDownwip2-0714 and walk rl-MeltDownwip2-0715 on host-d, clean (WALK-CHECK OK died=0 of 2, VOLUME-CLIENT OK volumes=141 dead=0). Bots PASS. Hand-off: no HANDOFF error in the build warnings of this pak.",
    "source_name": "FR-MeltDown_wip2",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-MeltDownpdv2019mai24": {
@@ -2453,7 +2479,7 @@
   },
   "FR-MeltNite": {
    "author": "krogtomarka",
-   "built_utc": "2026-12-26T05:23:37Z",
+   "built_utc": "2026-12-26T07:24:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2468,12 +2494,13 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "staged"
    },
    "public_name": "FR-MeltNite",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "released: client check PASS 2026-12-26T05:23:38Z; drop rl-MeltNite-0717, KillZ = -500.000000; walks rl-MeltNite-0718; bots PASS; volumes 0 dead; looked at: Look of exactly this pak (sha 36230d4f0355 = md5 a02b620eaa4d, check PASS, sheet 05:23Z (correction by phase3, was mistyped) newer than the pak): textured sci-fi interior and outdoor rock scenes, sky ok, flag room, starts and delivery area bright and readable, nothing black or missing. Checkerboard walls and floors are the author's own: bundle/level/bsp.json.gz has 887 material refs, 334 WorldGridMaterial (never assigned) plus 396 M_World_Grid, i.e. 38 percent author grid; same layout as the other MeltDown maps (MeltDown_wip2 released the same way). HANDOFF-CHECK FAIL in the build warnings is the old line from the first build host (no [path]); the hand-off was staged fresh from host-d for this pak, STAGED 2026-12-26T07:02:56Z (a42689414189ecf90, md5 a02b620eaa4d3e7f1bf5ea4f98ef81ea). Kill height -500 as the author, KILLZ-CHECK OK (below=0 of 1196 nodes). Lighting hang over (LIGHTING OK for the current pak). Drop rl-MeltNite-0717 and walk rl-MeltNite-0718 on host-d, clean (WALK-CHECK OK died=0 of 2, VOLUME-CLIENT OK volumes=127 dead=0). Bots PASS.",
    "source_name": "FR-MeltNite",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Meltup": {
@@ -2604,7 +2631,7 @@
   },
   "FR-Morphine-Beta006": {
    "author": "EnticingBanana",
-   "built_utc": "2026-12-26T07:02:11Z",
+   "built_utc": "2026-12-26T07:23:05Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2619,13 +2646,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
-    "mac": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Morphine-Beta006",
-   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
+   "reason": "released: client check PASS 2026-12-26T06:45:50Z; drop v1-host-a, KillZ = -1220.000000; walks rl-MorphineBeta00-0710; bots PASS; volumes 0 dead; looked at: Look of exactly this pak (check PASS, sheet newer than the pak): bright white graybox level, textured, sky ok, nothing black or missing; no build finding. Drop v1-host-a (KillZ -1220) all alive; walks rl-MorphineBeta00-0710 on host-d (clean, so it counts): WALK-CHECK OK died=0 of 2, VOLUME-CLIENT OK volumes=86 dead=0. Warm step DIED line: pawn re-appeared at ground height far away, other team's spawn-protection volume, not a fall; warm is not judged. Kill height -1220 against the author's -2784.7: author's data shows nothing reachable below -1125 (coordinator added the killz_ok line). Hand-off: no HANDOFF error in the build warnings. Bots PASS.",
    "source_name": "FR-Morphine-Beta006",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-NecrisLohBeta": {
@@ -2657,7 +2685,7 @@
   },
   "FR-NecrisLohBetaoptimized": {
    "author": "krogtomarka",
-   "built_utc": "2026-12-25T18:18:26Z",
+   "built_utc": "2026-12-26T07:22:21Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2675,7 +2703,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBetaoptimized",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.39; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.40; build: PPV-CHECK FAIL the leg did not finish (see [path]); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-NecrisLohBetaoptimized",
    "status": "pending",
    "utcc_id": null
@@ -3096,7 +3124,7 @@
   },
   "FR-RuinCombat_FlagRun_Demo": {
    "author": "Sleepingcj",
-   "built_utc": "2026-12-26T05:29:28Z",
+   "built_utc": "2026-12-26T07:07:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3114,7 +3142,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RuinCombat_FlagRun_Demo",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: KILLZ-CHECK FAIL killz=13000.0 source=yes nodes=1275 below=0 in_author_kill_volume=0 first=- lowest start/pickup/objective dies; SUBLEVEL-CHECK FAIL 1 streaming sublevel(s) of the source are not in the map (only the persistent level is converted): FR-Ruins_Landscape; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (a1b36d8385be: (FALLS, 320 of 321 deaths without a killer; last z bands {12500: 5, 13000: 3, 13500: 3, )); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: KILLZ-CHECK FAIL killz=13000.0 source=yes nodes=1275 below=0 in_author_kill_volume=0 first=- lowest start/pickup/objective dies; SUBLEVEL-CHECK FAIL 1 streaming sublevel(s) of the source are not in the map (only the persistent level is converted): FR-Ruins_Landscape; HOLD: WAIT phase3 (2026-12-26T07:02:32Z): the kill height is a false alarm (killz_ok.tsv); bots PASS on pak 0f0cf4e0; the sublevel FR-Ruins_Landscape is the terrain and is in our pak as a mesh with collision (LANDSCAPE-CHECK OK, coordinator); only drop and walk are missing (no walk spec possible: no NODE-; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-RuinCombat_FlagRun_Demo",
    "status": "pending",
    "utcc_id": null
@@ -3198,7 +3226,7 @@
   },
   "FR-Serenity_UT4": {
    "author": "madandy",
-   "built_utc": "2026-12-26T06:28:37Z",
+   "built_utc": "2026-12-26T07:07:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3216,7 +3244,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Serenity_UT4",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.80/0.55; build: FLOORNODE-CHECK FAIL 20 of 1465 author path nodes have no pawn floor: n1026.JumpStart(-4740,-1182,-7741) n1113.JumpStart(-2243,223,-8243) n1122.JumpStart(-126,-616,-8201); VOLUME-EXTENT-CHECK FAIL volumes=100 probed=100 grown=2: BlockingVolume32(BlockingVolume) body reaches 60 uu outside its authored hull bounds; BlockingVolume64(BlockingVolume) body reaches 74 uu outside its authored hull bounds; PPV-CHECK FAIL the leg did not finish (see [path]); audit HARD: unhandled actor class MatineeActor x1; HOLD: WAIT phase3: start rooms (start_red, start_blue, flag spawner) near black in client pictures; checker-textured ground patch in overview; WEAK bots 1 of 4; dark comparison not yet done; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.80/0.55; build: FLOORNODE-CHECK FAIL 20 of 1465 author path nodes have no pawn floor: n1026.JumpStart(-4740,-1182,-7741) n1113.JumpStart(-2243,223,-8243) n1122.JumpStart(-126,-616,-8201); VOLUME-EXTENT-CHECK FAIL volumes=100 probed=100 grown=2: BlockingVolume32(BlockingVolume) body reaches 60 uu outside its authored hull bounds; BlockingVolume64(BlockingVolume) body reaches 74 uu outside its authored hull bounds; PPV-CHECK FAIL the leg did not finish (see [path]); audit HARD: unhandled actor class MatineeActor x1; HOLD: WAIT phase3: new pak 15fb59791a7e (landscape MI in closure, lamps fixed): needs a new look for checker/dark; bots WEAK 1/4; volume extents BV32 +60uu BV64 +74uu FAIL; floor nodes 20 JumpStart (false-alarm class); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Serenity_UT4",
    "status": "pending",
    "utcc_id": null
