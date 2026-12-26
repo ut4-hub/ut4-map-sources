@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 72,
+  "cooked": 70,
   "failed": 6,
-  "pending": 77
+  "pending": 79
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T13:21:05Z",
+ "generated_utc": "2026-12-26T13:35:20Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1246,7 +1246,7 @@
   },
   "FR-Ceres": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T12:18:39Z",
+   "built_utc": "2026-12-26T13:20:33Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1261,14 +1261,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-Ceres",
-   "reason": "released: client check PASS 2026-12-26T10:43:23Z; client check of 2026-12-26T10:43:23Z on host-a, pictures batch59check-n3/FR-Ceres/view/; drop rl-Ceres-1156 (host host-d), KillZ = -5020.000000; walks al-Ceres-1159; bots PASS; killz-reach OK; volumes 0 dead; looked at: clean (mean 112), author own deep pool is not a fault; drop: rl-Ceres-1156 low1-3 stand (pool floor), KillZ -5020, volumes 94/94; al-Ceres-1159 walk OK 0 of 2",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Ceres",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Cheops": {
@@ -1460,7 +1458,7 @@
   },
   "FR-Cliffhanger": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T13:19:48Z",
+   "built_utc": "2026-12-26T13:23:44Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1478,7 +1476,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Cliffhanger",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.78/0.13; build: audit HARD: unhandled actor class SkeletalMeshActor x1; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (90ffaaa87a5e: (STUCK, 3 bots stood still >= 150 s (Get flag because near at -5574,-465,4610 for 302 s;)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Cliffhanger",
    "status": "pending",
    "utcc_id": null
@@ -2507,7 +2505,7 @@
   },
   "FR-Hydrodam": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T07:55:01Z",
+   "built_utc": "2026-12-26T13:31:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2517,19 +2515,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Jeroen Visscher",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-Hydrodam",
-   "reason": "released: client check WARN 2026-12-26T07:41:52Z; client check of 2026-12-26T07:41:52Z on host-b, pictures batch59check/FR-Hydrodam/view/; missing=1 accepted for this pak (missing_ok.tsv); drop rl-Hydrodam-0724 (host host-d, provisional), KillZ = -1500.000000; bots PASS; volumes 0 dead; looked at: Pak sha d68db81ab3b1 = md5 359cee885b6c. Contact sheet (host-b check 07:41Z) viewed: the author's grey checkerboard grid (BSP WorldGridMaterial) on all surfaces, dark but readable; both bases, screens, flag pad, delivery cylinder and corridors visible; accepted as the author's look. Missing package is the old level package Maps/hydrodam (exception missing_ok.tsv, coordinator). Bots PASS 2/2; drop rl-Hydrodam-0724 alive at low1/2/3 (host-d provisional), VOLUME-CLIENT OK volumes=0; no walk spec (lane skipped). Kill height -1500 is the author's own (WorldSettings KillZ -1500, KILLZ-CHECK OK source=yes nodes=655 below=0). Hand-off fresh by time only (STAGED 02:11:43Z, pak 02:11:41Z, same job).",
+   "reason": "pak changed after its check (linux): awaiting re-check",
    "source_name": "FR-Hydrodam",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Invictus-Beta009W": {
@@ -3175,7 +3171,7 @@
   },
   "FR-NecrisLohBetaoptimized": {
    "author": "krogtomarka",
-   "built_utc": "2026-12-26T07:31:25Z",
+   "built_utc": "2026-12-26T13:32:24Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3193,7 +3189,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBetaoptimized",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.40; build: PPV-CHECK FAIL the leg did not finish (see [path]); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-NecrisLohBetaoptimized",
    "status": "pending",
    "utcc_id": null
