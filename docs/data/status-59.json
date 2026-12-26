@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 84,
-  "failed": 4,
-  "pending": 70
+  "cooked": 86,
+  "failed": 5,
+  "pending": 67
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T16:40:33Z",
+ "generated_utc": "2026-12-26T17:02:10Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1134,7 +1134,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T16:03:59Z",
+   "built_utc": "2026-12-26T16:41:36Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1152,7 +1152,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CYA",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.44/0.17; build: FLOORNODE-CHECK FAIL 5 of 228 author path nodes have no pawn floor: n544.JumpEnd(-3308,-6102,920) n613.JumpEnd(-3537,-6093,1130) n695.JumpStart(-3312,-5913,920) (STALE: this collision check ran before; NAV-LINKS-CHECK FAIL doors=0 team_links=0 pads=0 pad_links=0 lifts=7 lift_links=24 nodes=493 the original had 8 team links and 14 pad links, ours has 0 (ours/original: team 0/8 pad 0/14 lift 24/27); jump links: 375 of 493 nodes, pass reached 100 %; audit HARD: unhandled actor class AuthorizedAccess_C x1; unhandled actor class BP_Generic_Button_InactiveIntermission_C x1; unhandled actor class BP_Generic_Button_sideswap_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x8; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_CYA_C x2; unhandled actor class BP_TeamDeco_Weapon_Shield_nocolor_C x1; unhandled actor class BP_TeamDoor_CtruNoWarmup_C ; HOLD: WAIT doors 2026-12-26: all of the author doors are missing in our level (BP_TeamDoor_Ctru x3, CtruNoWarmup, button, Dice): the enemy could walk into the start room. No release before the door cl; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.44/0.17; build: FLOORNODE-CHECK FAIL 5 of 228 author path nodes have no pawn floor: n544.JumpEnd(-3308,-6102,920) n613.JumpEnd(-3537,-6093,1130) n695.JumpStart(-3312,-5913,920) (STALE: this collision check ran before; NAV-LINKS-CHECK FAIL doors=0 team_links=0 pads=0 pad_links=0 lifts=7 lift_links=24 nodes=493 the original had 8 team links and 14 pad links, ours has 0 (ours/original: team 0/8 pad 0/14 lift 24/27); jump links: 375 of 493 nodes, pass reached 100 %; audit HARD: unhandled actor class AuthorizedAccess_C x1; unhandled actor class BP_Generic_Button_InactiveIntermission_C x1; unhandled actor class BP_Generic_Button_sideswap_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x8; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_CYA_C x2; unhandled actor class BP_TeamDeco_Weapon_Shield_nocolor_C x1; unhandled actor class BP_TeamDoor_CtruNoWarmup_C ; HOLD: WAIT doors 2026-12-26: all of the author doors are missing in our level (BP_TeamDoor_Ctru x3, CtruNoWarmup, button, Dice): the enemy could walk into the start room. No release before the door cl; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-CYA",
    "status": "pending",
    "utcc_id": null
@@ -1790,7 +1790,8 @@
    "mapsrc_bundle": "sha256:6e33aad2a2d4d5763950810247b23fb527c62039a7b713c28a4a5c7a0dd1953d",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-DormantCoast",
    "reason": "released: client check WARN 2026-12-26T15:18:16Z; client check of 2026-12-26T15:18:16Z on host-a, pictures batch59check-n3/FR-DormantCoast/view/; drop al-DormantCoast-1524-m24 (host host-b), KillZ = -2497.136230; gates PASS for this pak (65d075e7d8c7); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 48 refs in unresolved-refs: 22 shipped under their own path, 19 shipped as relocated copies (17 meshes with suffix _N in the same folder, 2 SM_MERGED boxes under RecoveredMaps/CollFix), 7 not in the pak (5 Landscape_04 LayerInfo, MI_Landscape_04, StarterContent M_CobbleStone_Rough); terrain is built as one mesh with the splat texture only, so layer blending is lost (look loss, no missing object); M_CobbleStone_Rough only referenced by the author's BSP Model_3, stand-in share 0.0 by the tool (BSP texture status file older than the repair, not rechecked by hand); source a481217a0165d1e00 pak index check, agreed by coordinator; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed new sheet 15:18Z: textured ruins, cobble floors, flag and delivery rooms readable, outside terrain plain orange sand with green hills; start_ffa black = author's plain PlayerStart (4147,0,112), also black on the old pak (0.98), not used in FlagRun; sentence: the ground outside looks plainer than in the original.; walks: nowalk-1524: nothing to walk, table present",
@@ -2058,12 +2059,12 @@
   },
   "FR-Flux_UT4": {
    "author": "madandy",
-   "built_utc": "2026-12-26T05:50:02Z",
+   "built_utc": "2026-12-26T16:53:12Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=27",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2076,7 +2077,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Flux_UT4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 48 of 262 author path nodes have no pawn floor: n1648.JumpStart(4482,5206,1894) n1653.JumpStart(-3954,5634,1161) n1654.JumpEnd(3465,5607,1904); COMP-MESH-CHECK FAIL 14 StaticMeshActor(s) without a mesh (invisible): RESTORED_SM_Fan_Blades_102(BP_Rotate_Mesh_C_0) RESTORED_SM_Fan_Blades_63(BP_Rotate_Mesh_C_1) RESTORED_SM_Fan_Blades_66(BP_Rotate_; VOLUME-EXTENT-CHECK FAIL volumes=191 probed=191 grown=2: BlockingVolume46(BlockingVolume) body reaches 32 uu outside its authored hull bounds; BlockingVolume_1(BlockingVolume) body reaches 46 uu outside its authored hull bounds; audit HARD: unhandled actor class MatineeActor x5; HOLD: WAIT phase3: 5 MatineeActor UNHANDLED-CLASS in accounting (what they drive is not known); vismesh done fails=14 (FAIL-COMP-NOMESH RESTORED_SM_Fan_Blades_* BP_Rotate_Mesh_C: StaticMeshActor with no mesh); bsptex log of 18:06 ends Exiting abnormally rc=1 (stale claims/fatal from 12-24). Sent to coordi; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.52/0.26; build: COMP-MESH-CHECK FAIL 14 StaticMeshActor(s) without a mesh (invisible): RESTORED_SM_Fan_Blades_102(BP_Rotate_Mesh_C_0) RESTORED_SM_Fan_Blades_63(BP_Rotate_Mesh_C_1) RESTORED_SM_Fan_Blades_66(BP_Rotate_; VOLUME-EXTENT-CHECK FAIL volumes=191 probed=191 grown=2: BlockingVolume46(BlockingVolume) body reaches 32 uu outside its authored hull bounds; BlockingVolume_1(BlockingVolume) body reaches 46 uu outside its authored hull bounds; FLOORNODE-CHECK FAIL 48 of 262 author path nodes have no pawn floor: n1648.JumpStart(4482,5206,1894) n1653.JumpStart(-3954,5634,1161) n1654.JumpEnd(3465,5607,1904) (STALE: this collision check ran bef; NOMESH-CHECK FAIL 203 of 2030 StaticMeshActors have no mesh (invisible): Crate_A10 Crate_A11 Crate_A12 Crate_A5_1528 Crate_A6_1558 Crate_A7 Crate_A8 Crate_A9 ... (covered by a Recon_ proxy: 0, no mesh; audit HARD: unhandled actor class MatineeActor x5; HOLD: WAIT phase3: 5 MatineeActor UNHANDLED-CLASS in accounting (what they drive is not known); vismesh done fails=14 (FAIL-COMP-NOMESH RESTORED_SM_Fan_Blades_* BP_Rotate_Mesh_C: StaticMeshActor with no mesh); bsptex log of 18:06 ends Exiting abnormally rc=1 (stale claims/fatal from 12-24). Sent to coordi; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Flux_UT4",
    "status": "pending",
    "utcc_id": null
@@ -2098,7 +2099,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Forever-Beta003",
    "reason": "released: client check PASS 2026-12-26T15:28:46Z; client check of 2026-12-26T15:28:46Z on host-a, pictures batch59check-n3/FR-Forever-Beta003/view/; drop al-ForeverBeta003-1535 (host host-b), KillZ = -500.000000; walks al-ForeverBeta003-1535; gates PASS for this pak (1674017ccf5c); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G5 FAIL waived: one link of 552 (1696 to 1678) is blocked by a mesh; both nodes are reachable by other links; bots PASS twice, none stuck; whether the author's rock blocks there too isn't shown (granted by main for exactly this pak); gate G8 SOFT waived: 3 unresolved refs: the author's own menu screenshot texture HighresScreenshot00033 (only referenced by the UTLevelSummary Screenshot field, not scene content, not shipped) and 2 ambient sounds (AMB_MIDIEVAL_WindyInterior, AMB_WATER_Waterfall01) that the pak ships under their own path (pak index checked); gate: missing 0, no real or cosmetic loss; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed new sheet 15:28Z: dark but readable stone rooms with teal windows and blue floors; red start room darkest (mean luma 21, 33 percent near-black), same as the author's design (his team-0 start has 2 weak point lights, team-1 start has 10000-intensity lights); no stand-in or broken surfaces; sentence: some rooms are dark.",
@@ -2394,7 +2396,7 @@
   },
   "FR-Heist+": {
    "author": "Epic Games",
-   "built_utc": "2026-12-26T12:07:25Z",
+   "built_utc": "2026-12-26T16:55:44Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2404,7 +2406,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Sidney Rauchberger",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -2412,7 +2414,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Heist+",
-   "reason": "pak changed after its check (linux): awaiting re-check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_86D_Robot_Head, M_86D_Robot_Legs, M_86D_Robot_Visor, dark max/mean=0.82/0.26; build: audit HARD: unhandled actor class activationC_C x1; HOLD: WAIT build cache (not a pull; what is public stays up): pak built after 2026-12-26 03:29Z with the shared cache that returned wrong collision data; no release until the cook question is answered (order of main 13:15Z); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Heist+",
    "status": "pending",
    "utcc_id": null
@@ -2500,7 +2502,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Honeycomb",
    "reason": "released: client check PASS 2026-12-26T15:52:57Z; client check of 2026-12-26T15:52:57Z on host-a, pictures batch59check-n3/FR-Honeycomb/view/; drop al-Honeycomb-1552 (host host-b), KillZ = -4000.000000; gates PASS for this pak (cb226bf4dc73); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 30 unresolved refs: 8 are Blueprint classes deliberately not in the pak (the build recreates all 51 actors of 15 author classes with meshes and lights, stock class where one exists, otherwise a plain actor with the mesh; FR-Honeycomb_bpactors.txt; lost: only what their scripts did); 5 meshes (BLITZ_SM, Box_Brush5_SM, Honeyjar_empty, SM_Window1, UR_SM) are shipped as relocated _N copies in 0PLME (pak index checked); Loh_SAND01 and M_TransparentGrey are shipped as the stock files of the same name (RestrictedAssets Loh and Effects), content equal to the author's copy not compared; 14 others shipped under their own path; gate: missing 0, no real loss; stand-in share 0.0 percent of 8177 BSP polys for this pak (matstandin 13:33Z from the 13:32-14:04Z full build); bots PASS (PASS 2/2 (10b each), 412 nodes); killz-reach OK; volumes 0 dead; looked at: viewed sheet 15:52Z: hex map, textured grey/sand/olive rooms, blue pads, banners, readable; start_red dim (luma 27, 25 percent near-black), no black or broken surfaces, stand-in 0.0 percent; sentence: late events of the level script (core, rally pad, shield) have no caller in the map; objects stay as at the round start (afe8d14f8ab79be19: no hold; no pawn test on the wall, bots capture); walks: nowalk-1552 on this pak (md5 7eb0daefc306), floor table of the build run present",
@@ -2665,7 +2668,7 @@
   },
   "FR-Kingscoast01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T05:11:06Z",
+   "built_utc": "2026-12-26T16:50:22Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2679,13 +2682,11 @@
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-Kingscoast01",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.83/0.24; build: default material used in game for: M_ChocolatePool ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "client check: ut4view FAIL, missing=0, unbuilt=NA; CLIENT-LOG WARN grey materials: M_TubaWater; errors: LogVulkanRHI: Error: VulkanRHI::vkWaitSemaphoresKHR(Device->GetHandle(), &WaitInfo, (uintN_t)Timeout) failed,  (1); LogVulkanRHI: Error: Shader diagnostic messages and asserts: (1); LogRH, dark max/mean=NA/NA; build: HOLD: WAIT for checks of pak 5ba359732a1c (full build 16:48Z, light rotation and lamps fixed): look at delivery point and flag spawner, G5 reach_fail 1 of 430, bots, drop, walk.; default material used in game for: M_ChocolatePool ; VOLUME-CLIENT UNKNOWN the client listed no brush components (the build has 60 volumes); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Kingscoast01",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-LavaGiant": {
@@ -2805,7 +2806,7 @@
   },
   "FR-LostMemories": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T16:27:33Z",
+   "built_utc": "2026-12-26T16:40:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2820,17 +2821,17 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-LostMemories",
-   "reason": "VOLUMES: the volume step says FAIL; blocking, team-safe and kill volumes may do nothing in the game (needs a rebuild with the volume step)",
+   "reason": "released: client check PASS 2026-12-26T15:58:19Z; client check of 2026-12-26T15:58:19Z on host-a, pictures batch59check-n3/FR-LostMemories/view/; drop al-LostMemories-1602 (host host-b), KillZ = -6000.000000; walks al-LostMemories-1602; gates PASS for this pak (4115a58b8b50); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 147 unresolved refs: 38 shipped under their own path, 98 carried by name (relocated _N copies or same name in another folder; 97 are the author's own mmGBGSet items), 11 not found by name in the pak index: 7 are substituted materials (M_LMRock_Sandstone/M_Chill_StoneWall_05 etc. -> M_Shell_Anc_DesertWall_A, covered by the stand-in sentence), M_Metal exists under another path, UDamage name is a class reference and a481's account finds no lost pickup, FR_LMSand/Dirt_LayerInfo/GBG_StumpJump looks only; gate: missing 0, no real or cosmetic loss; stairs_fail=4 in cqa not counted by G4/G5 (both PASS), walk clean; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 15:58Z: wood interiors, sandstone canyon, delivery and flag rooms textured and readable; 64 percent of BSP polys (3418 of 5304) on the stand-in M_Shell_Anc_DesertWall_A (sandstone) and 16 percent on the engine grid (author has grid on 201 of 1434 surfaces, not visible on my sheet); sentence: some walls and floors show a stand-in material. Pull points checked by a199aafb503522743 16:15Z: (2904,-2670) z 216 and (3798,-1850) z 167 stand 60 s, control in the real water swims without damage",
    "source_name": "FR-LostMemories",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-LostTree_Test": {
    "author": "MrH and Aurico the Idiot",
-   "built_utc": "2026-12-26T16:23:32Z",
+   "built_utc": "2026-12-26T16:56:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2840,17 +2841,17 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "MrH and Aurico the Idiot",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-LostTree_Test",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.28; build: HOLD: WAIT for checks of pak 44effcde6a8a (repair of 16:18Z, private collision records on, collision complete 17 of 17): bots, gates G4/G5, coverage, look, drop, walk. Light question of reviewer 2 (03; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check WARN 2026-12-26T16:23:33Z; client check of 2026-12-26T16:23:33Z on host-b, pictures batch59check/FR-LostTree_Test/view/; drop al-LostTreeTest-1618 (host host-b), KillZ = -2000.000000; walks al-LostTreeTest-1618; gates PASS for this pak (58fec6cd7e1a); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 1 unresolved ref: /Game/Maps/TreeLevel/shot_tree, the author's own menu screenshot texture (level summary Screenshot field, not scene content, not shipped); gate: no play object lost, missing 0; level account by a481217a0165d1e00: 33 objects converted, only editor-only nav data, fog (to SkyAtmosphere) and BSP (to 10 BSP meshes) replaced; bots PASS (PASS 2/2); killz-reach OK; volumes 0 dead; looked at: viewed sheet 16:23Z: dark but readable (red start luma 12.6, flag room 14.1, pawn/flag/door visible), black shadow faces against bright snow, no stand-in; lamps and exposure equal to the author's per a93a56392836dabc9 (nearest lamp 1780 uu from the red start); sentence: some areas are dark.",
    "source_name": "FR-LostTree_Test",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Lucalis": {
@@ -3152,12 +3153,12 @@
   },
   "FR-Morbias": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T18:37:39Z",
+   "built_utc": "2026-12-26T16:41:29Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -3167,11 +3168,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-Morbias",
-   "reason": "HOLD: PULL 2026-12-26T12:27:28Z (main session): public pak d48b8aeb0cdb locks team 0 (attackers of round 2) into its spawn room: four BP_TeamDoor_C doors at (+-1000,8600) stay locked for at least 62 s of round 2, no other exit in the author data; UnlockDoor by hand frees the bots at once. Remove after the doors open by themselves in round 2 (as in Blackstone, about 22 s), or after proof that the original behaves the same and a decision by main.",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: HOLD: PULL 2026-12-26T12:27:28Z (main session): public pak d48b8aeb0cdb locks team 0 (attackers of round 2) into its spawn room: four BP_TeamDoor_C doors at (+-1000,8600) stay locked for at least 62 s; UnlockDoor by hand frees the bots at once. Remove after the; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Morbias",
    "status": "pending",
    "utcc_id": null
@@ -3256,7 +3256,7 @@
   },
   "FR-NecrisLohBetaoptimized": {
    "author": "krogtomarka",
-   "built_utc": "2026-12-26T13:35:44Z",
+   "built_utc": "2026-12-26T16:44:04Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3274,7 +3274,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBetaoptimized",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.86/0.38; build: HOLD: WAIT build cache + light rotation (not a pull; never public): pak b76f5a072af3 built 13:32Z with the shared collision cache and the old light rotation; no release until the cache answer and a look. Earlier hold (pak ebde82047570): hold.prev-1334; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.02; build: default material used in game for: M_TempleWall_Gray1_Rebuilt ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-NecrisLohBetaoptimized",
    "status": "pending",
    "utcc_id": null
@@ -3510,12 +3510,12 @@
   },
   "FR-Poundhouse01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T12:54:50Z",
+   "built_utc": "2026-12-26T16:50:29Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3528,7 +3528,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Poundhouse01",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: 21_-_Default, dark max/mean=0.44/0.14; build: audit HARD: unhandled actor class PhysicsVolume x1; unhandled actor class WindyLightBP_C x12; HOLD: WAIT: 12 lamps and the rally pads of the map-local blueprints are missing (BP-ACTOR SHORT); needs restore_bp_actors fix and a full build; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: 21_-_Default, dark max/mean=0.44/0.14; build: audit HARD: unhandled actor class PhysicsVolume x1; unhandled actor class WindyLightBP_C x12; HOLD: WAIT for checks of pak b57e4964ebd5 (repair 16:49Z, Blueprint lamps and rally pads added, check OK): gates G4/G5, coverage, bots, look, drop, walk.; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Poundhouse01",
    "status": "pending",
    "utcc_id": null
@@ -3600,7 +3600,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-RAILROADS",
    "reason": "released: client check PASS 2026-12-26T15:10:19Z; client check of 2026-12-26T15:10:19Z on host-a, pictures batch59check-n3/FR-RAILROADS/view/; drop al-RAILROADS-1507 (host host-b), KillZ = -5000.000000; walks al-RAILROADS-1507; gates PASS for this pak (b5abd09292c3); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 33 unresolved references read against the client base list and the pak listing: none is lift/door/pad/pickup/lamp; 32 are in the pak under their own or _N/MatFix name (crates, barrel, digger, glass, statue, Bean_N, JF_ meshes _N, MM_ materials, BaseMaterial_Grey, screenshot asset), the 33rd pair is the map FR-RAILTWO itself; nothing a player would see missing; bots PASS (PASS twice with captures); killz-reach OK; volumes 0 dead; looked at: accepted by main: plate, floor and missing exit as in the author's level; original not started. Sheet readable, walls and floors orange as the author's data (MM_ materials); PULL hold lifted by main directly for exactly pak fe6b40c312d4 (level b5abd09292c3), old pak 1bfc4ce23e34 stays out; drop: al-RAILROADS-1507 KillZ -5000, 15:21Z lane; walks: al-RAILROADS-1507",
@@ -4081,7 +4082,7 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T03:54:55Z",
+   "built_utc": "2026-12-26T16:55:51Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4099,7 +4100,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Villa",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.95/0.65; build: HOLD: first build: drop, look and bot match missing; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.95/0.65; build: NAV-LINKS-CHECK FAIL doors=6 team_links=23 pads=7 pad_links=0 lifts=3 lift_links=0 nodes=194 the original had 5 pad links and 18 lift links, ours has 0 (ours/original: team 23/28 pad 0/5 lift 0/18); jump links: 105 of 194 nodes, pass reached 98 %; HOLD: WAIT phase3: start rooms and flag spawner near black in client pictures (pak mtime before pictures, host-a loop 03:51/03:54Z); converter damped author interior lights to <=400 (restore_sky); fault sent to coordinator; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Villa",
    "status": "pending",
    "utcc_id": null
