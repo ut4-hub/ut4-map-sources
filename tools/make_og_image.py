@@ -40,7 +40,8 @@ dr.rectangle([60, 110, 72, 300], fill=orange)
 dr.text((96, 98), "UT4 MAP", font=big, fill=(245, 245, 245))
 dr.text((96, 198), "CATALOG", font=big, fill=orange)
 dr.text((98, 330), "Every known UT4 map - UE 5.9 port", font=mid, fill=(230, 230, 230))
-stats = [(f"{len(maps):,}", "maps"), (str(st.get('ported', 0)), "ported (UE 5.8 builds)"), (str(st.get('converted', 0)), "converted")]
+src = sum(1 for m in maps if m.get("mapsrc") or m.get("extracted") or m.get("status") == "source")
+stats = [(f"{len(maps):,}", "maps"), (f"{src:,}", "converted to source"), (str(sum(1 for m in maps if m.get("orig"))), "original sources found")]
 x = 98
 for n, label in stats:
     dr.text((x, 410), n, font=ImageFont.truetype(F + "Impact.ttf", 64), fill=orange)
