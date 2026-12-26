@@ -10,8 +10,7 @@ Inputs (all local, no network):
   tools/cache/previews.json      preview fetch index (written by fetch_previews.py)
   docs/previews/*.jpg            committed thumbnails
 
-Optional refresh of the snapshots (needs ssh / gh access, run by hand):
-  build_catalog.py --snapshot-converted  read-only ssh to the conversion host (SNAPSHOT_SSH in local/ut4-local.env)
+Optional refresh of the release snapshot (needs gh access, run by hand; the converted-maps snapshot is frozen at its 2026-12-23 state):
   build_catalog.py --snapshot-releases   gh release view on ut4-hub/ut4-install
 """
 import glob, json, os, re, shlex, subprocess, sys, datetime, urllib.parse
@@ -58,25 +57,6 @@ def dump(path, obj):
         f.write("\n")
 
 # ---------------------------------------------------------------- snapshots
-def snapshot_converted():
-    L = local_settings("SNAPSHOT_SSH", "SNAPSHOT_RECOVERED_DIR", "SNAPSHOT_RESULTS_TSV")
-    def ssh(cmd):
-        return subprocess.run(["ssh", "-o", "ConnectTimeout=10", L["SNAPSHOT_SSH"], cmd],
-                              check=True, capture_output=True, text=True).stdout
-    dirs = [l.strip() for l in ssh("ls " + shlex.quote(L["SNAPSHOT_RECOVERED_DIR"])).splitlines() if l.strip()]
-    tsv = ssh("cat " + shlex.quote(L["SNAPSHOT_RESULTS_TSV"])).splitlines()
-    verdicts = {}
-    for line in tsv[1:]:
-        c = line.split("\t")
-        # header omits the verdict column; rows are: map, structural, qa_collision,
-        # reach_fail, nodes_nofloor, stairs_fail, grid_passthrough, grid_hover,
-        # fidelity_unresolved, VERDICT, wall_s, timestamp
-        if len(c) >= 10:
-            verdicts[c[0]] = c[9]
-    maps = {d: verdicts.get(d, "UNAUDITED") for d in dirs}
-    dump(os.path.join(CACHE, "converted.json"),
-         {"snapshot": datetime.date.today().isoformat(), "maps": maps})
-
 def snapshot_releases():
     out = {"snapshot": datetime.date.today().isoformat(), "platforms": {}}
     for plat, tag in (("linux", "maps-linux-v1"), ("mac", "maps-mac-v1"), ("win", "maps-win-v1")):
@@ -222,7 +202,6 @@ def scan_index():
     return out
 
 def main():
-    if "--snapshot-converted" in sys.argv: snapshot_converted()
     if "--snapshot-releases" in sys.argv: snapshot_releases()
 
     maps = parse_readme()

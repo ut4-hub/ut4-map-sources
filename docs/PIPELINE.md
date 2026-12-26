@@ -23,5 +23,5 @@ metadata in git.
 
 - `python3 tools/build_catalog.py` regenerates `docs/data/maps.json` from `README.md` plus cached
   snapshots in `tools/cache/` (CI does exactly this; it never scrapes UTCC).
-- `--snapshot-converted` / `--snapshot-releases` refresh the converted-maps and release snapshots by hand.
+- `--snapshot-releases` refreshes the release snapshot by hand; the converted-maps snapshot (`tools/cache/converted.json`) is frozen.
 - `tools/fetch_previews.py` is a one-time, resumable thumbnail fetcher (not run in CI).
