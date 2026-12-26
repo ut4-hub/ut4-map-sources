@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 74,
+  "cooked": 76,
   "failed": 6,
-  "pending": 77
+  "pending": 75
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T14:07:21Z",
+ "generated_utc": "2026-12-26T14:26:13Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1215,7 +1215,7 @@
   },
   "FR-CastleTest03": {
    "author": "tidu",
-   "built_utc": "2026-12-26T12:16:35Z",
+   "built_utc": "2026-12-26T14:08:20Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1225,7 +1225,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -1235,7 +1235,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-CastleTest03",
-   "reason": "released: client check PASS 2026-12-26T11:41:53Z; client check of 2026-12-26T11:41:53Z on host-a, pictures batch59check-n3/FR-CastleTest03/view/; drop rx-CastleTest03-1141 (host host-d), KillZ = -2000.000000; walks rl-CastleTest03-1154; bots PASS; killz-reach OK; volumes 0 dead; looked at: clean and readable, moody; fallback 0.3 percent; drop: rx-CastleTest03-1141 point -4705,-13766 stands (out of pain volume in author and ours); volumes 49/49",
+   "reason": "released: client check PASS 2026-12-26T11:41:53Z; client check of 2026-12-26T11:41:53Z on host-a, pictures batch59check-n3/FR-CastleTest03/view/; drop rx-CastleTest03-1141,rl-CastleTest03-1323 (host host-d), KillZ = -2000.000000; walks rl-CastleTest03-1154; gates PASS for this pak (bfdea9faf79b); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: 4 team doors, 2 locked, same as the author's; team value not readable; gate G8 FAIL waived: the audit counts before the Blueprint step: 2 trebuchets and 2 fire pits are built (bpactors 2/2 each, one pit seen burning); really missing are 4 Matinee actors that only move intro cameras and the author's level scaling tool; no door, lift or platform depends on them; bots PASS (6b PASS, 8b PASS); killz-reach OK; volumes 0 dead; looked at: viewed: author snow castle and cave, readable, fire pit burning at delivery; no sentence",
    "source_name": "FR-CastleTest03",
    "status": "cooked",
    "utcc_id": null
@@ -1296,7 +1296,7 @@
   },
   "FR-Ceres": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T13:36:26Z",
+   "built_utc": "2026-12-26T14:18:04Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1306,17 +1306,18 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "RicSim",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Ceres",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class AddHealthZone_C x1; HOLD: WAIT build cache (not a pull; what is public stays up): pak built after 2026-12-26 03:29Z with the shared cache that returned wrong collision data; no release until the cook question is answered (order of main 13:15Z); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-26T13:36:27Z; client check of 2026-12-26T13:36:27Z on host-b, pictures batch59check/FR-Ceres/view/; drop al-Ceres-1351 (host host-b), KillZ = -5020.000000; walks al-Ceres-1351; gates PASS for this pak (46a8401d08f4); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: 5 team doors, 3 locked (TeamDoor2, 5_1504, 1473), same names and lock flags as the author's; team value not readable; gate G8 FAIL waived: rings 11 of 11 have their mesh in the pak (checked in the umap exports, same as the public pak); the only item left is AddHealthZone_C x1 (healing zone does not heal), sentence given; bots PASS (PASS 10b and 10b); killz-reach OK; volumes 0 dead; looked at: viewed: white interior, water, ice rooms readable, no black or broken surfaces, stand-in 0.3 percent (4.2 near objectives); sentence: a healing zone doesn't heal.",
    "source_name": "FR-Ceres",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Cheops": {
@@ -1905,7 +1906,7 @@
   },
   "FR-FFwip7": {
    "author": "GreyNick",
-   "built_utc": "2026-12-26T13:56:12Z",
+   "built_utc": "2026-12-26T14:04:31Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1920,11 +1921,11 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
+    "linux": "published+archived",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-FFwip7",
-   "reason": "released: client check PASS 2026-12-26T11:48:39Z; client check of 2026-12-26T11:48:39Z on host-a, pictures batch59check-n3/FR-FFwip7/view/; drop rl-FFwip7-1347 (host host-d), KillZ = -10000.000000; walks rl-FFwip7-1348; bots NO-CAPTURE (bots cannot finish this map: NO-CAPTURE in all four runs, route exists; sentence: bots cannot finish this map.); killz-reach OK; volumes 0 dead; looked at: sheet viewed: readable dim green tomb rooms and sky-box tops, no black or broken surfaces; stand-in under 5 percent (2.3 before material fix)",
+   "reason": "released: client check PASS 2026-12-26T11:48:39Z; client check of 2026-12-26T11:48:39Z on host-a, pictures batch59check-n3/FR-FFwip7/view/; drop rl-FFwip7-1347 (host host-d), KillZ = -10000.000000; walks rl-FFwip7-1348; gates PASS for this pak (666e8931ffe1); gate G1 SOFT waived: flag spawner (-23440,-7215,350) in the pak, same position as the author's UTBlitzFlagSpawner_88 in the source dump (checked by the reviewer in map.json); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G2 SOFT waived: delivery point (-390,40,-705) in the pak, same position as the author's UTBlitzDeliveryPoint_184 in the source dump (checked by the reviewer in map.json); gate G4 FAIL waived: the 4 author path nodes (223, 233, 289, 314) stand on the top face (z 4795) of the author's BlockingVolume8_16, present in the source and in our level with collision; pawns stood there alive on this pak (walk rl-FFwip7-1348, four drops at z 4905 all stand); the check does not count the top of a BlockingVolume as floor; gate G6 SOFT waived: the author's dump has 8 BP_TeamDoor_C, 6 with bStartsGameLocked; the pak has 8 reconstructed doors whose team/lock properties the gate cannot read; locked-door panels show in the client look; wiring not verified by property; gate G8 SOFT waived: gate file: missing_count 0, real_loss empty, cosmetic_loss empty, invisible_mesh_fails 0, nomesh_residual 0, parity_regression false; only 16 unresolved fidelity (looks) items; bots NO-CAPTURE (bots can't finish this map: NO-CAPTURE in all four runs, route exists); killz-reach OK; volumes 0 dead; looked at: viewed: readable dim green tomb rooms, sky-box tops, no black or broken surfaces; stand-in under 5 percent; sentence: bots can't finish this map.",
    "source_name": "FR-FFwip7",
    "status": "cooked",
    "utcc_id": null
@@ -2119,7 +2120,7 @@
   },
   "FR-Fortress-V5": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T13:56:05Z",
+   "built_utc": "2026-12-26T14:17:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2135,11 +2136,11 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Fortress-V5",
-   "reason": "released: client check PASS 2026-12-26T13:04:57Z; client check of 2026-12-26T13:04:57Z on host-a, pictures batch59check-n3/FR-Fortress-V5/view/; drop rl-FortressV5-1230 (host host-d), KillZ = 0.000000; bots PASS (PASS 6b and 8b); killz-reach OK; volumes 0 dead; looked at: same as public: author grid, dark start rooms; sentence: the start rooms are dark.",
+   "reason": "released: client check PASS 2026-12-26T13:04:57Z; client check of 2026-12-26T13:04:57Z on host-a, pictures batch59check-n3/FR-Fortress-V5/view/; drop rl-FortressV5-1230 (host host-d), KillZ = 0.000000; gates PASS for this pak (8beb467552a8); gate G1 SOFT waived: flag spawner (-14978.3,22443,7648.5) in the pak, same position as the author's UTBlitzFlagSpawner_65 in the source dump (checked by the reviewer in map.json to 0.1 units); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G2 SOFT waived: delivery point (-14965.4,-2001.8,7192.4) in the pak, same position as the author's UTBlitzDeliveryPoint_155 in the source dump (checked by the reviewer in map.json to 0.1 units); gate G6 SOFT waived: 5 team doors, 3 locked (TeamDoor2, 3, 4), same names and lock flags as the author's; team value not readable from the pak; gate G8 SOFT waived: 37 unresolved fidelity references (author's custom decal/material/prop-mesh assets, listed in unresolved-refs.txt, no lift, door, pad, pickup or lamp group among them), no real loss: missing_count 0, real_loss empty; bots PASS (PASS 6b and 8b); killz-reach OK; volumes 0 dead; looked at: viewed: author grid, dark start rooms; sentence: the start rooms are dark.",
    "source_name": "FR-Fortress-V5",
    "status": "cooked",
    "utcc_id": null
@@ -2659,12 +2660,12 @@
   },
   "FR-LavaGiant": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T03:57:51Z",
+   "built_utc": "2026-12-26T14:20:38Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2674,10 +2675,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "cooked"
    },
    "public_name": "FR-LavaGiant",
-   "reason": "pulled 2026-12-26: public without a passing bot verdict; back in troubleshooting | was: bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-LavaGiant",
    "status": "pending",
    "utcc_id": null
@@ -3631,7 +3632,7 @@
   },
   "FR-Rooftops": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T12:10:37Z",
+   "built_utc": "2026-12-26T14:12:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3646,12 +3647,13 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
    "public_name": "FR-Rooftops",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.88/0.32; build: FLOOR-CHECK FAIL fall=0 deep=3 high=0 of 3356 [nav:3]: NAV:nav3242(4289,689,-7)deep1385 NAV:nav3243(4297,882,-19)deep1373 NAV:nav3252(4509,690,-7)deep1385 (start=12 obj=2 pickup=88 nav=3254) tie=0 hol; HOLD: WAIT phase3: start rooms and flag spawner near black in client pictures (pak mtime before pictures, host-a loop 03:51/03:54Z); converter damped author interior lights to <=400 (restore_sky); fault sent to coordinator; default material used in game for: M_ChocolatePool ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check WARN 2026-12-26T12:10:37Z; client check of 2026-12-26T12:10:37Z on host-a, pictures batch59check-n3/FR-Rooftops/view/; drop rl-Rooftops-1235 (host host-d), KillZ = -1470.039062; walks rl-Rooftops-1313; gates PASS for this pak (0e5f7baec0b6); gate G1 SOFT waived: flag spawner at (150,-16700,0), the author's is at (150.0,-16700.0,0): same place, one each; gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G2 SOFT waived: delivery point at (-350,5800,-557.5), the author's is at (-350.0,5800,-557.5): same place, one each; gate G6 SOFT waived: 4 team doors as in the author's level; the two that start locked (BP_TeamDoor2, BP_TeamDoor_1428) are locked in ours, the other two are not; the team value isn't readable by the check, bots capture on this pak with 8 and 10 bots; gate G8 SOFT waived: no lost content (missing 0, real_loss empty); 25 open points are looks only; bots PASS (PASS 6 and 8 bots); killz-reach UNSURE accepted by a reviewed line (killz_ok.tsv); volumes 0 dead; looked at: start rooms and flag spawner area near black: doors, sun patches, flag readable; dark is the author's (lights/sun equal ours, a93). Three deep nav points (4289,689,-7),(4297,882,-19),(4509,690,-7) tested by runs prt_q (drops) and prt_w (walks, a593): pawn lands on the block alive health 100, stable, pushed out alive, never stuck; full build 12:08Z; drop: rl-Rooftops-1235 + prt_q: all stand, volumes 225 dead 0, KillZ -1470; walks: rl-Rooftops-1313 + prt_w: died 0, never stuck",
    "source_name": "FR-Rooftops",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-RuinCombat_FlagRun_Demo": {
@@ -4102,7 +4104,7 @@
   },
   "FR-citadel": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T13:56:04Z",
+   "built_utc": "2026-12-26T14:17:44Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4117,12 +4119,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
-    "mac": "cooked",
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-citadel",
-   "reason": "released: client check PASS 2026-12-26T12:34:29Z; client check of 2026-12-26T12:34:29Z on host-a, pictures batch59check-n3/FR-citadel/view/; drop rl-citadel-1330 (host host-d), KillZ = -1000.000000; walks rl-citadel-1331; bots PASS (8b PASS, 10b PASS (6b NO-CAPTURE), 2/3); killz-reach OK; volumes 0 dead; looked at: sheet viewed: author checker/whitebox walls readable, stand-in 1.8 percent, two black frames are author map cameras in the void; no sentence",
+   "reason": "released: client check PASS 2026-12-26T12:34:29Z; client check of 2026-12-26T12:34:29Z on host-a, pictures batch59check-n3/FR-citadel/view/; drop rl-citadel-1330 (host host-d), KillZ = -1000.000000; walks rl-citadel-1331; gates PASS for this pak (7cba4f40483e); gate G1 SOFT waived: flag spawner (-3570,-4200,2150) in the pak, same position as the author's UTBlitzFlagSpawner_96 in the source dump (checked by the reviewer in map.json); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G2 SOFT waived: delivery point (-5370,-25830,2450) in the pak, same position as the author's UTBlitzDeliveryPoint_143 in the source dump (checked by the reviewer in map.json); gate G6 SOFT waived: 6 team doors, none locked, same as the author's; team value not readable; gate G8 FAIL waived: the only open item is a Matinee that moves one camera (CameraActor_0, group camtest); bots PASS (8b PASS, 10b PASS (6b NO-CAPTURE), 2/3); killz-reach OK; volumes 0 dead; looked at: viewed: author checker/whitebox walls readable, stand-in 1.8 percent, two black frames are the author's map cameras in the void; compared with the public pak 142e82088c2d by a481217a0165d1e00: no actor class and no mesh reference lost, only the nav graph regenerated smaller (UTPathNode 424 to 364), all reachable; no sentence",
    "source_name": "FR-citadel",
    "status": "cooked",
    "utcc_id": null
