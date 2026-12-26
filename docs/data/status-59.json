@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 7,
-  "cooked": 55,
-  "failed": 6,
-  "pending": 70
+  "converted": 6,
+  "cooked": 57,
+  "failed": 8,
+  "pending": 67
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T03:39:41Z",
+ "generated_utc": "2026-12-26T03:59:48Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -222,25 +222,25 @@
   },
   "FR-AlphainSpain": {
    "author": "MadeinSpain",
-   "built_utc": "2026-12-25T11:32:15Z",
+   "built_utc": "2026-12-26T03:49:36Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "MadeinSpain",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-AlphainSpain",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.53/0.14; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (4688,6756) (4206,7154); HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-AlphainSpain",
    "status": "pending",
    "utcc_id": null
@@ -937,12 +937,12 @@
   },
   "FR-Crescendo": {
    "author": "nimatode",
-   "built_utc": "2026-12-25T23:07:03Z",
+   "built_utc": "2026-12-26T03:39:47Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=6",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -955,7 +955,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Crescendo",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: HOLD: WAIT: repeat of the two walks that killed players in the pulled pak is missing: (-728,1335,960) walking +X, and at BlockingVolume31_26; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Crescendo",
    "status": "pending",
    "utcc_id": null
@@ -1249,7 +1249,7 @@
   },
   "FR-EternalCave-V5": {
    "author": "Juan Pancho ' XceptOne ' Eekels",
-   "built_utc": "2026-12-26T02:02:13Z",
+   "built_utc": "2026-12-26T03:56:08Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1264,12 +1264,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-EternalCave-V5",
-   "reason": "built; awaiting the client check",
+   "reason": "stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; bot match: OK route=yes (kills=9 path=38/90 overlaps=34, client killed before the end); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-EternalCave-V5",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-FFwip7": {
@@ -1546,7 +1548,7 @@
   },
   "FR-FudgeFactory": {
    "author": "BrokenOnion",
-   "built_utc": "2026-12-26T02:08:19Z",
+   "built_utc": "2026-12-26T03:53:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1564,7 +1566,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-FudgeFactory",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.04; build: audit HARD: unhandled actor class BP_ConveyorVolume_C x4; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x2; unhandled actor class TheSmor_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-FudgeFactory",
    "status": "pending",
    "utcc_id": null
@@ -1927,7 +1929,7 @@
   },
   "FR-Hydrodam": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T02:11:43Z",
+   "built_utc": "2026-12-26T03:48:36Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1941,13 +1943,11 @@
    "level_author": "Jeroen Visscher",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-Hydrodam",
-   "reason": "built; awaiting the client check",
+   "reason": "client check: ut4view WARN, missing=1, unbuilt=0, dark max/mean=0.06/0.02; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Hydrodam",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-Invictus-Beta009W": {
@@ -2029,7 +2029,7 @@
   },
   "FR-LavaGiant": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T02:39:33Z",
+   "built_utc": "2026-12-26T03:57:51Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2044,12 +2044,13 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "cooked"
    },
    "public_name": "FR-LavaGiant",
-   "reason": "built; awaiting the client check",
+   "reason": "bot match: queued (runs on another check host); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-LavaGiant",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Library": {
@@ -2079,25 +2080,25 @@
   },
   "FR-Lifted01": {
    "author": "tidu",
-   "built_utc": "2026-12-25T09:37:50Z",
+   "built_utc": "2026-12-26T03:54:31Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=77",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=100",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Lifted01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class BP_RallyPointLifted_C x7; unhandled actor class BP_RobotArm02_C x1; unhandled actor class BP_TeamDeco_Sign_C x11; unhandled actor class BP_TreeDynamicEffect_C x6; unhandled actor class BP_auger_C x1; unhandled actor class ExplodingBarrel_C x22; unhandled actor class Generic_Lift_2way_C x1; unhandled actor class MontageTrigger_C x1; unhandled actor class RailTracksSplineMesh_C; default material used in game for: OrangeRubberCable ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Lifted01",
    "status": "pending",
    "utcc_id": null
@@ -2193,12 +2194,12 @@
   },
   "FR-Lucalis": {
    "author": "m-mouse",
-   "built_utc": "2026-12-25T17:41:15Z",
+   "built_utc": "2026-12-26T03:53:29Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=85",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=74",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2208,11 +2209,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-Lucalis",
-   "reason": "PULL: both upper landings of the curved stairs in the defenders' Hall have no floor (z 760, about 195x740 and 155x740 uu); pawns fall 1800 uu to z -1030 (run f5-lu3). Cause: stair rule, fixed in 9b0f43d; re-convert queued",
+   "reason": "built on the lent laptop; awaiting the client check",
    "source_name": "FR-Lucalis",
    "status": "pending",
    "utcc_id": null
@@ -2456,12 +2456,12 @@
   },
   "FR-MoonPatrol": {
    "author": "GSC",
-   "built_utc": "2026-12-26T03:11:56Z",
+   "built_utc": "2026-12-26T03:57:56Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2474,7 +2474,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-MoonPatrol",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: FLOORNODE-CHECK FAIL 6 of 415 author path nodes have no pawn floor: n220.JumpEnd(7668,-11243,1170) n266.JumpStart(-336,-11316,1110) n290.JumpStart(-4524,9231,1465); audit HARD: unhandled actor class DayNight_C x1; unhandled actor class MatineeActor x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-MoonPatrol",
    "status": "pending",
    "utcc_id": null
@@ -2822,7 +2822,7 @@
   },
   "FR-Platforms": {
    "author": "twigs",
-   "built_utc": "2026-12-26T01:38:18Z",
+   "built_utc": "2026-12-26T03:46:34Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3001,24 +3001,25 @@
   },
   "FR-Rooftops": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T02:28:25Z",
+   "built_utc": "2026-12-26T03:51:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=21",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "RicSim",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Rooftops",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.88/0.38; build: FLOOR-CHECK FAIL fall=0 deep=4 high=0 of 3356 [nav:4]: NAV:nav3242(4289,689,-7)deep1385 NAV:nav3243(4297,882,-19)deep1373 NAV:nav3252(4509,690,-7)deep1385 NAV:nav3253(4500,874,4)deep1396 (start=12 obj; HOLD: first build: drop, look and bot match missing; default material used in game for: M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Rooftops",
    "status": "pending",
    "utcc_id": null
@@ -3332,14 +3333,26 @@
    "utcc_id": null
   },
   "FR-TheObservatory": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "TheReckoning",
+   "built_utc": "2026-12-26T03:41:17Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
+   "level_author": null,
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "public_name": "FR-TheObservatory",
+   "reason": "build incomplete: convert_rc=22 lighting=- cook=- pak=- FATAL: landscape leg failed",
+   "source_name": "FR-TheObservatory",
+   "status": "failed",
+   "utcc_id": null
   },
   "FR-Theatre": {
    "author": "BUAS Y2 D&P",
@@ -3380,7 +3393,7 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T02:31:51Z",
+   "built_utc": "2026-12-26T03:54:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3398,7 +3411,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Villa",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.95/0.65; build: HOLD: first build: drop, look and bot match missing; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Villa",
    "status": "pending",
    "utcc_id": null
