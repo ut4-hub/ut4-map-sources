@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 68,
-  "failed": 5,
-  "pending": 70
+  "cooked": 67,
+  "failed": 6,
+  "pending": 73
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T08:38:38Z",
+ "generated_utc": "2026-12-26T08:58:06Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -57,6 +57,56 @@
    "public_name": "CTF-Central-Point",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.23/0.12; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-Central-Point",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Citadel__v-1_1c": {
+   "author": "Narayana",
+   "built_utc": "2026-12-26T08:50:00Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "spardas",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Citadel__v-1_1c",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "source_name": "CTF-Citadel__v-1_1c",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Construction": {
+   "author": "Danos",
+   "built_utc": "2026-12-26T08:46:48Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Construction",
+   "reason": "built on the lent laptop; awaiting the client check",
+   "source_name": "CTF-Construction",
    "status": "pending",
    "utcc_id": null
   },
@@ -185,6 +235,29 @@
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.10/0.05; build: PPV-CHECK FAIL the leg did not finish (see [path])\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-Paleo",
    "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-ShoppingCentre": {
+   "author": "Danos",
+   "built_utc": "2026-12-26T08:43:54Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Conor Lewis",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {},
+   "public_name": "CTF-ShoppingCentre",
+   "reason": "client check: ut4view WARN, missing=0, unbuilt=4, dark max/mean=0.96/0.73; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "source_name": "CTF-ShoppingCentre",
+   "status": "failed",
    "utcc_id": null
   },
   "CTF-TestCY": {
@@ -779,7 +852,7 @@
   },
   "FR-CanyonWIP4": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T02:14:22Z",
+   "built_utc": "2026-12-26T08:45:40Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -797,7 +870,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CanyonWIP4",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, M_Underground_Monitor_Status_Screen, dark max/mean=0.37/0.18; build: FLOORNODE-CHECK FAIL 1 of 304 author path nodes have no pawn floor: n392.JumpStart(1854,-2844,-840); audit HARD: unhandled actor class MatineeActor x2; HOLD: PULL: floor missing around the stairs (old stair rule); pawns dropped on the published Linux pak fall about 900 uu to z -790 at 4 of 6 lost pieces and survive (run c5d-CanyonWIP4). Fixed in 9b0f43d; re-convert queued; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-CanyonWIP4",
    "status": "pending",
    "utcc_id": null
@@ -1015,25 +1088,25 @@
   },
   "FR-Chill_V2": {
    "author": "Mogno",
-   "built_utc": "2026-12-25T04:49:36Z",
+   "built_utc": "2026-12-26T08:54:46Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=99 overlapping=125",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
-    "qa_gate": "PASS",
+    "qa_gate": null,
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Mogno",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "failed"
    },
    "public_name": "FR-Chill_V2",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: audit HARD: unhandled actor class BP_Bell_C x1; unhandled actor class BP_RoschachMask_C x1; unhandled actor class BP_SiegeBridge_C x11; unhandled actor class BP_SiegeTower_C x1; unhandled actor class ElevatorDoor_C x1; unhandled actor class EyeballHat_C x1; unhandled actor class GreekHelmet_C x1; unhandled actor class PropellerHat_C x1; unhandled actor class Roblox_Head_C x1; unhandled actor class TinFoil_Hat; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "client killed for memory during the check, 3 times in a row (not a map verdict); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-Chill_V2",
    "status": "pending",
    "utcc_id": null
@@ -1302,7 +1375,7 @@
   },
   "FR-Diofra": {
    "author": "2d-chris, blitzified by Ployed",
-   "built_utc": "2026-12-26T08:26:42Z",
+   "built_utc": "2026-12-26T08:36:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1312,12 +1385,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "2d-chris, blitzified by Ployed",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Diofra",
@@ -1355,7 +1429,7 @@
   },
   "FR-District-v5": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T07:49:05Z",
+   "built_utc": "2026-12-26T08:38:33Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1375,7 +1449,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-District-v5",
-   "reason": "released: client check PASS 2026-12-26T06:37:56Z; drop v1-host-a, KillZ = -819.749878; volumes 0 dead; looked at: Pak sha cc8cdd251cd1 = md5 e24e368d0d84. Contact sheet (check 06:37Z) viewed: clean, lit and readable; both starts, flag spawner and delivery visible, no black or checkerboard surfaces. Bots PASS 2/2 (6b, 8b). Drop v1-host-a of this pak alive at the low points, KillZ -819.7; walk: the lane made no spec (nothing to test: no volumes at risk). Kill height: source map has no KillZ (engine default); lowest walkable -699.7 (path node), margin 120 = -819.7. Static-mesh/BSP review below -819.7 from source data: all BSP vertices below are down- or side-facing, lowest up-facing BSP surface z -750; no bundle mesh reaches below; only engine Shape_Cylinder pipes (their underside caps face down, no standable surface) and 12 Shape_Cube pillars 11000+ uu outside the nav area; nothing standable below the kill height. Hand-off fresh by time only: STAGED 06:25:16Z after the pak 06:25:10Z, same build job (a42689414189ecf90), no checksums.",
+   "reason": "released: client check PASS 2026-12-26T06:37:56Z; drop v1-host-a, KillZ = -819.749878; volumes 0 dead; looked at: Pak sha cc8cdd251cd1 = md5 e24e368d0d84. Contact sheet (check 06:37Z) viewed: clean, lit and readable; both starts, flag spawner and delivery visible, no black or checkerboard surfaces. Bots PASS 2/2 (6b, 8b). Drop v1-host-a of this pak alive at the low points, KillZ -819.7; walk: the lane made no spec (nothing to test: no volumes at risk). Kill height: source map has no KillZ (engine default); lowest walkable -699.7 (path node), margin 120 = -819.7. Static-mesh/BSP review below -819.7 from source data: all BSP vertices below are down- or side-facing, lowest up-facing BSP surface z -750; no bundle mesh reaches below; only engine Shape_Cylinder pipes (their underside caps face down, no standable surface) and 12 Shape_Cube pillars 11000+ uu outside the nav area; nothing standable below the kill height. Hand-off fresh by time only: STAGED 06:25:16Z after the pak 06:25:10Z, same build job (a42689414189ecf90), no checksums.; bot match: OK route=yes (kills=5 path=119/138)",
    "source_name": "FR-District-v5",
    "status": "cooked",
    "utcc_id": null
@@ -1486,7 +1560,7 @@
   },
   "FR-Emberstorm": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T08:23:52Z",
+   "built_utc": "2026-12-26T08:42:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1757,7 +1831,7 @@
   },
   "FR-Fortress-V5": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T16:17:52Z",
+   "built_utc": "2026-12-26T08:52:10Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1768,18 +1842,16 @@
     "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Frits de Laat",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-Fortress-V5",
-   "reason": "known client gap: editor plugin material; bot match: FAIL flag never picked up (kills=0 path=124/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.12/0.02; build: HANDOFF-CHECK FAIL the level was not handed off: [path] line 50: [path]; HOLD: PULL 2026-12-26T07:45Z: public pak b4883a1ef1f9 has kill height 7041.7 (author 0), 7 path nodes and a play object below it (KILLZ-REACH FAIL); taken down on all three systems. Do not remove before a pak with a NEW checksum passes bots, KILLZ-REACH, drop and walk.; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Fortress-V5",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Foundry-WIP6": {
@@ -2093,7 +2165,7 @@
   },
   "FR-Honeycomb": {
    "author": "Ployed",
-   "built_utc": "2026-12-25T06:48:23Z",
+   "built_utc": "2026-12-26T08:48:02Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2104,7 +2176,7 @@
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Ployed",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
@@ -2573,7 +2645,7 @@
   },
   "FR-MeltDown2025a": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T08:32:17Z",
+   "built_utc": "2026-12-26T08:39:02Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2589,7 +2661,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "cooked"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-MeltDown2025a",
    "reason": "released: client check WARN 2026-12-26T08:12:02Z; client check of 2026-12-26T08:12:02Z on host-b, pictures batch59check/FR-MeltDown2025a/view/; drop rl-MeltDown2025a-0803 (host host-d, provisional), KillZ = -500.000000; walks rl-MeltDown2025a-0814; bots PASS; volumes 0 dead; looked at: host-b sheet 08:12Z of exactly this pak 338eb45beb09 (md5 f49a7a533247): starts (luma 103/115), flag spawner 159, delivery point 142 all bright and readable, no black or checker surfaces, no missing meshes; brightness identical to the pak before the repair within 0.5 luma in all 10 shots (no darkening after the bake-free repair); about 15 percent of surface polygons on the brick stand-in, surfaces readable; drop: rl-MeltDown2025a-0803 (host-d) low points alive, volumes 183 dead=0; FLOOR-CHECK points nav867 (-1198,-7202,1533) and nav981 (-1000,-7400,1533) dropped at node z+100 in run md_x: both stand (Walking, centre z 1510, health 100, 100 frames); walk rl-MeltDown2025a-0814 died=0 of 2; KillZ -500",
@@ -3361,12 +3434,12 @@
   },
   "FR-Schwanstein": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T02:46:57Z",
+   "built_utc": "2026-12-26T08:50:23Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3379,7 +3452,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Schwanstein",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=1.00/0.29; build: FLOOR-CHECK FAIL fall=0 deep=3 high=0 of 2018 [nav:3]: NAV:nav1642(11951,-57,3323)deep1775 NAV:nav1657(12100,-57,3292)deep1721 NAV:nav1668(12300,-57,3251)deep1635 (start=10 obj=2 pickup=70 nav=1936) t; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Schwanstein",
    "status": "pending",
    "utcc_id": null
@@ -3666,7 +3739,7 @@
   },
   "FR-U-Party": {
    "author": "GSC",
-   "built_utc": "2026-12-26T08:34:13Z",
+   "built_utc": "2026-12-26T08:39:49Z",
    "checks": {
     "collision": null,
     "convert": "OK",
@@ -3684,7 +3757,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-U-Party",
-   "reason": "built; awaiting the client check",
+   "reason": "client killed for memory during the check, 3 times in a row (not a map verdict); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "FR-U-Party",
    "status": "pending",
    "utcc_id": null
