@@ -5,22 +5,41 @@ Inputs (all local, no network):
   README.md                      the catalog tables (source of truth)
   tools/cache/converted.json     snapshot of reconstructed maps + audit verdict
   tools/cache/releases.json      snapshot of released map paks per platform
-  tools/cache/utcc-sizes.json    UTCC pak sizes by UTCC id (from the node1 download manifest)
+  tools/cache/utcc-sizes.json    UTCC pak sizes by UTCC id (from the download manifest of the extraction host)
   tools/cache/preview-sources.json  where each preview came from (build_previews.py)
   tools/cache/previews.json      preview fetch index (written by fetch_previews.py)
   docs/previews/*.jpg            committed thumbnails
 
 Optional refresh of the snapshots (needs ssh / gh access, run by hand):
-  build_catalog.py --snapshot-nixtop     read-only ssh to nixtop
+  build_catalog.py --snapshot-converted  read-only ssh to the conversion host (SNAPSHOT_SSH in local/ut4-local.env)
   build_catalog.py --snapshot-releases   gh release view on ut4-hub/ut4-install
 """
-import glob, json, os, re, subprocess, sys, datetime, urllib.parse
+import glob, json, os, re, shlex, subprocess, sys, datetime, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
 CACHE = os.path.join(ROOT, "tools", "cache")
 SITE = os.path.join(ROOT, "docs")
-NIXTOP = "lucaspick@192.168.68.158"
+
+
+def local_settings(*need):
+    """real hosts/paths of the maintainers: KEY=VALUE lines of local/ut4-local.env (git-ignored; template local/ut4-local.env.example) or $UT_LOCAL_ENV; the
+    process environment wins.  Stops with a clear message when the file or a needed key is missing."""
+    import shlex
+    f = os.environ.get("UT_LOCAL_ENV") or os.path.join(ROOT, "local", "ut4-local.env")
+    env = {}
+    if os.path.isfile(f):
+        for line in open(f):
+            for t in shlex.split(line, comments=True):
+                if "=" in t:
+                    k, v = t.split("=", 1); env[k] = v
+    for k in list(env) + list(need):
+        if os.environ.get(k): env[k] = os.environ[k]
+    miss = [k for k in need if not env.get(k)]
+    if miss:
+        raise SystemExit("%s: %s not set; put %s in %s (copy local/ut4-local.env.example; it is not in git) or in the environment"
+                         % (os.path.basename(sys.argv[0]), ", ".join(miss), "it" if len(miss) == 1 else "them", f))
+    return env
 
 def safe_name(name):
     return re.sub(r"[^A-Za-z0-9._-]", "_", name)
@@ -39,12 +58,13 @@ def dump(path, obj):
         f.write("\n")
 
 # ---------------------------------------------------------------- snapshots
-def snapshot_nixtop():
+def snapshot_converted():
+    L = local_settings("SNAPSHOT_SSH", "SNAPSHOT_RECOVERED_DIR", "SNAPSHOT_RESULTS_TSV")
     def ssh(cmd):
-        return subprocess.run(["ssh", "-o", "ConnectTimeout=10", NIXTOP, cmd],
+        return subprocess.run(["ssh", "-o", "ConnectTimeout=10", L["SNAPSHOT_SSH"], cmd],
                               check=True, capture_output=True, text=True).stdout
-    dirs = [l.strip() for l in ssh("ls /mnt/vms/recovered").splitlines() if l.strip()]
-    tsv = ssh("cat /mnt/vms/work-mapport/batch_results.tsv").splitlines()
+    dirs = [l.strip() for l in ssh("ls " + shlex.quote(L["SNAPSHOT_RECOVERED_DIR"])).splitlines() if l.strip()]
+    tsv = ssh("cat " + shlex.quote(L["SNAPSHOT_RESULTS_TSV"])).splitlines()
     verdicts = {}
     for line in tsv[1:]:
         c = line.split("\t")
@@ -202,7 +222,7 @@ def scan_index():
     return out
 
 def main():
-    if "--snapshot-nixtop" in sys.argv: snapshot_nixtop()
+    if "--snapshot-converted" in sys.argv: snapshot_converted()
     if "--snapshot-releases" in sys.argv: snapshot_releases()
 
     maps = parse_readme()

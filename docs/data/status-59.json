@@ -57,7 +57,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-EyeofRa58",
-   "reason": "authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 273 primitives unbuilt on 5.9; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 273 primitives unbuilt on 5.9; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "CTF-EyeofRa58",
    "status": "cooked",
    "utcc_id": null
@@ -82,7 +82,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Face2-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/CTF-Face2-UT99_metal-4/view/v1/CTF-Face2-UT99_metal-4/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/CTF-Face2-UT99_metal-4/view/v1/CTF-Face2-UT99_metal-4/report.html",
    "source_name": "CTF-Face2-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
@@ -215,7 +215,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-8-Ball-v02",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-8-Ball-v02/view/v1/FR-8-Ball-v02/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-8-Ball-v02/view/v1/FR-8-Ball-v02/report.html",
    "source_name": "FR-8-Ball-v02",
    "status": "pending",
    "utcc_id": null
@@ -240,7 +240,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-AlphainSpain",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.53/0.14; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (4688,6756) (4206,7154); HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-AlphainSpain/view/v1/FR-AlphainSpain/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.53/0.14; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (4688,6756) (4206,7154); HOLD: objectives misplaced (blitz-bases fallback coordinates); set by operator on coordinator decision 2026-12-25; remove only after a bot-match capture on the rebuilt map; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-AlphainSpain/view/v1/FR-AlphainSpain/report.html",
    "source_name": "FR-AlphainSpain",
    "status": "pending",
    "utcc_id": null
@@ -321,7 +321,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Avast",
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-Avast",
    "status": "cooked",
    "utcc_id": null
@@ -423,7 +423,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Blackstone-UC",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOOR-CHECK FAIL fall=0 deep=2 high=0 of 4116 [nav:2]: NAV:nav1997(1786,-1938,838)deep1455 NAV:nav2030(1900,-1830,839)deep1456 (start=16 obj=2 pickup=98 nav=4000) tie=0 hole=0 nav: grid=200 found=7570 reachable=4839 swept=4000 safe_drop=1337 killz=-1300 50s; HOLD: PULL: floor missing at the stair corners (old stair rule); pawns dropped on the published Linux pak (md5 59622f895119) fall to their death at 3 of the 4 lost floors (0.5M+0.5M+0.1M sq uu; the 4th, 0.42M, is solid) (run c5d-black). Fixed in 9b0f43d; re-convert queued; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Blackstone-UC/view/v1/FR-Blackstone-UC/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOOR-CHECK FAIL fall=0 deep=2 high=0 of 4116 [nav:2]: NAV:nav1997(1786,-1938,838)deep1455 NAV:nav2030(1900,-1830,839)deep1456 (start=16 obj=2 pickup=98 nav=4000) tie=0 hole=0 nav: grid=200 found=7570 reachable=4839 swept=4000 safe_drop=1337 killz=-1300 50s; HOLD: PULL: floor missing at the stair corners (old stair rule); pawns dropped on the published Linux pak (md5 59622f895119) fall to their death at 3 of the 4 lost floors (0.5M+0.5M+0.1M sq uu; the 4th, 0.42M, is solid) (run c5d-black). Fixed in 9b0f43d; re-convert queued; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Blackstone-UC/view/v1/FR-Blackstone-UC/report.html",
    "source_name": "FR-Blackstone-UC",
    "status": "pending",
    "utcc_id": null
@@ -470,7 +470,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-BrokenStreet",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.28/0.08; build: HOLD: attackers die at spawn: the author kill volume covers the red spawn room and the team game volume that exempts it has no collision body in this build (rebake with volume bodies queued); set by operator 2026-12-25 (corrects the earlier floor-mesh wording); remove only after a client probe at the red ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.28/0.08; build: HOLD: attackers die at spawn: the author kill volume covers the red spawn room and the team game volume that exempts it has no collision body in this build (rebake with volume bodies queued); set by operator 2026-12-25 (corrects the earlier floor-mesh wording); remove only after a client probe at the red ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-BrokenStreet/view/v1/FR-BrokenStreet/report.html",
    "source_name": "FR-BrokenStreet",
    "status": "pending",
    "utcc_id": null
@@ -495,7 +495,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CWLv9d",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.03; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/18 navsys=True navdata=1 off: PlayerStart10(-1311,14260,-89) PlayerStart2(-4614,13867,401) PlayerStart3(-4904,13757,359) PlayerStart4(-3254,14422,354) PlayerStart5(-2746,14520,332) PlayerStart6(-3046,14510,332); ; navmesh incomplete (bots cannot path); audit HARD: unhandled actor class CWLFR_bridge30_Blueprint_C x1; unhandled actor class UTTeamDeco x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CWLv9d/view/v1/FR-CWLv9d/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.03; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/18 navsys=True navdata=1 off: PlayerStart10(-1311,14260,-89) PlayerStart2(-4614,13867,401) PlayerStart3(-4904,13757,359) PlayerStart4(-3254,14422,354) PlayerStart5(-2746,14520,332) PlayerStart6(-3046,14510,332); ; navmesh incomplete (bots cannot path); audit HARD: unhandled actor class CWLFR_bridge30_Blueprint_C x1; unhandled actor class UTTeamDeco x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-CWLv9d/view/v1/FR-CWLv9d/report.html",
    "source_name": "FR-CWLv9d",
    "status": "pending",
    "utcc_id": null
@@ -520,7 +520,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CYA",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.55/0.18; build: FLOORNODE-CHECK FAIL 1 of 228 author path nodes have no pawn floor: n699.JumpEnd(-3766,-5913,920); HOLEPATCH-CHECK FAIL 5 invisible HolePatch colliders in the map stand in for missing ground: (-3308,-6102) (-3537,-6093); audit HARD: unhandled actor class AuthorizedAccess_C x1; unhandled actor class BP_Generic_Button_InactiveIntermission_C x1; unhandled actor class BP_Generic_Button_sideswap_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x8; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_CYA_C x2; unhandled actor class BP_TeamDeco_Weapon_Shield_nocolor_C x1; unhandled actor class BP_TeamDoor_CtruNoWarmup_C ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CYA/view/v1/FR-CYA/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.55/0.18; build: FLOORNODE-CHECK FAIL 1 of 228 author path nodes have no pawn floor: n699.JumpEnd(-3766,-5913,920); HOLEPATCH-CHECK FAIL 5 invisible HolePatch colliders in the map stand in for missing ground: (-3308,-6102) (-3537,-6093); audit HARD: unhandled actor class AuthorizedAccess_C x1; unhandled actor class BP_Generic_Button_InactiveIntermission_C x1; unhandled actor class BP_Generic_Button_sideswap_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x8; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_CYA_C x2; unhandled actor class BP_TeamDeco_Weapon_Shield_nocolor_C x1; unhandled actor class BP_TeamDoor_CtruNoWarmup_C ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-CYA/view/v1/FR-CYA/report.html",
    "source_name": "FR-CYA",
    "status": "pending",
    "utcc_id": null
@@ -570,7 +570,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Canyon_MMT",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.98/0.57; build: FLOORNODE-CHECK FAIL 1 of 1454 author path nodes have no pawn floor: n616.JumpStart(-1488,6888,913); HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (12460,360) (-11498,-50); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.98/0.57; build: FLOORNODE-CHECK FAIL 1 of 1454 author path nodes have no pawn floor: n616.JumpStart(-1488,6888,913); HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (12460,360) (-11498,-50); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Canyon_MMT/view/v1/FR-Canyon_MMT/report.html",
    "source_name": "FR-Canyon_MMT",
    "status": "pending",
    "utcc_id": null
@@ -649,7 +649,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CaveAssault",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.24; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.24; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
    "source_name": "FR-CaveAssault",
    "status": "pending",
    "utcc_id": null
@@ -728,7 +728,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Cheops",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Cheops/view/v1/FR-Cheops/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Cheops/view/v1/FR-Cheops/report.html",
    "source_name": "FR-Cheops",
    "status": "pending",
    "utcc_id": null
@@ -755,7 +755,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Cheops-v01",
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; bot match: OK captures=1 (kills=14 path=83/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); bots cannot path until nav-last; bot match: OK captures=1 (kills=14 path=83/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Cheops-v01",
    "status": "cooked",
    "utcc_id": null
@@ -780,7 +780,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Chill_V2",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: audit HARD: unhandled actor class BP_Bell_C x1; unhandled actor class BP_RoschachMask_C x1; unhandled actor class BP_SiegeBridge_C x11; unhandled actor class BP_SiegeTower_C x1; unhandled actor class ElevatorDoor_C x1; unhandled actor class EyeballHat_C x1; unhandled actor class GreekHelmet_C x1; unhandled actor class PropellerHat_C x1; unhandled actor class Roblox_Head_C x1; unhandled actor class TinFoil_Hat; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Chill_V2/view/v1/FR-Chill_V2/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.00; build: audit HARD: unhandled actor class BP_Bell_C x1; unhandled actor class BP_RoschachMask_C x1; unhandled actor class BP_SiegeBridge_C x11; unhandled actor class BP_SiegeTower_C x1; unhandled actor class ElevatorDoor_C x1; unhandled actor class EyeballHat_C x1; unhandled actor class GreekHelmet_C x1; unhandled actor class PropellerHat_C x1; unhandled actor class Roblox_Head_C x1; unhandled actor class TinFoil_Hat; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Chill_V2/view/v1/FR-Chill_V2/report.html",
    "source_name": "FR-Chill_V2",
    "status": "pending",
    "utcc_id": null
@@ -805,7 +805,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-ChocolateFactory",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.07; build: audit HARD: unhandled actor class BP_ConveyorBelt_C x1; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x3; unhandled actor class SmorsHat_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-ChocolateFactory/view/v1/FR-ChocolateFactory/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.07; build: audit HARD: unhandled actor class BP_ConveyorBelt_C x1; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x3; unhandled actor class SmorsHat_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-ChocolateFactory/view/v1/FR-ChocolateFactory/report.html",
    "source_name": "FR-ChocolateFactory",
    "status": "pending",
    "utcc_id": null
@@ -830,7 +830,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Chopse",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_ChopseCage_C x1; unhandled actor class BP_Generic_Button_destroy_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x10; unhandled actor class SM_Cave_WarSpoils_Axe_light_C x7; unhandled actor class SM_UT4_Logo_U_move_C x1; unhandled actor class activationC_C x6; unhandled actor class activationCred_C x2; HOLD: PULL: dead blocking volume at a deadly edge: from the deck over the attackers start (author path node (1485,-25965,1110) 178 uu away) a pawn walks through BlockingVolume26 (x 800..2500, y -26550..-26250) and falls to its death (run vol-cho, published pak, 48 of 48 volumes dead, 2026-12-25); remove o; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Chopse/view/v1/FR-Chopse/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_ChopseCage_C x1; unhandled actor class BP_Generic_Button_destroy_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x10; unhandled actor class SM_Cave_WarSpoils_Axe_light_C x7; unhandled actor class SM_UT4_Logo_U_move_C x1; unhandled actor class activationC_C x6; unhandled actor class activationCred_C x2; HOLD: PULL: dead blocking volume at a deadly edge: from the deck over the attackers start (author path node (1485,-25965,1110) 178 uu away) a pawn walks through BlockingVolume26 (x 800..2500, y -26550..-26250) and falls to its death (run vol-cho, published pak, 48 of 48 volumes dead, 2026-12-25); remove o; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Chopse/view/v1/FR-Chopse/report.html",
    "source_name": "FR-Chopse",
    "status": "pending",
    "utcc_id": null
@@ -857,7 +857,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-ChurchAttackA3",
-   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock materials without usage flags replaced by map-local flagged copies; three lift/spline meshes rebuilt with normals; stock Infiltrator statue material does not compile on 5.9 (5.9.1); bot match: OK route=yes (kills=18 path=63/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "known client gap: editor plugin material; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_City_Statue_Master ; reviewed: one dim shot at the blue start (mean luma 15.5, 3% near-black) accepted; stock materials without usage flags replaced by map-local flagged copies; three lift/spline meshes rebuilt with normals; stock Infiltrator statue material does not compile on 5.9 (5.9.1); bot match: OK route=yes (kills=18 path=63/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-ChurchAttackA3",
    "status": "cooked",
    "utcc_id": null
@@ -907,7 +907,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Cliffhanger",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.67/0.13; build: audit HARD: unhandled actor class BP_Generic_Button_3xvolume_C x2; unhandled actor class BP_TeamDeco_SpawnShield_green_C x5; unhandled actor class BP_TeamDeco_SpawnShield_yellow_C x3; unhandled actor class BP_TeamDeco_Weapon_Shield-custom_C x2; unhandled actor class JumpPad1color_C x6; unhandled actor class JumpPad1color_spot_C x2; unhandled actor class SkeletalMeshActor x1; unhandled actor class character_sp; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Cliffhanger/view/v1/FR-Cliffhanger/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.67/0.13; build: audit HARD: unhandled actor class BP_Generic_Button_3xvolume_C x2; unhandled actor class BP_TeamDeco_SpawnShield_green_C x5; unhandled actor class BP_TeamDeco_SpawnShield_yellow_C x3; unhandled actor class BP_TeamDeco_Weapon_Shield-custom_C x2; unhandled actor class JumpPad1color_C x6; unhandled actor class JumpPad1color_spot_C x2; unhandled actor class SkeletalMeshActor x1; unhandled actor class character_sp; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Cliffhanger/view/v1/FR-Cliffhanger/report.html",
    "source_name": "FR-Cliffhanger",
    "status": "pending",
    "utcc_id": null
@@ -932,7 +932,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Coastal",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Coastal/view/v1/FR-Coastal/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Coastal/view/v1/FR-Coastal/report.html",
    "source_name": "FR-Coastal",
    "status": "pending",
    "utcc_id": null
@@ -957,7 +957,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Crescendo",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: HOLD: WAIT: repeat of the two walks that killed players in the pulled pak is missing: (-728,1335,960) walking +X, and at BlockingVolume31_26; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Crescendo/view/v1/FR-Crescendo/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: HOLD: WAIT: repeat of the two walks that killed players in the pulled pak is missing: (-728,1335,960) walking +X, and at BlockingVolume31_26; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Crescendo/view/v1/FR-Crescendo/report.html",
    "source_name": "FR-Crescendo",
    "status": "pending",
    "utcc_id": null
@@ -1009,7 +1009,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Decimatus-Beta005W",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.40/0.11; build: default material used in game for: M_VentGen_Emissive ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Decimatus-Beta005W/view/v1/FR-Decimatus-Beta005W/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.40/0.11; build: default material used in game for: M_VentGen_Emissive ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Decimatus-Beta005W/view/v1/FR-Decimatus-Beta005W/report.html",
    "source_name": "FR-Decimatus-Beta005W",
    "status": "pending",
    "utcc_id": null
@@ -1034,7 +1034,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Diesel",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Diesel/view/v1/FR-Diesel/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: HOLD: WAIT (not a pull; the published version stays up): fast repair of kill height and volume bodies queued 2026-12-25; remove after its client check and the drop at the lowest nodes; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Diesel/view/v1/FR-Diesel/report.html",
    "source_name": "FR-Diesel",
    "status": "pending",
    "utcc_id": null
@@ -1115,7 +1115,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-District-v5",
-   "reason": "extra objective actors from a converter fallback (game uses the real pair); re-converted 2026-12-25: material overrides restored, nav rebuilt last; bot match: OK route=yes (kills=5 path=121/138 overlaps=30); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "extra objective actors from a converter fallback (game uses the real pair); re-converted 2026-12-25: material overrides restored, nav rebuilt last; bot match: OK route=yes (kills=5 path=121/138 overlaps=30); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-District-v5",
    "status": "cooked",
    "utcc_id": null
@@ -1140,7 +1140,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-DormantCoast",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.26; build: FLOORNODE-CHECK FAIL 58 of 278 author path nodes have no pawn floor: n1259.JumpStart(2628,3460,1580) n1260.JumpStart(-6939,5247,293) n1264.JumpStart(6630,2304,1714); HOLEPATCH-CHECK FAIL 40 invisible HolePatch colliders in the map stand in for missing ground: (-6162,-5094) (-909,6687); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-DormantCoast/view/v1/FR-DormantCoast/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.26; build: FLOORNODE-CHECK FAIL 58 of 278 author path nodes have no pawn floor: n1259.JumpStart(2628,3460,1580) n1260.JumpStart(-6939,5247,293) n1264.JumpStart(6630,2304,1714); HOLEPATCH-CHECK FAIL 40 invisible HolePatch colliders in the map stand in for missing ground: (-6162,-5094) (-909,6687); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-DormantCoast/view/v1/FR-DormantCoast/report.html",
    "source_name": "FR-DormantCoast",
    "status": "pending",
    "utcc_id": null
@@ -1192,7 +1192,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Downtown-v01",
-   "reason": "released: client check PASS 2026-12-25T22:53:58Z; drop rp-Downtownv01-2318, KillZ = -1000.000000; walks wk-Downtownv01-2337; bots PASS; volumes 0 dead; looked at: client pictures of this pak looked at (22:53Z): no missing meshes, no black or checker surfaces, sky and lighting fine, not dark; no build finding in claims/buildwarn; drops at lowest nodes alive, KillZ -1000, walks of the old death places alive on node2 (wk-Downtownv01-2337)",
+   "reason": "released: client check PASS 2026-12-25T22:53:58Z; drop rp-Downtownv01-2318, KillZ = -1000.000000; walks wk-Downtownv01-2337; bots PASS; volumes 0 dead; looked at: client pictures of this pak looked at (22:53Z): no missing meshes, no black or checker surfaces, sky and lighting fine, not dark; no build finding in claims/buildwarn; drops at lowest nodes alive, KillZ -1000, walks of the old death places alive on host-b (wk-Downtownv01-2337)",
    "source_name": "FR-Downtown-v01",
    "status": "cooked",
    "utcc_id": null
@@ -1219,7 +1219,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Downtown-v02",
-   "reason": "bot match: OK route=yes (kills=4 path=117/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: OK route=yes (kills=4 path=117/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Downtown-v02",
    "status": "cooked",
    "utcc_id": null
@@ -1244,7 +1244,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Emberstorm",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (-2619,-19458) (2268,-10926); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Emberstorm/view/v1/FR-Emberstorm/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (-2619,-19458) (2268,-10926); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Emberstorm/view/v1/FR-Emberstorm/report.html",
    "source_name": "FR-Emberstorm",
    "status": "pending",
    "utcc_id": null
@@ -1269,7 +1269,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-EternalCave-V5",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.05; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-EternalCave-V5/view/v1/FR-EternalCave-V5/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.05; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-EternalCave-V5/view/v1/FR-EternalCave-V5/report.html",
    "source_name": "FR-EternalCave-V5",
    "status": "pending",
    "utcc_id": null
@@ -1296,7 +1296,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-FFwip7",
-   "reason": "floor findings accepted: 4 hole patches from the earlier build; kept until the collision/landscape-fix rebuild (time-limited acceptance by coordinator 2026-12-25; delete this file when  (HOLEPATCH 4); bot match: OK route=yes (kills=1 path=106/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "floor findings accepted: 4 hole patches from the earlier build; kept until the collision/landscape-fix rebuild (time-limited acceptance by coordinator 2026-12-25; delete this file when  (HOLEPATCH 4); bot match: OK route=yes (kills=1 path=106/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-FFwip7",
    "status": "cooked",
    "utcc_id": null
@@ -1348,7 +1348,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Fallen-v13",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 5 of 413 author path nodes have no pawn floor: n396.JumpStart(1998,2106,459) n408.JumpEnd(678,3078,459) n502.JumpStart(2079,1881,459); HOLEPATCH-CHECK FAIL 8 invisible HolePatch colliders in the map stand in for missing ground: (-3834,15453) (-102,6300); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v13/view/v1/FR-Fallen-v13/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 5 of 413 author path nodes have no pawn floor: n396.JumpStart(1998,2106,459) n408.JumpEnd(678,3078,459) n502.JumpStart(2079,1881,459); HOLEPATCH-CHECK FAIL 8 invisible HolePatch colliders in the map stand in for missing ground: (-3834,15453) (-102,6300); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v13/view/v1/FR-Fallen-v13/report.html",
    "source_name": "FR-Fallen-v13",
    "status": "pending",
    "utcc_id": null
@@ -1373,7 +1373,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Fallen-v14",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 4 of 461 author path nodes have no pawn floor: n496.JumpStart(1998,2106,459) n628.JumpStart(2079,1881,459) n686.JumpEnd(3609,3370,459); HOLEPATCH-CHECK FAIL 6 invisible HolePatch colliders in the map stand in for missing ground: (-3834,15453) (1998,2106); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v14/view/v1/FR-Fallen-v14/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 4 of 461 author path nodes have no pawn floor: n496.JumpStart(1998,2106,459) n628.JumpStart(2079,1881,459) n686.JumpEnd(3609,3370,459); HOLEPATCH-CHECK FAIL 6 invisible HolePatch colliders in the map stand in for missing ground: (-3834,15453) (1998,2106); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Fallen-v14/view/v1/FR-Fallen-v14/report.html",
    "source_name": "FR-Fallen-v14",
    "status": "pending",
    "utcc_id": null
@@ -1400,7 +1400,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Farage",
-   "reason": "bot match: OK route=yes (kills=14 path=75/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "bot match: OK route=yes (kills=14 path=75/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-Farage",
    "status": "cooked",
    "utcc_id": null
@@ -1448,7 +1448,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Forever-Beta003",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: PULL: KILLZ above walkable floor: shipped 130, source -500; 49 of 1176 nodes die standing, pools at z -25 too (author path nodes against the shipped value, data only, 2026-12-25T19:34:15Z); remove only after a rebuild whose KillZ is below every author path node; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Forever-Beta003/view/v1/FR-Forever-Beta003/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: PULL: KILLZ above walkable floor: shipped 130, source -500; 49 of 1176 nodes die standing, pools at z -25 too (author path nodes against the shipped value, data only, 2026-12-25T19:34:15Z); remove only after a rebuild whose KillZ is below every author path node; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Forever-Beta003/view/v1/FR-Forever-Beta003/report.html",
    "source_name": "FR-Forever-Beta003",
    "status": "pending",
    "utcc_id": null
@@ -1487,7 +1487,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Fort5",
-   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): MiddleTerrain ; authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 1091 primitives unbuilt on 5.9; bot match: OK captures=2 (kills=13 path=94/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-02",
+   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): MiddleTerrain ; authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 1091 primitives unbuilt on 5.9; bot match: OK captures=2 (kills=13 path=94/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-b",
    "source_name": "FR-Fort5",
    "status": "cooked",
    "utcc_id": null
@@ -1514,7 +1514,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Fortress-V5",
-   "reason": "known client gap: editor plugin material; bot match: FAIL flag never picked up (kills=0 path=124/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "known client gap: editor plugin material; bot match: FAIL flag never picked up (kills=0 path=124/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Fortress-V5",
    "status": "cooked",
    "utcc_id": null
@@ -1539,7 +1539,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Foundry-WIP6",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLEPATCH-CHECK FAIL 1 invisible HolePatch colliders in the map stand in for missing ground: (-3654,-7686); audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Foundry-WIP6/view/v1/FR-Foundry-WIP6/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLEPATCH-CHECK FAIL 1 invisible HolePatch colliders in the map stand in for missing ground: (-3654,-7686); audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Foundry-WIP6/view/v1/FR-Foundry-WIP6/report.html",
    "source_name": "FR-Foundry-WIP6",
    "status": "pending",
    "utcc_id": null
@@ -1564,7 +1564,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-FudgeFactory",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.04; build: audit HARD: unhandled actor class BP_ConveyorVolume_C x4; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x2; unhandled actor class TheSmor_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-FudgeFactory/view/v1/FR-FudgeFactory/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.04; build: audit HARD: unhandled actor class BP_ConveyorVolume_C x4; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x2; unhandled actor class TheSmor_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-FudgeFactory/view/v1/FR-FudgeFactory/report.html",
    "source_name": "FR-FudgeFactory",
    "status": "pending",
    "utcc_id": null
@@ -1589,7 +1589,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Garden",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.61/0.22; build: FLOORNODE-CHECK FAIL 11 of 661 author path nodes have no pawn floor: n1642.JumpEnd(16938,-16248,273) n1645.JumpEnd(7409,-12150,390) n1863.JumpEnd(26842,-11848,1390); HOLEPATCH-CHECK FAIL 38 invisible HolePatch colliders in the map stand in for missing ground: (16938,-16248) (7409,-12150); audit HARD: unhandled actor class BP_CandleHolder_C x36; unhandled actor class ScreenshotController_C x1; unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Garden/view/v1/FR-Garden/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.61/0.22; build: FLOORNODE-CHECK FAIL 11 of 661 author path nodes have no pawn floor: n1642.JumpEnd(16938,-16248,273) n1645.JumpEnd(7409,-12150,390) n1863.JumpEnd(26842,-11848,1390); HOLEPATCH-CHECK FAIL 38 invisible HolePatch colliders in the map stand in for missing ground: (16938,-16248) (7409,-12150); audit HARD: unhandled actor class BP_CandleHolder_C x36; unhandled actor class ScreenshotController_C x1; unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Garden/view/v1/FR-Garden/report.html",
    "source_name": "FR-Garden",
    "status": "pending",
    "utcc_id": null
@@ -1614,7 +1614,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Gardens01",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.34; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (1465,-5368); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Gardens01/view/v1/FR-Gardens01/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.34; build: HOLEPATCH-CHECK FAIL 4 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (1465,-5368); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Gardens01/view/v1/FR-Gardens01/report.html",
    "source_name": "FR-Gardens01",
    "status": "pending",
    "utcc_id": null
@@ -1639,7 +1639,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Gardens02",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.43; build: HOLEPATCH-CHECK FAIL 3 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (4914,-762); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens02/view/v1/FR-Gardens02/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.43; build: HOLEPATCH-CHECK FAIL 3 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (4914,-762); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens02/view/v1/FR-Gardens02/report.html",
    "source_name": "FR-Gardens02",
    "status": "pending",
    "utcc_id": null
@@ -1664,7 +1664,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Gardens03",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.43; build: HOLEPATCH-CHECK FAIL 3 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (407,-2520); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens03/view/v1/FR-Gardens03/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.43; build: HOLEPATCH-CHECK FAIL 3 invisible HolePatch colliders in the map stand in for missing ground: (4776,-168) (407,-2520); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Gardens03/view/v1/FR-Gardens03/report.html",
    "source_name": "FR-Gardens03",
    "status": "pending",
    "utcc_id": null
@@ -1691,7 +1691,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Grim",
-   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_TubaWater ; bot match: OK route=yes (kills=4 path=119/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "known client gap: editor plugin material; stock material(s) that do not compile on 5.9 draw as the default material (5.9.1): M_TubaWater ; bot match: OK route=yes (kills=4 path=119/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Grim",
    "status": "cooked",
    "utcc_id": null
@@ -1718,7 +1718,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-H21-Alpha0007W",
-   "reason": "bot match: OK captures=1 (kills=17 path=57/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: OK captures=1 (kills=17 path=57/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-H21-Alpha0007W",
    "status": "cooked",
    "utcc_id": null
@@ -1792,7 +1792,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-HighRoad-UC",
-   "reason": "bot match: OK route=yes (kills=4 path=118/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: OK route=yes (kills=4 path=118/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-HighRoad-UC",
    "status": "cooked",
    "utcc_id": null
@@ -1817,7 +1817,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Hill",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.36/0.12; build: FLOORNODE-CHECK FAIL 2 of 267 author path nodes have no pawn floor: n232.JumpEnd(7566,33048,3845) n486.JumpStart(9450,32652,3845); HOLEPATCH-CHECK FAIL 23 invisible HolePatch colliders in the map stand in for missing ground: (10483,38120) (16391,35982); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Hill/view/v1/FR-Hill/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.36/0.12; build: FLOORNODE-CHECK FAIL 2 of 267 author path nodes have no pawn floor: n232.JumpEnd(7566,33048,3845) n486.JumpStart(9450,32652,3845); HOLEPATCH-CHECK FAIL 23 invisible HolePatch colliders in the map stand in for missing ground: (10483,38120) (16391,35982); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Hill/view/v1/FR-Hill/report.html",
    "source_name": "FR-Hill",
    "status": "pending",
    "utcc_id": null
@@ -1842,7 +1842,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Honeycomb",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.26/0.05; build: audit HARD: unhandled actor class BP_Generic_Button_InactiveIntermission_C x2; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_HC_C x1; unhandled actor class BloodsplatText_SM_bp_C x1; unhandled actor class CoreBlocker_SM_bp_C x1; unhandled actor class DeliveryColumnSM_bp_C x1; unhandled actor class Health_Medium_honey_C x2; unhandled actor class Health_Small_honey_C x16; unhandled actor class Health_; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Honeycomb/view/v1/FR-Honeycomb/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.26/0.05; build: audit HARD: unhandled actor class BP_Generic_Button_InactiveIntermission_C x2; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_HC_C x1; unhandled actor class BloodsplatText_SM_bp_C x1; unhandled actor class CoreBlocker_SM_bp_C x1; unhandled actor class DeliveryColumnSM_bp_C x1; unhandled actor class Health_Medium_honey_C x2; unhandled actor class Health_Small_honey_C x16; unhandled actor class Health_; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Honeycomb/view/v1/FR-Honeycomb/report.html",
    "source_name": "FR-Honeycomb",
    "status": "pending",
    "utcc_id": null
@@ -1867,7 +1867,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-HornWood04",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.04; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (1404,-12402) (-2056,-13752); audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-HornWood04/view/v1/FR-HornWood04/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.04; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (1404,-12402) (-2056,-13752); audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-HornWood04/view/v1/FR-HornWood04/report.html",
    "source_name": "FR-HornWood04",
    "status": "pending",
    "utcc_id": null
@@ -1892,7 +1892,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-HornWood05",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-HornWood05/view/v1/FR-HornWood05/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-HornWood05/view/v1/FR-HornWood05/report.html",
    "source_name": "FR-HornWood05",
    "status": "pending",
    "utcc_id": null
@@ -1917,7 +1917,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Horus_WIP03",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: FLOORNODE-CHECK FAIL 1 of 210 author path nodes have no pawn floor: n2.JumpEnd(783,-10296,860); PREP-CHECK FAIL zero_normal_meshes=3 Horus_Pillar(100%) Pyramid(100%) Wall(100%); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Horus_WIP03/view/v1/FR-Horus_WIP03/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: FLOORNODE-CHECK FAIL 1 of 210 author path nodes have no pawn floor: n2.JumpEnd(783,-10296,860); PREP-CHECK FAIL zero_normal_meshes=3 Horus_Pillar(100%) Pyramid(100%) Wall(100%); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Horus_WIP03/view/v1/FR-Horus_WIP03/report.html",
    "source_name": "FR-Horus_WIP03",
    "status": "pending",
    "utcc_id": null
@@ -1942,7 +1942,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Hydrodam",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.06/0.02; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Hydrodam/view/v1/FR-Hydrodam/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.06/0.02; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Hydrodam/view/v1/FR-Hydrodam/report.html",
    "source_name": "FR-Hydrodam",
    "status": "pending",
    "utcc_id": null
@@ -1994,7 +1994,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Kargo-V2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.62/0.29; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (-40,-2979) (1305,-28588); audit HARD: unhandled actor class UBDynamicAmbientSound_C x7; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Kargo-V2/view/v1/FR-Kargo-V2/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.62/0.29; build: HOLEPATCH-CHECK FAIL 10 invisible HolePatch colliders in the map stand in for missing ground: (-40,-2979) (1305,-28588); audit HARD: unhandled actor class UBDynamicAmbientSound_C x7; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Kargo-V2/view/v1/FR-Kargo-V2/report.html",
    "source_name": "FR-Kargo-V2",
    "status": "pending",
    "utcc_id": null
@@ -2040,7 +2040,7 @@
    "origin": "mapsrc",
    "platforms": {},
    "public_name": "FR-LavaGiant",
-   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-LavaGiant/view/v1/FR-LavaGiant/report.html",
+   "reason": "client check: ut4view PASS, missing=1, unbuilt=0, dark max/mean=0.00/0.00; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-LavaGiant/view/v1/FR-LavaGiant/report.html",
    "source_name": "FR-LavaGiant",
    "status": "failed",
    "utcc_id": null
@@ -2065,7 +2065,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Library",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.29/0.09; build: audit HARD: unhandled actor class HeatMapDeployer_C x1; unhandled actor class HeatMapLoader_C x1; unhandled actor class HeatMapVisualizer_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Library/view/v1/FR-Library/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.29/0.09; build: audit HARD: unhandled actor class HeatMapDeployer_C x1; unhandled actor class HeatMapLoader_C x1; unhandled actor class HeatMapVisualizer_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Library/view/v1/FR-Library/report.html",
    "source_name": "FR-Library",
    "status": "pending",
    "utcc_id": null
@@ -2090,7 +2090,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Lifted01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class BP_RallyPointLifted_C x7; unhandled actor class BP_RobotArm02_C x1; unhandled actor class BP_TeamDeco_Sign_C x11; unhandled actor class BP_TreeDynamicEffect_C x6; unhandled actor class BP_auger_C x1; unhandled actor class ExplodingBarrel_C x22; unhandled actor class Generic_Lift_2way_C x1; unhandled actor class MontageTrigger_C x1; unhandled actor class RailTracksSplineMesh_C; default material used in game for: OrangeRubberCable ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Lifted01/view/v1/FR-Lifted01/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class BP_RallyPointLifted_C x7; unhandled actor class BP_RobotArm02_C x1; unhandled actor class BP_TeamDeco_Sign_C x11; unhandled actor class BP_TreeDynamicEffect_C x6; unhandled actor class BP_auger_C x1; unhandled actor class ExplodingBarrel_C x22; unhandled actor class Generic_Lift_2way_C x1; unhandled actor class MontageTrigger_C x1; unhandled actor class RailTracksSplineMesh_C; default material used in game for: OrangeRubberCable ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Lifted01/view/v1/FR-Lifted01/report.html",
    "source_name": "FR-Lifted01",
    "status": "pending",
    "utcc_id": null
@@ -2154,7 +2154,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-LostMemories",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.21/0.07; build: audit HARD: unhandled actor class GBG_StumpJump_C x2; default material used in game for: carpet_surface ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-LostMemories/view/v1/FR-LostMemories/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.21/0.07; build: audit HARD: unhandled actor class GBG_StumpJump_C x2; default material used in game for: carpet_surface ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-LostMemories/view/v1/FR-LostMemories/report.html",
    "source_name": "FR-LostMemories",
    "status": "pending",
    "utcc_id": null
@@ -2179,7 +2179,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-LostTree_Test",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.28; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-LostTree_Test/view/v1/FR-LostTree_Test/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.28; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-LostTree_Test/view/v1/FR-LostTree_Test/report.html",
    "source_name": "FR-LostTree_Test",
    "status": "pending",
    "utcc_id": null
@@ -2230,7 +2230,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Mall",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.89/0.29; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Mall/view/v1/FR-Mall/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.89/0.29; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Mall/view/v1/FR-Mall/report.html",
    "source_name": "FR-Mall",
    "status": "pending",
    "utcc_id": null
@@ -2280,7 +2280,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Megapheus-v01",
-   "reason": "bot match: FAIL attackers never leave their start (repeated) (kills=0 path=69/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: FAIL attackers never leave their start (repeated) (kills=0 path=69/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Megapheus-v01",
    "status": "cooked",
    "utcc_id": null
@@ -2340,7 +2340,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-MeltDown_wip2",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.00; build: FLOORNODE-CHECK FAIL 2 of 384 author path nodes have no pawn floor: n224.JumpEnd(2074,9806,688) n272.JumpStart(-468,9608,15); audit HARD: unhandled actor class SM_WR_Slope_508_Blueprint_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-MeltDown_wip2/view/v1/FR-MeltDown_wip2/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.00; build: FLOORNODE-CHECK FAIL 2 of 384 author path nodes have no pawn floor: n224.JumpEnd(2074,9806,688) n272.JumpStart(-468,9608,15); audit HARD: unhandled actor class SM_WR_Slope_508_Blueprint_C x1; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-MeltDown_wip2/view/v1/FR-MeltDown_wip2/report.html",
    "source_name": "FR-MeltDown_wip2",
    "status": "pending",
    "utcc_id": null
@@ -2365,7 +2365,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-MeltDownpdv2019mai24",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 4 of 402 author path nodes have no pawn floor: n192.JumpStart(1950,12936,1080) n247.JumpStart(5976,7956,1360) n33.JumpEnd(2034,-828,1750); HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-MeltDownpdv2019mai24/view/v1/FR-MeltDownpdv2019mai24/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 4 of 402 author path nodes have no pawn floor: n192.JumpStart(1950,12936,1080) n247.JumpStart(5976,7956,1360) n33.JumpEnd(2034,-828,1750); HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-MeltDownpdv2019mai24/view/v1/FR-MeltDownpdv2019mai24/report.html",
    "source_name": "FR-MeltDownpdv2019mai24",
    "status": "pending",
    "utcc_id": null
@@ -2390,7 +2390,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-MeltNite",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 1 of 383 author path nodes have no pawn floor: n3247.JumpStart(-468,9608,15); HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-MeltNite/view/v1/FR-MeltNite/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 1 of 383 author path nodes have no pawn floor: n3247.JumpStart(-468,9608,15); HOLD: Lightmass bake hangs (scene never arrives, editor main thread spins); MeltDown family; stopped by coordinator 2026-12-25, root cause pending; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-MeltNite/view/v1/FR-MeltNite/report.html",
    "source_name": "FR-MeltNite",
    "status": "pending",
    "utcc_id": null
@@ -2415,7 +2415,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Meltup",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: built on nixtop with the old objective, KillZ and landscape legs: its nav check looked for the flag bases at (0,9500,1500) and (0,-8400,512), the source has them at (-1000,18250,1500) and (0,-5000,1300); re-convert with the current legs, then check + bot match (2026-12-25); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Meltup/view/v1/FR-Meltup/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: built on host-d with the old objective, KillZ and landscape legs: its nav check looked for the flag bases at (0,9500,1500) and (0,-8400,512), the source has them at (-1000,18250,1500) and (0,-5000,1300); re-convert with the current legs, then check + bot match (2026-12-25); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Meltup/view/v1/FR-Meltup/report.html",
    "source_name": "FR-Meltup",
    "status": "pending",
    "utcc_id": null
@@ -2492,7 +2492,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Morbias",
-   "reason": "known client gap: editor plugin material; bot match: NOTJUDGED client-oom at game second 200 of 240; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "known client gap: editor plugin material; bot match: NOTJUDGED client-oom at game second 200 of 240; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Morbias",
    "status": "cooked",
    "utcc_id": null
@@ -2515,7 +2515,7 @@
    "origin": "mapsrc",
    "platforms": {},
    "public_name": "FR-Morbias_Gothic",
-   "reason": "client check: ut4view PASS, missing=25, unbuilt=0, dark max/mean=0.07/0.03; build: audit HARD: unhandled actor class MatineeActor x3; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Morbias_Gothic/view/v1/FR-Morbias_Gothic/report.html",
+   "reason": "client check: ut4view PASS, missing=25, unbuilt=0, dark max/mean=0.07/0.03; build: audit HARD: unhandled actor class MatineeActor x3; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Morbias_Gothic/view/v1/FR-Morbias_Gothic/report.html",
    "source_name": "FR-Morbias_Gothic",
    "status": "failed",
    "utcc_id": null
@@ -2542,7 +2542,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Morphine-Beta006",
-   "reason": "bot match: OK route=yes (kills=18 path=78/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: OK route=yes (kills=18 path=78/138); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-Morphine-Beta006",
    "status": "cooked",
    "utcc_id": null
@@ -2569,7 +2569,7 @@
     "win": "published (not client-tested)"
    },
    "public_name": "FR-NecrisLohBeta",
-   "reason": "bot match: OK route=yes (kills=9 path=36/54, client killed before the end); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on picknode-03",
+   "reason": "bot match: OK route=yes (kills=9 path=36/54, client killed before the end); checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "FR-NecrisLohBeta",
    "status": "cooked",
    "utcc_id": null
@@ -2594,7 +2594,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBetaoptimized",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.39; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-NecrisLohBetaoptimized/view/v1/FR-NecrisLohBetaoptimized/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.91/0.39; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-NecrisLohBetaoptimized/view/v1/FR-NecrisLohBetaoptimized/report.html",
    "source_name": "FR-NecrisLohBetaoptimized",
    "status": "pending",
    "utcc_id": null
@@ -2619,7 +2619,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nemphis-V5",
-   "reason": "client killed for memory during the check, 3 times in a row (not a map verdict); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-03:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Nemphis-V5/view.log",
+   "reason": "client killed for memory during the check, 3 times in a row (not a map verdict); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a:/mnt/nvme/ut4/mapport/batch59check-n3/FR-Nemphis-V5/view.log",
    "source_name": "FR-Nemphis-V5",
    "status": "pending",
    "utcc_id": null
@@ -2725,7 +2725,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nova_WIP2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 11 of 228 author path nodes have no pawn floor: n714.JumpEnd(1552,-8622,1100) n798.JumpStart(-543,-10749,1060) n798.JumpEnd(-828,-10436,1260); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Nova_WIP2/view/v1/FR-Nova_WIP2/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 11 of 228 author path nodes have no pawn floor: n714.JumpEnd(1552,-8622,1100) n798.JumpStart(-543,-10749,1060) n798.JumpEnd(-828,-10436,1260); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Nova_WIP2/view/v1/FR-Nova_WIP2/report.html",
    "source_name": "FR-Nova_WIP2",
    "status": "pending",
    "utcc_id": null
@@ -2750,7 +2750,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Oudegracht",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.37/0.15; build: audit HARD: unhandled actor class Actor x2; unhandled actor class BP_SharkArea_C x6; default material used in game for: M_Tut_Environment_Wall_C ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Oudegracht/view/v1/FR-Oudegracht/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.37/0.15; build: audit HARD: unhandled actor class Actor x2; unhandled actor class BP_SharkArea_C x6; default material used in game for: M_Tut_Environment_Wall_C ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Oudegracht/view/v1/FR-Oudegracht/report.html",
    "source_name": "FR-Oudegracht",
    "status": "pending",
    "utcc_id": null
@@ -2852,7 +2852,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Poundhouse01",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.08/0.04; build: audit HARD: unhandled actor class BP_RallyPointPH_C x8; unhandled actor class MontageTrigger_C x1; unhandled actor class WindyLightBP_C x12; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Poundhouse01/view/v1/FR-Poundhouse01/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.08/0.04; build: audit HARD: unhandled actor class BP_RallyPointPH_C x8; unhandled actor class MontageTrigger_C x1; unhandled actor class WindyLightBP_C x12; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Poundhouse01/view/v1/FR-Poundhouse01/report.html",
    "source_name": "FR-Poundhouse01",
    "status": "pending",
    "utcc_id": null
@@ -2958,7 +2958,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RicSim_Bathroom-v01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 10 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3849.JumpEnd(8212,-680,1000); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-RicSim_Bathroom-v01/view/v1/FR-RicSim_Bathroom-v01/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 10 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3849.JumpEnd(8212,-680,1000); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-RicSim_Bathroom-v01/view/v1/FR-RicSim_Bathroom-v01/report.html",
    "source_name": "FR-RicSim_Bathroom-v01",
    "status": "pending",
    "utcc_id": null
@@ -2983,7 +2983,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RiverCity",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: first build: drop, look and bot match missing; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-RiverCity/view/v1/FR-RiverCity/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: first build: drop, look and bot match missing; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-RiverCity/view/v1/FR-RiverCity/report.html",
    "source_name": "FR-RiverCity",
    "status": "pending",
    "utcc_id": null
@@ -3031,7 +3031,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RuinCombat_FlagRun_Demo",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-RuinCombat_FlagRun_Demo/view/v1/FR-RuinCombat_FlagRun_Demo/report.html",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-RuinCombat_FlagRun_Demo/view/v1/FR-RuinCombat_FlagRun_Demo/report.html",
    "source_name": "FR-RuinCombat_FlagRun_Demo",
    "status": "pending",
    "utcc_id": null
@@ -3056,7 +3056,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Ruination-Beta002",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 1 of 226 author path nodes have no pawn floor: n196.JumpStart(-90,31896,-12985); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Ruination-Beta002/view/v1/FR-Ruination-Beta002/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 1 of 226 author path nodes have no pawn floor: n196.JumpStart(-90,31896,-12985); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Ruination-Beta002/view/v1/FR-Ruination-Beta002/report.html",
    "source_name": "FR-Ruination-Beta002",
    "status": "pending",
    "utcc_id": null
@@ -3201,7 +3201,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Station",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class MatineeActor x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Station/view/v1/FR-Station/report.html",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class MatineeActor x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b:/mnt/nvme/ut4/mapport/batch59check/FR-Station/view/v1/FR-Station/report.html",
    "source_name": "FR-Station",
    "status": "pending",
    "utcc_id": null

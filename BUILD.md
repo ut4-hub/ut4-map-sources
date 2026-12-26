@@ -49,6 +49,6 @@ CTF/CTF-EyeofRa/v0.2/builtdata.mount     -> 58
 ## Linux / Windows
 
 `build-maps.sh linux|win` stages + paks locally but does not run the cook — cook on the
-platform's editor host (**picknode-02** with the `ue58-cook` / `ut4-mapport-editor` images
-for Linux; the `ue5-win-build` VM on **old-router** for Windows; see [docker/README.md](docker/README.md)) with the same `-Map=` list and `/Game/<mount>` layout, then re-run the script
+platform's editor host (**host-b** with the `ue58-cook` / `ut4-mapport-editor` images
+for Linux; the `ue5-win-build` VM on **host-w** for Windows; see [docker/README.md](docker/README.md)) with the same `-Map=` list and `/Game/<mount>` layout, then re-run the script
 there to pak the cooked output.

@@ -4,13 +4,13 @@ data, and writes one tar stream to stdout: 480px-wide JPEGs plus index.json desc
 build_previews.py pipes this file over ssh (`python3 - <mode>`), so nothing is installed on the host.
 
 Modes (host in brackets):
-  community   [node1] the map's own level-summary screenshot: UTLevelSummary.Screenshot in
+  community   [extraction host] the map's own level-summary screenshot: UTLevelSummary.Screenshot in
               mapport/mapsrc-out/<Map>/mapsrc/map.json -> decoded PNG in mapport/extract/<Map>/textures.
               Output name <Map>.jpg.
-  stock       [node3] Epic's uncooked LevelShots/*.uasset (source PNG embedded in the uasset, bPNGCompressed)
+  stock       [stock-map host] Epic's uncooked LevelShots/*.uasset (source PNG embedded in the uasset, bPNGCompressed)
               -> LS_<shot>.jpg for every shot, and index["maps"][<Map>] = shot for each stock .umap whose
               name table mentions a shot.
-  client      [node2] best viewpoint shot of our UE 5.9 client checks (.../<Map>/shots/*.png), scored by
+  client      [client-check host] best viewpoint shot of our UE 5.9 client checks (.../<Map>/shots/*.png), scored by
               luma statistics; output <Map>.jpg.
 Env PVLIB: extra sys.path for Pillow.
 """
