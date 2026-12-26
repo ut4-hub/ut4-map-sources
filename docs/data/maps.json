@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-26",
   "readme_updated": "2026-12-25",
-  "total": 1378,
+  "total": 1380,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1206,
+   "todo": 1208,
    "mapsrc": 128,
    "extracted": 1114,
    "original": 57
@@ -43,6 +43,7 @@
    "FR-Chopse",
    "FR-ChurchAttackA3",
    "FR-Diofra",
+   "FR-DormantCoast",
    "FR-Double_Loh_Heaven",
    "FR-EternalCave-V5",
    "FR-FFwip7",
@@ -50,6 +51,7 @@
    "FR-Forever-Beta003",
    "FR-FudgeFactory",
    "FR-Grim",
+   "FR-Honeycomb",
    "FR-Loh-IV",
    "FR-MeltDownpdv2019mai24",
    "FR-RuinCombat_FlagRun_Demo",
@@ -24386,17 +24388,13 @@
    "preview_src": "utcc"
   },
   {
-   "name": "FR-DormantCoastV1",
+   "name": "FR-DormantCoast",
    "gametypes": [
     "FR"
    ],
-   "bucket": "utcc",
-   "author": "Genesislozenge",
-   "utcc": 505,
+   "bucket": "repo",
    "status": "source",
-   "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-505",
-   "preview": "previews/FR-DormantCoastV1.jpg",
+   "id": "fr-dormantcoast",
    "mapsrc": {
     "version": 1,
     "origin": "cooked-pak",
@@ -24405,16 +24403,26 @@
     "author": "GenesisLozenge",
     "title": "FR-DormantCoastV2",
     "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/505",
+    "source_url": null,
     "oracle_score": null,
     "self_audit": null,
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-dormantcoast-v1",
     "name": "FR-DormantCoast"
    },
-   "variants": [
-    "FR-DormantCoastV1",
-    "FR-DormantCoast"
+   "author": "GenesisLozenge"
+  },
+  {
+   "name": "FR-DormantCoastV1",
+   "gametypes": [
+    "FR"
    ],
+   "bucket": "utcc",
+   "author": "Genesislozenge",
+   "utcc": 505,
+   "status": "todo",
+   "category": "FlagRun / Blitz (FR)",
+   "id": "utcc-505",
+   "preview": "previews/FR-DormantCoastV1.jpg",
    "preview_src": "utcc"
   },
   {
@@ -25241,6 +25249,30 @@
     "name": "FR-Hill"
    },
    "preview_src": "utcc"
+  },
+  {
+   "name": "FR-Honeycomb",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-honeycomb",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Honeycomb/mapsrc",
+    "folder": "FlagRun",
+    "author": "Ployed",
+    "title": "Honeycomb",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-honeycomb-v1",
+    "name": "FR-Honeycomb"
+   },
+   "author": "Ployed"
   },
   {
    "name": "FR-HornWood",
@@ -27379,28 +27411,10 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 656,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-656",
    "preview": "previews/Honeycomb.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Honeycomb/mapsrc",
-    "folder": "FlagRun",
-    "author": "Ployed",
-    "title": "Honeycomb",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/656",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-honeycomb-v1",
-    "name": "FR-Honeycomb"
-   },
-   "variants": [
-    "Honeycomb",
-    "FR-Honeycomb"
-   ],
    "preview_src": "utcc"
   },
   {
