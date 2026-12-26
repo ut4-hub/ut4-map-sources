@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 8,
-  "cooked": 50,
-  "failed": 10,
-  "pending": 70
+  "cooked": 51,
+  "failed": 7,
+  "pending": 72
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T01:27:32Z",
+ "generated_utc": "2026-12-26T01:45:05Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -355,7 +355,7 @@
   },
   "FR-Basilica-v2": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T00:14:02Z",
+   "built_utc": "2026-12-26T01:43:35Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -370,12 +370,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Basilica-v2",
-   "reason": "built; awaiting the client check",
+   "reason": "released: client check PASS 2026-12-26T01:32:11Z; drop rp-Basilicav2-0118, KillZ = -1000.000000; bots PASS; volumes 0 dead; looked at: client pictures of this pak looked at: sandstone look, lit, no missing meshes, no black or checker surfaces, sky and overview fine; bots: client score match PASS and headless fix2 runs 4 of 4 PASS (coordinator 01:20Z); convert log has no 'no done marker', vismesh done fails=0; drops alive (digest rebuilt by hand from stdout.log, gv3 group kill bug of my node2 copy, not the map)",
    "source_name": "FR-Basilica-v2",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Blackstone": {
@@ -648,7 +650,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-CaveAssault",
    "reason": "dark scene accepted: dark as authored: all 41 author lights and the sun have the source values in the saved level, no exposure override in source or ours (read from the level 2026-12-26); cave map, spawns lit",
@@ -2738,12 +2740,12 @@
   },
   "FR-Oudegracht": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T20:30:46Z",
+   "built_utc": "2026-12-26T01:40:38Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=185",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2756,7 +2758,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Oudegracht",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.37/0.15; build: audit HARD: unhandled actor class Actor x2; unhandled actor class BP_SharkArea_C x6; default material used in game for: M_Tut_Environment_Wall_C ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Oudegracht/view/v1/FR-Oudegracht/report.html",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Oudegracht",
    "status": "pending",
    "utcc_id": null
@@ -2817,25 +2819,27 @@
   },
   "FR-Platforms": {
    "author": "twigs",
-   "built_utc": "2026-12-25T20:42:24Z",
+   "built_utc": "2026-12-26T01:38:18Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=82",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
    },
    "engine": "5.9",
    "level_author": "twigs",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Platforms",
-   "reason": "build incomplete: convert_rc=11 lighting=- cook=- pak=- FATAL: fix_out_of_world leg failed",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Platforms",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Poundhouse01": {
@@ -2996,12 +3000,12 @@
   },
   "FR-Rooftops": {
    "author": "RicSim",
-   "built_utc": "2026-12-25T23:10:01Z",
+   "built_utc": "2026-12-26T01:41:09Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "FAILED",
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=21",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -3010,11 +3014,13 @@
    "level_author": "RicSim",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Rooftops",
-   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=OK pak=OK ",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Rooftops",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-RuinCombat_FlagRun_Demo": {
@@ -3069,7 +3075,7 @@
   },
   "FR-Schwanstein": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T12:26:18Z",
+   "built_utc": "2026-12-26T01:37:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3080,14 +3086,16 @@
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Boyd Catsman",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Schwanstein",
-   "reason": "build incomplete: convert_rc=11 lighting=OK cook=FAILED pak=- ",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Schwanstein",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Scrapyard": {
