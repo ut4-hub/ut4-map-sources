@@ -53,6 +53,17 @@ class Out:
             ti = tarfile.TarInfo(n); ti.size = len(d); tf.addfile(ti, io.BytesIO(d))
         tf.close()
 
+def pak_ids(R):
+    """utcc id -> extraction names (mapsrc-out dir == pak name without -WindowsNoEditor.pak). The catalog name of a
+    map often differs from its pak name (BBurner vs CTF-BBurner), so the catalog is matched by utcc id."""
+    ids = {}
+    for d in glob.glob("/mnt/nvme/ut4/utcc/paks/*/"):
+        for f in sorted(os.listdir(d)):
+            if not f.lower().endswith(".pak"): continue
+            n = re.sub(r"-WindowsNoEditor$", "", f[:-4], flags=re.I)
+            if os.path.isdir(R + "mapsrc-out/" + n): ids.setdefault(os.path.basename(d.rstrip("/")), []).append(n)
+    return ids
+
 def community():
     R = "/mnt/nvme/ut4/mapport/"
     out, miss = Out(), {}
@@ -78,7 +89,7 @@ def community():
         except Exception as e: miss[m] = "undecodable: %s" % e; continue
         if not usable(im): miss[m] = "screenshot unusable (tiny/flat/black)"; continue
         out.add(m + ".jpg", jpeg(im), {"asset": asset})
-    out.write({"missing": miss})
+    out.write({"missing": miss, "ids": pak_ids(R)})
 
 def pngs_in(d):
     res = []

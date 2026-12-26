@@ -9,7 +9,7 @@ const STATUS = {
 const ORDER = ["ported", "converted", "source", "todo"];
 const PLAT = {linux: "Linux", mac: "macOS", win: "Windows"};
 const PAGE = 120;
-const PV_SRC = {"author-screenshot": "Preview: the map's own level-summary screenshot", "ue59-client": "Preview: screenshot from our UE 5.9 client check", "utcc": "Preview: from the utcustomcontent.com map page"};
+const PV_SRC = {"author-screenshot": "Preview: the map's own level-summary screenshot", "ue59-client": "Preview: screenshot from our UE 5.9 client check", "utcc": "Preview: from the utcustomcontent.com map page", "map-version": "Preview: the same map in another version or mode", "overview": "Preview: top-down overview drawn from the map's own geometry (stand-in until a game screenshot exists)"};
 // UE 5.9 state per catalog entry. Derived in match59() from status-59.json (pipeline) and
 // releases-59.json (paks on the maps-*-v2 releases); every entry gets exactly one state.
 const K = {
@@ -233,7 +233,7 @@ function card(m) {
   const st = STATUS[m.status];
   const gts = (m.stock ? `<span class="gt stock">Stock</span>` : "") + (m.orig ? `<span class="gt orig" title="${esc(ORIG_TIP[m.orig.by] || "")}">Original source</span>` : "") + (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
   const shot = m.preview
-    ? `<img src="${encodeURI(m.preview)}"${m.preview_src && PV_SRC[m.preview_src] ? ` title="${esc(PV_SRC[m.preview_src])}"` : ""} alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
+    ? `<img src="${encodeURI(m.preview)}"${m.preview_src && PV_SRC[m.preview_src] ? ` title="${esc(PV_SRC[m.preview_src] + (m.preview_from ? ": " + m.preview_from : ""))}"` : ""} alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
     : `<div class="ph" role="img" aria-label="No preview available for ${esc(m.name)}">${esc((m.gametypes && m.gametypes[0]) || "UT4")}</div>`;
   let extra = "";
   if (m.downloads) {

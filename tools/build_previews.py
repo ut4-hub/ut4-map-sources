@@ -20,7 +20,7 @@ upgraded, never downgraded, so run it again whenever maps get built or extracted
   build_previews.py [--only community,stock,client] [--keep DIR] [--dry-run]
 Unreachable hosts are skipped with a warning.
 """
-import io, json, os, re, subprocess, sys, tarfile, tempfile, collections
+import io, json, os, re, shutil, subprocess, sys, tarfile, tempfile, collections
 sys.path.insert(0, os.path.dirname(__file__))
 import build_catalog as bc
 
@@ -31,7 +31,7 @@ MODES = ("community", "stock", "client")
 def host_of(mode):
     """ssh target per source (PREVIEW_SSH_COMMUNITY / _STOCK / _CLIENT): local/ut4-local.env, not in git"""
     return bc.local_settings("PREVIEW_SSH_" + mode.upper())["PREVIEW_SSH_" + mode.upper()]
-RANK = {"utcc": 1, "ue59-client": 2, "author-screenshot": 3}
+RANK = {"utcc": 1, "map-version": 1, "ue59-client": 2, "author-screenshot": 3}   # "map-version:<card>" = same map, other version/mode
 SHOT_NAME = re.compile(r"screen|shot|preview|thumb|summary|menu|^ss[-_]", re.I)
 
 def fetch(mode, keep):
@@ -60,6 +60,7 @@ def main():
     maps = json.load(open(os.path.join(bc.SITE, "data", "maps.json")))["maps"]
     pdir = os.path.join(bc.SITE, "previews")
     srcs = bc.load(SRC_FILE, {})
+    srcs = {k: v for k, v in srcs.items()}
     for fn in os.listdir(pdir):            # previews that predate this file came from fetch_previews.py
         if fn.endswith(".jpg") and fn[:-4] not in srcs: srcs[fn[:-4]] = "utcc"
 
@@ -75,9 +76,14 @@ def main():
     cand = {}   # safe name -> (source, jpeg bytes, detail, quality flag)
     def offer(m, source, data, detail, own=False):
         key = bc.safe_name(m["name"])
+        if source + ":" + key in reject: return      # "ue59-client:<name>" rejects one source only
         cur = cand.get(key)
         if cur is None or RANK[source] > RANK[cur[0]]: cand[key] = (source, data, detail, own)
 
+    reject = bc.load(os.path.join(bc.CACHE, "preview-reject.json"), {})   # {safe name: reason} checked by eye, never offered
+    by_id = collections.defaultdict(list)
+    for m in maps:
+        if m.get("utcc"): by_id[str(m["utcc"])].append(m)
     got = {}
     for mode in ("community", "stock", "client"):
         if mode in only: got[mode] = fetch(mode, keep)
@@ -92,6 +98,11 @@ def main():
             own = md5n[meta["md5"]] <= 2 and bool(SHOT_NAME.search(meta["asset"].rsplit("/", 1)[-1]))
             if md5n[meta["md5"]] > 6: continue      # one placeholder image reused by many maps
             for m in entries(name)[:1]: offer(m, "author-screenshot", data, meta["asset"], own)
+        for uid, names in (idx.get("ids") or {}).items():     # catalog name != pak name: match by utcc id
+            for m in by_id.get(uid, []):
+                if bc.safe_name(m["name"]) in cand: continue
+                nm = [n for n in names if n + ".jpg" in files and md5n[idx["files"][n + ".jpg"]["md5"]] <= 6]
+                if nm: nm.sort(key=lambda n: (n.lower() != m["name"].lower(), n)); offer(m, "author-screenshot", files[nm[0] + ".jpg"], idx["files"][nm[0] + ".jpg"]["asset"], False)
         for name, why in idx.get("missing", {}).items():      # summaries that point at Epic's LevelShots
             if why.startswith("stock:") and "LS_%s.jpg" % why[6:] in stock_files:
                 for m in entries(name)[:1]: offer(m, "author-screenshot", stock_files["LS_%s.jpg" % why[6:]], "LevelShots/" + why[6:], False)
@@ -111,15 +122,24 @@ def main():
     stats = collections.Counter(); changes = []
     for m in maps:
         key = bc.safe_name(m["name"]); c = cand.get(key)
-        if not c: continue
+        if not c or key in reject: continue
         source, data, detail, own = c
         cur = srcs.get(key) if os.path.exists(os.path.join(pdir, key + ".jpg")) else None
         if cur is None or (cur == "utcc" and source == "author-screenshot" and own) or \
-           (cur not in (None, "utcc") and RANK[source] > RANK[cur]):
+           (cur not in (None, "utcc") and RANK[source] > RANK[cur.split(":")[0]]):
             changes.append((key, source, detail, "replace" if cur else "new"))
             stats[(source, "replace" if cur else "new")] += 1
             if not dry:
                 open(os.path.join(pdir, key + ".jpg"), "wb").write(data); srcs[key] = source
+    # cards with no picture of their own: borrow the picture of the same map in another version/mode (list vetted by eye)
+    vers = bc.load(os.path.join(bc.CACHE, "preview-versions.json"), {})
+    names = {m["name"]: bc.safe_name(m["name"]) for m in maps}
+    for card, sib in sorted(vers.items()):
+        k, sk = names.get(card), names.get(sib)
+        if not k or not sk or k in reject or os.path.exists(os.path.join(pdir, k + ".jpg")) or not os.path.exists(os.path.join(pdir, sk + ".jpg")): continue
+        stats[("map-version", "new")] += 1
+        if not dry:
+            shutil.copyfile(os.path.join(pdir, sk + ".jpg"), os.path.join(pdir, k + ".jpg")); srcs[k] = "map-version:" + sib
     for k, v in sorted(stats.items()): print(k, v)
     if dry: return
     bc.dump(SRC_FILE, dict(sorted(srcs.items())))

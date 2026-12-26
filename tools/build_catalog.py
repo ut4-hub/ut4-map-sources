@@ -312,7 +312,10 @@ def main():
 
     pv_src = load(os.path.join(CACHE, "preview-sources.json"), {})   # written by build_previews.py
     for m in maps:
-        if "preview" in m: m["preview_src"] = pv_src.get(safe_name(m["name"]), "utcc")
+        if "preview" in m:
+            src, _, frm = pv_src.get(safe_name(m["name"]), "utcc").partition(":")
+            m["preview_src"] = src
+            if frm: m["preview_from"] = frm
         if m.get("utcc") and str(m["utcc"]) in utcc_sz: m["utcc_bytes"] = utcc_sz[str(m["utcc"])]
     maps.sort(key=lambda m: m["name"].lower())
     counts = {s: sum(1 for m in maps if m["status"] == s) for s in ("ported", "converted", "source", "todo")}
