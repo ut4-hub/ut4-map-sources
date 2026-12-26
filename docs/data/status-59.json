@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 82,
+  "cooked": 84,
   "failed": 4,
-  "pending": 72
+  "pending": 70
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T16:22:43Z",
+ "generated_utc": "2026-12-26T16:40:33Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -2485,7 +2485,7 @@
   },
   "FR-Honeycomb": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T15:56:06Z",
+   "built_utc": "2026-12-26T16:28:29Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2495,7 +2495,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Ployed",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -2510,12 +2510,12 @@
   },
   "FR-HornWood04": {
    "author": "tidu",
-   "built_utc": "2026-12-26T14:31:26Z",
+   "built_utc": "2026-12-26T16:16:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=33",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_incomplete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2528,7 +2528,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-HornWood04",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.50/0.17; build: FLOORNODE-CHECK FAIL 8 of 316 author path nodes have no pawn floor: n1000.JumpEnd(1404,-12402,380) n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93); PREP-CHECK FAIL zero_normal_meshes=1 HW_RallyPoint(100%); NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/22 navsys=True navdata=0 off: UTTeamPlayerStart10(-2500,-24600,-458) UTTeamPlayerStart11(4600,4050,742) UTTeamPl; NAV-LINKS-CHECK FAIL doors=4 team_links=0 pads=2 pad_links=0 lifts=1 lift_links=0 nodes=0 the map has no path nodes; jump links: 0 of 0 nodes, pass reached 0 %; FLOORNODE-CHECK FAIL 8 of 316 author path nodes have no pawn floor: n1000.JumpEnd(1404,-12402,380) n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93) (STALE: this collision check ran; navmesh incomplete (bots cannot path); audit HARD: unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; HOLD: WAIT (not a pull; the published version stays up): pak 14c65998dc3e has 87 percent of the BSP on a stand-in material (built 2026-12-26 11:06Z with the outdated material step); wait for the new full build.; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-HornWood04",
    "status": "pending",
    "utcc_id": null
@@ -2805,7 +2805,7 @@
   },
   "FR-LostMemories": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T15:58:19Z",
+   "built_utc": "2026-12-26T16:27:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2815,7 +2815,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "m-mouse",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -2823,19 +2823,19 @@
     "linux": "cooked"
    },
    "public_name": "FR-LostMemories",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, M_Glass, dark max/mean=0.26/0.06; build: VOLUME-BODIES FAIL mode=staged volumes=93 samples=7 before=5 after_rebuildvolumes=5 after_maprebuild=5 after_reload=5 saved=True t=23s; HOLD: PULL 2026-12-26T08:20Z: public pak 4057073cac32 has a water volume grown 2.7x by the volume rotation fault; pawns at (2904,-2670) and (3798,-1850), 165 and 323 uu outside the author box, swim, the second one drowns (98 to 84). Remove after a rebuild with the volume rotation fix, then drop at the sam; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "VOLUMES: the volume step says FAIL; blocking, team-safe and kill volumes may do nothing in the game (needs a rebuild with the volume step)",
    "source_name": "FR-LostMemories",
    "status": "pending",
    "utcc_id": null
   },
   "FR-LostTree_Test": {
    "author": "MrH and Aurico the Idiot",
-   "built_utc": "2026-12-26T15:38:30Z",
+   "built_utc": "2026-12-26T16:23:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2848,7 +2848,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-LostTree_Test",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.28; build: FLOOR-CHECK FAIL fall=0 deep=1 high=0 of 3575 [start:1]: START:PlayerStart_0(0,0,612)deep1504 (start=20 obj=2 pickup=75 nav=3478) tie=0 hole=0 nav: grid=200 found=6056 reachable=3478 swept=3478 safe_d; HOLD: HOLD (reviewer 2, 2026-12-26T03:05Z, pak b005c88cf398): look WARN dark_max 0.49: flag spawner shot 04 and red start almost black (floor lit only by pawn light), ffa start shot shows large pure-b; dark_compare.py: author lights = ours (14, sum I 130003) and author lightma; default material used in game for: M_ChocolateFlow ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.28; build: HOLD: WAIT for checks of pak 44effcde6a8a (repair of 16:18Z, private collision records on, collision complete 17 of 17): bots, gates G4/G5, coverage, look, drop, walk. Light question of reviewer 2 (03; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-LostTree_Test",
    "status": "pending",
    "utcc_id": null
@@ -3074,7 +3074,7 @@
   },
   "FR-Meltup": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T15:53:53Z",
+   "built_utc": "2026-12-26T16:32:28Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3086,15 +3086,15 @@
    },
    "engine": "5.9",
    "level_author": "Sidney Rauchberger",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:adc7d61c445ac8574cdfe0cb0f4c3049bdec730dee3950dee75fd15127f24669",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Meltup",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: START-SAFE-CHECK FAIL the check could not run: ModuleNotFoundError(\"No module named start_safe_check\"); VOLUME-PROPS-CHECK FAIL volumes=145 with_author_props=16 props=44 differ_before=7 set=7 still_different=0 unreadable=4 critical_unreadable=0 missing_in_level=1 missing: BoxBrush74_1; HOLD: WAIT for checks of pak fd575631199c (full build of 15:46Z with the current legs): coverage incl. missing volume BoxBrush74_1, gates, collision, bots, look, drop, walk; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check WARN 2026-12-26T15:53:54Z; client check of 2026-12-26T15:53:54Z on host-b, pictures batch59check/FR-Meltup/view/; drop al-Meltup-1555 (host host-b), KillZ = -500.000000; walks al-Meltup-1555; gates PASS for this pak (40367e85d8ca); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 50 unresolved references read against the client base list and the pak listing: 48 in the pak under their own name, 2 as copies under another path, none missing; no lift, door, pad, pickup or lamp group; looks only; bots PASS (PASS twice with 10 bots); killz-reach OK; volumes 0 dead; looked at: Sheet read (host-b, 15:53Z): 10 shots readable, start red 60, blue 81, delivery 101, spawner 74; floors read as shallow water as in the author's. VOLUME-PROPS: missing BoxBrush74_1 is the author's water box inside the pain volume BoxBrush75_2 (20/s, same place, 100/100, a9e8); converter leaves the double out on purpose. START-SAFE-CHECK could not run (module missing): starts stand in the drop control and warm runs al-Meltup-1555, no start in a volume per a481 gate G-start (not verified by me otherwise); drop: al-Meltup-1555: low1/2/3 stand, volumes 142 dead 0, KillZ -500; walks: al-Meltup-1555 died 0 of 10",
    "source_name": "FR-Meltup",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-MiddlePoint": {
@@ -3178,12 +3178,12 @@
   },
   "FR-Morbias_Gothic": {
    "author": "madandy",
-   "built_utc": "2026-12-26T07:54:26Z",
+   "built_utc": "2026-12-26T16:24:36Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=206",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3196,7 +3196,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Morbias_Gothic",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.04; build: FLOORNODE-CHECK FAIL 157 of 641 author path nodes have no pawn floor: n101.JumpEnd(-9882,-40,942) n1010.JumpEnd(-13918,544,855) n1019.JumpEnd(-3924,-3000,306); VOLUME-BODIES FAIL mode=staged volumes=234 samples=36 before=0 after_rebuildvolumes=35 after_maprebuild=35 after_reload=35 saved=True t=12s; PPV-CHECK FAIL the leg did not finish (see [path]); audit HARD: unhandled actor class MatineeActor x3; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.04; build: PPV-CHECK FAIL the leg did not finish (see [path]); FLOORNODE-CHECK FAIL 157 of 641 author path nodes have no pawn floor: n101.JumpEnd(-9882,-40,942) n1010.JumpEnd(-13918,544,855) n1019.JumpEnd(-3924,-3000,306) (STALE: this collision check ran before t; audit HARD: unhandled actor class MatineeActor x3; HOLD: WAIT for checks of pak 9245cb56f050 (repair of 16:21Z): gates (G8 FAIL, G4/G5 open), coverage, bots, look, drop, walk; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Morbias_Gothic",
    "status": "pending",
    "utcc_id": null
@@ -3485,12 +3485,12 @@
   },
   "FR-Platforms": {
    "author": "twigs",
-   "built_utc": "2026-12-26T04:24:50Z",
+   "built_utc": "2026-12-26T16:27:09Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=82",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3503,7 +3503,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Platforms",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.47/0.30; build: FLOORNODE-CHECK FAIL 79 of 248 author path nodes have no pawn floor: n1314.JumpEnd(20997,-22275,1385) n1318.JumpEnd(20210,9392,1385) n1324.JumpEnd(13365,9405,1385); FLOORNODE-NOSOURCE-CHECK FAIL 25 of 248 author path nodes have no floor in the source either (no BSP plane, landscape or mesh bounds under them) - needs a look: n1311.JumpEnd(20295,-31185,1385) n1312.; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.47/0.30; build: FLOORNODE-CHECK FAIL 79 of 248 author path nodes have no pawn floor: n1314.JumpEnd(20997,-22275,1385) n1318.JumpEnd(20210,9392,1385) n1324.JumpEnd(13365,9405,1385) (STALE: this collision check ran bef; FLOORNODE-NOSOURCE-CHECK FAIL 25 of 248 author path nodes have no floor in the source either (no BSP plane, landscape or mesh bounds under them) - needs a look: n1311.JumpEnd(20295,-31185,1385) n1312.; HOLD: WAIT floor missing: 79 of 248 author path nodes without pawn floor (z 1385), pawns fall to death at (20997,-22275), (20210,9392), (13365,9405) in pak 70a2eb008a46; also 12 lamp meshes, 11 lights, glow strips and boost pads to check. No release before the cause is fixed; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Platforms",
    "status": "pending",
    "utcc_id": null
@@ -3929,7 +3929,7 @@
   },
   "FR-SteakIsland": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T15:14:48Z",
+   "built_utc": "2026-12-26T16:15:51Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3944,12 +3944,12 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-SteakIsland",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.20/0.04; build: FLOORNODE-CHECK FAIL 2 of 456 author path nodes have no pawn floor: n646.JumpStart(-5072,23922,2880) n734.JumpStart(-5730,23640,2948) (STALE: this collision check ran before the volume bodies step of ; FLOORNODE-NOSOURCE-CHECK FAIL 1 of 456 author path nodes have no floor in the source either (no BSP plane, landscape or mesh bounds under them) - needs a look: n374.JumpEnd(10490,-13460,4427); audit HARD: unhandled actor class MatineeActor x2; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2026-12-26T15:14:49Z; client check of 2026-12-26T15:14:49Z on host-a, pictures batch59check-n3/FR-SteakIsland/view/; drop al-SteakIsland-1528-m24 (host host-b), KillZ = -12500.000000; walks al-SteakIsland-1528-m24; gates PASS for this pak (2bbdf863fd92); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G4 FAIL waived: n646.JumpStart (-5072,23922,2880) and n734.JumpStart (-5730,23640,2948): the author's floor under both is the inside bottom of his giant cup, z 2365 and 2517; ours: pawn alive at 2486 and 2638, 121 above both, same floor (main's condition from 302 met); gate G8 FAIL waived: the two MatineeActors (Cube7_124, Cube8_177) move grey engine cubes more than 16000 units outside the arena, out of reach; bots PASS (PASS); killz-reach OK; volumes 0 dead; looked at: Sheet read: red start 57/33% near-black, blue start 28/64% near-black (dim in the original too: a93, 10 lamps equal the author's, one weak lamp near it; our loss: eye adaptation of PostProcessVolume2 fixed at 1.0), delivery 102, spawner 90, lineups/overview fine. Floor check nodes n646 (-5072,23922,2880) and n734 (-5730,23640,2948): the author's floor there is the inside bottom of his giant cup, z 2365 and 2517 (a481); our drop pawn lands alive at 2486 and 2638, 121 above both, same floor (al-SteakIsland-1528-m24). n374 JumpEnd (10490,-13460,4427): no floor in the source either. Doors: attackers take the flag after about 30 s and all 43 doors unlock, pawn walks out through D42 alive (a593 psk_fp2); drop: al-SteakIsland-1528-m24: low1/2/3 stand, volumes 26 dead 0, KillZ -12500; walks: al-SteakIsland-1528-m24 died 0 of 5 + a593 psk_fp2 door walk",
    "source_name": "FR-SteakIsland",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-TestMap": {
