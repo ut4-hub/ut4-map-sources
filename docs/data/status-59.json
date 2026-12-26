@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 90,
+  "cooked": 91,
   "failed": 6,
-  "pending": 62
+  "pending": 61
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T18:30:15Z",
+ "generated_utc": "2026-12-26T18:47:42Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1401,14 +1401,14 @@
   },
   "FR-Chill_V2": {
    "author": "Mogno",
-   "built_utc": "2026-12-26T08:54:46Z",
+   "built_utc": "2026-12-26T18:38:01Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=99 overlapping=124",
     "nav": "nav_complete",
-    "qa_gate": null,
+    "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
@@ -1416,17 +1416,17 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "failed"
+    "linux": "cooked"
    },
    "public_name": "FR-Chill_V2",
-   "reason": "client killed for memory during the check, 3 times in a row (not a map verdict); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Chill_V2",
    "status": "pending",
    "utcc_id": null
   },
   "FR-ChocolateFactory": {
    "author": "BrokenOnion",
-   "built_utc": "2026-12-26T13:04:27Z",
+   "built_utc": "2026-12-26T18:32:46Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1442,7 +1442,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-ChocolateFactory",
@@ -1586,7 +1586,7 @@
   },
   "FR-Crescendo": {
    "author": "nimatode",
-   "built_utc": "2026-12-26T07:45:50Z",
+   "built_utc": "2026-12-26T18:39:51Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1596,7 +1596,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": null,
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -1800,26 +1800,26 @@
    "utcc_id": null
   },
   "FR-Double_Loh_Heaven": {
-   "author": null,
-   "built_utc": "2026-12-25T19:34:23Z",
+   "author": "Stuart Fitzsimmons(original) HELLBNDR (mod)",
+   "built_utc": "2026-12-26T18:37:35Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Stuart Fitzsimmons(original) HELLBNDR (mod)",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Double_Loh_Heaven",
-   "reason": "KillZ above walkable floor; see hold file",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.02; build: HOLD: half of the map has no ground: the source has two Landscape actors (one mirrored, yaw -180) and the converter built both under the first one root; QA nodes_nofloor=276/713; set by operator 2026-12-25 on file evidence (client drop pending); remove only after the landscape fix and a client probe on th; default material used in game for: M_TempleWall_Gray1_Rebuilt ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Double_Loh_Heaven",
    "status": "pending",
    "utcc_id": null
@@ -2291,7 +2291,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Gardens02",
    "reason": "released: client check WARN 2026-12-26T17:13:20Z; client check of 2026-12-26T17:13:20Z on host-b, pictures batch59check/FR-Gardens02/view/; drop al-Gardens02-1712 (host host-b), KillZ = -6519.999023; walks al-Gardens02-1712; gates PASS for this pak (c33f9abbfd29); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 25 unresolved refs: 17 shipped under their own name in the pak, 5 as relocated _N copies, 3 not found by name: M_Glass_3 (material), UTDmg_FellNoGib (damage type class: fall-out death without gibs), SM_RallyPad_Clean (mesh of a rally pad from another map); gate: missing 0, no real or cosmetic loss; the loss list entry StaticMeshActor_532 was not traced by me; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 17:13Z (host-b): every rock and cave surface is solid black with white specks (generic parent material of M_Shell_Rock2 / Grass_Dark2 instances missing), blue start room 97 percent near-black, red start 72, flag spawner 42; sunlit buildings and sand fine, delivery 46; faults of the look go out as sentences by order of Pick; sentences: many rocks are black. the blue start room is very dark. you can get stuck in a pit near the blue start: use the suicide command to get out. (final wording by main); walks: lane walk al-Gardens02-1712 OK 2 of 2; a593c8a897a01a338 host-d: both stairs climb smoothly from one side with no sticking; no way out of the start rooms was found on straight lines only (blocked on my lines at (91,-17840) and (-5540,-17900)), bots leave both start rooms in 2 of 2 matches with captures",
@@ -2301,17 +2302,17 @@
   },
   "FR-Gardens03": {
    "author": "tidu",
-   "built_utc": "2026-12-26T04:11:25Z",
+   "built_utc": "2026-12-26T18:44:43Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=8",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -2319,9 +2320,9 @@
     "linux": "cooked"
    },
    "public_name": "FR-Gardens03",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.97/0.42; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "released: client check WARN 2026-12-26T18:32:08Z; client check of 2026-12-26T18:32:08Z on host-b, pictures batch59check/FR-Gardens03/view/; drop al-Gardens03-1831 (host host-b), KillZ = -6519.999023; walks al-Gardens03-1831; gates PASS for this pak (131a58e48996); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 25 unresolved refs, from this pak index: 17 shipped under their own name, 5 as relocated _N copies, 3 not found by name: M_Glass_3 (material), UTDmg_FellNoGib (damage type class), SM_RallyPad_Clean (mesh of a rally pad from another map); same list as Gardens02; gate: no real or cosmetic loss; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 18:32Z (host-b): every rock and cave surface is solid black with white specks, blue start room 97 percent near-black, red start 72, flag spawner 41; sunlit buildings and sand fine, delivery 46; faults of the look go out as sentences by order of Pick; sentences: many rocks are black. the blue start room is very dark. you can get stuck in a pit near the blue start: use the suicide command to get out. (pit confirmed by coordinator pawn test at (-4421,-17737), same 48 author meshes as Gardens02, main pit rule)",
    "source_name": "FR-Gardens03",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Grim": {
@@ -2664,7 +2665,7 @@
   },
   "FR-Kingscoast01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T16:59:48Z",
+   "built_utc": "2026-12-26T18:29:22Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2682,7 +2683,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Kingscoast01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.20/0.10; build: HOLD: WAIT for checks of pak 5ba359732a1c (full build 16:48Z, light rotation and lamps fixed): look at delivery point and flag spawner, G5 reach_fail 1 of 430, bots, drop, walk.; default material used in game for: M_ChocolatePool ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.20/0.10; build: HOLD: HOLD: pak 5ba359732a1c is not released. In 4 of 6 pools with less water than the author a pawn falls 1300+ onto the sea floor and stays alive with no way out found (5_6 at (-3466,14988), 8 at (-; default material used in game for: M_ChocolatePool ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Kingscoast01",
    "status": "pending",
    "utcc_id": null
