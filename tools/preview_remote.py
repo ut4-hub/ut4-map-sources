@@ -89,7 +89,7 @@ def community():
         except Exception as e: miss[m] = "undecodable: %s" % e; continue
         if not usable(im): miss[m] = "screenshot unusable (tiny/flat/black)"; continue
         out.add(m + ".jpg", jpeg(im), {"asset": asset})
-    out.write({"missing": miss, "ids": pak_ids(R)})
+    out.write({"missing": miss, "ids": pak_ids(R), "dirs": sorted(os.listdir(R + "mapsrc-out"))})
 
 def pngs_in(d):
     res = []
@@ -102,9 +102,11 @@ def stock():
     C = "/mnt/nvme/ut4/ue59/UnrealTournament/Content/"
     LS = C + "RestrictedAssets/Maps/LevelShots/"
     out, shots = Out(), []
-    for f in sorted(os.listdir(LS)):
+    TT = C + "RestrictedAssets/Tutorials/Textures/"      # tutorial maps keep their shot_<name> pictures here, not in LevelShots
+    todo = [(LS, f) for f in sorted(os.listdir(LS))] + [(TT, f) for f in sorted(os.listdir(TT)) if f.lower().startswith("shot_")]
+    for d_, f in todo:
         if not f.endswith(".uasset"): continue
-        pl = pngs_in(open(LS + f, "rb").read())
+        pl = pngs_in(open(d_ + f, "rb").read())
         if not pl: continue
         im = None
         for blob in sorted(pl, key=len, reverse=True):   # largest embedded PNG is the source; the other is a thumbnail
@@ -119,13 +121,31 @@ def stock():
             if not f.endswith(".umap"): continue
             with open(os.path.join(root, f), "rb") as fh: head = fh.read(1 << 20)    # name table is in the header
             hit = [s for s in shots if re.search(rb"(?<![A-Za-z0-9_])" + re.escape(s.encode()) + rb"\x00", head)]
+            if f.startswith("TUT-") and not hit:                 # tutorial maps: shot_<mapname> by name
+                hit = [x for x in shots if x.lower() == "shot_" + f[4:-5].lower()]
             if hit: maps.setdefault(f[:-5], []).append({"path": os.path.join(root, f)[len(C):], "shots": hit})
     out.write({"maps": maps})
+
+try:
+    import numpy as np
+except Exception:
+    np = None
+
+def detail_stats(im):
+    """(detail, flat): mean local gradient (enough detail) and the share of the picture that is flat colour
+    (a wall or floor right in front of the camera fills the frame with flat areas)."""
+    if np is None: return 8.0, 0.0
+    g = np.asarray(im.convert("L").resize((192, 108)), np.float32)
+    gx = np.abs(np.diff(g, axis=1))[:-1]; gy = np.abs(np.diff(g, axis=0))[:, :-1]
+    mag = gx + gy
+    return float(mag.mean()), float((mag < 2.0).mean())
 
 def score(im, fn):
     m, sd, dark, bright = luma_stats(im)
     if sd < 22 or not (35 < m < 215) or dark > 0.45 or bright > 0.5: return None
-    s = min(sd, 70) / 70 + (1 - abs(m - 110) / 110) - 2 * dark - bright
+    detail, flat = detail_stats(im)
+    if flat > 0.55 or detail < 3.0: return None             # wall in the face / empty sky or floor
+    s = min(sd, 70) / 70 + (1 - abs(m - 110) / 110) - 2 * dark - bright + min(detail, 14) / 14 - flat
     f = fn.lower()
     if "overview" in f: s += 0.6
     elif "start" in f: s += 0.3
@@ -140,6 +160,10 @@ def client():
         for dp, dns, fns in os.walk(root):
             if os.path.basename(dp) == "shots":
                 name = os.path.basename(os.path.dirname(dp))
+                try:                                            # a look only counts when its own verdict is PASS
+                    v = json.load(open(os.path.join(os.path.dirname(dp), "index.json"))).get("verdict")
+                    if v is not None and v != "PASS": dns[:] = []; continue
+                except Exception: pass
                 cands.setdefault(name, []).extend(os.path.join(dp, f) for f in fns if f.lower().endswith(".png"))
                 dns[:] = []
     out, miss = Out(), {}

@@ -27,11 +27,12 @@ import build_catalog as bc
 HERE = os.path.dirname(os.path.abspath(__file__))
 REMOTE = os.path.join(HERE, "preview_remote.py")
 SRC_FILE = os.path.join(bc.CACHE, "preview-sources.json")
-MODES = ("community", "stock", "client")
+MODES = ("community", "stock", "client", "overview")
 def host_of(mode):
     """ssh target per source (PREVIEW_SSH_COMMUNITY / _STOCK / _CLIENT): local/ut4-local.env, not in git"""
+    if mode == "overview": mode = "community"
     return bc.local_settings("PREVIEW_SSH_" + mode.upper())["PREVIEW_SSH_" + mode.upper()]
-RANK = {"utcc": 1, "map-version": 1, "ue59-client": 2, "author-screenshot": 3}   # "map-version:<card>" = same map, other version/mode
+RANK = {"map-overview": 0, "utcc": 1, "map-version": 1, "ue59-client": 2, "author-screenshot": 3}   # "map-version:<card>" = same map, other version/mode
 SHOT_NAME = re.compile(r"screen|shot|preview|thumb|summary|menu|^ss[-_]", re.I)
 
 def fetch(mode, keep):
@@ -50,6 +51,22 @@ def fetch(mode, keep):
         os.makedirs(os.path.join(keep, mode), exist_ok=True)
         for n, d in files.items(): open(os.path.join(keep, mode, n), "wb").write(d)
     print("%s: %d images" % (mode, len(files)))
+    return files, idx
+
+def fetch_overview(names):
+    """draw the geometry overview of the given mapsrc-out names on the extraction host (tools/overview_remote.py)"""
+    cmd = ["ssh", "-o", "ConnectTimeout=10", "-o", "BatchMode=yes", host_of("overview"),
+           "PVLIB=/tmp/pvdecode/lib python3 - " + " ".join(names)]
+    r = subprocess.run(cmd, stdin=open(os.path.join(HERE, "overview_remote.py"), "rb"), capture_output=True)
+    if r.returncode != 0:
+        print("warning: overview failed: %s" % r.stderr.decode()[-300:].strip()); return None
+    files, idx = {}, None
+    with tarfile.open(fileobj=io.BytesIO(r.stdout)) as tf:
+        for ti in tf:
+            data = tf.extractfile(ti).read()
+            if ti.name == "index.json": idx = json.loads(data)
+            else: files[ti.name] = data
+    print("overview: %d images, %d not drawn" % (len(files), len((idx or {}).get("missing", {}))))
     return files, idx
 
 def main():
@@ -86,7 +103,7 @@ def main():
         if m.get("utcc"): by_id[str(m["utcc"])].append(m)
     got = {}
     for mode in ("community", "stock", "client"):
-        if mode in only: got[mode] = fetch(mode, keep)
+        if mode in only or (mode == "community" and "overview" in only): got[mode] = fetch(mode, keep)
 
     stock_files = (got.get("stock") or ({}, {}))[0]
     stock_idx = (got.get("stock") or ({}, {}))[1] or {}
@@ -119,6 +136,21 @@ def main():
         for fn, data in files.items():
             for m in entries(fn[:-4])[:1]: offer(m, "ue59-client", data, idx["files"][fn]["file"])
 
+    if "overview" in only and got.get("community"):
+        idx = got["community"][1]; dirs = {d.lower(): d for d in idx.get("dirs", [])}
+        need = {}                                   # pak name -> catalog entries still without any picture
+        for m in maps:
+            key = bc.safe_name(m["name"])
+            if key in cand or os.path.exists(os.path.join(pdir, key + ".jpg")) or key in reject: continue
+            ns = list((idx.get("ids") or {}).get(str(m.get("utcc")), []))
+            for n in [m["name"], (m.get("mapsrc") or {}).get("name")] + list(m.get("variants", [])):
+                if n and n.lower() in dirs: ns.append(dirs[n.lower()])
+            if ns: need.setdefault(ns[0], []).append(m)
+        ov = fetch_overview(sorted(need)) if need else None
+        if ov:
+            for fn, data in ov[0].items():
+                if "map-overview-pak:" + fn[:-4] in reject: continue      # drawn but judged unreadable by eye
+                for m in need.get(fn[:-4], []): offer(m, "map-overview", data, "map-overview", False)
     stats = collections.Counter(); changes = []
     for m in maps:
         key = bc.safe_name(m["name"]); c = cand.get(key)
@@ -136,7 +168,7 @@ def main():
     names = {m["name"]: bc.safe_name(m["name"]) for m in maps}
     for card, sib in sorted(vers.items()):
         k, sk = names.get(card), names.get(sib)
-        if not k or not sk or k in reject or os.path.exists(os.path.join(pdir, k + ".jpg")) or not os.path.exists(os.path.join(pdir, sk + ".jpg")): continue
+        if not k or not sk or k in reject or (os.path.exists(os.path.join(pdir, k + ".jpg")) and srcs.get(k) != "map-overview") or not os.path.exists(os.path.join(pdir, sk + ".jpg")) or srcs.get(sk) == "map-overview": continue
         stats[("map-version", "new")] += 1
         if not dry:
             shutil.copyfile(os.path.join(pdir, sk + ".jpg"), os.path.join(pdir, k + ".jpg")); srcs[k] = "map-version:" + sib

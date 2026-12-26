@@ -9,7 +9,7 @@ const STATUS = {
 const ORDER = ["ported", "converted", "source", "todo"];
 const PLAT = {linux: "Linux", mac: "macOS", win: "Windows"};
 const PAGE = 120;
-const PV_SRC = {"author-screenshot": "Preview: the map's own level-summary screenshot", "ue59-client": "Preview: screenshot from our UE 5.9 client check", "utcc": "Preview: from the utcustomcontent.com map page", "map-version": "Preview: the same map in another version or mode", "overview": "Preview: top-down overview drawn from the map's own geometry (stand-in until a game screenshot exists)"};
+const PV_SRC = {"author-screenshot": "Preview: the map's own level-summary screenshot", "ue59-client": "Preview: screenshot from our UE 5.9 client check", "utcc": "Preview: from the utcustomcontent.com map page", "map-version": "Preview: the same map in another version or mode", "map-overview": "Drawn from the map's geometry"};
 // UE 5.9 state per catalog entry. Derived in match59() from status-59.json (pipeline) and
 // releases-59.json (paks on the maps-*-v2 releases); every entry gets exactly one state.
 const K = {
