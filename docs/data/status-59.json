@@ -1,12 +1,12 @@
 {
  "counts": {
-  "converted": 9,
-  "cooked": 49,
-  "failed": 12,
-  "pending": 68
+  "converted": 8,
+  "cooked": 50,
+  "failed": 10,
+  "pending": 70
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T00:55:31Z",
+ "generated_utc": "2026-12-26T01:27:32Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -631,7 +631,7 @@
   },
   "FR-CaveAssault": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T00:11:21Z",
+   "built_utc": "2026-12-26T01:24:19Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -646,12 +646,14 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "cooked"
    },
    "public_name": "FR-CaveAssault",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.49/0.24; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-CaveAssault/view/v1/FR-CaveAssault/report.html",
+   "reason": "dark scene accepted: dark as authored: all 41 author lights and the sun have the source values in the saved level, no exposure override in source or ours (read from the level 2026-12-26); cave map, spawns lit",
    "source_name": "FR-CaveAssault",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-CelticCavesV14": {
@@ -1407,25 +1409,27 @@
   },
   "FR-Flux_UT4": {
    "author": "madandy",
-   "built_utc": "2026-12-25T02:57:27Z",
+   "built_utc": "2026-12-26T01:10:31Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=22",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "madandy",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Flux_UT4",
-   "reason": "build incomplete: convert_rc=8 lighting=- cook=- pak=- FATAL: bsp-textured leg failed",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Flux_UT4",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Forever-Beta003": {
@@ -1737,25 +1741,27 @@
   },
   "FR-Heist+": {
    "author": "Epic Games",
-   "built_utc": "2026-12-25T06:11:09Z",
+   "built_utc": "2026-12-26T01:05:21Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "FAILED",
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Sidney Rauchberger",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Heist+",
-   "reason": "build incomplete: convert_rc=11 lighting=FAILED cook=FAILED pak=- ",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Heist+",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-HighRoad": {
@@ -2965,7 +2971,7 @@
   },
   "FR-RiverCity": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T23:44:10Z",
+   "built_utc": "2026-12-26T00:58:31Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3013,7 +3019,7 @@
   },
   "FR-RuinCombat_FlagRun_Demo": {
    "author": "Sleepingcj",
-   "built_utc": "2026-12-25T23:53:38Z",
+   "built_utc": "2026-12-26T01:01:42Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3136,7 +3142,7 @@
   },
   "FR-SleepyHoIIow": {
    "author": "Luuk Sieberichs",
-   "built_utc": "2026-12-26T00:21:50Z",
+   "built_utc": "2026-12-26T01:06:22Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3154,7 +3160,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-SleepyHoIIow",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class MatineeActor x1; HOLD: first build: drop, look and bot match missing; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-SleepyHoIIow/view/v1/FR-SleepyHoIIow/report.html",
    "source_name": "FR-SleepyHoIIow",
    "status": "pending",
    "utcc_id": null
@@ -3213,38 +3219,53 @@
   },
   "FR-Station": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T08:27:41Z",
+   "built_utc": "2026-12-26T01:06:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Sammie",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-Station",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class MatineeActor x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report picknode-02:/mnt/nvme/ut4/mapport/batch59check/FR-Station/view/v1/FR-Station/report.html",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Station",
    "status": "pending",
    "utcc_id": null
   },
   "FR-SteakIsland": {
-   "built_utc": null,
-   "checks": null,
-   "engine": null,
+   "author": "BloodK1nG",
+   "built_utc": "2026-12-26T01:15:50Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=8",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "BloodK1nG",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
-   "reason": null,
-   "status": "converted"
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "FR-SteakIsland",
+   "reason": "built; awaiting the client check",
+   "source_name": "FR-SteakIsland",
+   "status": "pending",
+   "utcc_id": null
   },
   "FR-TestMap": {
    "author": "KozAnd",
