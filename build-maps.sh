@@ -26,7 +26,7 @@
 # Usage:
 #   ./build-maps.sh mac                 # cook+pak every map for Mac
 #   ./build-maps.sh mac FR-Fort5        # just one package
-#   ./build-maps.sh linux               # (cook runs on picknode-02 — see BUILD.md / docker/README.md)
+#   ./build-maps.sh linux               # (cook runs on host-b — see BUILD.md / docker/README.md)
 #
 set -euo pipefail
 

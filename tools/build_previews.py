@@ -3,9 +3,9 @@
 
 Sources, best first (per map):
   author-screenshot  the map's own level-summary screenshot (UTLevelSummary.Screenshot). Community maps:
-                     decoded textures on node1 (mapport/mapsrc-out + mapport/extract). Stock maps: Epic's
-                     uncooked LevelShots uasset on node3 (PNG embedded in the uasset).
-  ue59-client        best viewpoint shot of our UE 5.9 client checks on node2 (scored by luma, no void/black).
+                     decoded textures on the extraction host (mapport/mapsrc-out + mapport/extract). Stock maps: Epic's
+                     uncooked LevelShots uasset on the stock-map host (PNG embedded in the uasset).
+  ue59-client        best viewpoint shot of our UE 5.9 client checks on the client-check host (scored by luma, no void/black).
   utcc               the thumbnail fetch_previews.py took from utcustomcontent.com (kept as is).
 A UTCC preview is replaced by an author screenshot only when that screenshot is clearly the author's own
 (a map-specific texture whose name says screenshot/preview, not a reused stock LevelShot or a texture shared
@@ -27,16 +27,19 @@ import build_catalog as bc
 HERE = os.path.dirname(os.path.abspath(__file__))
 REMOTE = os.path.join(HERE, "preview_remote.py")
 SRC_FILE = os.path.join(bc.CACHE, "preview-sources.json")
-HOSTS = {"community": "pick@192.168.69.1", "stock": "pick@192.168.69.3", "client": "pick@192.168.69.2"}
+MODES = ("community", "stock", "client")
+def host_of(mode):
+    """ssh target per source (PREVIEW_SSH_COMMUNITY / _STOCK / _CLIENT): local/ut4-local.env, not in git"""
+    return bc.local_settings("PREVIEW_SSH_" + mode.upper())["PREVIEW_SSH_" + mode.upper()]
 RANK = {"utcc": 1, "ue59-client": 2, "author-screenshot": 3}
 SHOT_NAME = re.compile(r"screen|shot|preview|thumb|summary|menu|^ss[-_]", re.I)
 
 def fetch(mode, keep):
-    cmd = ["ssh", "-o", "ConnectTimeout=10", "-o", "BatchMode=yes", HOSTS[mode],
+    cmd = ["ssh", "-o", "ConnectTimeout=10", "-o", "BatchMode=yes", host_of(mode),
            "PVLIB=/tmp/pvdecode/lib python3 - " + mode]
     r = subprocess.run(cmd, stdin=open(REMOTE, "rb"), capture_output=True)
     if r.returncode != 0:
-        print("warning: %s (%s) failed: %s" % (mode, HOSTS[mode], r.stderr.decode()[-300:].strip())); return None
+        print("warning: %s (%s) failed: %s" % (mode, host_of(mode), r.stderr.decode()[-300:].strip())); return None
     files, idx = {}, None
     with tarfile.open(fileobj=io.BytesIO(r.stdout)) as tf:
         for ti in tf:
@@ -51,7 +54,7 @@ def fetch(mode, keep):
 
 def main():
     args = sys.argv[1:]
-    only = set(args[args.index("--only") + 1].split(",")) if "--only" in args else set(HOSTS)
+    only = set(args[args.index("--only") + 1].split(",")) if "--only" in args else set(MODES)
     keep = args[args.index("--keep") + 1] if "--keep" in args else None
     dry = "--dry-run" in args
     maps = json.load(open(os.path.join(bc.SITE, "data", "maps.json")))["maps"]
