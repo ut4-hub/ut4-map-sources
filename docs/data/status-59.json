@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 7,
-  "cooked": 54,
+  "cooked": 55,
   "failed": 6,
-  "pending": 71
+  "pending": 70
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T03:20:27Z",
+ "generated_utc": "2026-12-26T03:39:41Z",
  "maps": {
   "CTF-Castle": {
    "author": "Feiko van Dijk",
@@ -454,7 +454,7 @@
   },
   "FR-BrokenStreet": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-25T06:59:00Z",
+   "built_utc": "2026-12-26T03:17:31Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -472,7 +472,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-BrokenStreet",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.28/0.08; build: HOLD: attackers die at spawn: the author kill volume covers the red spawn room and the team game volume that exempts it has no collision body in this build (rebake with volume bodies queued); set by operator 2026-12-25 (corrects the earlier floor-mesh wording); remove only after a client probe at the red ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-BrokenStreet",
    "status": "pending",
    "utcc_id": null
@@ -1521,7 +1521,7 @@
   },
   "FR-Foundry-WIP6": {
    "author": "NATO",
-   "built_utc": "2026-12-26T01:58:57Z",
+   "built_utc": "2026-12-26T03:21:10Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1539,7 +1539,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Foundry-WIP6",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 1 of 233 author path nodes have no pawn floor: n90.JumpEnd(-3654,-7686,210); audit HARD: unhandled actor class BP_Foundry_PotPath_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Foundry-WIP6",
    "status": "pending",
    "utcc_id": null
@@ -1737,7 +1737,7 @@
   },
   "FR-Heist+": {
    "author": "Epic Games",
-   "built_utc": "2026-12-26T01:05:21Z",
+   "built_utc": "2026-12-26T03:22:23Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1752,12 +1752,13 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Heist+",
-   "reason": "built; awaiting the client check",
+   "reason": "released: client check PASS 2026-12-26T03:17:22Z; drop rp-Heist-0250, KillZ = -4000.000000; bots PASS; volumes 0 dead; looked at: client pictures of this pak seen: grey/tan checker is the author's WorldGridMaterial graybox (1158 uses in the source); sky, props, signs fine; the white curved lines in the spectator camera shots 06-08 sit at the same screen position in all three cameras and also show in FR-MoonPatrol, so they are a client/check effect, not map geometry; activationC_707 (activationC_C) has a green point light, a sound and a scene root at (-3000,14280,1080), no mesh or collision; what its script triggers is not known; condition met: download with + in the name: tested after upload by the gametest agent (not tested at release)",
    "source_name": "FR-Heist+",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-HighRoad": {
@@ -2053,7 +2054,7 @@
   },
   "FR-Library": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T02:01:03Z",
+   "built_utc": "2026-12-26T03:25:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2071,7 +2072,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Library",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.29/0.09; build: audit HARD: unhandled actor class HeatMapDeployer_C x1; unhandled actor class HeatMapLoader_C x1; unhandled actor class HeatMapVisualizer_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Library",
    "status": "pending",
    "utcc_id": null
@@ -2757,7 +2758,7 @@
    "platforms": {
     "linux": "published+archived",
     "mac": "published+archived (not client-tested)",
-    "win": "cooked"
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Oudegracht",
    "reason": "released: client check PASS 2026-12-26T02:51:58Z; drop rp-Oudegracht-0300, KillZ = -5000.000000; bots PASS; volumes 0 dead; looked at: client pictures of pak 985cef283889 seen: textured, sky present, no checker or black surfaces, no missing meshes; the two plain Actors (Actor2_4, Actor_2) are decoration; 6 BP_SharkArea are missing so sharks do not bite; the 3 Generic_Lift have no lift links (bots do not use them); lift positions and travel (+820/+760/+650) and mesh scales checked in the level bytes, lifts exist in the client, ride not tested",
