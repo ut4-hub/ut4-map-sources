@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-26",
   "readme_updated": "2026-12-25",
-  "total": 1375,
+  "total": 1377,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1203,
+   "todo": 1205,
    "mapsrc": 128,
    "extracted": 1114,
    "original": 57
@@ -50,7 +50,9 @@
    "FR-Forever-Beta003",
    "FR-FudgeFactory",
    "FR-Grim",
-   "FR-Loh-IV"
+   "FR-Loh-IV",
+   "FR-MeltDownpdv2019mai24",
+   "FR-RuinCombat_FlagRun_Demo"
   ],
   "request_form": "https://github.com/ut4-hub/ut4-map-sources/issues/new"
  },
@@ -25856,18 +25858,13 @@
    "preview_src": "utcc"
   },
   {
-   "name": "Fr-MeltdownPG",
+   "name": "FR-MeltDownpdv2019mai24",
    "gametypes": [
-    "CTF",
     "FR"
    ],
-   "bucket": "utcc",
-   "author": "Ue4adept",
-   "utcc": 893,
+   "bucket": "repo",
    "status": "source",
-   "category": "Capture the Flag (CTF)",
-   "id": "utcc-893",
-   "preview": "previews/Fr-MeltdownPG.jpg",
+   "id": "fr-meltdownpdv2019mai24",
    "mapsrc": {
     "version": 1,
     "origin": "cooked-pak",
@@ -25876,16 +25873,27 @@
     "author": "Sidney Rauchberger",
     "title": "meltdown_pg2019",
     "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/893",
+    "source_url": null,
     "oracle_score": null,
     "self_audit": null,
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-meltdownpdv2019mai24-v1",
     "name": "FR-MeltDownpdv2019mai24"
    },
-   "variants": [
-    "Fr-MeltdownPG",
-    "FR-MeltDownpdv2019mai24"
+   "author": "Sidney Rauchberger"
+  },
+  {
+   "name": "Fr-MeltdownPG",
+   "gametypes": [
+    "CTF",
+    "FR"
    ],
+   "bucket": "utcc",
+   "author": "Ue4adept",
+   "utcc": 893,
+   "status": "todo",
+   "category": "Capture the Flag (CTF)",
+   "id": "utcc-893",
+   "preview": "previews/Fr-MeltdownPG.jpg",
    "preview_src": "utcc"
   },
   {
@@ -26257,7 +26265,7 @@
     "author": "RicSim",
     "title": "FR-Nova_WIP2",
     "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/332",
+    "source_url": null,
     "oracle_score": null,
     "self_audit": null,
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-nova_wip2-v1",
@@ -26681,10 +26689,20 @@
    "bucket": "utcc",
    "author": "sleepingcj",
    "utcc": 891,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-891",
    "preview": "previews/FR-RuinCombat_FlagRun.jpg",
+   "preview_src": "ue59-client"
+  },
+  {
+   "name": "FR-RuinCombat_FlagRun_Demo",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-ruincombat_flagrun_demo",
    "mapsrc": {
     "version": 1,
     "origin": "cooked-pak",
@@ -26692,18 +26710,14 @@
     "folder": "FlagRun",
     "author": "Sleepingcj",
     "title": "RuinCombat",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/891",
+    "lossless": null,
+    "source_url": null,
     "oracle_score": null,
     "self_audit": null,
     "bundle": "ghcr.io/ut4-hub/mapsrc:fr-ruincombat_flagrun_demo-v1",
     "name": "FR-RuinCombat_FlagRun_Demo"
    },
-   "variants": [
-    "FR-RuinCombat_FlagRun",
-    "FR-RuinCombat_FlagRun_Demo"
-   ],
-   "preview_src": "ue59-client"
+   "author": "Sleepingcj"
   },
   {
    "name": "FR-Schwanstein",
