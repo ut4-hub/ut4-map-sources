@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2026-12-26",
   "readme_updated": "2026-12-25",
-  "total": 1380,
+  "total": 1381,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 72,
-   "todo": 1208,
+   "todo": 1209,
    "mapsrc": 128,
    "extracted": 1114,
    "original": 57
@@ -54,6 +54,7 @@
    "FR-Honeycomb",
    "FR-Loh-IV",
    "FR-MeltDownpdv2019mai24",
+   "FR-Meltup",
    "FR-RuinCombat_FlagRun_Demo",
    "FR-SleepyHoIIow"
   ],
@@ -25964,6 +25965,30 @@
    "preview_src": "utcc"
   },
   {
+   "name": "FR-Meltup",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-meltup",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-Meltup/mapsrc",
+    "folder": "FlagRun",
+    "author": "Sidney Rauchberger",
+    "title": null,
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-meltup-v1",
+    "name": "FR-Meltup"
+   },
+   "author": "Sidney Rauchberger"
+  },
+  {
    "name": "FR-MiddlePoint",
    "gametypes": [
     "FR"
@@ -27811,27 +27836,9 @@
    "bucket": "utcc",
    "author": "Doctor Beaver",
    "utcc": 319,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
-   "id": "utcc-319",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-Meltup/mapsrc",
-    "folder": "FlagRun",
-    "author": "Sidney Rauchberger",
-    "title": null,
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/319",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-meltup-v1",
-    "name": "FR-Meltup"
-   },
-   "variants": [
-    "MeltUp",
-    "FR-Meltup"
-   ]
+   "id": "utcc-319"
   },
   {
    "name": "Moscow: Suicide Slide",
