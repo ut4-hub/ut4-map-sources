@@ -210,7 +210,9 @@ function s59Html(m) {
   const badRow = m.s59.rows.find(r => r.state === m.k59 && r.e.reason);
   const tip = badRow ? ` title="${esc(badRow.e.reason)}" tabindex="0"` : "";
   const badge = `<span class="b59 b59-${b.cls}"${tip}>5.9 ${b.label}</span>`;
-  const note = m.s59.older ? `<div class="older59">An older build is published</div>` : "";
+  const known = m.k59 === "published" ? [...new Set(m.s59.rows.map(x => issues[String(x.name).replace(/-Recovered$/i, "").toLowerCase()]).filter(Boolean))] : [];
+  const note = (m.s59.older ? `<div class="older59">An older build is published</div>` : "") +
+    known.map(t => `<div class="known59">Known issue: ${esc(t)}</div>`).join("");
   const rows = m.s59.rows.map(x => {
     const pl = x.e.platforms || {};
     const plats = S59_PLAT.map(([k, label]) => {
@@ -351,6 +353,9 @@ function toggleStatus(s) {
 const getJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(() => null);
 
 // status-59.json (pipeline status) + releases-59.json (paks on the maps-*-v2 releases); either may be missing.
+// known-issues.json: {"<map name>": "<plain sentence>"}, shown on the card once the map is published for 5.9.
+let issues = {};
+getJson("data/known-issues.json").then(d => { issues = Object.fromEntries(Object.entries(d || {}).map(([k, v]) => [k.toLowerCase(), String(v)])); if (all.length) apply(); });
 const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json")]);
 
 Promise.all([fetch("data/maps.json").then(r => r.json()), load59()]).then(([d, [st, rel]]) => {
