@@ -6,7 +6,7 @@
   "pending": 72
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T16:07:55Z",
+ "generated_utc": "2026-12-26T16:22:43Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1134,7 +1134,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T15:07:38Z",
+   "built_utc": "2026-12-26T16:03:59Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1152,7 +1152,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CYA",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.44/0.17; build: FLOORNODE-CHECK FAIL 5 of 228 author path nodes have no pawn floor: n544.JumpEnd(-3308,-6102,920) n613.JumpEnd(-3537,-6093,1130) n695.JumpStart(-3312,-5913,920) (STALE: this collision check ran before; NAV-LINKS-CHECK FAIL doors=0 team_links=0 pads=0 pad_links=0 lifts=7 lift_links=24 nodes=493 the original had 8 team links and 14 pad links, ours has 0 (ours/original: team 0/8 pad 0/14 lift 24/27); jump links: 375 of 493 nodes, pass reached 100 %; audit HARD: unhandled actor class AuthorizedAccess_C x1; unhandled actor class BP_Generic_Button_InactiveIntermission_C x1; unhandled actor class BP_Generic_Button_sideswap_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x8; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_CYA_C x2; unhandled actor class BP_TeamDeco_Weapon_Shield_nocolor_C x1; unhandled actor class BP_TeamDoor_CtruNoWarmup_C ; HOLD: WAIT doors 2026-12-26: all of the author doors are missing in our level (BP_TeamDoor_Ctru x3, CtruNoWarmup, button, Dice): the enemy could walk into the start room. No release before the door cl; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-CYA",
    "status": "pending",
    "utcc_id": null
@@ -1535,12 +1535,12 @@
   },
   "FR-Cliffhanger": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T13:23:44Z",
+   "built_utc": "2026-12-26T16:06:27Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1553,7 +1553,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Cliffhanger",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.78/0.13; build: audit HARD: unhandled actor class SkeletalMeshActor x1; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (90ffaaa87a5e: (STUCK, 3 bots stood still >= 150 s (Get flag because near at -5574,-465,4610 for 302 s;)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.78/0.13; build: audit HARD: unhandled actor class SkeletalMeshActor x1; HOLD: WAIT for checks of pak b3166aac9e00 (repair of 16:03Z): gates, coverage, floor check without a verdict, bots (the pak before it was STUCK near (-5574,-465,4610)), look, drop, walk; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Cliffhanger",
    "status": "pending",
    "utcc_id": null
@@ -1879,7 +1879,7 @@
   },
   "FR-Emberstorm": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T15:56:08Z",
+   "built_utc": "2026-12-26T16:07:14Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1889,7 +1889,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Shane Breedveld",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -1897,7 +1897,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Emberstorm",
-   "reason": "pak changed after its check (linux): awaiting re-check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.07/0.02; build: \nHANDOFF-CHECK FAIL the level was not handed off: [path] line 50: [path]; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "FR-Emberstorm",
    "status": "pending",
    "utcc_id": null
@@ -2047,7 +2047,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Farage",
    "reason": "released: client check PASS 2026-12-26T14:48:24Z; client check of 2026-12-26T14:48:24Z on host-a, pictures batch59check-n3/FR-Farage/view/; drop al-Farage-1521 (host host-b), KillZ = -820.000000; gates PASS for this pak (9efcc6960a7b); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 6 unresolved references are all stock RestrictedAssets files that the pak ships itself (pak directory index checked: FogSheet 01_-_Default, Crate_Square_Medium_01, M_Metal, Fresnel, M_EnforcerProto_Black, Tutorial BaseMaterial, each .uasset and .uexp); gate reports 0 missing, no real or cosmetic loss; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed new pak sheet 14:48Z: black walls, light floors, start rooms and doors readable, rooms dark; sentence: some rooms are dark. Edge fall accepted by main (host-d a593c8a897a01a338: both old problem points (-233,5889) and (2158,5000) stand, fall over an outer edge ends at KillZ -820, no named edge needed); walks: nowalk-1521: nothing to test, table present",
@@ -3993,7 +3994,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Thatcher_003",
    "reason": "released: client check PASS 2026-12-26T05:02:40Z; client check of 2026-12-26T05:02:40Z on host-a, pictures batch59check-n3/FR-Thatcher_003/view/; drop rl-Thatcher003-1238 (host host-d), KillZ = -2000.000000; walks rl-Thatcher003-1239; gates PASS for this pak (cdf4f0a0da40); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: values of all four team doors equal the author's (a3bf comparison); all four unlock at the flag pickup, shown by run pth_fp; gate G8 SOFT waived: 19 references read: 11 in the pak (7 under their own name, 4 as _N or CollFix copies), 8 materials or landscape layers in neither the pak nor the base; no lift, door, pad, pickup or lamp group; stand-in sentence covers them; bots have no usable navigation (route=no): accepted for this named pak: bots have no route from the flag to the delivery bowl; a pawn walked to the flag (pth_a4) and picked it up and delivered on foot (pth_fp); released by main with a sentence; publish exception will be written; killz-reach OK; volumes 0 dead; looked at: client sheet of this pak (2026-12-26T05:02Z, after the pak): start rooms 67/61, spawner 58, delivery 31 (46 percent near-black, floor, wall and beam readable), overview bright; textured walls and floors, nothing black or missing; fallback table 22.3 percent total, 78.5 near objectives: stand-in sentence; drop: rl-Thatcher003-1238 (host-d, md5 6a314ea26a4b): 3 low points stand health 100, volumes 23 dead 0, KillZ -2000; walks: rl-Thatcher003-1239 (host-d, same md5): WALK-CHECK OK died 0 of 3, volumes 23 dead 0",
