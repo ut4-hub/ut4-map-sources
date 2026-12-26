@@ -6,7 +6,7 @@
   "pending": 61
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T19:24:45Z",
+ "generated_utc": "2026-12-26T19:47:48Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -2486,7 +2486,7 @@
   },
   "FR-Honeycomb": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T16:28:29Z",
+   "built_utc": "2026-12-26T19:26:09Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2502,6 +2502,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Honeycomb",
@@ -2589,7 +2590,7 @@
   },
   "FR-Hydrodam": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T14:41:51Z",
+   "built_utc": "2026-12-26T19:32:11Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2599,18 +2600,18 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Jeroen Visscher",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Hydrodam",
-   "reason": "released: client check WARN 2026-12-26T14:34:10Z; client check of 2026-12-26T14:34:10Z on host-b, pictures batch59check/FR-Hydrodam/view/; drop al-Hydrodam-1436 (host host-b), KillZ = -1500.000000; gates PASS for this pak (88e36a382325); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: my review reason (not main's waiver): the gate reads the wrong property name (a3bfde3963d921510 door sweep over 121 maps); 6 BP_TeamDoor_C, 3 start locked (TeamDoor4, 5, 6) and 3 not, same names and lock flags as the author's (author: 4/5/6 bStartsGameLocked, 7/8/_2448 MyTeam set); team value not readable by the gate, no player effect expected, not verified in game; gate G8 SOFT waived: 1 unresolved fidelity is only the level's own package path (/Game/RestrictedAssets/Maps/P4V/.../Visscher_Jeroen/Maps/hydrodam), no content; missing 0, no real or cosmetic loss, no invisible mesh; bots PASS (PASS 2/2 (10b each) 14:34Z, 308 nodes); killz-reach OK; volumes 0 dead; looked at: viewed new pak sheet 14:34Z: the grey checker is the author's own WorldGridMaterial on all 1369 BSP faces (not a stand-in), rooms readable, ceilings dark; sentences: some rooms are dark. some walls have no texture, as in the original. Note: 13 deaths without a killer in the bot runs are unexplained (at the fixed start positions on solid floor z 733, no hazard volumes); no obstacle.; walks: nowalk-1436: nothing to walk (0 floor check findings, 0 NODE-FAIL, table present)",
+   "reason": "HOLD: WAIT hand-off lacks the map own files under RestrictedAssets (main, 2026-12-26 19:30Z): no Mac/Windows cook or upload until it is staged again",
    "source_name": "FR-Hydrodam",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Invictus-Beta009W": {
@@ -2667,7 +2668,7 @@
   },
   "FR-Kingscoast01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T18:29:22Z",
+   "built_utc": "2026-12-26T19:32:38Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2677,22 +2678,22 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Kingscoast01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.20/0.10; build: HOLD: HOLD: pak 5ba359732a1c is not released. In 4 of 6 pools with less water than the author a pawn falls 1300+ onto the sea floor and stays alive with no way out found (5_6 at (-3466,14988), 8 at (-; default material used in game for: M_ChocolatePool ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-26T18:29:23Z; client check of 2026-12-26T18:29:23Z on host-b, pictures batch59check/FR-Kingscoast01/view/; drop al-Kingscoast01-1828 (host host-b), KillZ = -1048575.000000; walks al-Kingscoast01-1828; gates PASS for this pak (cb62ee90478d); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G5 FAIL waived: one link of 430 (UTPathNode_535 to 320) at path step (-3564,24324,-1340), StaticMeshActor_1662: the author's rock lets pawns through, ours is set the same, the check traces a channel that ignores it; reason given by main session for exactly this pak (findings identical to 5ba359732a1c); gate G6 FAIL waived: 4 team doors in the pak, the author has 4 too (BP_TeamDoor4 and 5, locked at start, plus 2 BP_TeamDoorKings with MyTeam set), same places and locks; two are listed under another class name in the dump, the gate counted 2; reason given by main session for exactly this pak; gate G8 SOFT waived: 91 unresolved refs, soft: from the previous pak's index walk 41 shipped under their own path, 35 carried by name (relocated _N copies or other folder), 15 not found by name: BP_TeamDoorKings and TorchSwinging2 (Blueprint classes recreated as actors; TorchSwinging2 x5 swinging movement without function, hence the torch sentence), SM_bush_01 and 4 plant meshes, 2 particle systems (Ripple2, WaterFall_New2), materials Tuba C3 / Landscape_Tuba2 and 3 / SecurityDoor_Lock, WetSand_LayerInfo, water_still2; gate: missing 0, no real or cosmetic loss; not checked one by one in game; counts not re-walked for this pak; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 18:29Z (host-b, this pak): starts, doors, flag room, delivery point (white snow patches, readable) and castle/cliff views textured, luma 34-100, no black; sentences: the torches don't swing. you can get stuck on the sea floor below the map: use the suicide command to get out. (pool-evidence.txt read: pawn out of pools 5_6, 8, 9, 10, 6_9, 7; bots pass all six; sea floor pit only in old pak); drop: low2 (-3348,28560,-1428) lies in the author's own team-safe zone UTGameVolume_1 which kills enemies: no fault, per coordinator; low1/low3 alive; lane drop 18:31Z; walks: lane walk al-Kingscoast01-1828 OK 5 of 5 alive, volume client 411 dead 0",
    "source_name": "FR-Kingscoast01",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-LavaGiant": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T14:29:10Z",
+   "built_utc": "2026-12-26T19:38:10Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2702,12 +2703,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "BloodK1nG",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-LavaGiant",
@@ -4089,7 +4091,7 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T18:52:05Z",
+   "built_utc": "2026-12-26T19:29:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
