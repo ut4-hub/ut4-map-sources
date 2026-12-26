@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 77,
-  "failed": 5,
+  "cooked": 78,
+  "failed": 4,
   "pending": 76
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T15:10:17Z",
+ "generated_utc": "2026-12-26T15:35:37Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -239,7 +239,7 @@
   },
   "CTF-Face2-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2026-12-25T07:51:54Z",
+   "built_utc": "2026-12-26T15:27:56Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -250,14 +250,14 @@
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "Cedric 'Inoxx' Fiorentino",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "CTF-Face2-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.17; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Face2-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
@@ -1775,12 +1775,12 @@
   },
   "FR-DormantCoast": {
    "author": "GenesisLozenge",
-   "built_utc": "2026-12-26T06:06:00Z",
+   "built_utc": "2026-12-26T15:18:15Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -1793,7 +1793,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-DormantCoast",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.98/0.31; build: HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (492ea90b4a2b: (CRASH, SIGSEGV: invalid attempt to write memory at address 0x00007ffce67ddaa8)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.91/0.18; build: HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (492ea90b4a2b: (CRASH, SIGSEGV: invalid attempt to write memory at address 0x00007ffce67ddaa8)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-DormantCoast",
    "status": "pending",
    "utcc_id": null
@@ -2034,7 +2034,7 @@
   },
   "FR-Farage": {
    "author": "york_wbu",
-   "built_utc": "2026-12-26T14:48:24Z",
+   "built_utc": "2026-12-26T15:25:05Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2044,17 +2044,18 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "york_wbu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "staged"
    },
    "public_name": "FR-Farage",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.30/0.13; build: START-SAFE-CHECK FAIL the check could not run: ModuleNotFoundError(\"No module named start_safe_check\"); HOLD: PULL 2026-12-26T06:58Z: public pak dc81c82cca5d has kill height -20 (author: engine default -1048575, no kill or water volume in the source); solid ground with the pawn centre at -42 under (-233,5889) and (2158,5000), 22 uu below it; 4 bot deaths next to it in a 600 s run. Remove after the rebuild w; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2026-12-26T14:48:24Z; client check of 2026-12-26T14:48:24Z on host-a, pictures batch59check-n3/FR-Farage/view/; drop al-Farage-1521 (host host-b), KillZ = -820.000000; gates PASS for this pak (9efcc6960a7b); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 6 unresolved references are all stock RestrictedAssets files that the pak ships itself (pak directory index checked: FogSheet 01_-_Default, Crate_Square_Medium_01, M_Metal, Fresnel, M_EnforcerProto_Black, Tutorial BaseMaterial, each .uasset and .uexp); gate reports 0 missing, no real or cosmetic loss; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed new pak sheet 14:48Z: black walls, light floors, start rooms and doors readable, rooms dark; sentence: some rooms are dark. Edge fall accepted by main (host-d a593c8a897a01a338: both old problem points (-233,5889) and (2158,5000) stand, fall over an outer edge ends at KillZ -820, no named edge needed); walks: nowalk-1521: nothing to test, table present",
    "source_name": "FR-Farage",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Flux_UT4": {
@@ -2084,12 +2085,12 @@
   },
   "FR-Forever-Beta003": {
    "author": "Heresiarch",
-   "built_utc": "2026-12-26T14:29:03Z",
+   "built_utc": "2026-12-26T15:28:46Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2102,7 +2103,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Forever-Beta003",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.33/0.11; build: HOLD: HOLD rv 2026-12-26: needs full build: bake-free repair pak c427fda614d4 is much darker than the pak before (same 8 viewpoints: mean 164 to 50, near-black share 0 to 21.7 percent); red start room and start view nearly black. Old pak was overexposed.; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Forever-Beta003",
    "status": "pending",
    "utcc_id": null
@@ -2229,12 +2230,12 @@
   },
   "FR-Garden": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T05:53:01Z",
+   "built_utc": "2026-12-26T15:30:53Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=14",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2243,11 +2244,13 @@
    "level_author": "Jamie ten Hove",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "FR-Garden",
-   "reason": "client check: ut4view WARN, missing=34, unbuilt=0, dark max/mean=0.95/0.61; build: FLOORNODE-CHECK FAIL 38 of 661 author path nodes have no pawn floor: n1642.JumpEnd(16938,-16248,273) n1645.JumpEnd(7409,-12150,390) n1652.JumpEnd(6728,-19071,510); COOK-MISSING-CHECK FAIL 34 of 279 packages called missing are on disk: RestrictedAssets/Maps/P4V/Y2020A-Y2-DP-Production/UnrealTournament/Team1/Hove_Jamie/JH_Materials/M_JH_Bean RestrictedAssets/Maps/; audit HARD: unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (3f8de132f7bd: (NO-CAPTURE, route=no)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.61/0.22; build: FLOORNODE-CHECK FAIL 38 of 661 author path nodes have no pawn floor: n1642.JumpEnd(16938,-16248,273) n1645.JumpEnd(7409,-12150,390) n1652.JumpEnd(6728,-19071,510) (STALE: this collision check ran befo; audit HARD: unhandled actor class Spline_CorridorWindow_C x1; unhandled actor class Spline_Fence_C x5; unhandled actor class Spline_Ledge_C x113; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (3f8de132f7bd: (NO-CAPTURE, route=no)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Garden",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Gardens01": {
@@ -2705,7 +2708,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "win": "staged"
+    "win": "cooked"
    },
    "public_name": "FR-LavaGiant",
    "reason": "released: client check PASS 2026-12-26T14:23:18Z; client check of 2026-12-26T14:23:18Z on host-a, pictures batch59check-n3/FR-LavaGiant/view/; drop al-LavaGiant-1421 (host host-b), KillZ = -3000.000000; gates PASS for this pak (5fa257fae9a7); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: 8 team doors, 2 start locked (3_91, 4_92), same names and lock flags as the author's; team value not readable from the pak.; gate G8 SOFT waived: missing 0, no real loss, no cosmetic loss, no invisible mesh, 0 unresolved references.; bots PASS (PASS 2/2 (10b each) 14:22Z); killz-reach OK; volumes 0 dead; looked at: contact sheet viewed myself: start, flag and delivery rooms textured, bright, no black or stand-in surfaces; client look PASS 14:23Z; walks: nowalk-1421 block for this pak; floor check 0 holes with table",
@@ -3584,7 +3587,7 @@
   },
   "FR-RAILROADS": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T15:06:44Z",
+   "built_utc": "2026-12-26T15:10:19Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3602,7 +3605,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RAILROADS",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.13/0.04; build: HOLD: PULL: 2026-12-26 public pak 1bfc4ce23e34: a pawn that walks off the route edge at (1004,5870) lands alive (health 70) in the pit (floor z 563, x 1560..3641, y 5383..7539); whole perimeter walked with jumps (a593 runs prr_a..d, prr_u, prr_u2), no way out; the author has a kill plate there, ours is a ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-RAILROADS",
    "status": "pending",
    "utcc_id": null
@@ -3928,12 +3931,12 @@
   },
   "FR-SteakIsland": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T14:29:05Z",
+   "built_utc": "2026-12-26T15:14:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=8",
+    "lighting": null,
+    "lightmap_uv_warnings": null,
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3946,7 +3949,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-SteakIsland",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.20/0.04; build: FLOORNODE-CHECK FAIL 2 of 456 author path nodes have no pawn floor: n646.JumpStart(-5072,23922,2880) n734.JumpStart(-5730,23640,2948) (STALE: this collision check ran before the volume bodies step of ; FLOORNODE-NOSOURCE-CHECK FAIL 1 of 456 author path nodes have no floor in the source either (no BSP plane, landscape or mesh bounds under them) - needs a look: n374.JumpEnd(10490,-13460,4427); audit HARD: unhandled actor class MatineeActor x2; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-SteakIsland",
    "status": "pending",
    "utcc_id": null
