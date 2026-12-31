@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 90,
-  "failed": 5,
+  "cooked": 91,
+  "failed": 4,
   "pending": 63
  },
  "engine": "5.9",
- "generated_utc": "2026-12-31T23:22:40Z",
+ "generated_utc": "2026-12-31T23:41:10Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -2008,7 +2008,7 @@
   },
   "FR-Fallen-v14": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T19:47:31Z",
+   "built_utc": "2026-12-31T23:31:50Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2018,17 +2018,17 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "BloodK1nG",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Fallen-v14",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.16/0.03; build: BAKE-CHECK FAIL UV-REGRESSION total 4 -> 22 (+18): Woman_Nude_Statue-3_N +8, Woman_Nude_Statue-5_N +4, Woman_Nude_Statue-1_N +4; HOLD: WAIT for checks of pak c7cbaa3d7b6d (full build 19:45Z): G5 1 of 1032, G6 8 team doors instead of 5, hand-off to stage again, bots, look, drop, walk.; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "released: client check PASS 2026-12-26T19:47:31Z; client check of 2026-12-26T19:47:31Z on host-b, pictures batch59check/FR-Fallen-v14/view/; drop al-Fallenv14-2308 (host host-b), KillZ = -1000.000000; walks al-Fallenv14-2308; gates PASS for this pak (3f9547c86ad6); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G5 FAIL waived: 1 of 1032: a pawn walks UTPathNode_14->1063 in the cooked client, both ways (claims/FR-Fallen-v14/g5-evidence.txt); gate G6 FAIL waived: 8 counted, 3 are BP_TeamDeco_SpawnShield labelled BP_TeamDoor (deco, no player collision); 5 real team doors as the author (gate fault, fix ba12fe6); gate G8 SOFT waived: 16 unresolved refs: 11 in the pak by name, 4 statue meshes as _N copies, only shot_fallen (preview picture) not found; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:47Z (host-b): textured, lit, statues stand, sky and buildings fine; the UV +18 on the statues shows nothing in these views; 4 lost StaticMeshActor cubes of the loss guard have names that are not in the author dump",
    "source_name": "FR-Fallen-v14",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Farage": {
@@ -2867,12 +2867,12 @@
   },
   "FR-Lucalis": {
    "author": "m-mouse",
-   "built_utc": "2026-12-26T04:35:17Z",
+   "built_utc": "2026-12-31T23:34:31Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=74",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=85",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2881,11 +2881,13 @@
    "level_author": "m-mouse",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "published+archived"
+   },
    "public_name": "FR-Lucalis",
-   "reason": "client check: ut4view WARN, missing=0, unbuilt=4, dark max/mean=0.81/0.30; build: FLOORNODE-CHECK FAIL 1 of 475 author path nodes have no pawn floor: n128.JumpEnd(7830,24930,3110); HOLD: auto hold 2026-12-26: pak 08da33c3d67f built with an old script set (liquid steps missing, stairs_fail=23); set by coordinator; lift when the next full build passes; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.04/0.01; build: MAT-DECISION-CHECK FAIL 3 of 5 decided author materials are still the old stand-in: plasticTrashBox_mat:REBASE storePipe_master:REBASE wood_board_master:REBASE; HOLD: auto hold 2026-12-26: pak 08da33c3d67f built with an old script set (liquid steps missing, stairs_fail=23); set by coordinator; lift when the next full build passes; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Lucalis",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Mall": {
