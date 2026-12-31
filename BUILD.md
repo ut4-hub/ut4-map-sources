@@ -15,8 +15,8 @@ scans `/Game/RestrictedAssets/Maps/`).
 Output paks land in `~/mac-mappaks/`. Drop them into a client's
 `UnrealTournament.app/Contents/UE/UnrealTournament/Content/Paks/` and re-sign the app.
 
-Requires a local UE5.8 UT editor tree (`UE=/path` to override the default
-`/Volumes/UE58/UnrealEngine`) and its `UnrealTournamentEditor-Cmd` + `UnrealPak`.
+Requires a local UE 5.9 UT editor tree and its `UnrealTournamentEditor-Cmd` + `UnrealPak`.
+Set `UE` to the engine root of that tree.
 
 ## Package naming = "add alongside"
 
