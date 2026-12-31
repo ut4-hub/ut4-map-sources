@@ -6,7 +6,7 @@
   "pending": 64
  },
  "engine": "5.9",
- "generated_utc": "2026-12-26T20:06:30Z",
+ "generated_utc": "2026-12-31T23:06:01Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1904,15 +1904,15 @@
   },
   "FR-EternalCave-V5": {
    "author": "Juan Pancho ' XceptOne ' Eekels",
-   "built_utc": "2026-12-26T13:09:00Z",
+   "built_utc": "2026-12-26T20:07:28Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=3",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Juan Pancho ' XceptOne ' Eekels",
@@ -2542,7 +2542,7 @@
   },
   "FR-HornWood05": {
    "author": "tidu",
-   "built_utc": "2026-12-25T07:29:35Z",
+   "built_utc": "2026-12-26T20:36:19Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2553,14 +2553,14 @@
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": null,
+   "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
    "public_name": "FR-HornWood05",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.05; build: audit HARD: unhandled actor class BP_RallyPointHW_C x6; unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-HornWood05",
    "status": "pending",
    "utcc_id": null
@@ -2687,7 +2687,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Kingscoast01",
    "reason": "released: client check PASS 2026-12-26T18:29:23Z; client check of 2026-12-26T18:29:23Z on host-b, pictures batch59check/FR-Kingscoast01/view/; drop al-Kingscoast01-1828 (host host-b), KillZ = -1048575.000000; walks al-Kingscoast01-1828; gates PASS for this pak (cb62ee90478d); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G5 FAIL waived: one link of 430 (UTPathNode_535 to 320) at path step (-3564,24324,-1340), StaticMeshActor_1662: the author's rock lets pawns through, ours is set the same, the check traces a channel that ignores it; reason given by main session for exactly this pak (findings identical to 5ba359732a1c); gate G6 FAIL waived: 4 team doors in the pak, the author has 4 too (BP_TeamDoor4 and 5, locked at start, plus 2 BP_TeamDoorKings with MyTeam set), same places and locks; two are listed under another class name in the dump, the gate counted 2; reason given by main session for exactly this pak; gate G8 SOFT waived: 91 unresolved refs, soft: from the previous pak's index walk 41 shipped under their own path, 35 carried by name (relocated _N copies or other folder), 15 not found by name: BP_TeamDoorKings and TorchSwinging2 (Blueprint classes recreated as actors; TorchSwinging2 x5 swinging movement without function, hence the torch sentence), SM_bush_01 and 4 plant meshes, 2 particle systems (Ripple2, WaterFall_New2), materials Tuba C3 / Landscape_Tuba2 and 3 / SecurityDoor_Lock, WetSand_LayerInfo, water_still2; gate: missing 0, no real or cosmetic loss; not checked one by one in game; counts not re-walked for this pak; bots PASS (PASS 2/2 (10b each)); killz-reach OK; volumes 0 dead; looked at: viewed sheet 18:29Z (host-b, this pak): starts, doors, flag room, delivery point (white snow patches, readable) and castle/cliff views textured, luma 34-100, no black; sentences: the torches don't swing. you can get stuck on the sea floor below the map: use the suicide command to get out. (pool-evidence.txt read: pawn out of pools 5_6, 8, 9, 10, 6_9, 7; bots pass all six; sea floor pit only in old pak); drop: low2 (-3348,28560,-1428) lies in the author's own team-safe zone UTGameVolume_1 which kills enemies: no fault, per coordinator; low1/low3 alive; lane drop 18:31Z; walks: lane walk al-Kingscoast01-1828 OK 5 of 5 alive, volume client 411 dead 0",
@@ -3085,7 +3086,7 @@
   },
   "FR-Meltup": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T16:32:28Z",
+   "built_utc": "2026-12-26T20:08:38Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3100,7 +3101,8 @@
    "mapsrc_bundle": "sha256:adc7d61c445ac8574cdfe0cb0f4c3049bdec730dee3950dee75fd15127f24669",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "cooked"
    },
    "public_name": "FR-Meltup",
    "reason": "released: client check WARN 2026-12-26T15:53:54Z; client check of 2026-12-26T15:53:54Z on host-b, pictures batch59check/FR-Meltup/view/; drop al-Meltup-1555 (host host-b), KillZ = -500.000000; walks al-Meltup-1555; gates PASS for this pak (40367e85d8ca); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 50 unresolved references read against the client base list and the pak listing: 48 in the pak under their own name, 2 as copies under another path, none missing; no lift, door, pad, pickup or lamp group; looks only; bots PASS (PASS twice with 10 bots); killz-reach OK; volumes 0 dead; looked at: Sheet read (host-b, 15:53Z): 10 shots readable, start red 60, blue 81, delivery 101, spawner 74; floors read as shallow water as in the author's. VOLUME-PROPS: missing BoxBrush74_1 is the author's water box inside the pain volume BoxBrush75_2 (20/s, same place, 100/100, a9e8); converter leaves the double out on purpose. START-SAFE-CHECK could not run (module missing): starts stand in the drop control and warm runs al-Meltup-1555, no start in a volume per a481 gate G-start (not verified by me otherwise); drop: al-Meltup-1555: low1/2/3 stand, volumes 142 dead 0, KillZ -500; walks: al-Meltup-1555 died 0 of 10",
@@ -3293,7 +3295,7 @@
   },
   "FR-Nemphis-V5": {
    "author": "BloodK1nG (blitz port by WinterIsComing)",
-   "built_utc": "2026-12-26T15:48:12Z",
+   "built_utc": "2026-12-26T21:04:06Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3311,7 +3313,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nemphis-V5",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.01; build: FLOORNODE-CHECK FAIL 16 of 496 author path nodes have no pawn floor: n4999.JumpStart(594,9274,1560) n5001.JumpStart(-621,8415,1575) n5026.JumpEnd(-1692,-35919,4510); FLOOR-CHECK FAIL fall=708 deep=0 high=0 of 4161 [nav:708]: NAV:nav0(-8750,-19730,2123) NAV:nav1(-8750,-19130,2123) NAV:nav2(-8750,-18530,2133) NAV:nav3(-8750,-17730,2235) NAV:nav4(-8750,-17130,2252) N; FLOORNODE-CHECK FAIL 16 of 496 author path nodes have no pawn floor: n4999.JumpStart(594,9274,1560) n5001.JumpStart(-621,8415,1575) n5026.JumpEnd(-1692,-35919,4510) (STALE: this collision check ran be; audit HARD: unhandled actor class SkeletalMeshActor x2; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (0677f531a4d1: (NO-CAPTURE, route=yes)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Nemphis-V5",
    "status": "pending",
    "utcc_id": null
