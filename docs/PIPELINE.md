@@ -6,7 +6,7 @@ Status: **design only** - the automation below is not implemented yet.
    `conversion-request.yml` issue form in `ut4-hub/ut4-map-sources` (label `conversion-request`).
 2. A maintainer reviews the request and adds the **`approved`** label.
 3. The label triggers a workflow on the self-hosted runner on **host-b**, which downloads the
-   cooked UE4.15 pak from UTCC and runs `ut4-hub/ut4-map-converter` to reconstruct an editable UE 5.8 map.
+   cooked UE4.15 pak from UTCC and runs `ut4-hub/ut4-map-converter` to reconstruct an editable UE 5.9 map.
 4. The converted map (`.umap`/`.uasset` outputs plus `provenance.json` and the pak sha256) is committed
    and published to `ut4-map-sources`; the issue is commented on and closed.
 5. `tools/build_catalog.py` runs again (README/status change), so the site status flips from
