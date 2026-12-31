@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 91,
+  "cooked": 92,
   "failed": 4,
-  "pending": 63
+  "pending": 62
  },
  "engine": "5.9",
- "generated_utc": "2026-12-31T23:41:10Z",
+ "generated_utc": "2026-12-31T23:57:19Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -4100,7 +4100,7 @@
   },
   "FR-Villa": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T19:59:25Z",
+   "built_utc": "2026-12-31T23:47:27Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4110,17 +4110,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Sandrine le Comte",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Villa",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_City_Statue_Master, dark max/mean=0.79/0.19; build: HOLD: WAIT for main: river in the playing area is fine (pawn and bots get out); closed pocket at its western end behind a wall, pawn put there finds no way out, nobody was ever seen there. Release or PARKED? Numbers in river-evidence.txt.; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check WARN 2026-12-26T19:59:25Z; client check of 2026-12-26T19:59:25Z on host-a, pictures batch59check-n3/FR-Villa/view/; drop al-Villa-1850 (host host-b), KillZ = -1000.000000; gates PASS for this pak (9f0999910a63); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 19 unresolved refs: 18 in the pak by name, the other is the source map's own package; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:59Z (host-a): grid surfaces are the author's own wall/roof materials (SLC_M_*), dark start rooms, river, statues and trees fine; grey M_City_Statue_Master warning not visible as a fault; sentences: you can get stuck behind the wall at the western end of the river: use the suicide command to get out. (claims/FR-Villa/river-evidence.txt: author geometry, main's decision); walks: floor check of this pak's build run (FR-Villa_floorcheck.txt 12:39: OK, 3083 points, tie=0 hole=0) had nothing to walk; its tsv was not copied back from the build host",
    "source_name": "FR-Villa",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-andAction": {
