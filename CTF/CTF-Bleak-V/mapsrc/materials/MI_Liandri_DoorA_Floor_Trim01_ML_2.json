@@ -1,0 +1,67 @@
+{
+  "name": "MI_Liandri_DoorA_Floor_Trim01_ML_2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/DoorA/MI_Liandri_DoorA_Floor_Trim01_ML_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_Floor_Trim_M.T_Liandri_DoorA_Floor_Trim_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_Floor_Trim_N.T_Liandri_DoorA_Floor_Trim_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_DoorA_Floor_Trim01_ML_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "LeakValue",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "9D2202C4-4EB717B8-848B36AC-0F5378CF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DoorA_Floor_Trim_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_Floor_Trim_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DoorA_Floor_Trim_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/DoorA/T_Liandri_DoorA_Floor_Trim_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.365,
+            "G": 0.133225,
+            "B": 0.133225,
+            "A": 1.0,
+            "Hex": "A36666"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

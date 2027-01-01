@@ -1,0 +1,59 @@
+{
+  "name": "M_HDR_Sky_CTF_Outside_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_HDR_Sky_CTF_Outside_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_0122_2048.DS360_0122_2048"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_HDR_Sky_CTF_Outside_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HDR_Sky_CTF_Outside'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_HDR_Sky_CTF_Outside"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5BB0A357-47A7FEF3-B3167CAC-996D5854"
+        },
+        {
+          "ParameterName": "SkyBrightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "848A8F74-47A26811-9807DE84-F35AF5AB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DS360_0122_2048'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Skies/DS360_0122_2048"
+          },
+          "ExpressionGUID": "4F46966C-4831FFF2-F146FABE-3C0CCE59"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.935,
+            "G": 0.704549,
+            "B": 0.499949,
+            "A": 1.0,
+            "Hex": "F8DBBC"
+          },
+          "ExpressionGUID": "3000A4E6-4ECB98C0-237D43BC-4C3D4527"
+        }
+      ]
+    }
+  }
+}

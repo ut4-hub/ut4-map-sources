@@ -1,0 +1,148 @@
+{
+  "name": "M_StatueGlass",
+  "target": "/Game/StarterContent/Props/Materials/M_StatueGlass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Statue_M.T_Statue_M",
+    "/Game/StarterContent/Textures/T_Statue_N.T_Statue_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StatueGlass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StatueGlass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StatueGlass:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StatueGlass:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StatueGlass:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StatueGlass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StatueGlass:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StatueGlass:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StatueGlass:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Props/Materials/M_StatueGlass.7"
+        }
+      ],
+      "StateId": "FB3B8130-47DEE414-6812A48D-5B5E59A0"
+    }
+  }
+}

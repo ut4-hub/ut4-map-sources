@@ -1,0 +1,68 @@
+{
+  "name": "M_Decal_Rune-blue",
+  "target": "/Game/the_hack/M_Decal_Rune-blue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/T_Decal_Rune1.T_Decal_Rune1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Rune-blue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Rune-blue:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Decal_Rune-blue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Rune-blue:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Decal_Rune-blue.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Rune-blue:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Decal_Rune-blue.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ACDFF368-4C12AC0A-D8612685-DC9AA6DF"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": "M_CarriedObject_Icon",
+  "target": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Eggs/SpaceTraveller/bob_nolines.bob_nolines",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_sunflare.T_sunflare"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CarriedObject_Icon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Unlit",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_22"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CarriedObject_Icon:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CarriedObject_Icon:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CarriedObject_Icon:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CarriedObject_Icon:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CarriedObject_Icon:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CarriedObject_Icon:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CarriedObject_Icon:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CarriedObject_Icon:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/M_CarriedObject_Icon.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FAD7E45-4AE25A09-8A87E395-D4436BC4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pickup_Sheen'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/MF_Pickup_Sheen"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "EFC42BCE-44515BBF-153FC7B5-4064A459"
+    }
+  }
+}

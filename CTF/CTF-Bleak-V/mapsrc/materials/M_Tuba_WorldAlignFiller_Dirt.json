@@ -1,0 +1,84 @@
+{
+  "name": "M_Tuba_WorldAlignFiller_Dirt",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_WorldAlignFiller_Dirt",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Dirt_D.T_Cave_Dirt_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Dirt_N.T_Cave_Dirt_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tuba_WorldAlignFiller_Dirt",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Gravel'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Gravel"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Tuba_WorldAlignFiller'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_WorldAlignFiller.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FadeDistance",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "CE281F1C-4BC28291-27387E81-3DA4624E"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "878296A0-491ACD41-EE660898-E191ADBD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Dirt_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Dirt_D"
+          },
+          "ExpressionGUID": "7D7EFC8C-4D68174B-9B6190B0-FBA8D9D7"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Dirt_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Dirt_N"
+          },
+          "ExpressionGUID": "775B2DE2-4570D49D-9D868D96-E1C76E53"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color & Brightness",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "A4FE4E92-4A0ECC87-E95F0FA0-E2A15DA8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use World Gradient",
+        "value": true,
+        "overridden": true,
+        "guid": "B1E75C4C474384A579FF88BC2BB167A8"
+      }
+    ],
+    "componentMasks": []
+  }
+}
