@@ -1,0 +1,54 @@
+{
+  "name": "FX_fire",
+  "target": "/Game/FantasyDungeon/Materials/FX/FX_fire",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/FX/fx_fire_D.fx_fire_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "FX_fire",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'FX_efeects'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/FX_efeects.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive str",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FEC90B31-4A725122-8B223384-D9ED2520"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'fx_fire_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/FX/fx_fire_D.0"
+          },
+          "ExpressionGUID": "8CCB4968-4C18BF30-F9929299-41F04394"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "A03AEED1-48B65FF7-52D85580-62D4176C"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "HumanoidArchitecture_Borders_bdr02HA_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Access-PRO-UT2004/HumanoidArchitecture_Borders_bdr02HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Access-PRO-UT2004/HumanoidArchitecture_Borders_bdr02HA.HumanoidArchitecture_Borders_bdr02HA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Borders_bdr02HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_49",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Borders_bdr02HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Access-PRO-UT2004/HumanoidArchitecture_Borders_bdr02HA_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "076D07BE-45647B52-6C179495-CBCCB4C8"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "DoorArch",
+  "target": "/Game/FantasyDungeon/Materials/Door/DoorArch",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Door/DoorArch_D.DoorArch_D",
+    "/Game/FantasyDungeon/Textures/Door/DoorArch_N.DoorArch_N",
+    "/Game/FantasyDungeon/Textures/Door/DoorArch_SRM.DoorArch_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DoorArch",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/bese_material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DoorArch_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Door/DoorArch_D.0"
+          },
+          "ExpressionGUID": "1FA95C11-4C0B93F4-EBBA56A3-49473317"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DoorArch_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Door/DoorArch_N.0"
+          },
+          "ExpressionGUID": "ABF3EF22-46AF3558-6F47DE80-782A518E"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DoorArch_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Door/DoorArch_SRM.0"
+          },
+          "ExpressionGUID": "C7807B6C-43245349-1119DD8C-A31BCE16"
+        }
+      ]
+    }
+  }
+}

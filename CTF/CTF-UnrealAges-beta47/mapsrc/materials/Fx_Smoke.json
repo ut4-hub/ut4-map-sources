@@ -1,0 +1,49 @@
+{
+  "name": "Fx_Smoke",
+  "target": "/Game/FantasyDungeon/Materials/FX/Fx_Smoke",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/FX/fx_smoke_D.fx_smoke_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Fx_Smoke",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Fx_Smoke'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Fx_Smoke.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'fx_smoke_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/FX/fx_smoke_D.0"
+          },
+          "ExpressionGUID": "AAB132D8-47F98C5A-40DB8881-B4DC2EA0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseColor",
+          "ParameterValue": {
+            "R": 0.28,
+            "G": 0.28,
+            "B": 0.28,
+            "A": 0.0,
+            "Hex": "909090"
+          },
+          "ExpressionGUID": "A6EDC96E-41504F30-C4464487-D77F2F95"
+        }
+      ]
+    }
+  }
+}

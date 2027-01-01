@@ -1,0 +1,113 @@
+{
+  "name": "Metal_A_Inst_small",
+  "target": "/Game/FactoryDistrict/Materials/Metal_A_Inst_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Metal_A_A.Metal_A_A",
+    "/Game/FactoryDistrict/Textures/Metal_A_C.Metal_A_C",
+    "/Game/FactoryDistrict/Textures/Metal_A_N.Metal_A_N",
+    "/Game/FactoryDistrict/Textures/Steel_N_small.Steel_N_small"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Metal_A_Inst_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader_small'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader_small.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 4.271287,
+          "ExpressionGUID": "302D0C49-42755272-8B1D18BF-6604C44D"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "E204B11D-4E55ED21-FD8474BF-EFE7B14C"
+        },
+        {
+          "ParameterName": "DetailNormal V Scale",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "15C92940-4ADC603A-7FDED885-AF1C20B6"
+        },
+        {
+          "ParameterName": "Base Color Value",
+          "ParameterValue": 1.0503,
+          "ExpressionGUID": "B0933511-47ADCBEC-B593CA89-968B4407"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.37644,
+          "ExpressionGUID": "D92F4BB7-4EE06A2B-AA9F5588-FF45BA70"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Detail_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Steel_N_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Steel_N_small.0"
+          },
+          "ExpressionGUID": "138F7420-4FD35503-B882E6A3-74829E89"
+        },
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Metal_A_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Metal_A_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Metal_A_C'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Metal_A_C.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Metal_A_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Metal_A_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.385,
+            "G": 0.385,
+            "B": 0.385,
+            "A": 1.0,
+            "Hex": "A7A7A7"
+          },
+          "ExpressionGUID": "BF897DF3-42D8E4FB-D12DD2A3-54A15048"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Flip Metallic",
+        "value": true,
+        "overridden": true,
+        "guid": "52EF7DFE4DD64D018A0AD1B4739EDF94"
+      }
+    ],
+    "componentMasks": []
+  }
+}

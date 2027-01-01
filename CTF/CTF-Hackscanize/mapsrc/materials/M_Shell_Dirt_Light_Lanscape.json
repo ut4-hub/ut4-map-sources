@@ -1,0 +1,52 @@
+{
+  "name": "M_Shell_Dirt_Light_Lanscape",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Dirt_Light_Lanscape",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Dirt_Light_Lanscape",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Shell_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Natural/M_Shell_Dirt"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.095,
+            "G": 0.082132,
+            "B": 0.066802,
+            "A": 1.0,
+            "Hex": "575149"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 0.118507,
+            "B": 0.08543,
+            "A": 1.0,
+            "Hex": "6C6052"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  }
+}

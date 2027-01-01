@@ -1,0 +1,317 @@
+{
+  "name": "M_SuperGrid_Glowing_MultiColor",
+  "target": "/Game/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SuperGrid/Source/Textures/T_DotGrid_M.T_DotGrid_M",
+    "/Game/SuperGrid/Source/Textures/T_DotGrid_N.T_DotGrid_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SuperGrid_Glowing_MultiColor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -80,
+      "EditorY": 320,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SuperGrid_Glowing_MultiColor:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Glowing_MultiColor:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Glowing_MultiColor:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.16"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "39E24721-40DD8B03-9CD63E9A-733AC160",
+          "Function": {
+            "ObjectName": "MaterialFunction'Roughness'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Basic/Roughness.0"
+          }
+        },
+        {
+          "StateId": "C84151D6-484E30BC-A8CDF4AB-6F40A30F",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_ObjectScalable'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/UV/UV_ObjectScalable.4"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        },
+        {
+          "StateId": "F6181253-4178305D-6DB5B783-D0DC5804",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_SetupGrid'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/UV/UV_SetupGrid.0"
+          }
+        },
+        {
+          "StateId": "7A57B806-4BBDCC5A-233343B9-739CC98B",
+          "Function": {
+            "ObjectName": "MaterialFunction'Tex_SimpleGrid'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Texture/Tex_SimpleGrid.1"
+          }
+        },
+        {
+          "StateId": "0B7EBD91-4FCCFB93-AA381DAA-F741E109",
+          "Function": {
+            "ObjectName": "MaterialFunction'Dye_MultiColor'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Texture/Dye_MultiColor.2"
+          }
+        },
+        {
+          "StateId": "8FF5ABAC-462DFD72-E719DFBC-27668BFF",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakSet'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Basic/BreakSet.0"
+          }
+        },
+        {
+          "StateId": "92D61D71-45AD4A2A-7A2ABFAA-A9096D09",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeSet'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Basic/MakeSet.1"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "92D61D71-45AD4A2A-7A2ABFAA-A9096D09",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeSet'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Basic/MakeSet.1"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2644371D-402FBB59-2E1AE38F-4F8C8AB2"
+    }
+  }
+}

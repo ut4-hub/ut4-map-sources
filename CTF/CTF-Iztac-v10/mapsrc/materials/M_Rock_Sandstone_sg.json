@@ -1,0 +1,361 @@
+{
+  "name": "M_Rock_Sandstone_sg",
+  "target": "/Game/StarterContent/Materials/M_Rock_Sandstone_sg",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Perlin_Noise_M.T_Perlin_Noise_M",
+    "/Game/StarterContent/Textures/T_Rock_Sandstone_D.T_Rock_Sandstone_D",
+    "/Game/StarterContent/Textures/T_Rock_Sandstone_N.T_Rock_Sandstone_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rock_Sandstone_sg",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_80",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_40",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_46",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 5,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 6,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 8,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 9,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 10,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 11,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 13,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 336,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_62'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_63'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_64'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_65'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rock_Sandstone_sg:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Rock_Sandstone_sg:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Rock_Sandstone_sg.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0FFBB6F0-40229C9C-2CBE9C89-0EE6E081",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_CustomTexture'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/UV/UV_CustomTexture.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        },
+        {
+          "StateId": "C84151D6-484E30BC-A8CDF4AB-6F40A30F",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_ObjectScalable'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/UV/UV_ObjectScalable.4"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BD13D812-4BA3EA1E-DF2DA09B-DD81577D"
+    }
+  }
+}

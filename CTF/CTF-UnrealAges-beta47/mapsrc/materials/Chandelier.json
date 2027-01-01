@@ -1,0 +1,54 @@
+{
+  "name": "Chandelier",
+  "target": "/Game/FantasyDungeon/Materials/Chandelier/Chandelier",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Chandelier/chandelier_D.chandelier_D",
+    "/Game/FantasyDungeon/Textures/Chandelier/chandelier_N.chandelier_N",
+    "/Game/FantasyDungeon/Textures/Chandelier/chandelier_SRM.chandelier_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Chandelier",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/bese_material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'chandelier_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Chandelier/chandelier_D.0"
+          },
+          "ExpressionGUID": "1FA95C11-4C0B93F4-EBBA56A3-49473317"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'chandelier_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Chandelier/chandelier_N.0"
+          },
+          "ExpressionGUID": "ABF3EF22-46AF3558-6F47DE80-782A518E"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'chandelier_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Chandelier/chandelier_SRM.0"
+          },
+          "ExpressionGUID": "C7807B6C-43245349-1119DD8C-A31BCE16"
+        }
+      ]
+    }
+  }
+}

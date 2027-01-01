@@ -1,0 +1,100 @@
+{
+  "name": "M_SuperGrid_GlowingLava2",
+  "target": "/Game/SuperGrid/Materials/Palette/M_SuperGrid_GlowingLava2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SuperGrid/Source/Textures/T_StoneGrid_M.T_StoneGrid_M",
+    "/Game/SuperGrid/Source/Textures/T_StoneGrid_N.T_StoneGrid_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SuperGrid_GlowingLava2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SuperGrid_Glowing_MultiColor'",
+        "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Glowing_MultiColor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaxRoughness",
+          "ParameterValue": 0.911504,
+          "ExpressionGUID": "FE78E63D-4DE09079-B11E9682-E0E2B4B8"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.690265,
+          "ExpressionGUID": "DCF93756-4B001457-1D91288A-AC80D4BE"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C310A3F6-472AAF10-FBECC9B4-F10FC84A"
+        },
+        {
+          "ParameterName": "PulseSpeed",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "0704BA8D-476EA7B5-9791EC84-7CBCEA82"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "GridNormals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StoneGrid_N'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Source/Textures/T_StoneGrid_N.0"
+          },
+          "ExpressionGUID": "FFA0924A-4CA3DF40-43853D8D-1BCD2E2D"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StoneGrid_M'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Source/Textures/T_StoneGrid_M.0"
+          },
+          "ExpressionGUID": "FB194CF6-4316D80E-40CE0D8F-6FB19544"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "PrimaryColor",
+          "ParameterValue": {
+            "R": 0.085,
+            "G": 0.085,
+            "B": 0.085,
+            "A": 0.0,
+            "Hex": "525252"
+          },
+          "ExpressionGUID": "DEF6B15F-468BD396-F5727B94-2067971D"
+        },
+        {
+          "ParameterName": "SecondaryColor",
+          "ParameterValue": {
+            "R": 0.179025,
+            "G": 0.234813,
+            "B": 1.0,
+            "A": 55.0,
+            "Hex": "7585FF"
+          },
+          "ExpressionGUID": "63BBA2E1-4526B540-2E8CD3BB-956441B9"
+        },
+        {
+          "ParameterName": "SmallGridColor",
+          "ParameterValue": {
+            "R": 0.114617,
+            "G": 0.060851,
+            "B": 1.0,
+            "A": 15.0,
+            "Hex": "5F46FF"
+          },
+          "ExpressionGUID": "C4785D1E-412A44A5-4ECC15B0-D25AA7F6"
+        }
+      ]
+    }
+  }
+}

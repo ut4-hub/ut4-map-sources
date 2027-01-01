@@ -1,0 +1,58 @@
+{
+  "name": "Coret_FX_Glass_SpecGlas_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Abreez-SE-UT99/Coret_FX_Glass_SpecGlas_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Abreez-SE-UT99/Coret_FX_Glass_SpecGlas.Coret_FX_Glass_SpecGlas"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Coret_FX_Glass_SpecGlas_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_21",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Coret_FX_Glass_SpecGlas_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Abreez-SE-UT99/Coret_FX_Glass_SpecGlas_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A6EF034F-444CE4E5-FD7715BA-85128E31"
+    }
+  }
+}

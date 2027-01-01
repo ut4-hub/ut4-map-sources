@@ -1,0 +1,88 @@
+{
+  "name": "FX_WaterFall",
+  "target": "/Game/FantasyDungeon/Materials/FX/FX_WaterFall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/FX/fx_Waterfall_D.fx_Waterfall_D",
+    "/Game/FantasyDungeon/Textures/FX/fx_Waterfall_N.fx_Waterfall_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "FX_WaterFall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'FX_WaterFall'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/FX_WaterFall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FresnelPower",
+          "ParameterValue": 8.903839,
+          "ExpressionGUID": "0F555754-4001D84A-AB88A5AE-A6D81379"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.105026,
+          "ExpressionGUID": "DC5F3C46-407EE1A2-6BBCD396-F7892D3C"
+        },
+        {
+          "ParameterName": "Refraction",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "0C133382-4D3478B7-B71D5FA4-79DB1E6A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diff",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'fx_Waterfall_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/FX/fx_Waterfall_D.0"
+          },
+          "ExpressionGUID": "68D6D350-4A54E120-A073EAA9-DB3542BF"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'fx_Waterfall_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/FX/fx_Waterfall_N.0"
+          },
+          "ExpressionGUID": "60080FF8-44F92888-FA909588-9164EDDD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0296A589-4CA628C4-E2285E87-206443CC"
+        },
+        {
+          "ParameterName": "FreshelColor",
+          "ParameterValue": {
+            "R": 0.081729,
+            "G": 0.2,
+            "B": 0.192355,
+            "A": 0.0,
+            "Hex": "517C79"
+          },
+          "ExpressionGUID": "1FF3DFE0-4E6BB565-17CE099F-C663E2B8"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

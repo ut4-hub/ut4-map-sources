@@ -1,0 +1,53 @@
+{
+  "name": "M_SkyMaster_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Skies/M_SkyMaster_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SkyMaster_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SkyMaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "PlanetLightFalloff",
+          "ParameterValue": 1.9494175,
+          "ExpressionGUID": "EEAD7C98-4531DE41-03F228BE-0BB58CBC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "PlanetDirection",
+          "ParameterValue": {
+            "R": -0.044639,
+            "G": 0.707965,
+            "B": -0.289172,
+            "A": 1.0,
+            "Hex": "00DB00"
+          },
+          "ExpressionGUID": "1B971774-4AA049EF-2ADBE2B7-6E5E7392"
+        },
+        {
+          "ParameterName": "PlanetLight",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 0.320939,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF9A00"
+          },
+          "ExpressionGUID": "06305DD7-4E6AC346-27DE4DA5-FF734718"
+        }
+      ]
+    }
+  }
+}

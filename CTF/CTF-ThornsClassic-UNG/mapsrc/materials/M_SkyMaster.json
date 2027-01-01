@@ -1,0 +1,112 @@
+{
+  "name": "M_SkyMaster",
+  "target": "/Game/RestrictedAssets/Environments/Skies/M_SkyMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/T_Skytest.T_Skytest",
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011_2048.DS360_011_2048"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SkyMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyMaster:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkyMaster:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SkyMaster:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SkyMaster:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_SkyMaster:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_SkyMaster:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SkyMaster:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Skies/M_SkyMaster.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FDF0E218-49F6EE8B-E9059C85-221B2F68",
+          "Function": {
+            "ObjectName": "MaterialFunction'Pi'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi"
+          }
+        }
+      ],
+      "StateId": "AA79A616-49B7D0C5-71A47CBD-D36216B1"
+    }
+  }
+}

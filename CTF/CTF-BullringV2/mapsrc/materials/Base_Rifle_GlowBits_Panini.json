@@ -1,0 +1,41 @@
+{
+  "name": "Base_Rifle_GlowBits_Panini",
+  "target": "/Game/RestrictedAssets/Weapons/Base_Rifle/Materials/Base_Rifle_GlowBits_Panini",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Base_Rifle_GlowBits_Panini",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Shockrifle_AmmoGlowBits_01'",
+        "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Materials/M_Shockrifle_AmmoGlowBits_01"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Push Max",
+          "ParameterValue": -90.0,
+          "ExpressionGUID": "BA70382D-44A11B8C-D3292D89-78FC4FF4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Panini Projection",
+        "value": true,
+        "overridden": true,
+        "guid": "7C0DC9214868E66FE8678FAA4E408E88"
+      }
+    ],
+    "componentMasks": []
+  }
+}

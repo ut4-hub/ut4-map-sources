@@ -1,0 +1,127 @@
+{
+  "name": "MAT_MAS_Jetpack_Demo2",
+  "target": "/Game/the_hack/jetpack/Demo/MAT_MAS_Jetpack_Demo2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/the_hack/jetpack/Demo/Jetpack_Demo_JetPcack_Mat_BaseColor.Jetpack_Demo_JetPcack_Mat_BaseColor",
+    "/Game/the_hack/jetpack/Demo/Jetpack_Demo_JetPcack_Mat_Normal.Jetpack_Demo_JetPcack_Mat_Normal",
+    "/Game/the_hack/jetpack/Demo/Jetpack_Demo_JetPcack_Mat_OcclusionRoughnessMetallic.Jetpack_Demo_JetPcack_Mat_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MAS_Jetpack_Demo2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Jetpack_Demo2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/jetpack/Demo/MAT_MAS_Jetpack_Demo2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Jetpack_Demo2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/jetpack/Demo/MAT_MAS_Jetpack_Demo2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MAS_Jetpack_Demo2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/jetpack/Demo/MAT_MAS_Jetpack_Demo2.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BAE95CBC-440BA260-C3F2B499-808B2A24"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Jail",
+  "target": "/Game/FantasyDungeon/Materials/Jail/Jail",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Jail/Jail_D.Jail_D",
+    "/Game/FantasyDungeon/Textures/Jail/Jail_N.Jail_N",
+    "/Game/FantasyDungeon/Textures/Jail/Jail_SRM.Jail_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Jail",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/bese_material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "metall Contrast",
+          "ParameterValue": -0.03,
+          "ExpressionGUID": "ED03CF86-4CA3CA71-CAFA9FB0-2B9CBD50"
+        },
+        {
+          "ParameterName": "metall desaturation",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "0679543E-4171E248-8D0265BB-646D6A33"
+        },
+        {
+          "ParameterName": "Tesselation",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "BB302D39-489DA861-1B1DE7BB-F1117D89"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Jail_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Jail/Jail_D.0"
+          },
+          "ExpressionGUID": "1FA95C11-4C0B93F4-EBBA56A3-49473317"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Jail_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Jail/Jail_N.0"
+          },
+          "ExpressionGUID": "ABF3EF22-46AF3558-6F47DE80-782A518E"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Jail_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Jail/Jail_SRM.0"
+          },
+          "ExpressionGUID": "C7807B6C-43245349-1119DD8C-A31BCE16"
+        }
+      ]
+    }
+  }
+}

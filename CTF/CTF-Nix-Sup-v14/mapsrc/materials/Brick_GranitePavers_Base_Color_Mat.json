@@ -1,0 +1,130 @@
+{
+  "name": "Brick_GranitePavers_Base_Color_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Ambient_Occlusion.Brick_GranitePavers_Ambient_Occlusion",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color.Brick_GranitePavers_Base_Color",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Height.Brick_GranitePavers_Height",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Metallic.Brick_GranitePavers_Metallic",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Normal.Brick_GranitePavers_Normal",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Roughness.Brick_GranitePavers_Roughness",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Specular.Brick_GranitePavers_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Brick_GranitePavers_Base_Color_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Brick_GranitePavers_Base_Color_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/WhiteBrick/Brick_GranitePavers_Base_Color_Mat.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5B4CC14A-4F2AC1FA-192FD69F-E83C569B"
+    }
+  }
+}

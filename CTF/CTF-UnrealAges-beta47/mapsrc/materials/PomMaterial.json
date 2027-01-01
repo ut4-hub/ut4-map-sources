@@ -1,0 +1,544 @@
+{
+  "name": "PomMaterial",
+  "target": "/Game/FantasyDungeon/Materials/BaseMaterials/PomMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_flat_n.base_flat_n",
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_gray_d.base_gray_d",
+    "/Game/FantasyDungeon/Textures/BaseTexture/Mask1.Mask1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PomMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.39"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'PomMaterial:MaterialExpressionTextureObjectParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.48"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_25'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.54"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.52"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PomMaterial:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_39'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_40'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.51"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.49"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'PomMaterial:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.47"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_29'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.53"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PomMaterial:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PomMaterial:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.57"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_41'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PomMaterial:MaterialExpressionMaterialFunctionCall_42'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.38"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PomMaterial:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.44"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PomMaterial:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.45"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D47F49F-4D5D91B5-35E03682-F5AD5CE1"
+    }
+  }
+}

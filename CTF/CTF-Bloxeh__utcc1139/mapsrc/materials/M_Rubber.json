@@ -1,0 +1,109 @@
+{
+  "name": "M_Rubber",
+  "target": "/Game/Marketplace/MatineeFightscene/Assets/Materials/M_Rubber",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Marketplace/MatineeFightScene/Assets/Textures/T_Light_Fluorescent_N.T_Light_Fluorescent_N",
+    "/Game/Marketplace/MatineeFightScene/Assets/Textures/T_Metal_Painted01_D.T_Metal_Painted01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rubber",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rubber:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Marketplace/MatineeFightscene/Assets/Materials/M_Rubber.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rubber:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Marketplace/MatineeFightscene/Assets/Materials/M_Rubber.1"
+        },
+        null,
+        null
+      ],
+      "StateId": "A96C7084-45AE4D5C-2BF22EA9-5E42F6BB"
+    }
+  }
+}

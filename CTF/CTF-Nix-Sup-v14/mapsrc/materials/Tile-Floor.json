@@ -1,0 +1,164 @@
+{
+  "name": "Tile-Floor",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Ambient_Occlusion.Tile_BrunswickConcreteTile_Ambient_Occlusion",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Base_Color.Tile_BrunswickConcreteTile_Base_Color",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Height.Tile_BrunswickConcreteTile_Height",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Metallic.Tile_BrunswickConcreteTile_Metallic",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Normal.Tile_BrunswickConcreteTile_Normal",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Roughness.Tile_BrunswickConcreteTile_Roughness",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile_BrunswickConcreteTile_Specular.Tile_BrunswickConcreteTile_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tile-Floor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile-Floor:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-NIX2015-UT99/Tile-Floor/Tile-Floor.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9102F6CA-4E65B219-1FFB79BA-F1F66A16"
+    }
+  }
+}

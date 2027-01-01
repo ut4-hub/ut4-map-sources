@@ -1,0 +1,246 @@
+{
+  "name": "Cloth",
+  "target": "/Game/FantasyDungeon/Materials/BaseMaterials/Cloth",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_flat_n.base_flat_n",
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_gray_d.base_gray_d"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Cloth",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_30",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_36",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_35",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Cloth:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Cloth:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Cloth:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloth:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloth:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Cloth:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Cloth:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Cloth:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Cloth:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Cloth:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloth:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Cloth:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Cloth.19"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "StateId": "B4CC827C-4E12FBC5-313702B6-69D941B2"
+    }
+  }
+}

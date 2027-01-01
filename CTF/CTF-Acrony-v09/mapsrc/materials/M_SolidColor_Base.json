@@ -1,0 +1,206 @@
+{
+  "name": "M_SolidColor_Base",
+  "target": "/Game/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterBundle/ModularSci_Comm/Textures/Base/T_Base_Dirt_2.T_Base_Dirt_2",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Hexagon.T_Hexagon",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Metal_Brushed_N.T_Metal_Brushed_N",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Metal_Scratches_M.T_Metal_Scratches_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SolidColor_Base",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_85",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_86",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_54",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_85'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_86'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SolidColor_Base:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SolidColor_Base:MaterialExpressionVectorParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SolidColor_Base:MaterialExpressionTextureSampleParameter2D_28'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_88'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SolidColor_Base:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_90'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_91'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_92'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SolidColor_Base:MaterialExpressionTextureSampleParameter2D_29'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SolidColor_Base:MaterialExpressionTextureSampleParameter2D_30'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SolidColor_Base:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_SolidColor_Base.15"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "805B9C1B-43877B27-7A86328A-658593F6"
+    }
+  }
+}

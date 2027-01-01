@@ -1,0 +1,307 @@
+{
+  "name": "M_CrashOutRoof_POM_MASTER",
+  "target": "/Game/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Roof/T_Chill_Roof_H.T_Chill_Roof_H",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Roof/T_Chill_Roof_N.T_Chill_Roof_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_A.T_Snow_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall03_Tiling_A.T_Chill_StoneWall03_Tiling_A",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CrashOutRoof_POM_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CrashOutRoof_POM_MASTER:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_CrashOutRoof_POM_MASTER:MaterialExpressionQualitySwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CrashOutRoof_POM_MASTER:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CrashOutRoof_POM_MASTER:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_CrashOutRoof_POM_MASTER:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CrashOutRoof_POM_MASTER:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CrashOutRoof_POM_MASTER:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CrashOutRoof_POM_MASTER:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CrashOutRoof_POM_MASTER:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/Maps/BT-CrashOut/M_CrashOutRoof_POM_MASTER.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1FAF5CF-4238CE17-3EBE8294-328CC93F"
+    }
+  }
+}

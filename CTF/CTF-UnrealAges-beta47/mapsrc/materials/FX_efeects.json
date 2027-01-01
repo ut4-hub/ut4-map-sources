@@ -1,0 +1,82 @@
+{
+  "name": "FX_efeects",
+  "target": "/Game/FantasyDungeon/Materials/BaseMaterials/FX_efeects",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_white_d.base_white_d",
+    "/Game/FantasyDungeon/Textures/FX/fx_fire_D.fx_fire_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FX_efeects",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FX_efeects:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/FX_efeects.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'FX_efeects:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/FX_efeects.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'FX_efeects:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/FX_efeects.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'FX_efeects:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/FX_efeects.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "18038BFB-47A78EE4-EF3DE89A-2688FA9F"
+    }
+  }
+}

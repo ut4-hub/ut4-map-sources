@@ -1,0 +1,156 @@
+{
+  "name": "Crypt2_Base_Rusteel1_Mat",
+  "target": "/Game/StarterContent/CTF-November/Material/Crypt2_Base_Rusteel1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/CTF-November/Texture/new/Crypt2_Base_Rusteel1-AmbientOcclusion.Crypt2_Base_Rusteel1-AmbientOcclusion",
+    "/Game/StarterContent/CTF-November/Texture/new/Crypt2_Base_Rusteel1-Displacement.Crypt2_Base_Rusteel1-Displacement",
+    "/Game/StarterContent/CTF-November/Texture/new/Crypt2_Base_Rusteel1-Normal.Crypt2_Base_Rusteel1-Normal",
+    "/Game/StarterContent/CTF-November/Texture/new/Crypt2_Base_Rusteel1-Specular.Crypt2_Base_Rusteel1-Specular",
+    "/Game/StarterContent/CTF-November/Texture/new/Crypt2_Base_Rusteel1.Crypt2_Base_Rusteel1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Crypt2_Base_Rusteel1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Crypt2_Base_Rusteel1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/Crypt2_Base_Rusteel1_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Crypt2_Base_Rusteel1_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/Crypt2_Base_Rusteel1_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Crypt2_Base_Rusteel1_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/Crypt2_Base_Rusteel1_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Crypt2_Base_Rusteel1_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/Crypt2_Base_Rusteel1_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Crypt2_Base_Rusteel1_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/Crypt2_Base_Rusteel1_Mat.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F8B03539-4DA57F69-EA0094A0-677F7969"
+    }
+  }
+}

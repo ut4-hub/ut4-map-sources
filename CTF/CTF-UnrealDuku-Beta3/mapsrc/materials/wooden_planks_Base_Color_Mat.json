@@ -1,0 +1,78 @@
+{
+  "name": "wooden_planks_Base_Color_Mat",
+  "target": "/Game/Materials/Substance/Damaged_wood/wooden_planks_Base_Color_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Materials/Substance/Damaged_wood/wooden_planks_Base_Color.wooden_planks_Base_Color",
+    "/Game/Materials/Substance/Damaged_wood/wooden_planks_Normal.wooden_planks_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "wooden_planks_Base_Color_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wooden_planks_Base_Color_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Damaged_wood/wooden_planks_Base_Color_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wooden_planks_Base_Color_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Damaged_wood/wooden_planks_Base_Color_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F7DFA0B5-44725448-8617E4B7-DB65A136"
+    }
+  }
+}

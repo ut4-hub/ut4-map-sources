@@ -1,0 +1,198 @@
+{
+  "name": "M_SuperGrid_Holographic",
+  "target": "/Game/SuperGrid/Materials/Base/M_SuperGrid_Holographic",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SuperGrid/Source/Textures/T_BasicGrid_M.T_BasicGrid_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SuperGrid_Holographic",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_23",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1296,
+      "EditorY": -80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Holographic:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Holographic:MaterialExpressionMaterialFunctionCall_34'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Holographic:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Holographic:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SuperGrid_Holographic:MaterialExpressionVectorParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Holographic:MaterialExpressionMaterialFunctionCall_42'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SuperGrid_Holographic:MaterialExpressionVectorParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Holographic:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Holographic:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Holographic:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SuperGrid_Holographic:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_SuperGrid_Holographic:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Holographic:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SuperGrid_Holographic:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Base/M_SuperGrid_Holographic.5"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C84151D6-484E30BC-A8CDF4AB-6F40A30F",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_ObjectScalable'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/UV/UV_ObjectScalable.4"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        },
+        {
+          "StateId": "F6181253-4178305D-6DB5B783-D0DC5804",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_SetupGrid'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/UV/UV_SetupGrid.0"
+          }
+        },
+        {
+          "StateId": "98187B51-4BFDED2B-93E8EB92-EB71F3A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sine_Remapped'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sine_Remapped"
+          }
+        },
+        {
+          "StateId": "7A57B806-4BBDCC5A-233343B9-739CC98B",
+          "Function": {
+            "ObjectName": "MaterialFunction'Tex_SimpleGrid'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Texture/Tex_SimpleGrid.1"
+          }
+        },
+        {
+          "StateId": "7A57B806-4BBDCC5A-233343B9-739CC98B",
+          "Function": {
+            "ObjectName": "MaterialFunction'Tex_SimpleGrid'",
+            "ObjectPath": "UnrealTournament/Content/SuperGrid/Materials/Functions/Texture/Tex_SimpleGrid.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6FC71F6B-4996439E-C7D9EC9B-397D15C5"
+    }
+  }
+}
