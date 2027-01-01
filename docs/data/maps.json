@@ -6,10 +6,10 @@
   "counts": {
    "ported": 48,
    "converted": 52,
-   "source": 125,
-   "todo": 1180,
-   "mapsrc": 179,
-   "extracted": 1083,
+   "source": 126,
+   "todo": 1179,
+   "mapsrc": 180,
+   "extracted": 1082,
    "original": 63
   },
   "converted_snapshot": "2026-12-23",
@@ -7338,13 +7338,26 @@
    "bucket": "utcc",
    "author": "Danos",
    "utcc": 1424,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1424",
    "preview": "previews/CTF-SkyTemple4.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-SkyTemple4/mapsrc"
+   "variants": [
+    "CTF-SkyTemple4"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-SkyTemple4/mapsrc",
+    "folder": "CTF",
+    "author": "Danos",
+    "title": "CFT-SkyTemple4",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5075/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-skytemple4-v1",
+    "name": "CTF-SkyTemple4"
    },
    "preview_src": "ue59-client",
    "utcc_bytes": 14355767
