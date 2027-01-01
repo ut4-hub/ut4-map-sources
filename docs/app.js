@@ -234,12 +234,70 @@ function s59Html(m) {
   return {badge, note, detail: `<details class="d59"><summary>UE 5.9: ${b.label}</summary>${rows}</details>`};
 }
 
+// videos-59.json: {"<FR-MapName>": {"mp4", "poster", "pak_sha256"}}, short preview clips; may be missing.
+// A <video> only exists while its clip plays, so no video bytes are fetched before that.
+let clips = new Map(), clipSeen = null;
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const hovers = matchMedia("(hover: hover) and (pointer: fine)");
+const clipFor = m => clips.size ? [m.name, ...(m.variants || [])].map(v => clips.get(v.toLowerCase())).find(Boolean) : null;
+
+function readClips(d) {
+  clips = new Map();
+  for (const [name, c] of Object.entries(d || {})) {
+    if (!c || typeof c.mp4 !== "string") continue;
+    const v = c.pak_sha256 ? "?v=" + encodeURIComponent(String(c.pak_sha256).slice(0, 8)) : "";   // new pak, new clip
+    clips.set(name.toLowerCase(), {mp4: encodeURI(c.mp4) + v, poster: typeof c.poster === "string" ? encodeURI(c.poster) + v : ""});
+  }
+}
+
+function playClip(shot) {
+  if (calm.matches || shot.querySelector("video")) return;
+  const v = document.createElement("video");
+  v.muted = v.loop = v.playsInline = true;
+  v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("aria-hidden", "true");
+  v.addEventListener("playing", () => v.classList.add("on"));
+  v.addEventListener("error", () => v.remove());
+  v.src = shot.dataset.clip;
+  shot.firstElementChild.after(v);   // above the picture, below the badges
+  const p = v.play();
+  if (p) p.catch(() => v.remove());   // playback refused (e.g. battery saver): keep the picture
+}
+function stopClip(shot) {
+  const v = shot.querySelector("video");
+  if (v) { v.pause(); v.removeAttribute("src"); v.load(); v.remove(); }
+}
+
+// mouse: play while the pointer is on the card; touch: while the picture is mostly on screen
+function hookClips(reset) {
+  if (reset && clipSeen) clipSeen.disconnect();
+  for (const shot of $("grid").querySelectorAll(".shot[data-clip]:not([data-hooked])")) {
+    shot.dataset.hooked = "1";
+    const img = shot.querySelector("img[data-still]");
+    if (img) img.addEventListener("error", () => { img.src = img.dataset.still; }, {once: true});   // poster missing
+    if (hovers.matches) {
+      const el = shot.closest(".card");
+      el.addEventListener("pointerenter", () => playClip(shot));
+      el.addEventListener("pointerleave", () => stopClip(shot));
+    } else {
+      clipSeen = clipSeen || new IntersectionObserver(es => es.forEach(e => e.intersectionRatio >= 0.6 ? playClip(e.target) : stopClip(e.target)), {threshold: [0, 0.6]});
+      clipSeen.observe(shot);
+    }
+  }
+}
+calm.addEventListener("change", () => {
+  if (calm.matches) document.querySelectorAll(".shot[data-clip]").forEach(stopClip);
+  else if (all.length) apply();
+});
+
 function card(m) {
   const s9 = s59Html(m);
   const st = STATUS[m.status];
   const gts = (m.stock ? `<span class="gt stock">Stock</span>` : "") + (m.orig ? `<span class="gt orig" title="${esc(ORIG_TIP[m.orig.by] || "")}">Original source</span>` : "") + (m.gametypes || []).map(g => `<span class="gt">${esc(g)}</span>`).join("");
-  const shot = m.preview
-    ? `<img src="${encodeURI(m.preview)}"${m.preview_src && PV_SRC[m.preview_src] ? ` title="${esc(PV_SRC[m.preview_src] + (m.preview_from ? ": " + m.preview_from : ""))}"` : ""} alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
+  const clip = clipFor(m);
+  const still = m.preview ? encodeURI(m.preview) : "";
+  const pic = (clip && clip.poster) || still;
+  const shot = pic
+    ? `<img src="${esc(pic)}"${still && pic !== still ? ` data-still="${esc(still)}"` : ""}${m.preview_src && PV_SRC[m.preview_src] ? ` title="${esc(PV_SRC[m.preview_src] + (m.preview_from ? ": " + m.preview_from : ""))}"` : ""} alt="Screenshot of ${esc(m.name)}" loading="lazy" decoding="async" width="480" height="320">`
     : `<div class="ph" role="img" aria-label="No preview available for ${esc(m.name)}">${esc((m.gametypes && m.gametypes[0]) || "UT4")}</div>`;
   let extra = "";
   if (m.downloads) {
@@ -264,7 +322,7 @@ function card(m) {
   const act = (m.status === "todo" || (m.status === "converted"))
     ? `<a class="req" href="${esc(requestUrl(m))}" rel="noopener" aria-label="Request conversion of ${esc(m.name)}">${m.status === "todo" ? "Request conversion" : "Request release"}</a>` : "";
   return `<article class="card ${st.cls}" style="--c:${st.color}">
-  <div class="shot">${shot}${has59 ? "" : `<span class="badge">${st.label}</span>`}${s9.badge}</div>
+  <div class="shot"${clip ? ` data-clip="${esc(clip.mp4)}"` : ""}>${shot}${has59 ? "" : `<span class="badge">${st.label}</span>`}${s9.badge}</div>
   <div class="body">
     <h2 class="name">${esc(m.name)}</h2>
     <div class="gts">${gts}</div>
@@ -296,6 +354,7 @@ function render(reset) {
   const slice = list.slice(0, state.shown);
   if (reset) grid.innerHTML = slice.map(card).join("");
   else grid.insertAdjacentHTML("beforeend", list.slice(grid.children.length, state.shown).map(card).join(""));
+  hookClips(reset);
   $("count").textContent = `${list.length} of ${all.length} maps` + (list.length > state.shown ? `, showing ${state.shown}` : "");
   $("more").hidden = list.length <= state.shown;
   $("more").textContent = `Show more (${list.length - state.shown} left)`;
@@ -362,7 +421,8 @@ let issues = {};
 getJson("data/known-issues.json").then(d => { issues = Object.fromEntries(Object.entries(d || {}).map(([k, v]) => [k.toLowerCase(), String(v)])); if (all.length) apply(); });
 // broken-59.json: {"<map name>": "<plain sentence>"}, maps set aside with a known fault.
 let broken = {};
-const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json"), getJson("data/broken-59.json")]).then(([st, rel, br]) => {
+const load59 = () => Promise.all([getJson("data/status-59.json"), getJson("data/releases-59.json"), getJson("data/broken-59.json"), getJson("data/videos-59.json")]).then(([st, rel, br, vid]) => {
+  try { readClips(vid); } catch (e) { clips = new Map(); console.error(e); }
   if (br) broken = Object.fromEntries(Object.entries(br).map(([k, v]) => [k.toLowerCase(), String(v)]));
   return [st, rel];
 });
