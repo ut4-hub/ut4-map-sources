@@ -2,12 +2,12 @@
  "meta": {
   "generated": "2027-01-01",
   "readme_updated": "2026-12-25",
-  "total": 1384,
+  "total": 1385,
   "counts": {
    "ported": 48,
    "converted": 52,
    "source": 74,
-   "todo": 1210,
+   "todo": 1211,
    "mapsrc": 128,
    "extracted": 1114,
    "original": 63
@@ -38,6 +38,7 @@
   "mapsrc_unmatched": [],
   "mapsrc_added": [
    "FR-Aycombohon",
+   "FR-CYA",
    "FR-CanyonWIP4",
    "FR-ChocolateFactory",
    "FR-Chopse",
@@ -7687,28 +7688,10 @@
    "bucket": "utcc",
    "author": "ployed",
    "utcc": 818,
-   "status": "source",
+   "status": "todo",
    "category": "FlagRun / Blitz (FR)",
    "id": "utcc-818",
    "preview": "previews/CYA.jpg",
-   "mapsrc": {
-    "version": 1,
-    "origin": "cooked-pak",
-    "path": "FlagRun/FR-CYA/mapsrc",
-    "folder": "FlagRun",
-    "author": "Ployed",
-    "title": "CYA",
-    "lossless": true,
-    "source_url": "https://utcustomcontent.com/map/818",
-    "oracle_score": null,
-    "self_audit": null,
-    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-cya-v1",
-    "name": "FR-CYA"
-   },
-   "variants": [
-    "CYA",
-    "FR-CYA"
-   ],
    "preview_src": "utcc"
   },
   {
@@ -24242,6 +24225,30 @@
     "name": "FR-CWLv9d"
    },
    "preview_src": "ue59-client"
+  },
+  {
+   "name": "FR-CYA",
+   "gametypes": [
+    "FR"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "fr-cya",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "FlagRun/FR-CYA/mapsrc",
+    "folder": "FlagRun",
+    "author": "Ployed",
+    "title": "CYA",
+    "lossless": true,
+    "source_url": null,
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:fr-cya-v1",
+    "name": "FR-CYA"
+   },
+   "author": "Ployed"
   },
   {
    "name": "FR-D-Day",
