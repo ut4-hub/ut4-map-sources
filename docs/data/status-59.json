@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 97,
-  "failed": 4,
-  "pending": 65
+  "failed": 5,
+  "pending": 66
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T08:08:01Z",
+ "generated_utc": "2027-01-01T08:42:40Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -185,6 +185,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Command-R3M2": {
+   "author": "UnrealBattles",
+   "built_utc": "2027-01-01T08:34:39Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "R3M",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Command-R3M2",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Command-R3M2",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Construction": {
    "author": "Danos",
    "built_utc": "2026-12-26T09:20:44Z",
@@ -312,6 +337,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Grendelkeep_shell": {
+   "author": "cafe",
+   "built_utc": "2027-01-01T08:31:15Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Jayoplus",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Grendelkeep_shell",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "source_name": "CTF-Grendelkeep_shell",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-HillVille__utcc1076": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2026-12-26T09:21:12Z",
@@ -364,7 +414,7 @@
   },
   "CTF-Incinerator-v01": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T08:02:18Z",
+   "built_utc": "2027-01-01T08:29:06Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -382,7 +432,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Incinerator-v01",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.07; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Incinerator-v01",
    "status": "pending",
    "utcc_id": null
@@ -514,7 +564,7 @@
   },
   "CTF-Park2Version": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T08:03:30Z",
+   "built_utc": "2027-01-01T08:38:17Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -539,7 +589,7 @@
   },
   "CTF-Ranel": {
    "author": "cafe",
-   "built_utc": "2027-01-01T07:34:11Z",
+   "built_utc": "2027-01-01T08:27:13Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -564,7 +614,7 @@
   },
   "CTF-Ranel-IV": {
    "author": "KozAnd",
-   "built_utc": "2027-01-01T07:52:15Z",
+   "built_utc": "2027-01-01T08:40:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -582,7 +632,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Ranel-IV",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.02; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Ranel-IV",
    "status": "pending",
    "utcc_id": null
@@ -614,7 +664,7 @@
   },
   "CTF-RavenBreak_SHELL": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T08:06:26Z",
+   "built_utc": "2027-01-01T08:36:05Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -632,7 +682,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-RavenBreak_SHELL",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-RavenBreak_SHELL",
    "status": "pending",
    "utcc_id": null
@@ -1331,7 +1381,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T07:53:14Z",
+   "built_utc": "2027-01-01T08:19:47Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3116,27 +3166,26 @@
    "utcc_id": null
   },
   "FR-Mars": {
-   "author": null,
-   "built_utc": "2026-12-26T10:40:43Z",
+   "author": "TheReckoning",
+   "built_utc": "2027-01-01T08:25:00Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": null,
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-Mars",
-   "reason": "built lit; awaiting look and drop (bots WEAK 1 capture in 4 runs)",
+   "reason": "client check: ut4view FAIL, missing=0, unbuilt=NA, dark max/mean=NA/NA; build: FLOORNODE-CHECK FAIL 4 of 151 author path nodes have no pawn floor: n621.JumpStart(47007,40806,-19582) n623.JumpStart(36558,45864,-20119) n624.JumpStart(36657,45918,-19718); FLOORNODE-CHECK FAIL 4 of 151 author path nodes have no pawn floor: n621.JumpStart(47007,40806,-19582) n623.JumpStart(36558,45864,-20119) n624.JumpStart(36657,45918,-19718) (STALE: this collision chec; HOLD: PARKED 2027-01-01 08:20Z: pak eac35ebd69ea (built before the hull fix 30737cc): G4 FAIL nodes_nofloor=4/151 (n621 n623 n624 n634 JumpStart), G5 FAIL reach 1/248. Not releasable.; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Mars",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-Megapheus-v01": {
@@ -3850,12 +3899,12 @@
   },
   "FR-RiverCity": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T12:52:27Z",
+   "built_utc": "2027-01-01T08:33:48Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3868,7 +3917,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RiverCity",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: FLOORNODE-CHECK FAIL 2 of 481 author path nodes have no pawn floor: n1076.JumpStart(34155,-14886,2138) n1218.JumpStart(27081,-19017,2138) (STALE: this collision check ran before the volume bodies step; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: SPLINEBODY-CHECK FAIL 44 spline body check(s) failed: SPLINE-BODIES 0 actors 0 hulls, check failures=44; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-RiverCity",
    "status": "pending",
    "utcc_id": null
