@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 97,
-  "failed": 3,
-  "pending": 89
+  "failed": 4,
+  "pending": 96
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T12:54:32Z",
+ "generated_utc": "2027-01-01T13:35:40Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -85,7 +85,7 @@
   },
   "CTF-Bleakish": {
    "author": "the_hack",
-   "built_utc": "2027-01-01T10:57:37Z",
+   "built_utc": "2027-01-01T13:31:43Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -262,7 +262,7 @@
   },
   "CTF-CheckMate-Beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-01T12:41:31Z",
+   "built_utc": "2027-01-01T13:12:39Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -332,6 +332,31 @@
    "public_name": "CTF-Citadel__v-1_1c",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "CTF-Citadel__v-1_1c",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Colosseum": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T13:23:53Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Yuli Ognyanov",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Colosseum",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Colosseum",
    "status": "pending",
    "utcc_id": null
   },
@@ -410,9 +435,34 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Cybrosis2-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T13:30:48Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Alan 'Talisman' Willard",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Cybrosis2-UT99_metal-4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Cybrosis2-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-DiamondSwordCE-UT99_metal-1": {
    "author": "Metalfist",
-   "built_utc": "2027-01-01T10:43:50Z",
+   "built_utc": "2027-01-01T13:17:18Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -482,6 +532,31 @@
    "public_name": "CTF-Empire_",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_RecoveredUnlitCube, dark max/mean=0.25/0.15; build: COOK-MATERIAL-CHECK FAIL 11 failing, 1 of them in the level (1 ours: FAIL, 0 stock: 5.9.1 list), 10 only loaded; audit HARD: unhandled actor class PhysicsVolume x4; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_RecoveredUnlitCube(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Empire_",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-EternalCave-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T12:53:38Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Juan Pancho ' XceptOne ' Eekels",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-EternalCave-UT99_metal-4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-EternalCave-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
   },
@@ -812,6 +887,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-LostTomb-RG": {
+   "author": "\u2014",
+   "built_utc": "2027-01-01T13:03:22Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Chris \"2dchris\" Kay",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-LostTomb-RG",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-LostTomb-RG",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Lucius": {
    "author": "Hanzo48",
    "built_utc": "2027-01-01T12:06:35Z",
@@ -912,6 +1012,56 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Orbital-SE-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T13:13:25Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Dave Ewing",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Orbital-SE-UT99_metal-4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Orbital-SE-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-OverFlow-R3M6": {
+   "author": "UnrealBattles",
+   "built_utc": "2027-01-01T13:15:33Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Loque",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-OverFlow-R3M6",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-OverFlow-R3M6",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Paleo": {
    "author": "Criizp",
    "built_utc": "2026-12-26T07:28:51Z",
@@ -959,6 +1109,31 @@
    "public_name": "CTF-Park2Version",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Park2Version",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-PrisonWithoutPit": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T13:07:50Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Riccardo Di Giovanni",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-PrisonWithoutPit",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-PrisonWithoutPit",
    "status": "pending",
    "utcc_id": null
   },
@@ -1112,6 +1287,29 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Relic_Final_Iteration2": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T13:32:13Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Dennis De Renet",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {},
+   "public_name": "CTF-Relic_Final_Iteration2",
+   "reason": "build incomplete: convert_rc=14 lighting=OK cook=OK pak=OK ",
+   "source_name": "CTF-Relic_Final_Iteration2",
+   "status": "failed",
+   "utcc_id": null
+  },
   "CTF-RsMagicalIceFortress2": {
    "author": "FrankTheTank",
    "built_utc": "2027-01-01T12:44:53Z",
@@ -1164,7 +1362,7 @@
   },
   "CTF-Shadow-Textured": {
    "author": "phantaci",
-   "built_utc": "2027-01-01T12:30:48Z",
+   "built_utc": "2027-01-01T13:34:09Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1439,7 +1637,7 @@
   },
   "CTF-VaultCity_jd2004": {
    "author": "JamesDong2004",
-   "built_utc": "2027-01-01T10:40:23Z",
+   "built_utc": "2027-01-01T13:14:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1457,7 +1655,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-VaultCity_jd2004",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-VaultCity_jd2004",
    "status": "pending",
    "utcc_id": null
@@ -1910,7 +2108,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T12:52:15Z",
+   "built_utc": "2027-01-01T13:25:03Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
