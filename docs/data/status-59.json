@@ -3,14 +3,14 @@
   "converted": 5,
   "cooked": 97,
   "failed": 5,
-  "pending": 66
+  "pending": 70
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T08:42:40Z",
+ "generated_utc": "2027-01-01T09:13:25Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2026-12-26T12:50:15Z",
+   "built_utc": "2027-01-01T08:41:41Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -18,7 +18,7 @@
     "lightmap_uv_warnings": "wrapping=0 overlapping=7",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Sidney 'Clawfist' Rauchberger",
@@ -28,7 +28,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Beatitude-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 11719 of 11719 polys that name an author material (100.0%, limit 2.0%) fell back to M_Shell_Anc_DesertWall_A: Ancient_Wall_Basicrok_Mat=3766 Ancient_Floor_az-floor_Mat=1675 Gen; audit HARD: unhandled actor class BeatitudeSkybox_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Beatitude-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
@@ -55,6 +55,31 @@
    "public_name": "CTF-Bleakish",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: FLOORNODE-CHECK FAIL 1 of 88 author path nodes have no pawn floor: n347.JumpEnd(3465,-2475,1908); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); FLOORNODE-CHECK FAIL 1 of 88 author path nodes have no pawn floor: n347.JumpEnd(3465,-2475,1908) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Bleakish",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-BullringV2": {
+   "author": "Danos",
+   "built_utc": "2027-01-01T08:44:00Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KJ",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-BullringV2",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-BullringV2",
    "status": "pending",
    "utcc_id": null
   },
@@ -137,9 +162,9 @@
   },
   "CTF-CheckMate-Beta9": {
    "author": "DarkHell",
-   "built_utc": "2026-12-26T11:02:24Z",
+   "built_utc": "2027-01-01T09:01:07Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "NOT",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=0",
@@ -155,8 +180,33 @@
     "linux": "cooked"
    },
    "public_name": "CTF-CheckMate-Beta9",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.01/0.01; build: BSP-MATERIAL-CHECK FAIL 4838 of 4838 polys that name an author material (100.0%, limit 2.0%) fell back to M_Shell_Anc_DesertWall_A: AbaddonArchitecture_Base_bas21go_Mat=3291 CTF-CheckMate-CWL_Cubes_sl; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_ChocolatePool ; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-CheckMate-Beta9",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Church": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T08:47:41Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Tom Bouman",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Church",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Church",
    "status": "pending",
    "utcc_id": null
   },
@@ -187,7 +237,7 @@
   },
   "CTF-Command-R3M2": {
    "author": "UnrealBattles",
-   "built_utc": "2027-01-01T08:34:39Z",
+   "built_utc": "2027-01-01T09:02:06Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -205,7 +255,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Command-R3M2",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Command-R3M2",
    "status": "pending",
    "utcc_id": null
@@ -285,6 +335,31 @@
    "reason": "authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 273 primitives unbuilt on 5.9; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "CTF-EyeofRa58",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Face-SE-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T09:00:47Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Cedric 'Inoxx' Fiorentino",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Face-SE-UT99_metal-4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Face-SE-UT99_metal-4",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Face2-UT99_metal-4": {
@@ -589,7 +664,7 @@
   },
   "CTF-Ranel": {
    "author": "cafe",
-   "built_utc": "2027-01-01T08:27:13Z",
+   "built_utc": "2027-01-01T08:57:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -855,6 +930,31 @@
    "public_name": "CTF-TropicalIsland-v2",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.47/0.19; build: WINDING-CHECK FAIL the check wrote no verdict (see [path]); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-TropicalIsland-v2",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-TropicalIsland-v3": {
+   "author": "Danos",
+   "built_utc": "2027-01-01T08:42:14Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-TropicalIsland-v3",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-TropicalIsland-v3",
    "status": "pending",
    "utcc_id": null
   },
@@ -1381,7 +1481,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T08:19:47Z",
+   "built_utc": "2027-01-01T08:51:25Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
