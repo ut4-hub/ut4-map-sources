@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 97,
   "failed": 4,
-  "pending": 57
+  "pending": 59
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T05:28:38Z",
+ "generated_utc": "2027-01-01T05:53:12Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -434,6 +434,56 @@
    "public_name": "CTF-Paleo",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.10/0.05; build: PPV-CHECK FAIL the leg did not finish (see [path])\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-Paleo",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Park2Version": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T05:38:41Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Park2Version",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Park2Version",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Ranel": {
+   "author": "cafe",
+   "built_utc": "2027-01-01T05:45:12Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "ported by cafe",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Ranel",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Ranel",
    "status": "pending",
    "utcc_id": null
   },
@@ -1131,7 +1181,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T05:04:26Z",
+   "built_utc": "2027-01-01T05:35:15Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3112,7 +3162,7 @@
   },
   "FR-MiddlePoint": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T05:25:41Z",
+   "built_utc": "2027-01-01T05:28:28Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3130,7 +3180,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-MiddlePoint",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: Rock_LOH, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 154 of 856 author path nodes have no pawn floor: n10.JumpStart(-9421,8449,1603) n1007.JumpEnd(-47574,2028,2481) n102.JumpEnd(-25963,-6480,1671); FLOORNODE-CHECK FAIL 154 of 856 author path nodes have no pawn floor: n10.JumpStart(-9421,8449,1603) n1007.JumpEnd(-47574,2028,2481) n102.JumpEnd(-25963,-6480,1671) (STALE: this collision check ran be; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-MiddlePoint",
    "status": "pending",
    "utcc_id": null
@@ -3319,12 +3369,12 @@
   },
   "FR-Nexus_WIP1": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T12:14:35Z",
+   "built_utc": "2027-01-01T05:40:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=6",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3337,7 +3387,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nexus_WIP1",
-   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): floor findings accepted: node n758 (909,-7092) is a stop of a moving lift: a pawn dropped there rides it between z 65 and 765, alive (run c5g-nex) (FLOORNODE 1 of 122); bot match: queued (runs on another check host); checked with client exe:a546b4fa30cd/manifest:a6a6acd2a683 on host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Nexus_WIP1",
    "status": "pending",
    "utcc_id": null
