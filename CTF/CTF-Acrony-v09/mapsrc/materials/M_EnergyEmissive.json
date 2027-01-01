@@ -1,0 +1,85 @@
+{
+  "name": "M_EnergyEmissive",
+  "target": "/Game/StarterBundle/ModularScifiHallways/Materials/M_EnergyEmissive",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterBundle/ModularScifiHallways/Textures/T_EnergyCore_EM.T_EnergyCore_EM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EnergyEmissive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergyEmissive:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularScifiHallways/Materials/M_EnergyEmissive.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergyEmissive:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularScifiHallways/Materials/M_EnergyEmissive.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EnergyEmissive:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularScifiHallways/Materials/M_EnergyEmissive.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EnergyEmissive:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularScifiHallways/Materials/M_EnergyEmissive.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EnergyEmissive:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularScifiHallways/Materials/M_EnergyEmissive.5"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6DC77949-42E8B1D1-3E9F80BF-C0C69454"
+    }
+  }
+}

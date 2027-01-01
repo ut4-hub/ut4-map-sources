@@ -1,0 +1,132 @@
+{
+  "name": "pavement2",
+  "target": "/Game/FantasyDungeon/Materials/Floor/pavement2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Floor/Dirt_D.Dirt_D",
+    "/Game/FantasyDungeon/Textures/Floor/Dirt_N.Dirt_N",
+    "/Game/FantasyDungeon/Textures/Floor/Dirt_SRM.Dirt_SRM",
+    "/Game/FantasyDungeon/Textures/Floor/pavement2_D.pavement2_D",
+    "/Game/FantasyDungeon/Textures/Floor/pavement2_N.pavement2_N",
+    "/Game/FantasyDungeon/Textures/Floor/pavement2_SRM.pavement2_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "pavement2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PomMaterial'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "height",
+          "ParameterValue": 0.04,
+          "ExpressionGUID": "E957C30C-43DA0481-F3561D92-BFAFBEF7"
+        },
+        {
+          "ParameterName": "TempAAStep",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "26E5F545-4FAD221B-9556F6B8-8D90FBC3"
+        },
+        {
+          "ParameterName": "tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C628EAD0-48ACCC5F-1F8F75A3-771C7E19"
+        },
+        {
+          "ParameterName": "vertex color mask Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "75A66372-478B170F-0B1F24B5-9E7B362F"
+        },
+        {
+          "ParameterName": "vertex color sharp mask",
+          "ParameterValue": 10.841704,
+          "ExpressionGUID": "4CD6A005-4A30397D-FA2ABEA0-A388E8BC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'pavement2_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/pavement2_D.0"
+          },
+          "ExpressionGUID": "27DED697-41CE839F-D0E047A6-49F1D5EF"
+        },
+        {
+          "ParameterName": "Diffuse2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Dirt_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/Dirt_D.0"
+          },
+          "ExpressionGUID": "A66A5D08-4B845C9B-6B299398-4AA24792"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'pavement2_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/pavement2_N.0"
+          },
+          "ExpressionGUID": "20EEEF94-44EADE53-B14A3AB5-FEBD6D8F"
+        },
+        {
+          "ParameterName": "Normal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Dirt_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/Dirt_N.0"
+          },
+          "ExpressionGUID": "85F4DBF0-414C2267-5129728E-B816F29F"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'pavement2_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/pavement2_SRM.0"
+          },
+          "ExpressionGUID": "4A7407C1-4F353D38-2BAF69B6-EEB8E3C8"
+        },
+        {
+          "ParameterName": "SRMH2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Dirt_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/Dirt_SRM.0"
+          },
+          "ExpressionGUID": "7FF646F5-4CDF887D-4FF7BC8A-6B6415CB"
+        },
+        {
+          "ParameterName": "vertex color mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'pavement2_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/pavement2_SRM.0"
+          },
+          "ExpressionGUID": "05CC0A90-4A9ACB39-C6F43095-6D93060F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Add Paint vertex",
+        "value": true,
+        "overridden": true,
+        "guid": "4373AE30483B87EBF733B9A01340597C"
+      },
+      {
+        "name": "Vertex mask height",
+        "value": true,
+        "overridden": true,
+        "guid": "3A54B9D14E207FEC1684B999F6641327"
+      }
+    ],
+    "componentMasks": []
+  }
+}

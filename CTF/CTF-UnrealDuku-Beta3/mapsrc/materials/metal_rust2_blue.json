@@ -1,0 +1,143 @@
+{
+  "name": "metal_rust2_blue",
+  "target": "/Game/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Materials/Floor_tiles1/stone_tiles_001_bitmap_Specular.stone_tiles_001_bitmap_Specular",
+    "/Game/Maps/DarkHell/Materials/metal_rust1/My_Rust_ambient_Occlusion.My_Rust_ambient_Occlusion",
+    "/Game/Maps/DarkHell/Materials/metal_rust1/My_Rust_Base_Color_blue.My_Rust_Base_Color_blue",
+    "/Game/Maps/DarkHell/Materials/metal_rust1/My_Rust_Height.My_Rust_Height",
+    "/Game/Maps/DarkHell/Materials/metal_rust1/My_Rust_Metallic.My_Rust_Metallic",
+    "/Game/Maps/DarkHell/Materials/metal_rust1/My_Rust_Normal.My_Rust_Normal",
+    "/Game/Maps/DarkHell/Materials/metal_rust1/My_Rust_Roughness.My_Rust_Roughness",
+    "/Game/Maps/DarkHell/Materials/scifi_floor1/floor_emissive.floor_emissive"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "metal_rust2_blue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'metal_rust2_blue:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/metal_rust1/metal_rust2_blue.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D813F938-41D74C90-93C7DA84-57FFC2FB"
+    }
+  }
+}

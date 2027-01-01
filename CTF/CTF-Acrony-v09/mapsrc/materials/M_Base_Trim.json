@@ -1,0 +1,194 @@
+{
+  "name": "M_Base_Trim",
+  "target": "/Game/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterBundle/ModularSci_Comm/Textures/Base/T_Base.T_Base",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Metal_Brushed_M.T_Metal_Brushed_M",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Metal_Brushed_N.T_Metal_Brushed_N",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Trim_C_diffuse.T_Trim_C_diffuse",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Trim_EdgeMask.T_Trim_EdgeMask",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Trims_C_normals.T_Trims_C_normals"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Base_Trim",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_63",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_43",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Base_Trim:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Base_Trim:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Base_Trim:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_64'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_65'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Base_Trim:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_67'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Base_Trim:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Base_Trim:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Base_Trim:MaterialExpressionVectorParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Base_Trim:MaterialExpressionVectorParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_70'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Base_Trim:MaterialExpressionScalarParameter_71'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Base_Trim:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Base_Trim:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Base_Trim:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.12"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EE5CB916-4EDC3709-DBA2629A-33CC0604"
+    }
+  }
+}

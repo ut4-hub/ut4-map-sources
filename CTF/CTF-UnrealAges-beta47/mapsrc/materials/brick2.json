@@ -1,0 +1,131 @@
+{
+  "name": "brick2",
+  "target": "/Game/FantasyDungeon/Materials/Wall/brick2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Wall/brick2_D.brick2_D",
+    "/Game/FantasyDungeon/Textures/Wall/brick2_N.brick2_N",
+    "/Game/FantasyDungeon/Textures/Wall/brick2_SRM.brick2_SRM",
+    "/Game/FantasyDungeon/Textures/Wall/brick2moss_D.brick2moss_D",
+    "/Game/FantasyDungeon/Textures/Wall/brick2moss_N.brick2moss_N",
+    "/Game/FantasyDungeon/Textures/Wall/brick2moss_SRM.brick2moss_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "brick2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PomMaterial'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/PomMaterial.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "height",
+          "ParameterValue": 0.06,
+          "ExpressionGUID": "E957C30C-43DA0481-F3561D92-BFAFBEF7"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "AB5B46E7-456B4036-39CBD6BC-B6C52257"
+        },
+        {
+          "ParameterName": "spec",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "054EB82A-40DA937C-EB7001BC-92ABFAA5"
+        },
+        {
+          "ParameterName": "spec2",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "CED1A868-481E3141-17508D9E-CE5DA337"
+        },
+        {
+          "ParameterName": "tiling",
+          "ParameterValue": 1.7,
+          "ExpressionGUID": "C628EAD0-48ACCC5F-1F8F75A3-771C7E19"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'brick2_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Wall/brick2_D.0"
+          },
+          "ExpressionGUID": "27DED697-41CE839F-D0E047A6-49F1D5EF"
+        },
+        {
+          "ParameterName": "Diffuse2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'brick2moss_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Wall/brick2moss_D.0"
+          },
+          "ExpressionGUID": "A66A5D08-4B845C9B-6B299398-4AA24792"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'brick2_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Wall/brick2_N.0"
+          },
+          "ExpressionGUID": "20EEEF94-44EADE53-B14A3AB5-FEBD6D8F"
+        },
+        {
+          "ParameterName": "Normal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'brick2moss_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Wall/brick2moss_N.0"
+          },
+          "ExpressionGUID": "85F4DBF0-414C2267-5129728E-B816F29F"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'brick2_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Wall/brick2_SRM.0"
+          },
+          "ExpressionGUID": "4A7407C1-4F353D38-2BAF69B6-EEB8E3C8"
+        },
+        {
+          "ParameterName": "SRMH2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'brick2moss_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Wall/brick2moss_SRM.0"
+          },
+          "ExpressionGUID": "7FF646F5-4CDF887D-4FF7BC8A-6B6415CB"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "diffuse color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "086F2142-43E9612F-2A5CC99D-98EEE6C3"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Add Paint vertex",
+        "value": true,
+        "overridden": true,
+        "guid": "4373AE30483B87EBF733B9A01340597C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

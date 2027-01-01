@@ -1,0 +1,152 @@
+{
+  "name": "ElectricalBox_Inst",
+  "target": "/Game/FactoryDistrict/Materials/ElectricalBox_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Concrete_A_A.Concrete_A_A",
+    "/Game/FactoryDistrict/Textures/ElectricalBoxes_A.ElectricalBoxes_A",
+    "/Game/FactoryDistrict/Textures/ElectricalBoxes_C.ElectricalBoxes_C",
+    "/Game/FactoryDistrict/Textures/ElectricalBoxes_N.ElectricalBoxes_N",
+    "/Game/FactoryDistrict/Textures/Galvanized_N.Galvanized_N",
+    "/Game/FactoryDistrict/Textures/Steel_A.Steel_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ElectricalBox_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 5.54967,
+          "ExpressionGUID": "302D0C49-42755272-8B1D18BF-6604C44D"
+        },
+        {
+          "ParameterName": "Detail Roughness",
+          "ParameterValue": 23.986782,
+          "ExpressionGUID": "CE71E1B8-4A9A2BF8-33CAAA95-949FDFBC"
+        },
+        {
+          "ParameterName": "Detail Roughness Contrast",
+          "ParameterValue": 0.314715,
+          "ExpressionGUID": "CC5DFB49-47895504-DF87AEB9-608C57CE"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "E204B11D-4E55ED21-FD8474BF-EFE7B14C"
+        },
+        {
+          "ParameterName": "DetailNormal V Scale",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "15C92940-4ADC603A-7FDED885-AF1C20B6"
+        },
+        {
+          "ParameterName": "Detail Base Color Contrast",
+          "ParameterValue": 1.184346,
+          "ExpressionGUID": "19CDF6BC-4C46CDF1-B78EB8BA-395A3EC8"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.19682,
+          "ExpressionGUID": "D92F4BB7-4EE06A2B-AA9F5588-FF45BA70"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Detail_BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_A_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_A_A.0"
+          },
+          "ExpressionGUID": "8C0415BC-4C844F37-A40E819B-CBAE1862"
+        },
+        {
+          "ParameterName": "Detail_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Galvanized_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Galvanized_N.0"
+          },
+          "ExpressionGUID": "138F7420-4FD35503-B882E6A3-74829E89"
+        },
+        {
+          "ParameterName": "Detail_Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Steel_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Steel_A.0"
+          },
+          "ExpressionGUID": "46E2DFED-45C8845E-E0AFB294-40B871F2"
+        },
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ElectricalBoxes_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/ElectricalBoxes_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ElectricalBoxes_C'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/ElectricalBoxes_C.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ElectricalBoxes_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/ElectricalBoxes_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Detail Base Color",
+          "ParameterValue": {
+            "R": 0.635,
+            "G": 0.635,
+            "B": 0.635,
+            "A": 0.0,
+            "Hex": "D1D1D1"
+          },
+          "ExpressionGUID": "4FACDB08-459066A1-1630388F-0A8B549B"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.100625,
+            "G": 0.115908,
+            "B": 0.125,
+            "A": 1.0,
+            "Hex": "595F63"
+          },
+          "ExpressionGUID": "BF897DF3-42D8E4FB-D12DD2A3-54A15048"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Alpha as Tint Mask?",
+        "value": true,
+        "overridden": true,
+        "guid": "E5D2413A4874020F5F7BC188C8C50DD1"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "M_PipeSimple_Yellow",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_PipeSimple_Yellow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PipeSimple_Yellow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_PipeSimple_Grey'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_PipeSimple_Grey"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaskHigh",
+          "ParameterValue": 6.924643,
+          "ExpressionGUID": "FDF246F2-4B468325-EFEE3BAB-1CC043AF"
+        },
+        {
+          "ParameterName": "MaskLow",
+          "ParameterValue": -10.888145,
+          "ExpressionGUID": "07D3110E-4F0665A8-81B9F79A-C34ADC22"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A0228C1D-4A9BF2F1-E1AA00AE-7C59DEEE"
+        },
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 0.513275,
+          "ExpressionGUID": "EC0061BC-4993A59E-954CD0A7-5D9BA194"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.293805,
+          "ExpressionGUID": "1CA84B6C-47E7293B-57164190-39C6EE02"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.325,
+            "G": 0.314167,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "9B9800"
+          },
+          "ExpressionGUID": "00CF7373-4AB2601A-BF22459F-7E1B2FAE"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

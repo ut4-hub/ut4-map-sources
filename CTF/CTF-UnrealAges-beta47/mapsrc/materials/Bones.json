@@ -1,0 +1,64 @@
+{
+  "name": "Bones",
+  "target": "/Game/FantasyDungeon/Materials/Bones/Bones",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Bones/Bones_D.Bones_D",
+    "/Game/FantasyDungeon/Textures/Bones/Bones_N.Bones_N",
+    "/Game/FantasyDungeon/Textures/Bones/Bones_SRM.Bones_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Bones",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/bese_material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": -0.036697,
+          "ExpressionGUID": "79FB241B-4433EB89-EDBEAEA3-16051992"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.137615,
+          "ExpressionGUID": "EF315B34-43D56F9C-D925A283-F9174479"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bones_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Bones/Bones_D.0"
+          },
+          "ExpressionGUID": "1FA95C11-4C0B93F4-EBBA56A3-49473317"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bones_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Bones/Bones_N.0"
+          },
+          "ExpressionGUID": "ABF3EF22-46AF3558-6F47DE80-782A518E"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bones_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Bones/Bones_SRM.0"
+          },
+          "ExpressionGUID": "C7807B6C-43245349-1119DD8C-A31BCE16"
+        }
+      ]
+    }
+  }
+}

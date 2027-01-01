@@ -1,0 +1,98 @@
+{
+  "name": "MI_Trims_C_FloorBlack",
+  "target": "/Game/StarterBundle/ModularSci_Comm/Materials/MI_Trims_C_FloorBlack",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/StarterBundle/ModularSci_Comm/Textures/Base/T_Base_Dirt_2.T_Base_Dirt_2",
+    "/Game/StarterBundle/ModularSci_Comm/Textures/T_Metal_Brushed_N.T_Metal_Brushed_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Trims_C_FloorBlack",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Base_Trim'",
+        "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Materials/M_Base_Trim.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base Tile U",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "E13CE63B-45EA0109-1C6D41A3-5C1A680A"
+        },
+        {
+          "ParameterName": "Base Tile V",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "485BD3DC-440CF997-AC62A399-66A94B71"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "1F6E73C1-40350750-BBBF178B-1ABD9D57"
+        },
+        {
+          "ParameterName": "Norm Detail U",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "90792921-4EA4D849-22BCCA91-472F109E"
+        },
+        {
+          "ParameterName": "Norm Detail V",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "F8159592-41B4F392-3E00BEAD-ECE4E6CA"
+        },
+        {
+          "ParameterName": "R Detail U",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "C8F358A0-45DBC8F4-9D688DA8-F72B9DA2"
+        },
+        {
+          "ParameterName": "R Detail V",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "DEF6B662-4E4D27B7-1B766493-D0C8B311"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "FFE61FC2-4531FEF8-E256E2BA-FD0C259B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Dirt_2'",
+            "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Textures/Base/T_Base_Dirt_2.0"
+          },
+          "ExpressionGUID": "75A9D1FB-40CA6C00-D411EB8C-B2B05040"
+        },
+        {
+          "ParameterName": "Detail Norm",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Brushed_N'",
+            "ObjectPath": "UnrealTournament/Content/StarterBundle/ModularSci_Comm/Textures/T_Metal_Brushed_N.0"
+          },
+          "ExpressionGUID": "8A227E67-42C6046D-8811C7BF-579C872F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.095,
+            "G": 0.095,
+            "B": 0.095,
+            "A": 1.0,
+            "Hex": "575757"
+          },
+          "ExpressionGUID": "C3E6B4E9-4221A0AD-9A595399-93864C02"
+        }
+      ]
+    }
+  }
+}

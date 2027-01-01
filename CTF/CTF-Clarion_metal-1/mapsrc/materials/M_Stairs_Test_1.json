@@ -1,0 +1,109 @@
+{
+  "name": "M_Stairs_Test_1",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise.T_BioNoise",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/AnimatedRopeNoise.AnimatedRopeNoise",
+    "/Game/RestrictedAssets/Environments/Outside/Meshes/Stone/T_Stairs_Test_1_D.T_Stairs_Test_1_D",
+    "/Game/RestrictedAssets/Environments/Outside/Meshes/Stone/T_Stairs_Test_1_N.T_Stairs_Test_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Stairs_Test_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "DitheredLODTransition": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stairs_Test_1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stairs_Test_1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stairs_Test_1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stairs_Test_1:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stairs_Test_1:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Stairs_Test_1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Meshes/Stone/M_Stairs_Test_1.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "792F00EE-453F6B69-11C5D7A6-BAD52489"
+    }
+  }
+}

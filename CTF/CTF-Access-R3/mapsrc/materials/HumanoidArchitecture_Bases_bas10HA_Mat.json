@@ -1,0 +1,61 @@
+{
+  "name": "HumanoidArchitecture_Bases_bas10HA_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Access-PRO-UT2004/HumanoidArchitecture_Bases_bas10HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Access-PRO-UT2004/HumanoidArchitecture_Bases_bas10HA.HumanoidArchitecture_Bases_bas10HA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Bases_bas10HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_46",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas10HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Access-PRO-UT2004/HumanoidArchitecture_Bases_bas10HA_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2AE8D29A-445E4F66-11EE6BBC-7A9F9E92"
+    }
+  }
+}

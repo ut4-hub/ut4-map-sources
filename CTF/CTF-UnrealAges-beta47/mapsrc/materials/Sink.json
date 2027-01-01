@@ -1,0 +1,67 @@
+{
+  "name": "Sink",
+  "target": "/Game/FantasyDungeon/Materials/Floor/Sink",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Floor/Sink_D.Sink_D",
+    "/Game/FantasyDungeon/Textures/Floor/Sink_N.Sink_N",
+    "/Game/FantasyDungeon/Textures/Floor/Sink_SRM.Sink_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Sink",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/bese_material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Sink_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/Sink_D.0"
+          },
+          "ExpressionGUID": "1FA95C11-4C0B93F4-EBBA56A3-49473317"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Sink_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/Sink_N.0"
+          },
+          "ExpressionGUID": "ABF3EF22-46AF3558-6F47DE80-782A518E"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Sink_SRM'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Floor/Sink_SRM.0"
+          },
+          "ExpressionGUID": "C7807B6C-43245349-1119DD8C-A31BCE16"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "diffuse color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "341ABD11-4A1F700C-8CAE42B3-D8E57DBE"
+        }
+      ]
+    }
+  }
+}

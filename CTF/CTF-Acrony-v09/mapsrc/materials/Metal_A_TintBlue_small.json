@@ -1,0 +1,58 @@
+{
+  "name": "Metal_A_TintBlue_small",
+  "target": "/Game/FactoryDistrict/Materials/Metal_A_TintBlue_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Metal_A_A.Metal_A_A",
+    "/Game/FactoryDistrict/Textures/Metal_A_N.Metal_A_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Metal_A_TintBlue_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader_small'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader_small.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Metal_A_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Metal_A_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Metal_A_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Metal_A_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.158513,
+            "G": 0.375638,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "6FA5FF"
+          },
+          "ExpressionGUID": "BF897DF3-42D8E4FB-D12DD2A3-54A15048"
+        }
+      ]
+    }
+  }
+}

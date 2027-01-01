@@ -1,0 +1,76 @@
+{
+  "name": "MI_Chill_Wood_Board",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/MI_Chill_Wood_Board",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_M.T_WoodBoard01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_N.T_WoodBoard01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Wood_Board",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Wood_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Wood_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "3AA4E7C5-405B0696-6066F0B2-8B103170"
+        },
+        {
+          "ParameterName": "UpVector Blend Bias",
+          "ParameterValue": -0.472477,
+          "ExpressionGUID": "31C2C4EC-44FB8F62-D0D191AF-DACFDB15"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BE6A7C22-4139C34C-83A28FA2-681817F0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodBoard01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_M"
+          },
+          "ExpressionGUID": "F376B026-4BFBFD02-C8504885-14EF5529"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodBoard01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_N"
+          },
+          "ExpressionGUID": "450E4073-4EA7F478-F4730A91-CAC1FBEE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Snow Up Vector",
+        "value": false,
+        "overridden": true,
+        "guid": "4082B86A42E49E4CB826F299D3106599"
+      }
+    ],
+    "componentMasks": []
+  }
+}

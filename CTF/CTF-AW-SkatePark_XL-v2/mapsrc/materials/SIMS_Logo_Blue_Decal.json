@@ -1,0 +1,116 @@
+{
+  "name": "SIMS_Logo_Blue_Decal",
+  "target": "/Game/Stretch/SkatePark/SIMS_Logo_Blue_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Laambo/Textures/AWLogo_Decal-White.AWLogo_Decal-White",
+    "/Game/Stretch/SkatePark/SIMS_Logo_Blue.SIMS_Logo_Blue"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SIMS_Logo_Blue_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "TwoSided": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SIMS_Logo_Blue_Decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Stretch/SkatePark/SIMS_Logo_Blue_Decal.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SIMS_Logo_Blue_Decal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Stretch/SkatePark/SIMS_Logo_Blue_Decal.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9EFECEC4-42BD279E-EEBB42A8-55C05A82"
+    }
+  }
+}

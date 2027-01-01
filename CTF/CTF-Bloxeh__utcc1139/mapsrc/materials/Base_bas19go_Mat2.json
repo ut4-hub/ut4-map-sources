@@ -1,0 +1,113 @@
+{
+  "name": "Base_bas19go_Mat2",
+  "target": "/Game/UTzoneContent/Materials/Base/UN/Base_bas19go_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UTzoneContent/Textures/Base/UN/Base_bas19go.Base_bas19go"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Base_bas19go_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_93",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_94",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Base_bas19go_Mat2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/Base_bas19go_Mat2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Base_bas19go_Mat2:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/Base_bas19go_Mat2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Base_bas19go_Mat2:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/Base_bas19go_Mat2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_bas19go_Mat2:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/Base_bas19go_Mat2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_bas19go_Mat2:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/Base_bas19go_Mat2.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CCD02DF9-45523580-37DBAAAD-335C16F5"
+    }
+  }
+}

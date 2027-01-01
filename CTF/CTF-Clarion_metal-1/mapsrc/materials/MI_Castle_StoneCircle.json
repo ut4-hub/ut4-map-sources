@@ -1,0 +1,159 @@
+{
+  "name": "MI_Castle_StoneCircle",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Stone/MI_Castle_StoneCircle",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/StoneArch/T_Chill_StoneArch01_M.T_Chill_StoneArch01_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/StoneArch/T_Chill_StoneArch01_N.T_Chill_StoneArch01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock04_N.T_Rock04_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Castle_StoneCircle",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Castle_StoneTrim_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleTrim/M_Castle_StoneTrim_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.95,
+          "ExpressionGUID": "616D460D-4D20F523-80B3EFA9-C3E187D5"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "81AAD2CB-485C5896-752FFDBC-5A367F27"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "B20DD153-40246B8D-271644B8-40B355FF"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "EA2535E3-42332BA4-79DDE591-152FE946"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "E6CA9F04-47FF5EF7-C403B8A9-16880029"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 3.2,
+          "ExpressionGUID": "C4F631FF-4697EA53-1254C9B0-4EE792CE"
+        },
+        {
+          "ParameterName": "DetailNormal Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "BB8F2976-47E47BFC-7A8FE299-1067ADC3"
+        },
+        {
+          "ParameterName": "DetailNormal2 Tiling",
+          "ParameterValue": 3.2,
+          "ExpressionGUID": "B0B70BB3-442CFA41-258C38AA-6E9FC74E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D"
+          },
+          "ExpressionGUID": "4C14F637-41037937-8FD1FF88-730AA2CC"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D"
+          },
+          "ExpressionGUID": "80B98624-43021C40-4325A9A7-808F91A2"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock04_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock04_N"
+          },
+          "ExpressionGUID": "7695FF6E-4475D78C-FAFB0C99-7760CC00"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N"
+          },
+          "ExpressionGUID": "48A9013A-4BD7A834-306CC782-9AB7DBA5"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_StoneArch01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/StoneArch/T_Chill_StoneArch01_M"
+          },
+          "ExpressionGUID": "07D267A6-498080CF-F25E7998-25744B70"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_StoneArch01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/StoneArch/T_Chill_StoneArch01_N"
+          },
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.296138,
+            "G": 0.242281,
+            "B": 0.174647,
+            "A": 1.0,
+            "Hex": "948774"
+          },
+          "ExpressionGUID": "B664DDB2-4567581E-527D5182-597E8ECD"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.22,
+            "G": 0.176506,
+            "B": 0.138504,
+            "A": 1.0,
+            "Hex": "817568"
+          },
+          "ExpressionGUID": "1CC8B3B2-440CC59F-631F3297-ADEB62D4"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.7,
+            "B": 0.7,
+            "A": 1.0,
+            "Hex": "DADADA"
+          },
+          "ExpressionGUID": "D07A41EB-406A2836-7E082696-82A09EF0"
+        }
+      ]
+    }
+  }
+}

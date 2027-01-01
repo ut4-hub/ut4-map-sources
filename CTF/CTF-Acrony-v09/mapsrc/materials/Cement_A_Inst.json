@@ -1,0 +1,91 @@
+{
+  "name": "Cement_A_Inst",
+  "target": "/Game/FactoryDistrict/Materials/Cement_A_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Concrete_A_A.Concrete_A_A",
+    "/Game/FactoryDistrict/Textures/Concrete_A_C.Concrete_A_C",
+    "/Game/FactoryDistrict/Textures/Concrete_A_N.Concrete_A_N",
+    "/Game/FactoryDistrict/Textures/Concrete_C_N.Concrete_C_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Cement_A_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 0.40367,
+          "ExpressionGUID": "302D0C49-42755272-8B1D18BF-6604C44D"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": 2.137582,
+          "ExpressionGUID": "E204B11D-4E55ED21-FD8474BF-EFE7B14C"
+        },
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1.761585,
+          "ExpressionGUID": "14FB050C-46D79E9E-58CF0CA4-F36BFC20"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Detail_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_C_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_C_N.0"
+          },
+          "ExpressionGUID": "138F7420-4FD35503-B882E6A3-74829E89"
+        },
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_A_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_A_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_A_C'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_A_C.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_A_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_A_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.465,
+            "G": 0.465,
+            "B": 0.465,
+            "A": 1.0,
+            "Hex": "B6B6B6"
+          },
+          "ExpressionGUID": "BF897DF3-42D8E4FB-D12DD2A3-54A15048"
+        }
+      ]
+    }
+  }
+}

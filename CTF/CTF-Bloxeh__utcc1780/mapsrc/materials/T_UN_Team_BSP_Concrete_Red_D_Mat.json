@@ -1,0 +1,116 @@
+{
+  "name": "T_UN_Team_BSP_Concrete_Red_D_Mat",
+  "target": "/Game/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UTzoneContent/Textures/Base/UN/T_UN_Team_BSP_Concrete_Red_D.T_UN_Team_BSP_Concrete_Red_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_UN_Team_BSP_Concrete_Red_D_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_187",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_188",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_UN_Team_BSP_Concrete_Red_D_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_UN_Team_BSP_Concrete_Red_D_Mat:MaterialExpressionScalarParameter_187'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_UN_Team_BSP_Concrete_Red_D_Mat:MaterialExpressionScalarParameter_188'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'T_UN_Team_BSP_Concrete_Red_D_Mat:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'T_UN_Team_BSP_Concrete_Red_D_Mat:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'T_UN_Team_BSP_Concrete_Red_D_Mat:MaterialExpressionScalarParameter_189'",
+          "ObjectPath": "UnrealTournament/Content/UTzoneContent/Materials/Base/UN/T_UN_Team_BSP_Concrete_Red_D_Mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "795CA73A-434EB67D-FC809A82-0E358910"
+    }
+  }
+}

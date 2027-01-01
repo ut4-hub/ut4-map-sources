@@ -1,0 +1,124 @@
+{
+  "name": "GenEarth_Rock_Rockfac1_Mat",
+  "target": "/Game/StarterContent/CTF-November/Material/GenEarth_Rock_Rockfac1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Rockfac1-AmbientOcclusion.GenEarth_Rock_Rockfac1-AmbientOcclusion",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Rockfac1-Displacement.GenEarth_Rock_Rockfac1-Displacement",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Rockfac1-Normal.GenEarth_Rock_Rockfac1-Normal",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Rockfac1-Specular.GenEarth_Rock_Rockfac1-Specular",
+    "/Game/StarterContent/CTF-November/Texture/new/GenEarth_Rock_Rockfac1.GenEarth_Rock_Rockfac1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenEarth_Rock_Rockfac1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_26",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Rockfac1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Rockfac1_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Rockfac1_Mat:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Rockfac1_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Rockfac1_Mat:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Rockfac1_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Rockfac1_Mat:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Rockfac1_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_Rock_Rockfac1_Mat:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/CTF-November/Material/GenEarth_Rock_Rockfac1_Mat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "34DD2DE9-41274F11-ED426182-E0E373B4"
+    }
+  }
+}

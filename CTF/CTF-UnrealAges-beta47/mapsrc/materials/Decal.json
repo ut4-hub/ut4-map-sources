@@ -1,0 +1,99 @@
+{
+  "name": "Decal",
+  "target": "/Game/FantasyDungeon/Materials/BaseMaterials/Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/BaseTexture/base_gray_d.base_gray_d"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_30",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Decal.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Decal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Decal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Decal.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9AB787C5-431A5123-A12F118A-A5B8D395"
+    }
+  }
+}

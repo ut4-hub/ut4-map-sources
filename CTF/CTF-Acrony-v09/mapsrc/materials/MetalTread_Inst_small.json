@@ -1,0 +1,54 @@
+{
+  "name": "MetalTread_Inst_small",
+  "target": "/Game/FactoryDistrict/Materials/MetalTread_Inst_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/MetalTread_A_small.MetalTread_A_small",
+    "/Game/FactoryDistrict/Textures/MetalTread_C_small.MetalTread_C_small",
+    "/Game/FactoryDistrict/Textures/MetalTread_N_small.MetalTread_N_small"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MetalTread_Inst_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader_small'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader_small.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MetalTread_A_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/MetalTread_A_small.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MetalTread_C_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/MetalTread_C_small.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MetalTread_N_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/MetalTread_N_small.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ]
+    }
+  }
+}

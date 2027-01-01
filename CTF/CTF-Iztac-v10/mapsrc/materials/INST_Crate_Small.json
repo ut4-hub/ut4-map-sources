@@ -1,0 +1,78 @@
+{
+  "name": "INST_Crate_Small",
+  "target": "/Game/MedievalDocks/Materials/INST_Crate_Small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MedievalDocks/Textures/Crate_A.Crate_A",
+    "/Game/MedievalDocks/Textures/Crate_C.Crate_C",
+    "/Game/MedievalDocks/Textures/Crate_N.Crate_N",
+    "/Game/MedievalDocks/Textures/Detail_WoodB_N.Detail_WoodB_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "INST_Crate_Small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader_Mat'",
+        "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-StandardShader_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 0.238532,
+          "ExpressionGUID": "302D0C49-42755272-8B1D18BF-6604C44D"
+        },
+        {
+          "ParameterName": "Detail Rotation",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "F2E8EC6A-49EB63EE-2B5B8480-05CBA2F7"
+        },
+        {
+          "ParameterName": "DetailNormal Scale",
+          "ParameterValue": 3.907117,
+          "ExpressionGUID": "E204B11D-4E55ED21-FD8474BF-EFE7B14C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Crate_A'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/Crate_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Crate_C'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/Crate_C.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Detail_WoodB_N'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/Detail_WoodB_N.0"
+          },
+          "ExpressionGUID": "138F7420-4FD35503-B882E6A3-74829E89"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Crate_N'",
+            "ObjectPath": "UnrealTournament/Content/MedievalDocks/Textures/Crate_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ]
+    }
+  }
+}

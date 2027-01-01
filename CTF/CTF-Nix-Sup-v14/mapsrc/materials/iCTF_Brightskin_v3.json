@@ -1,0 +1,80 @@
+{
+  "name": "iCTF_Brightskin_v3",
+  "target": "/Game/InstagibCTF/v3/iCTF_Brightskin_v3",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "iCTF_Brightskin_v3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'iCTF_Brightskin_v3:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/InstagibCTF/v3/iCTF_Brightskin_v3.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'iCTF_Brightskin_v3:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/InstagibCTF/v3/iCTF_Brightskin_v3.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3F840E9A-41ABDB73-96573E97-DF470597"
+    }
+  }
+}
