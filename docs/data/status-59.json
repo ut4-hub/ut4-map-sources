@@ -6,7 +6,7 @@
   "pending": 57
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T04:01:45Z",
+ "generated_utc": "2027-01-01T04:28:38Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1131,7 +1131,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T03:39:20Z",
+   "built_utc": "2027-01-01T04:09:37Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1141,7 +1141,7 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Ployed",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
@@ -1237,15 +1237,15 @@
   },
   "FR-CastleTest03": {
    "author": "tidu",
-   "built_utc": "2026-12-26T14:08:20Z",
+   "built_utc": "2027-01-01T04:22:54Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "",
    "level_author": "tidu",
@@ -1253,11 +1253,10 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-CastleTest03",
-   "reason": "released: client check PASS 2026-12-26T11:41:53Z; client check of 2026-12-26T11:41:53Z on host-a, pictures batch59check-n3/FR-CastleTest03/view/; drop rx-CastleTest03-1141,rl-CastleTest03-1323 (host host-d), KillZ = -2000.000000; walks rl-CastleTest03-1154; gates PASS for this pak (bfdea9faf79b); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: 4 team doors, 2 locked, same as the author's; team value not readable; gate G8 FAIL waived: the audit counts before the Blueprint step: 2 trebuchets and 2 fire pits are built (bpactors 2/2 each, one pit seen burning); really missing are 4 Matinee actors that only move intro cameras and the author's level scaling tool; no door, lift or platform depends on them; bots PASS (6b PASS, 8b PASS); killz-reach OK; volumes 0 dead; looked at: viewed: author snow castle and cave, readable, fire pit burning at delivery; no sentence",
+   "reason": "released: client check PASS 2027-01-01T04:18:22Z; client check of 2027-01-01T04:18:22Z on host-a, pictures batch59check-n3/FR-CastleTest03/view/; drop al-CastleTest03-0418 (host host-b), KillZ = -2000.000000; walks al-CastleTest03-0418; gates PASS for this pak (1478fd4df53e); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 12 unresolved refs: 9 are in the pak under their own name; FirePit_BP is built by the Blueprint step; RampUpMusicA (music) and turnip Tunnel (AudioVolume_1 reverb) are missing and named in the release text; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet of pak 3fd3e6aaa3e7: no default material or hole seen; BP_TrebuchetSpawn x2 and FirePit_BP x2 are built (BP-ACTORS 4 of 4), trebuchet logic named in the text",
    "source_name": "FR-CastleTest03",
    "status": "cooked",
    "utcc_id": null
@@ -4075,12 +4074,12 @@
   },
   "FR-U-Party": {
    "author": "GSC",
-   "built_utc": "2026-12-26T09:49:23Z",
+   "built_utc": "2027-01-01T04:06:29Z",
    "checks": {
-    "collision": null,
+    "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=12",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=10",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -4093,7 +4092,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-U-Party",
-   "reason": "client killed for memory during the check, 3 times in a row (not a map verdict); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-U-Party",
    "status": "pending",
    "utcc_id": null
