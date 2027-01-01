@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 97,
   "failed": 4,
-  "pending": 96
+  "pending": 105
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T13:35:40Z",
+ "generated_utc": "2027-01-01T14:08:52Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -55,6 +55,31 @@
    "public_name": "CTF-181522-V8",
    "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_RecoveredUnlitCube, dark max/mean=0.85/0.70; build: BAKE-CHECK FAIL bake stopped by the watchdog: hang: log silent for 916 s before Lightmass started, no shader worker runs; COOK-MATERIAL-CHECK FAIL 11 failing, 1 of them in the level (1 ours: FAIL, 0 stock: 5.9.1 list), 10 only loaded; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_RecoveredUnlitCube(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-181522-V8",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Aries": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T14:07:46Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Aries",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Aries",
    "status": "pending",
    "utcc_id": null
   },
@@ -262,7 +287,7 @@
   },
   "CTF-CheckMate-Beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-01T13:12:39Z",
+   "built_utc": "2027-01-01T13:59:29Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -287,7 +312,7 @@
   },
   "CTF-Church": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T12:34:27Z",
+   "built_utc": "2027-01-01T13:36:33Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -737,6 +762,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-HallOfGiants-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T13:50:08Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Juan Pancho 'XceptOne' Eekels",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-HallOfGiants-UT99_metal-4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-HallOfGiants-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-HillVille__utcc1076": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2027-01-01T09:44:52Z",
@@ -784,6 +834,31 @@
    "public_name": "CTF-HousingSolution",
    "reason": "built; awaiting the client check",
    "source_name": "CTF-HousingSolution",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Hypothermia": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T14:02:27Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Cas-180478",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Hypothermia",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Hypothermia",
    "status": "pending",
    "utcc_id": null
   },
@@ -839,7 +914,7 @@
   },
   "CTF-KyotoTower": {
    "author": "Danos",
-   "built_utc": "2027-01-01T12:36:15Z",
+   "built_utc": "2027-01-01T13:40:41Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -859,6 +934,31 @@
    "public_name": "CTF-KyotoTower",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.13/0.05; build: audit HARD: unhandled actor class SkeletalMeshActor x2; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-KyotoTower",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-LiandriDocks-UPUGs": {
+   "author": "{SoW}DeathMask",
+   "built_utc": "2027-01-01T14:02:37Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Seth Dakam",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-LiandriDocks-UPUGs",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-LiandriDocks-UPUGs",
    "status": "pending",
    "utcc_id": null
   },
@@ -1114,7 +1214,7 @@
   },
   "CTF-PrisonWithoutPit": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T13:07:50Z",
+   "built_utc": "2027-01-01T13:48:01Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1132,7 +1232,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-PrisonWithoutPit",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.02; build: FLOOR-CHECK FAIL fall=0 deep=8 high=0 of 3742 [nav:8]: NAV:nav640(-11476,-1100,1533)deep1397 NAV:nav642(-11476,-900,1533)deep1425 NAV:nav644(-11476,-760,1533)deep1425 NAV:nav674(-11350,-1100,1533)deep; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-PrisonWithoutPit",
    "status": "pending",
    "utcc_id": null
@@ -1435,6 +1535,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-SpaceLego-beta8": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T14:06:23Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Maykel A.K.A DarkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-SpaceLego-beta8",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-SpaceLego-beta8",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-SpiderCrossings-v5": {
    "author": "BloodK1nG",
    "built_utc": "2027-01-01T07:38:50Z",
@@ -1457,6 +1582,56 @@
    "public_name": "CTF-SpiderCrossings-v5",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-SpiderCrossings-v5",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Subrosa": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T14:02:41Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=8",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Subrosa",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Subrosa",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-SubwayShenanigans_v2": {
+   "author": "Danos",
+   "built_utc": "2027-01-01T13:38:22Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=33",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-SubwayShenanigans_v2",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-SubwayShenanigans_v2",
    "status": "pending",
    "utcc_id": null
   },
@@ -1582,6 +1757,56 @@
    "public_name": "CTF-Tutorial-UT99_metal-4",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 3632 of 3638 polys that name an author material (99.8%, limit 2.0%) fell back to M_MissingMaterialGrey: Mine_Base_MCMETL_Mat=1242 UTtech1_Misc_regbrick_Mat=765 UTtech1_Misc_UNR; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Tutorial-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-UnrealInca-beta9": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T13:48:09Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "DarkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-UnrealInca-beta9",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-UnrealInca-beta9",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-UnrealStadium-Beta9": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T13:55:08Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=3 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "DarkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-UnrealStadium-Beta9",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-UnrealStadium-Beta9",
    "status": "pending",
    "utcc_id": null
   },
@@ -2108,7 +2333,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T13:25:03Z",
+   "built_utc": "2027-01-01T13:57:14Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
