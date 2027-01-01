@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 109,
   "failed": 5,
-  "pending": 137
+  "pending": 143
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T19:44:39Z",
+ "generated_utc": "2027-01-01T20:01:09Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -357,6 +357,31 @@
    "public_name": "CTF-Bedrooms2_metal-1",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.38/0.08; build: FLOORNODE-CHECK FAIL 2 of 240 author path nodes have no pawn floor: n479.JumpEnd(947,-6080,-52) n598.JumpEnd(279,-6466,-50); AUTHORHULL-CHECK FAIL 1 author collision hull(s) of recovered meshes not hit, e.g. SM_WhiteboardStuffed3 SM_WhiteboardStuffed rise=904 at (10767 2923 1623); DOOR-SET-CHECK FAIL 5 problem(s) in 5 doors: BP_DoorClosetA2: author class BP_DoorClosetA_C, ours a plain Actor: no door function, no stock class stands in; BP_DoorClosetA3: author class BP_DoorClosetA_C, ours a plain Actor: no door function, no stock class stands in; SM_Window_narrow14 (BP_DoorGara; FLOORNODE-CHECK FAIL 2 of 240 author path nodes have no pawn floor: n479.JumpEnd(947,-6080,-52) n598.JumpEnd(279,-6466,-50) (STALE: this collision check ran before the volume bodies step of the same r; audit HARD: unhandled actor class BP_DoorGarage_C x2; unhandled actor class BP_DoorMain_C x1; unhandled actor class SkeletalMeshActor x1; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: LetterBGMaterial ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Bedrooms2_metal-1",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-BlackRiver_metal-1": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T19:48:26Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Big_Balou",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-BlackRiver_metal-1",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-BlackRiver_metal-1",
    "status": "pending",
    "utcc_id": null
   },
@@ -790,6 +815,31 @@
    "reason": "released: client check WARN 2027-01-01T09:52:43Z; client check of 2027-01-01T09:52:43Z on host-a, pictures batch59check-n3/CTF-Construction/view/; drop al-Construction-0919 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 7 times, so both flag bases work",
    "source_name": "CTF-Construction",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Coret-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-01T19:45:07Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=9",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Alan 'Talisman' Willard",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Coret-UT99_metal-4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Coret-UT99_metal-4",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Corrosion": {
@@ -1319,6 +1369,31 @@
    "public_name": "CTF-HAN21080105",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.42/0.21; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=2/8 navsys=True navdata=1 off: UTTeamPlayerStart2(-3880,-4510,18) UTTeamPlayerStart3(-3880,-4290,18) UTTeamPlayerS; after the proxies: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=2/8 navsys=True navdata=1 off: UTTeamPlayerStart2(-3880,-4510,18) UTTeamPlayerStart3(-3880,-429; FLOOR-CHECK FAIL fall=6 deep=6 high=0 of 4050 [start:6 nav:6]: START:UTTeamPlayerStart2(-3880,-4510,18) START:UTTeamPlayerStart3(-3880,-4290,18) START:UTTeamPlayerStart4(19510,-4730,18) START:UTTeamPl; OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-HAN21080105",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Hackscanize": {
+   "author": "the_hack",
+   "built_utc": "2027-01-01T19:49:51Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "remake by the_hack",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Hackscanize",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Hackscanize",
    "status": "pending",
    "utcc_id": null
   },
@@ -2451,6 +2526,31 @@
    "status": "cooked",
    "utcc_id": null
   },
+  "CTF-Sprinta-R3M2": {
+   "author": "UnrealPUGs",
+   "built_utc": "2027-01-01T19:41:26Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Loque",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Sprinta-R3M2",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Sprinta-R3M2",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Subrosa": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2027-01-01T14:02:41Z",
@@ -2623,6 +2723,31 @@
    "public_name": "CTF-TestingGround-02",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "CTF-TestingGround-02",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-TomBofRA-v02": {
+   "author": "Nitro",
+   "built_utc": "2027-01-01T19:46:29Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Nitro",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-TomBofRA-v02",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-TomBofRA-v02",
    "status": "pending",
    "utcc_id": null
   },
@@ -3025,6 +3150,31 @@
    "public_name": "CTF-W00t-v9",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-W00t-v9",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-w00t-v04": {
+   "author": "Nitro",
+   "built_utc": "2027-01-01T19:45:00Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Instagib Nation",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-w00t-v04",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-w00t-v04",
    "status": "pending",
    "utcc_id": null
   },
