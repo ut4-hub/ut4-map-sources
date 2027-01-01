@@ -6,7 +6,7 @@
   "pending": 58
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T01:15:25Z",
+ "generated_utc": "2027-01-01T01:38:48Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1131,12 +1131,12 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T16:41:36Z",
+   "built_utc": "2027-01-01T01:26:19Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1149,7 +1149,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CYA",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.44/0.17; build: FLOORNODE-CHECK FAIL 5 of 228 author path nodes have no pawn floor: n544.JumpEnd(-3308,-6102,920) n613.JumpEnd(-3537,-6093,1130) n695.JumpStart(-3312,-5913,920) (STALE: this collision check ran before; NAV-LINKS-CHECK FAIL doors=0 team_links=0 pads=0 pad_links=0 lifts=7 lift_links=24 nodes=493 the original had 8 team links and 14 pad links, ours has 0 (ours/original: team 0/8 pad 0/14 lift 24/27); jump links: 375 of 493 nodes, pass reached 100 %; audit HARD: unhandled actor class AuthorizedAccess_C x1; unhandled actor class BP_Generic_Button_InactiveIntermission_C x1; unhandled actor class BP_Generic_Button_sideswap_C x1; unhandled actor class BP_TeamDeco_RallyActivation_C x8; unhandled actor class BP_TeamDeco_WeaponShield_Cylinder_CYA_C x2; unhandled actor class BP_TeamDeco_Weapon_Shield_nocolor_C x1; unhandled actor class BP_TeamDoor_CtruNoWarmup_C ; HOLD: WAIT doors 2026-12-26: all of the author doors are missing in our level (BP_TeamDoor_Ctru x3, CtruNoWarmup, button, Dice): the enemy could walk into the start room. No release before the door cl; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Glass, dark max/mean=0.55/0.18; build: PREP-CHECK FAIL zero_normal_meshes=1 DoorCtru_Rally(100%)\nHANDOFF-CHECK FAIL the level was not handed off: FATAL: packages of FR-CYA are missing in the hand-off (HANDOFF_ANY_CLOSURE=1 = looked at); audit HARD: unhandled actor class DeliveryPointIconCYA_C x1; unhandled actor class Generic_Lift_1200_C x6; unhandled actor class activationC_C x3; unhandled actor class activationCya_C x1; unhandled actor class conveyor_C x2; unhandled actor class explosionRF_bp2_C x3; unhandled actor class explosionRF_bp_C x1; HOLD: PARKED 2026-12-26: the last repair (17:10Z) was refused by the loss guard; full build of 2026-12-31 to be checked. The author DoorCtru_Dice doors never open in the author map either (not start-room doors; DOOR-SET-CHECK counts them inert), so they are no release condition.; default material used in game for: M_Glass(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-CYA",
    "status": "pending",
    "utcc_id": null
