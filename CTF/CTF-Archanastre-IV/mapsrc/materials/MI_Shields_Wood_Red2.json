@@ -1,0 +1,52 @@
+{
+  "name": "MI_Shields_Wood_Red2",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Shields/MI_Shields_Wood_Red2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Shields_Wood_Red2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shields_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Shields/M_Shields_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MetalColorTint",
+          "ParameterValue": {
+            "R": 0.97,
+            "G": 0.19885,
+            "B": 0.220884,
+            "A": 0.0,
+            "Hex": "FC7B81"
+          },
+          "ExpressionGUID": "5AA26471-40A46530-A8B15794-1DE91BA1"
+        },
+        {
+          "ParameterName": "WoodPaintColorTint",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 0.5925,
+            "B": 0.641135,
+            "A": 1.0,
+            "Hex": "FFCBD2"
+          },
+          "ExpressionGUID": "5618417D-4DE03A2F-F6219FAA-15E4D8BB"
+        }
+      ]
+    }
+  }
+}

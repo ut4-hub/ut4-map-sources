@@ -1,0 +1,96 @@
+{
+  "name": "M_Chill_StoneWall_06",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_StoneWall_06",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A.T_CastleWall_01b_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_N.T_CastleWall_01b_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04_N.T_CastleWall_04_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04b_A.T_CastleWall_04b_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Chill_StoneWall_06",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_StoneWall_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_StoneWall_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BlendSharpness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "A8FCE828-4594F072-7D284D91-DD26A155"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "StoneWall",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_04b_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04b_A"
+          },
+          "ExpressionGUID": "95733DF1-4A38E5BC-68A0EA96-9770821E"
+        },
+        {
+          "ParameterName": "StoneWall2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A"
+          },
+          "ExpressionGUID": "E75FA137-4DBBA144-CDC9C2B7-6840C256"
+        },
+        {
+          "ParameterName": "StoneWall2Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_N"
+          },
+          "ExpressionGUID": "E876BBCE-45F503DA-45DB72A7-3E533848"
+        },
+        {
+          "ParameterName": "StoneWallNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_04_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_04_N"
+          },
+          "ExpressionGUID": "4C3890BD-4A764714-E7688493-299F7173"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "StoneWall1Tint",
+          "ParameterValue": {
+            "R": 0.164448,
+            "G": 0.206181,
+            "B": 0.255,
+            "A": 0.0,
+            "Hex": "717D8A"
+          },
+          "ExpressionGUID": "35F770BA-4929EB42-870C52A7-957FC25F"
+        },
+        {
+          "ParameterName": "StoneWall2Tint",
+          "ParameterValue": {
+            "R": 0.239339,
+            "G": 0.265309,
+            "B": 0.295,
+            "A": 0.0,
+            "Hex": "868D94"
+          },
+          "ExpressionGUID": "CD5447FE-42BE3E13-CE66CCB4-37611FDB"
+        }
+      ]
+    }
+  }
+}
