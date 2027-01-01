@@ -2,15 +2,15 @@
  "counts": {
   "converted": 5,
   "cooked": 97,
-  "failed": 5,
-  "pending": 70
+  "failed": 4,
+  "pending": 72
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T09:13:25Z",
+ "generated_utc": "2027-01-01T09:55:44Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-01T08:41:41Z",
+   "built_utc": "2027-01-01T09:14:06Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -28,14 +28,39 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Beatitude-UT99_metal-4",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Beatitude-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-Bleakish": {
    "author": "the_hack",
-   "built_utc": "2026-12-26T11:28:10Z",
+   "built_utc": "2027-01-01T09:17:27Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "remake the_hack",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Bleakish",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Bleakish",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-BollWerK_UT4": {
+   "author": "\u2014",
+   "built_utc": "2027-01-01T09:41:50Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -46,15 +71,15 @@
     "self_audit": "FAIL"
    },
    "engine": "5.9",
-   "level_author": "remake the_hack",
+   "level_author": "sp1ral",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-Bleakish",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: FLOORNODE-CHECK FAIL 1 of 88 author path nodes have no pawn floor: n347.JumpEnd(3465,-2475,1908); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); FLOORNODE-CHECK FAIL 1 of 88 author path nodes have no pawn floor: n347.JumpEnd(3465,-2475,1908) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
-   "source_name": "CTF-Bleakish",
+   "public_name": "CTF-BollWerK_UT4",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.12/0.05; build: VOLUME-BODIES FAIL mode=staged volumes=52 samples=11 before=0 after_rebuildvolumes=10 after_maprebuild=10 after_reload=10 saved=True t=24s; VOLUME-SET-CHECK FAIL expected=10+0 skipped=0 in_level=10: Recon_Vol_KillZVolume2: covers only 0 percent of the authors zone (need 90); Recon_Vol_KillZVolume_1: covers only 0 percent of the authors zone (need 90); audit HARD: unhandled actor class MatineeActor x4; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "source_name": "CTF-BollWerK_UT4",
    "status": "pending",
    "utcc_id": null
   },
@@ -187,7 +212,7 @@
   },
   "CTF-Church": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T08:47:41Z",
+   "built_utc": "2027-01-01T09:30:42Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -205,7 +230,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Church",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.69/0.52; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Church",
    "status": "pending",
    "utcc_id": null
@@ -262,7 +287,7 @@
   },
   "CTF-Construction": {
    "author": "Danos",
-   "built_utc": "2026-12-26T09:20:44Z",
+   "built_utc": "2027-01-01T09:52:43Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -280,7 +305,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Construction",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.02; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.02; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Construction",
    "status": "pending",
    "utcc_id": null
@@ -364,15 +389,15 @@
   },
   "CTF-Face2-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2026-12-26T15:36:07Z",
+   "built_utc": "2027-01-01T09:24:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Cedric 'Inoxx' Fiorentino",
@@ -382,22 +407,22 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Face2-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.16/0.09; build: BP-ACTOR-CHECK FAIL 1 class(es) short: Rotating_Skybox_Face2_C x1; HOLD: WAIT kill height: pak ca39f96e8c2a was built 25 Dec with kill height -1139.7 instead of the author -6240 and without the switch; only the repaired pak may be released (coordinator 14:46Z); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Face2-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-Gauntlet-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2026-12-26T10:33:41Z",
+   "built_utc": "2027-01-01T09:27:32Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Cliff Bleszinski",
@@ -407,7 +432,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Gauntlet-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 9219 of 9219 polys that name an author material (100.0%, limit 2.0%) fell back to M_Shell_Anc_DesertWall_A: UTcrypt_Wall_ut-toc-brick2_Mat=2441 UTcrypt_Base_nucryptmetl1_Mat=23; audit HARD: unhandled actor class BP_GauntletRedeemerDoor_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Gauntlet-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
@@ -439,7 +464,7 @@
   },
   "CTF-HillVille__utcc1076": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T09:21:12Z",
+   "built_utc": "2027-01-01T09:44:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -457,22 +482,22 @@
     "linux": "cooked"
    },
    "public_name": "CTF-HillVille__utcc1076",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.06; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-HillVille__utcc1076",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-HousingSolution": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T17:20:49Z",
+   "built_utc": "2027-01-01T09:25:07Z",
    "checks": {
-    "collision": null,
+    "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": "nav_incomplete",
-    "qa_gate": null,
-    "self_audit": null
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Leander Burger 180686",
@@ -482,7 +507,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-HousingSolution",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.86/0.45; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/18 navsys=True navdata=0 off: UTTeamPlayerStart10(-2300,10850,650) UTTeamPlayerStart11(-2100,10850,650) UTTeamPl; OBJECTIVE-CHECK FAIL red=1 blue=1 on_nav=0/2 (a flag base is off the nav mesh: bots cannot reach it); NAV-LINKS-CHECK FAIL doors=0 team_links=0 pads=2 pad_links=0 lifts=0 lift_links=0 nodes=0 the map has no path nodes; jump links: 0 of 0 nodes, pass reached 0 %; navmesh incomplete (bots cannot path); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-HousingSolution",
    "status": "pending",
    "utcc_id": null
@@ -514,7 +539,7 @@
   },
   "CTF-KyotoTower": {
    "author": "Danos",
-   "built_utc": "2026-12-26T13:59:46Z",
+   "built_utc": "2027-01-01T09:29:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -532,7 +557,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-KyotoTower",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.13/0.05; build: audit HARD: unhandled actor class SkeletalMeshActor x2; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-KyotoTower",
    "status": "pending",
    "utcc_id": null
@@ -564,12 +589,12 @@
   },
   "CTF-Lucius": {
    "author": "Hanzo48",
-   "built_utc": "2026-12-26T13:49:30Z",
+   "built_utc": "2027-01-01T09:22:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -582,7 +607,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Lucius",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); audit HARD: unhandled actor class UTCustomPhysicsVolume x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Lucius",
    "status": "pending",
    "utcc_id": null
@@ -639,7 +664,7 @@
   },
   "CTF-Park2Version": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T08:38:17Z",
+   "built_utc": "2027-01-01T09:32:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -689,7 +714,7 @@
   },
   "CTF-Ranel-IV": {
    "author": "KozAnd",
-   "built_utc": "2027-01-01T08:40:40Z",
+   "built_utc": "2027-01-01T09:39:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -764,7 +789,7 @@
   },
   "CTF-SANCTUM": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T10:38:38Z",
+   "built_utc": "2027-01-01T09:37:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -778,11 +803,13 @@
    "level_author": "CRIMSONKAMII",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "CTF-SANCTUM",
-   "reason": "client check: ut4view PASS, missing=0, unbuilt=25, dark max/mean=0.12/0.03; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-SANCTUM",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-ShoppingCentre": {
@@ -810,15 +837,15 @@
   },
   "CTF-SkyTemple4": {
    "author": "Danos",
-   "built_utc": "2026-12-26T17:18:47Z",
+   "built_utc": "2027-01-01T09:51:13Z",
    "checks": {
-    "collision": null,
+    "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": "nav_incomplete",
-    "qa_gate": null,
-    "self_audit": null
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Matt Reeve",
@@ -828,7 +855,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-SkyTemple4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.38/0.17; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/14 navsys=True navdata=0 off: UTTeamPlayerStart10(-20573,8570,2304) UTTeamPlayerStart11(-21022,8142,2304) UTTeam; OBJECTIVE-CHECK FAIL red=1 blue=1 on_nav=0/2 (a flag base is off the nav mesh: bots cannot reach it); NAV-LINKS-CHECK FAIL doors=2 team_links=0 pads=11 pad_links=0 lifts=0 lift_links=0 nodes=0 the map has no path nodes; jump links: 0 of 0 nodes, pass reached 0 %; navmesh incomplete (bots cannot path); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-SkyTemple4",
    "status": "pending",
    "utcc_id": null
@@ -935,7 +962,7 @@
   },
   "CTF-TropicalIsland-v3": {
    "author": "Danos",
-   "built_utc": "2027-01-01T08:42:14Z",
+   "built_utc": "2027-01-01T09:34:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -953,14 +980,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-TropicalIsland-v3",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.67/0.19; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-TropicalIsland-v3",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-Tutorial-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2026-12-26T08:02:02Z",
+   "built_utc": "2027-01-01T09:54:18Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -978,7 +1005,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Tutorial-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Tutorial-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
@@ -1481,7 +1508,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T08:51:25Z",
+   "built_utc": "2027-01-01T09:50:37Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
