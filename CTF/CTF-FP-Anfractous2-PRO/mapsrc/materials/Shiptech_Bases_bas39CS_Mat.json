@@ -1,0 +1,61 @@
+{
+  "name": "Shiptech_Bases_bas39CS_Mat",
+  "target": "/Game/Deaod/Maps/CTF-FP-Anfractous2-PRO/Shiptech_Bases_bas39CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Deaod/Maps/CTF-FP-Anfractous2-PRO/Shiptech_Bases_bas39CS.Shiptech_Bases_bas39CS"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech_Bases_bas39CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_37",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Bases_bas39CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Deaod/Maps/CTF-FP-Anfractous2-PRO/Shiptech_Bases_bas39CS_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "46F8472E-4A2CE7DD-100412BF-35C6AB3E"
+    }
+  }
+}

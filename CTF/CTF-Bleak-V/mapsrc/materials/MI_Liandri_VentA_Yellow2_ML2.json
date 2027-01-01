@@ -1,0 +1,74 @@
+{
+  "name": "MI_Liandri_VentA_Yellow2_ML2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Vents/MI_Liandri_VentA_Yellow2_ML2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Vents/T_Liandri_VentA_M.T_Liandri_VentA_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Vents/T_Liandri_VentA_N.T_Liandri_VentA_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_VentA_Yellow2_ML2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_VentA_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Vents/T_Liandri_VentA_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_VentA_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Vents/T_Liandri_VentA_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.866667,
+            "G": 0.898039,
+            "B": 0.698039,
+            "A": 0.0,
+            "Hex": "F0F4DA"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "EmissiveON-OFF",
+        "value": true,
+        "overridden": true,
+        "guid": "F0F7383943C6D09BB9DA74948FF27B78"
+      }
+    ],
+    "componentMasks": []
+  }
+}

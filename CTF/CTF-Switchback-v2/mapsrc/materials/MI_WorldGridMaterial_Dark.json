@@ -1,0 +1,40 @@
+{
+  "name": "MI_WorldGridMaterial_Dark",
+  "target": "/Game/RestrictedAssets/Environments/Materials/MI_WorldGridMaterial_Dark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WorldGridMaterial_Dark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WorldGridMaterial'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Materials/M_WorldGridMaterial"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 0.15,
+            "B": 0.15,
+            "A": 1.0,
+            "Hex": "6C6C6C"
+          },
+          "ExpressionGUID": "EA4E34B9-45C6D6FC-1E47DA97-05A6CF71"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

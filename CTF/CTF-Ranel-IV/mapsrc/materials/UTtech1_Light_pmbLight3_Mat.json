@@ -1,0 +1,91 @@
+{
+  "name": "UTtech1_Light_pmbLight3_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/UTtech1_Light_pmbLight3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/lamp11.lamp11",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/lamp12.lamp12"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech1_Light_pmbLight3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Light_pmbLight3_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/UTtech1_Light_pmbLight3_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UTtech1_Light_pmbLight3_Mat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/UTtech1_Light_pmbLight3_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTtech1_Light_pmbLight3_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/UTtech1_Light_pmbLight3_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Light_pmbLight3_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Sub-Zero/UTtech1_Light_pmbLight3_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "30D5BF85-4EC728D1-969733AA-6C2BE79E"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "M_PumpkinChunks",
+  "target": "/Game/RestrictedAssets/Effects/Gore_Effects/Material/M_PumpkinChunks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_PumpkinChunks_D.T_PumpkinChunks_D",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_PumpkinChunks_N.T_PumpkinChunks_N",
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_PumpkinChunks_Rough.T_PumpkinChunks_Rough"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PumpkinChunks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PumpkinChunks:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Gore_Effects/Material/M_PumpkinChunks.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PumpkinChunks:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Gore_Effects/Material/M_PumpkinChunks.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PumpkinChunks:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Gore_Effects/Material/M_PumpkinChunks.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C6F1439B-4272A821-734AE38A-79756F84"
+    }
+  }
+}

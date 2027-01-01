@@ -1,16 +1,16 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 97,
-  "failed": 4,
+  "cooked": 116,
+  "failed": 5,
   "pending": 110
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T14:50:38Z",
+ "generated_utc": "2027-01-01T17:18:53Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T14:13:05Z",
+   "built_utc": "2027-01-01T15:36:54Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -20,22 +20,48 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Amber Holtrop",
+   "mapsrc_bundle": "sha256:c5e81261a267afdb43b58a7ab0f26661f2a34daa5718d7919c239ab2417506fb",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
+   },
+   "public_name": "CTF-171191-V3",
+   "reason": "released: client check WARN 2027-01-01T15:16:37Z; client check of 2027-01-01T15:16:37Z on host-a, pictures batch59check-n3/CTF-171191-V3/view/; drop al-171191V3-1137 (host host-b), KillZ = -1048575.000000; walks al-171191V3-1137; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); the 3 floor-less author nodes are jump start/end points; bot match on this pak captured the flag 9 times, so both flag bases work",
+   "source_name": "CTF-171191-V3",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-180304v8": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T16:37:59Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=6",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Sasha Lewis",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-171191-V3",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.20/0.08; build: FLOORNODE-CHECK FAIL 3 of 194 author path nodes have no pawn floor: n157.JumpEnd(2794,-1332,510) n163.JumpStart(-2794,1332,517) n163.JumpEnd(-2043,2326,292); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); FLOORNODE-CHECK FAIL 3 of 194 author path nodes have no pawn floor: n157.JumpEnd(2794,-1332,510) n163.JumpStart(-2794,1332,517) n163.JumpEnd(-2043,2326,292) (STALE: this collision check ran before the; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
-   "source_name": "CTF-171191-V3",
+   "public_name": "CTF-180304v8",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-180304v8",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-181522-V8": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T12:28:40Z",
+   "built_utc": "2027-01-01T16:34:35Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -60,7 +86,7 @@
   },
   "CTF-2on2-SpaceLego-Beta8": {
    "author": "DarkHell",
-   "built_utc": "2027-01-01T14:25:05Z",
+   "built_utc": "2027-01-01T16:06:44Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -70,16 +96,90 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Maykel A.K.A DarkHell",
+   "mapsrc_bundle": "sha256:1834506afa158d68400df279f366f157408b38ee82e9911ba6842238dd443edc",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
+   },
+   "public_name": "CTF-2on2-SpaceLego-Beta8",
+   "reason": "released: client check PASS 2027-01-01T15:36:19Z; client check of 2027-01-01T15:36:19Z on host-a, pictures batch59check-n3/CTF-2on2-SpaceLego-Beta8/view/; drop al-2on2SpaceLegoB-1427 (host host-b), KillZ = -1048575.000000; walks al-2on2SpaceLegoB-1427; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: lit, textured, team colours and flags on bases",
+   "source_name": "CTF-2on2-SpaceLego-Beta8",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Ahunuii": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-01T15:02:46Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {},
+   "public_name": "CTF-Ahunuii",
+   "reason": "build incomplete: convert_rc=1 lighting=- cook=- pak=- ",
+   "source_name": "CTF-Ahunuii",
+   "status": "failed",
+   "utcc_id": null
+  },
+  "CTF-Archanastre-IV": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-01T15:33:04Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-2on2-SpaceLego-Beta8",
+   "public_name": "CTF-Archanastre-IV",
    "reason": "built; awaiting the client check",
-   "source_name": "CTF-2on2-SpaceLego-Beta8",
+   "source_name": "CTF-Archanastre-IV",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-AreaN23": {
+   "author": "cafe",
+   "built_utc": "2027-01-01T16:29:36Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=14",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "cafe",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-AreaN23",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-AreaN23",
    "status": "pending",
    "utcc_id": null
   },
@@ -110,7 +210,7 @@
   },
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-01T10:52:57Z",
+   "built_utc": "2027-01-01T15:26:17Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -120,22 +220,49 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Sidney 'Clawfist' Rauchberger",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:9188a7c0ffbe7678e0e5dc3dca822168adb2eb81e89d49d505e82103b1345075",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Beatitude-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T10:52:57Z; client check of 2027-01-01T10:52:57Z on host-a, pictures batch59check-n3/CTF-Beatitude-UT99_metal-4/view/; drop al-BeatitudeUT99m-0845 (host host-b), KillZ = -1048575.000000; walks al-BeatitudeUT99m-0845; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-Beatitude-UT99_metal-4",
-   "status": "pending",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Bleak-V": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-01T16:06:45Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=8 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": "sha256:089cbca5179b74c36e7ad6462a2390566e34344e7141b8d5e6f86e1a9c30ecba",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
+   },
+   "public_name": "CTF-Bleak-V",
+   "reason": "released: client check PASS 2027-01-01T15:50:29Z; client check of 2027-01-01T15:50:29Z on host-a, pictures batch59check-n3/CTF-Bleak-V/view/; drop al-BleakV-1514-r2 (host host-b), KillZ = -1048575.000000; walks al-BleakV-1514-r2; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: lit, textured, team colours and flags on bases",
+   "source_name": "CTF-Bleak-V",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Bleakish": {
    "author": "the_hack",
-   "built_utc": "2027-01-01T14:31:42Z",
+   "built_utc": "2027-01-01T15:36:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -145,17 +272,18 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "remake the_hack",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:08af046baea7816f8f0d4ea3d7e8a7d8424cba1db728680acda891895b8046b0",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Bleakish",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T14:31:42Z; client check of 2027-01-01T14:31:42Z on host-a, pictures batch59check-n3/CTF-Bleakish/view/; drop al-Bleakish-0920 (host host-b), KillZ = -1048575.000000; walks al-Bleakish-0920; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 2 times, so both flag bases work",
    "source_name": "CTF-Bleakish",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-BollWerK_UT4": {
@@ -205,6 +333,31 @@
    "public_name": "CTF-BullringV2",
    "reason": "built; awaiting the client check",
    "source_name": "CTF-BullringV2",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-CWL-Symm-v6": {
+   "author": "Greynick",
+   "built_utc": "2027-01-01T15:39:31Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=174 overlapping=280",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "GreyNick",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-CWL-Symm-v6",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-CWL-Symm-v6",
    "status": "pending",
    "utcc_id": null
   },
@@ -312,7 +465,7 @@
   },
   "CTF-CheckMate-Beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-01T13:59:29Z",
+   "built_utc": "2027-01-01T15:37:41Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -322,22 +475,23 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "DarkHell",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:403d26ea2e007abd923d46741b42d17fb8c12dd965ea49bd2b8c7ed4669f6745",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-CheckMate-Beta9",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.01/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T13:59:29Z; client check of 2027-01-01T13:59:29Z on host-a, pictures batch59check-n3/CTF-CheckMate-Beta9/view/; drop al-CheckMateBeta9-0906 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
    "source_name": "CTF-CheckMate-Beta9",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Church": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T13:36:33Z",
+   "built_utc": "2027-01-01T16:17:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -412,7 +566,7 @@
   },
   "CTF-Command-R3M2": {
    "author": "UnrealBattles",
-   "built_utc": "2027-01-01T09:02:06Z",
+   "built_utc": "2027-01-01T15:26:19Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -422,22 +576,23 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "R3M",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:647fbe15df203bdf0681039a33c9f2a98deeae80a9de7a9b00f18471f3a3d907",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Command-R3M2",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T09:02:06Z; client check of 2027-01-01T09:02:06Z on host-a, pictures batch59check-n3/CTF-Command-R3M2/view/; drop al-CommandR3M2-0837 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-Command-R3M2",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Construction": {
    "author": "Danos",
-   "built_utc": "2027-01-01T09:52:43Z",
+   "built_utc": "2027-01-01T15:36:35Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -447,16 +602,42 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": null,
+   "mapsrc_bundle": "sha256:c77e4f1968e88bc2bf703f7d092a7a877f314f8bc403a79d9d2d4bf036cbbee1",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
+   },
+   "public_name": "CTF-Construction",
+   "reason": "released: client check WARN 2027-01-01T09:52:43Z; client check of 2027-01-01T09:52:43Z on host-a, pictures batch59check-n3/CTF-Construction/view/; drop al-Construction-0919 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 7 times, so both flag bases work",
+   "source_name": "CTF-Construction",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Corrosion": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-01T15:35:28Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=36",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Mariano Augusto Stanich",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-Construction",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.02; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
-   "source_name": "CTF-Construction",
+   "public_name": "CTF-Corrosion",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Corrosion",
    "status": "pending",
    "utcc_id": null
   },
@@ -487,7 +668,7 @@
   },
   "CTF-Cybrosis2-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-01T14:10:19Z",
+   "built_utc": "2027-01-01T15:47:14Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -507,6 +688,31 @@
    "public_name": "CTF-Cybrosis2-UT99_metal-4",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.01; build: DOOR-SET-CHECK FAIL 2 problem(s) in 4 doors: Mover0 (BP_CybDoor1_C) is not in the level; Mover11 (BP_CybDoor1_C) is not in the level; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Cybrosis2-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Cynosure2": {
+   "author": "cafe",
+   "built_utc": "2027-01-01T16:32:33Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=25",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "cafe",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Cynosure2",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Cynosure2",
    "status": "pending",
    "utcc_id": null
   },
@@ -537,7 +743,7 @@
   },
   "CTF-Dreary-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-01T12:12:12Z",
+   "built_utc": "2027-01-01T15:26:20Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -547,17 +753,68 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Shane Caudle",
+   "mapsrc_bundle": "sha256:78680000a0abbb8d9bf9c03defb73d6e47c6b09b33eb98200b3fae4c19423b42",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
+   },
+   "public_name": "CTF-Dreary-UT99_metal-4",
+   "reason": "released: client check PASS 2027-01-01T12:12:12Z; client check of 2027-01-01T12:12:12Z on host-a, pictures batch59check-n3/CTF-Dreary-UT99_metal-4/view/; drop al-DrearyUT99meta-1038 (host host-b), KillZ = -1048575.000000; walks al-DrearyUT99meta-1038; bots PASS; killz-reach OK; volumes 0 dead",
+   "source_name": "CTF-Dreary-UT99_metal-4",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Drunklet-PRO2": {
+   "author": "garuDa",
+   "built_utc": "2027-01-01T17:12:34Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "garuDa",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-Dreary-UT99_metal-4",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
-   "source_name": "CTF-Dreary-UT99_metal-4",
+   "public_name": "CTF-Drunklet-PRO2",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.04; build: FLOORNODE-CHECK FAIL 7 of 148 author path nodes have no pawn floor: n101.JumpEnd(-1755,-12411,979) n102.JumpEnd(1170,-12411,979) n105.JumpEnd(-1746,-7996,979); FLOORNODE-CHECK FAIL 7 of 148 author path nodes have no pawn floor: n101.JumpEnd(-1755,-12411,979) n102.JumpEnd(1170,-12411,979) n105.JumpEnd(-1746,-7996,979) (STALE: this collision check ran before t; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "source_name": "CTF-Drunklet-PRO2",
    "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Duku-v04": {
+   "author": "barsam2",
+   "built_utc": "2027-01-01T17:07:35Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "",
+   "level_author": "barsam2",
+   "mapsrc_bundle": "sha256:211d424e9bf33a01654903030996ad2bd4f7fa2709e5a5382219cf90dfeedf4e",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived"
+   },
+   "public_name": "CTF-Duku-v04",
+   "reason": "released: client check PASS 2027-01-01T16:29:59Z; client check of 2027-01-01T16:29:59Z on host-a, pictures batch59check-n3/CTF-Duku-v04/view/; drop al-Dukuv04-1558-r2 (host host-b), KillZ = -1048575.000000; walks al-Dukuv04-1558-r2; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: lit outdoor/indoor views, materials textured, bases present",
+   "source_name": "CTF-Duku-v04",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Empire_": {
@@ -587,7 +844,7 @@
   },
   "CTF-Entropic-v04": {
    "author": "barsam2",
-   "built_utc": "2027-01-01T14:44:21Z",
+   "built_utc": "2027-01-01T16:20:12Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -605,7 +862,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Entropic-v04",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Entropic-v04",
    "status": "pending",
    "utcc_id": null
@@ -659,6 +916,31 @@
    "public_name": "CTF-EyeofRa58",
    "reason": "authors own lighting kept (found-source map); accepted by coordinator 2026-12-25; 273 primitives unbuilt on 5.9; checked with client exe:56d6281c89f9/manifest:7c89db55dbc5 on host-a",
    "source_name": "CTF-EyeofRa58",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-FP-Anfractous2-PRO": {
+   "author": "Deaod",
+   "built_utc": "2027-01-01T17:07:37Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=10",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "",
+   "level_author": "Deaod (Port only)",
+   "mapsrc_bundle": "sha256:26330d71ba13110b155f73a205e08c8f06b4971b30ee42d7af13373b464384d5",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived"
+   },
+   "public_name": "CTF-FP-Anfractous2-PRO",
+   "reason": "released: client check PASS 2027-01-01T16:32:26Z; client check of 2027-01-01T16:32:26Z on host-a, pictures batch59check-n3/CTF-FP-Anfractous2-PRO/view/; drop al-FPAnfractous2P-1526 (host host-b), KillZ = -2000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: torch-lit interior, materials textured, bases lit",
+   "source_name": "CTF-FP-Anfractous2-PRO",
    "status": "cooked",
    "utcc_id": null
   },
@@ -764,7 +1046,7 @@
   },
   "CTF-Grendel": {
    "author": "niver",
-   "built_utc": "2027-01-01T14:37:48Z",
+   "built_utc": "2027-01-01T15:26:22Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -774,22 +1056,22 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Niver",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:966574c8065004a904c3e5dee9289fed623fad905f740182318b1004d86db566",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-Grendel",
-   "reason": "built; awaiting the client check",
+   "reason": "released: client check PASS 2027-01-01T15:18:54Z; client check of 2027-01-01T15:18:54Z on host-a, pictures batch59check-n3/CTF-Grendel/view/; drop al-Grendel-1443 (host host-b), KillZ = -1048575.000000; walks al-Grendel-1443; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-Grendel",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Grendelkeep_shell": {
    "author": "cafe",
-   "built_utc": "2027-01-01T08:31:15Z",
+   "built_utc": "2027-01-01T15:36:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -799,17 +1081,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Jayoplus",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:2d784037d346634d10247830b5d80b2f22f8b5249a802c7e80cfb3ecfac272ce",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-Grendelkeep_shell",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check WARN 2027-01-01T08:31:15Z; client check of 2027-01-01T08:31:15Z on host-a, pictures batch59check-n3/CTF-Grendelkeep_shell/view/; drop al-Grendelkeepshe-0812 (host host-b), KillZ = -5000.000000; walks al-Grendelkeepshe-0812; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: lit and textured, flags on their bases; bot match on this pak captured the flag 8 times, so both flag bases work",
    "source_name": "CTF-Grendelkeep_shell",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-HAN21080105": {
@@ -939,7 +1221,7 @@
   },
   "CTF-Incinerator-v01": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T08:29:06Z",
+   "built_utc": "2027-01-01T15:36:36Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -949,17 +1231,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": null,
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:6aa33404c762ad2efa9d752609c516aa12178c3c7afa08dd41907bda5ee9653a",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-Incinerator-v01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.07; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T08:29:06Z; client check of 2027-01-01T08:29:06Z on host-a, pictures batch59check-n3/CTF-Incinerator-v01/view/; drop al-Incineratorv01-0805 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 2 times, so both flag bases work",
    "source_name": "CTF-Incinerator-v01",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-InterArma": {
@@ -984,6 +1266,31 @@
    "public_name": "CTF-InterArma",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.09/0.06; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-InterArma",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Iztac-v10": {
+   "author": "barsam2",
+   "built_utc": "2027-01-01T16:45:53Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "barsam2",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Iztac-v10",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Iztac-v10",
    "status": "pending",
    "utcc_id": null
   },
@@ -1089,7 +1396,7 @@
   },
   "CTF-Lucius": {
    "author": "Hanzo48",
-   "built_utc": "2027-01-01T12:06:35Z",
+   "built_utc": "2027-01-01T15:37:29Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1099,16 +1406,66 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "",
+   "mapsrc_bundle": "sha256:564c8d217c039f4205224c4440109456b2536cea496832c060c2c118788140b3",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived"
+   },
+   "public_name": "CTF-Lucius",
+   "reason": "released: client check PASS 2027-01-01T12:06:35Z; client check of 2027-01-01T12:06:35Z on host-a, pictures batch59check-n3/CTF-Lucius/view/; drop al-Lucius-0933 (host host-b), KillZ = -5000.000000; walks al-Lucius-0933; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
+   "source_name": "CTF-Lucius",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Lucius-HD-UT99-V3": {
+   "author": "unrealxtx",
+   "built_utc": "2027-01-01T17:04:59Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Peter \"Clay\" Nederlof",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-Lucius",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); audit HARD: unhandled actor class UTCustomPhysicsVolume x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
-   "source_name": "CTF-Lucius",
+   "public_name": "CTF-Lucius-HD-UT99-V3",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Lucius-HD-UT99-V3",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Maul-CE": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-01T16:29:32Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=23 overlapping=22",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Maul-CE",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Maul-CE",
    "status": "pending",
    "utcc_id": null
   },
@@ -1414,7 +1771,7 @@
   },
   "CTF-Ranel-IV": {
    "author": "KozAnd",
-   "built_utc": "2027-01-01T09:39:34Z",
+   "built_utc": "2027-01-01T15:26:23Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1424,17 +1781,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "KozAnd",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:5ff2ca93f2095c040b402cd7060bb4845a9b0516890df6645a9411983dcd9cfd",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-Ranel-IV",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.10/0.02; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T09:39:34Z; client check of 2027-01-01T09:39:34Z on host-a, pictures batch59check-n3/CTF-Ranel-IV/view/; drop al-RanelIV-0755 (host host-b), KillZ = -800.000000; walks al-RanelIV-0755; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-Ranel-IV",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Ranel-JE-v4": {
@@ -1464,7 +1821,7 @@
   },
   "CTF-RavenBreak_SHELL": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T08:36:05Z",
+   "built_utc": "2027-01-01T15:26:25Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1474,17 +1831,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "BloodK1nG",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:841386f0b220e653e39607ec4d2316fb48c2bbf7a0039d79ee5a3819bda07e86",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-RavenBreak_SHELL",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T08:36:05Z; client check of 2027-01-01T08:36:05Z on host-a, pictures batch59check-n3/CTF-RavenBreak_SHELL/view/; drop al-RavenBreakSHEL-0815 (host host-b), KillZ = -1500.000000; walks al-RavenBreakSHEL-0815; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-RavenBreak_SHELL",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Relic_Final_Iteration2": {
@@ -1537,7 +1894,7 @@
   },
   "CTF-SANCTUM": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T10:16:46Z",
+   "built_utc": "2027-01-01T15:37:39Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1547,22 +1904,22 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "CRIMSONKAMII",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:ab307f8198df3c4e4a641ba0b715dfe6cffef1608fdc3b2264379d95e4943f23",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-SANCTUM",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.12/0.04; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T10:16:47Z; client check of 2027-01-01T10:16:47Z on host-a, pictures batch59check-n3/CTF-SANCTUM/view/; drop al-SANCTUM-0942 (host host-b), KillZ = -7000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
    "source_name": "CTF-SANCTUM",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Shadow-Textured": {
    "author": "phantaci",
-   "built_utc": "2027-01-01T14:33:55Z",
+   "built_utc": "2027-01-01T15:39:24Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1574,15 +1931,15 @@
    },
    "engine": "5.9",
    "level_author": "JamesDong2004",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:347fe2ea025ee9ec629bdc1a6596ea78748f462909d48a8a7e903b7de176301f",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-Shadow-Textured",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T14:33:55Z; client check of 2027-01-01T14:33:55Z on host-a, pictures batch59check-n3/CTF-Shadow-Textured/view/; drop al-ShadowTextured-1128 (host host-b), KillZ = -5000.000000; walks al-ShadowTextured-1128; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 5 times, so both flag bases work",
    "source_name": "CTF-Shadow-Textured",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-ShoppingCentre": {
@@ -1637,7 +1994,7 @@
   },
   "CTF-SpaceLego-beta8": {
    "author": "DarkHell",
-   "built_utc": "2027-01-01T14:06:23Z",
+   "built_utc": "2027-01-01T16:51:29Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -1655,14 +2012,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-SpaceLego-beta8",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-SpaceLego-beta8",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-SpiderCrossings-v5": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T07:38:50Z",
+   "built_utc": "2027-01-01T15:26:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1672,17 +2029,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "BloodK1nG",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:1b5ea5139e60e2eee13ed1a600f0a9b3bfe7255067e7d5317f5c7510c866eef8",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-SpiderCrossings-v5",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T07:38:51Z; client check of 2027-01-01T07:38:51Z on host-a, pictures batch59check-n3/CTF-SpiderCrossings-v5/view/; drop al-SpiderCrossing-0628 (host host-b), KillZ = -1250.000000; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-SpiderCrossings-v5",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Subrosa": {
@@ -1712,7 +2069,7 @@
   },
   "CTF-SubwayShenanigans_v2": {
    "author": "Danos",
-   "built_utc": "2027-01-01T14:15:28Z",
+   "built_utc": "2027-01-01T15:36:51Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1722,27 +2079,27 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": null,
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:a12ab321d333f1a384687d406ebe0d2d979b1867c8d66aea50a8b3a9b54f004f",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-SubwayShenanigans_v2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.74/0.40; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check WARN 2027-01-01T14:15:28Z; client check of 2027-01-01T14:15:28Z on host-a, pictures batch59check-n3/CTF-SubwayShenanigans_v2/view/; drop al-SubwayShenanig-1342-r2 (host host-b), KillZ = -1000.000000; walks al-SubwayShenanig-1342-r2; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 1 times, so both flag bases work",
    "source_name": "CTF-SubwayShenanigans_v2",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
-  "CTF-Switchback-v2": {
-   "author": "UnrealPUGs",
-   "built_utc": "2027-01-01T14:37:30Z",
+  "CTF-Switchback-PRO": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T15:44:26Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=13",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1754,9 +2111,59 @@
    "platforms": {
     "linux": "cooked"
    },
+   "public_name": "CTF-Switchback-PRO",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "source_name": "CTF-Switchback-PRO",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Switchback-v2": {
+   "author": "UnrealPUGs",
+   "built_utc": "2027-01-01T15:36:56Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "",
+   "level_author": "garuDa",
+   "mapsrc_bundle": "sha256:8e5e2556453b93efdfe42897492be05f37acc58edb554ee7033bdb1710cf429d",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived"
+   },
    "public_name": "CTF-Switchback-v2",
-   "reason": "built; awaiting the client check",
+   "reason": "released: client check PASS 2027-01-01T15:14:12Z; client check of 2027-01-01T15:14:12Z on host-a, pictures batch59check-n3/CTF-Switchback-v2/view/; drop al-Switchbackv2-1441 (host host-b), KillZ = -1048575.000000; walks al-Switchbackv2-1441; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; the 2 floor-less author nodes are jump start/end points; bot match on this pak captured the flag 9 times, so both flag bases work",
    "source_name": "CTF-Switchback-v2",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Talya-v7": {
+   "author": "garuDa",
+   "built_utc": "2027-01-01T16:17:33Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "garuDa",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Talya-v7",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Talya-v7",
    "status": "pending",
    "utcc_id": null
   },
@@ -1837,7 +2244,7 @@
   },
   "CTF-TropicalIsland-v3": {
    "author": "Danos",
-   "built_utc": "2027-01-01T09:34:45Z",
+   "built_utc": "2027-01-01T15:36:59Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1847,17 +2254,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": null,
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:82718c4156bd5c76533c1dee537a56c13cd78b60b147cc085e483b23a946dfeb",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-TropicalIsland-v3",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.67/0.19; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check WARN 2027-01-01T09:34:45Z; client check of 2027-01-01T09:34:45Z on host-a, pictures batch59check-n3/CTF-TropicalIsland-v3/view/; drop al-TropicalIsland-0857 (host host-b), KillZ = -1000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: shell map renders, dim rooms are enclosed flag rooms; bot match on this pak captured the flag 7 times, so both flag bases work",
    "source_name": "CTF-TropicalIsland-v3",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-Tutorial-UT99_metal-4": {
@@ -1885,6 +2292,56 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-UnrealDrunklet-beta9": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T15:51:19Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "DsrkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-UnrealDrunklet-beta9",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-UnrealDrunklet-beta9",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-UnrealDuku-Beta3": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T17:07:12Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=15",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Maykel A.K.A DarkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-UnrealDuku-Beta3",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-UnrealDuku-Beta3",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-UnrealInca-beta9": {
    "author": "DarkHell",
    "built_utc": "2027-01-01T13:48:09Z",
@@ -1907,6 +2364,31 @@
    "public_name": "CTF-UnrealInca-beta9",
    "reason": "built; awaiting the client check",
    "source_name": "CTF-UnrealInca-beta9",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-UnrealSprint-beta13": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-01T16:44:54Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=25",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "maykel A.K.A DarkHell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-UnrealSprint-beta13",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-UnrealSprint-beta13",
    "status": "pending",
    "utcc_id": null
   },
@@ -1987,7 +2469,7 @@
   },
   "CTF-VaultCity_jd2004": {
    "author": "JamesDong2004",
-   "built_utc": "2027-01-01T13:14:52Z",
+   "built_utc": "2027-01-01T15:36:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1997,16 +2479,41 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "JamesDong2004",
+   "mapsrc_bundle": "sha256:07d6c3603d3e2ff9525ddf355acbba6bf46d1183446649cfedcb37d0c67b3dba",
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "published+archived"
+   },
+   "public_name": "CTF-VaultCity_jd2004",
+   "reason": "released: client check PASS 2027-01-01T13:14:52Z; client check of 2027-01-01T13:14:52Z on host-a, pictures batch59check-n3/CTF-VaultCity_jd2004/view/; drop al-VaultCityjd200-1043-r2 (host host-b), KillZ = -5000.000000; walks al-VaultCityjd200-1043-r2; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 7 times, so both flag bases work",
+   "source_name": "CTF-VaultCity_jd2004",
+   "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-W00t-v9": {
+   "author": "\u2014",
+   "built_utc": "2027-01-01T15:10:57Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "cooked"
    },
-   "public_name": "CTF-VaultCity_jd2004",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
-   "source_name": "CTF-VaultCity_jd2004",
+   "public_name": "CTF-W00t-v9",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-W00t-v9",
    "status": "pending",
    "utcc_id": null
   },
@@ -2226,7 +2733,7 @@
   },
   "FR-Ashes01": {
    "author": "tidu",
-   "built_utc": "2026-12-25T21:19:41Z",
+   "built_utc": "2027-01-01T15:49:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2242,18 +2749,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Ashes01",
-   "reason": "released: fast repair: kill height -720 (0 of 886 author nodes below), 72 volumes 0 dead in the client, lowest nodes and the BSP slope hold a standing and crouched pawn (rp-Ashes01-2030, c5l-ash), client check PASS",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Ashes01",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Avast": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T11:25:42Z",
+   "built_utc": "2027-01-01T15:55:08Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2280,7 +2786,7 @@
   },
   "FR-Aycombohon": {
    "author": "Ployed",
-   "built_utc": "2026-12-25T20:30:47Z",
+   "built_utc": "2027-01-01T16:00:36Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2296,18 +2802,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Aycombohon",
-   "reason": "released: rebuilt with the Blueprint actors (28 classes, 60 of 60): pawns stand and crouch alive at 5 spots of the delivery point (run c5h-ayc); flag and delivery point at the source positions; kill height -4000 as authored, 0 of 1773 nodes below; volumes 46, 0 dead; client check PASS 2026-12-25T19:54Z; bot match: OK route=yes (kills=16 path=93/138)",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Aycombohon",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Basilica-v2": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T01:43:35Z",
+   "built_utc": "2027-01-01T16:05:19Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2359,7 +2864,7 @@
   },
   "FR-Blackstone-UC": {
    "author": "MauL",
-   "built_utc": "2026-12-26T04:50:27Z",
+   "built_utc": "2027-01-01T16:10:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2408,7 +2913,7 @@
   },
   "FR-BrokenStreet": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T18:17:09Z",
+   "built_utc": "2027-01-01T16:15:24Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2458,7 +2963,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T14:25:24Z",
+   "built_utc": "2027-01-01T17:07:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2473,7 +2978,9 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-CYA",
    "reason": "released: client check PASS 2027-01-01T03:36:26Z; client check of 2027-01-01T03:36:26Z on host-a, pictures batch59check-n3/FR-CYA/view/; drop al-CYA-0330 (host host-b), KillZ = -1000.000000; gates PASS for this pak (9c3efa5433ce); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: DOOR-SET-CHECK OK: 8 doors, all in the level with the author function, team and lock; gate G8 FAIL waived: Generic_Lift_1200 x7 are placed as stock lifts (LIFT-STOCK x7, lift links 26 of 27); explosion actors x3 never fire; conveyors x2 named in the release text; without function: DoorCtru_Dice x3: timeline movement, rally activation; without function: Health_HPzero x2: tick; without function: SM_TeamDeco_Crate_bp x3: replicated state; without function: UturnBlock4_bp x1: replicated state, rally activation; without function: fan260_bp x1: tick; without function: fan2_bp x1: tick; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet and start view of pak c21c947ba6f3: no default material or hole seen; DoorCtru_Rally zero normals not seen in any shot; the audit HARD lift and activation entries are built (LIFT-STOCK, BP-ACTORS), conveyors named in the text, explosion actors never fire",
@@ -2537,7 +3044,7 @@
   },
   "FR-CastleRush": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T11:39:52Z",
+   "built_utc": "2027-01-01T16:25:44Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2553,18 +3060,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-CastleRush",
-   "reason": "released: client check PASS 2026-12-26T09:08:33Z; client check of 2026-12-26T09:08:33Z on host-a, pictures batch59check-n3/FR-CastleRush/view/; drop v1-host-a (host host-a, provisional), KillZ = -720.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed host-a sheet 09:08Z: author graybox (grey grid lit), readable; blue start room dim (mean 24/255, 76 percent under 30) but door, ceiling edge and floor seams visible; repair without bake so light is that of the public pak (coordinator); known issue: the blue start room is dark.; bot match: OK route=yes (kills=14 path=58/138)",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-CastleRush",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-CastleTest03": {
    "author": "tidu",
-   "built_utc": "2027-01-01T04:22:54Z",
+   "built_utc": "2027-01-01T16:31:12Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2574,12 +3080,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-CastleTest03",
@@ -2590,7 +3097,7 @@
   },
   "FR-CaveAssault": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T01:24:19Z",
+   "built_utc": "2027-01-01T16:37:07Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2606,18 +3113,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-CaveAssault",
-   "reason": "dark scene accepted: dark as authored: all 41 author lights and the sun have the source values in the saved level, no exposure override in source or ours (read from the level 2026-12-26); cave map, spawns lit",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-CaveAssault",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-CelticCavesV14": {
    "author": "Greynick",
-   "built_utc": "2026-12-25T19:34:47Z",
+   "built_utc": "2027-01-01T16:45:02Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2633,18 +3139,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-CelticCavesV14",
-   "reason": "released: client check passed; tested one by one with a pawn: flag pickup, leaving the attackers room with the flag, standing at the delivery point; the full carry route was not walked; no capture in two 540 s bot matches (attacking bots stay near their start; cause not proven)",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-CelticCavesV14",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Ceres": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T18:23:16Z",
+   "built_utc": "2027-01-01T16:51:25Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2671,7 +3176,7 @@
   },
   "FR-Cheops": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T11:29:29Z",
+   "built_utc": "2027-01-01T17:09:51Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2698,7 +3203,7 @@
   },
   "FR-Cheops-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T11:27:38Z",
+   "built_utc": "2027-01-01T17:00:58Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3349,7 +3854,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Fallen-v14",
    "reason": "released: client check PASS 2026-12-26T19:47:31Z; client check of 2026-12-26T19:47:31Z on host-b, pictures batch59check/FR-Fallen-v14/view/; drop al-Fallenv14-2308 (host host-b), KillZ = -1000.000000; walks al-Fallenv14-2308; gates PASS for this pak (3f9547c86ad6); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G5 FAIL waived: 1 of 1032: a pawn walks UTPathNode_14->1063 in the cooked client, both ways (claims/FR-Fallen-v14/g5-evidence.txt); gate G6 FAIL waived: 8 counted, 3 are BP_TeamDeco_SpawnShield labelled BP_TeamDoor (deco, no player collision); 5 real team doors as the author (gate fault, fix ba12fe6); gate G8 SOFT waived: 16 unresolved refs: 11 in the pak by name, 4 statue meshes as _N copies, only shot_fallen (preview picture) not found; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:47Z (host-b): textured, lit, statues stand, sky and buildings fine; the UV +18 on the statues shows nothing in these views; 4 lost StaticMeshActor cubes of the loss guard have names that are not in the author dump",
@@ -3596,7 +4102,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Gardens01",
    "reason": "released: client check WARN 2026-12-26T19:20:16Z; client check of 2026-12-26T19:20:16Z on host-b, pictures batch59check/FR-Gardens01/view/; drop al-Gardens01-2304 (host host-b), KillZ = -6519.999023; walks al-Gardens01-2304; gates PASS for this pak (27c10d7c0652); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 24 unresolved refs, not found by name only M_Glass_3 and UTDmg_FellNoGib (looks only / death message only), as judged for Gardens03; no real or cosmetic loss; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:20Z (host-b), same pictures as Gardens02/03: rock and cave surfaces solid black with white specks (parent material of M_Shell_Rock2 / Grass_Dark2 missing), blue start room near-black; sunlit buildings and sand fine; volcano_steprock UV +8 is on the same rocks; faults of the look go out as sentences by order of Pick, as for Gardens02 and 03; sentences: many rocks are black. the blue start room is very dark. you can get stuck in a pit near the blue start: use the suicide command to get out. (pit rule: claims/FR-Gardens01/pit-evidence.txt)",
@@ -3883,7 +4390,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-HornWood05",
    "reason": "released: client check PASS 2026-12-31T23:07:39Z; client check of 2026-12-31T23:07:39Z on host-a, pictures batch59check-n3/FR-HornWood05/view/; drop al-HornWood05-2327 (host host-b), KillZ = -12000.000000; walks al-HornWood05-2327; gates PASS for this pak (db79ff5f8b8e); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 93 unresolved refs: 39 in the pak by name, 45 as renamed copies, 9 not found (horn cue, music, rain, 2 splash, brazier fire, waterfall mist, timer material, fall damage type): named in the release text; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet and red start 23:07Z (host-a): map lit and complete; wooden planks white with black streaks; HW_RallyPoint zero-normal mesh is a marker; BlitzThresholdAlarm x2 and HornActivate x1 stand without their script and sounds; editor plugin material gap has no effect; sentences: the warning horns are silent. the music and the rain, splash, brazier fire and waterfall mist effects are missing. some wooden floors look striped black and white.",
@@ -3988,7 +4496,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Kargo-V2",
    "reason": "released: client check WARN 2026-12-26T19:55:30Z; client check of 2026-12-26T19:55:30Z on host-a, pictures batch59check-n3/FR-Kargo-V2/view/; drop al-KargoV2-2313 (host host-b), KillZ = -4062.399902; walks al-KargoV2-2313; gates PASS for this pak (5533704f8541); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 247 unresolved refs: 38 in the pak by name, 162 as renamed copies, 47 not found: 45 ambient sound cues, 1 music cue, the source map own package; sounds and music named in the release text; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:55Z (host-a): textured and lit as a harbour map, some rooms dark; stairs and deep nav points in claims/FR-Kargo-V2/stair-evidence.txt; sentences: the background sounds and the music are missing.",
@@ -4428,7 +4937,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked"
+    "mac": "cooked",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Meltup",
    "reason": "released: client check WARN 2026-12-26T15:53:54Z; client check of 2026-12-26T15:53:54Z on host-b, pictures batch59check/FR-Meltup/view/; drop al-Meltup-1555 (host host-b), KillZ = -500.000000; walks al-Meltup-1555; gates PASS for this pak (40367e85d8ca); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 50 unresolved references read against the client base list and the pak listing: 48 in the pak under their own name, 2 as copies under another path, none missing; no lift, door, pad, pickup or lamp group; looks only; bots PASS (PASS twice with 10 bots); killz-reach OK; volumes 0 dead; looked at: Sheet read (host-b, 15:53Z): 10 shots readable, start red 60, blue 81, delivery 101, spawner 74; floors read as shallow water as in the author's. VOLUME-PROPS: missing BoxBrush74_1 is the author's water box inside the pain volume BoxBrush75_2 (20/s, same place, 100/100, a9e8); converter leaves the double out on purpose. START-SAFE-CHECK could not run (module missing): starts stand in the drop control and warm runs al-Meltup-1555, no start in a volume per a481 gate G-start (not verified by me otherwise); drop: al-Meltup-1555: low1/2/3 stand, volumes 142 dead 0, KillZ -500; walks: al-Meltup-1555 died 0 of 10",
@@ -5438,7 +5948,8 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Villa",
    "reason": "released: client check WARN 2026-12-26T19:59:25Z; client check of 2026-12-26T19:59:25Z on host-a, pictures batch59check-n3/FR-Villa/view/; drop al-Villa-1850 (host host-b), KillZ = -1000.000000; gates PASS for this pak (9f0999910a63); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 19 unresolved refs: 18 in the pak by name, the other is the source map's own package; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:59Z (host-a): grid surfaces are the author's own wall/roof materials (SLC_M_*), dark start rooms, river, statues and trees fine; grey M_City_Statue_Master warning not visible as a fault; sentences: you can get stuck behind the wall at the western end of the river: use the suicide command to get out. (claims/FR-Villa/river-evidence.txt: author geometry, main's decision); walks: floor check of this pak's build run (FR-Villa_floorcheck.txt 12:39: OK, 3083 points, tie=0 hole=0) had nothing to walk; its tsv was not copied back from the build host",

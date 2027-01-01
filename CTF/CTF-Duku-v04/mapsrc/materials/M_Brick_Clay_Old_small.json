@@ -1,0 +1,142 @@
+{
+  "name": "M_Brick_Clay_Old_small",
+  "target": "/Game/StarterContent/Materials/M_Brick_Clay_Old_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Brick_Clay_Old_D_small.T_Brick_Clay_Old_D_small",
+    "/Game/StarterContent/Textures/T_Brick_Clay_Old_N_small.T_Brick_Clay_Old_N_small",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Perlin_Noise_M_small.T_Perlin_Noise_M_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Brick_Clay_Old_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_80",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_41",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_42",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old_small:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old_small.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old_small:MaterialExpressionTextureSample_61'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old_small.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old_small:MaterialExpressionTextureSample_62'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old_small.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old_small:MaterialExpressionTextureSample_63'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old_small.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old_small:MaterialExpressionTextureSample_64'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old_small.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_Old_small:MaterialExpressionTextureSample_65'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Brick_Clay_Old_small.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AE45328F-4B5E679B-298152B8-1DD89AB3"
+    }
+  }
+}

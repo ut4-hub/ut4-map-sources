@@ -1,0 +1,102 @@
+{
+  "name": "M_Shell_Flagstones-bleakish",
+  "target": "/Game/the_hack/M_Shell_Flagstones-bleakish",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_flagstones_mask.shell_flagstones_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Flagstones-bleakish",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -544,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Flagstones-bleakish:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Shell_Flagstones-bleakish.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Flagstones-bleakish:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Shell_Flagstones-bleakish.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Flagstones-bleakish:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Shell_Flagstones-bleakish.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Flagstones-bleakish:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Shell_Flagstones-bleakish.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Flagstones-bleakish:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Shell_Flagstones-bleakish.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "95646759-49EAF7B5-55F773B7-0A8F7945"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "M_Enviroonment_UNV_Concrete02_2",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Concrete/M_Enviroonment_UNV_Concrete02_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Concrete/T_UNV_Concrete02.T_UNV_Concrete02",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Concrete/T_UNV_Concrete02_N.T_UNV_Concrete02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Enviroonment_UNV_Concrete02_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Environment_Basic_Layered_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Master/Environment_Basic_Layered_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseMetalness",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "40BF8029-49F7A0DE-4BD8AC99-E4289E26"
+        },
+        {
+          "ParameterName": "BaseNormalIntensity",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "A1EADFA1-4EE78FA4-944DB38F-9951C864"
+        },
+        {
+          "ParameterName": "BaseRoughnessMAX",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "585C49F6-482A67E9-61D11DAF-A2ECD782"
+        },
+        {
+          "ParameterName": "BaseRoughnessMIN",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "246D8105-4193A095-868E96A6-74E00D0C"
+        },
+        {
+          "ParameterName": "BaseTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D8E374C0-44BE7C9A-6F978988-AAA7B15F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_UNV_Concrete02'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Concrete/T_UNV_Concrete02.0"
+          },
+          "ExpressionGUID": "87CF0F31-40BD9359-1DD78689-D2526757"
+        },
+        {
+          "ParameterName": "BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_UNV_Concrete02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Textures/Concrete/T_UNV_Concrete02_N.0"
+          },
+          "ExpressionGUID": "5E2AEC7B-4C0CEF00-EEDE40AA-4849FF5E"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'WhiteSquareTexture'",
+            "ObjectPath": "/Engine/EngineResources/WhiteSquareTexture"
+          },
+          "ExpressionGUID": "7895F0FB-41593A0A-B5D019BA-B95248A7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0C970249-403B7160-B5C6B5A1-6C9E72DA"
+        }
+      ]
+    }
+  }
+}
