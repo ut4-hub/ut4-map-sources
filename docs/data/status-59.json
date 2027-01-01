@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 97,
   "failed": 4,
-  "pending": 60
+  "pending": 61
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T06:28:30Z",
+ "generated_utc": "2027-01-01T07:34:45Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -83,6 +83,31 @@
    "reason": null,
    "source_name": "CTF-Castle",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Castle-Final": {
+   "author": "FeikovanDijk",
+   "built_utc": "2027-01-01T07:10:17Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Feiko van Dijk",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Castle-Final",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Castle-Final",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Central-Point": {
@@ -439,7 +464,7 @@
   },
   "CTF-Park2Version": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T05:38:41Z",
+   "built_utc": "2027-01-01T07:25:33Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -457,7 +482,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Park2Version",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Park2Version",
    "status": "pending",
    "utcc_id": null
@@ -1206,7 +1231,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T05:35:15Z",
+   "built_utc": "2027-01-01T07:20:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3471,12 +3496,12 @@
   },
   "FR-Nova_WIP2": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T15:08:52Z",
+   "built_utc": "2027-01-01T07:29:54Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=4 overlapping=29",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3489,7 +3514,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nova_WIP2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Leaves_Master, dark max/mean=0.03/0.01; build: FLOORNODE-CHECK FAIL 11 of 228 author path nodes have no pawn floor: n714.JumpEnd(1552,-8622,1100) n798.JumpStart(-543,-10749,1060) n798.JumpEnd(-828,-10436,1260) (STALE: this collision check ran befo; START-SAFE-CHECK FAIL the check could not run: ModuleNotFoundError(\"No module named start_safe_check\"); VOLUME-DEDUPE-CHECK FAIL volumes_checked=11 removed=0: PainCausingVolume 0 in the level, 1 in the authors data; LIGHT-ROTATION-CHECK FAIL lights=21 matched=21 wrong=6 missing=0 first: SpotLight11 expected(p-90.0,y0.0) level(p0.0,y0.0) dev 90.0; SpotLight13 expected(p-90.0,y0.0) level(p0.0,y0.0) dev 90.0; SpotLight14_5 expected(p-90.0,y0.0) level(p0.0,y0.0) dev 90.0; SpotLight3_3 expected(p-90.0,y0.0) level(p0; audit HARD: unhandled actor class UTCustomPhysicsVolume x11; HOLD: WAIT repair (not a pull; the public pak 9b392c9c9f69 has the full pain zone and stays up): paks 99fd71f95b66 and 2831724fa4ed have the pain zone CylinderBrush14_1 as an unscaled 200 cube, 4 percent of the author size. Not for; also WAIT build cache; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Leaves_Master, dark max/mean=0.00/0.00; build: SPLINEBODY-CHECK FAIL 63 spline body check(s) failed: SPLINE-BODIES 0 actors 0 hulls, check failures=63; SPLINEBODY-CHECK FAIL 1 spline body check(s) failed: SPLINE-BODIES 0 actors 0 hulls, check failures=1\nHANDOFF-CHECK FAIL the level was not handed off: FATAL: the level in this tree (8080bb256f04) is not the level the Linux pak of FR-Nova_WIP2 was cooked from (912dfd592a26): stage it on the host that b; audit HARD: unhandled actor class UTCustomPhysicsVolume x11; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-Nova_WIP2",
    "status": "pending",
    "utcc_id": null
@@ -3624,12 +3649,12 @@
   },
   "FR-Process": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T11:57:26Z",
+   "built_utc": "2027-01-01T07:09:41Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=22",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -3642,7 +3667,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Process",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: FLOORNODE-CHECK FAIL 2 of 276 author path nodes have no pawn floor: n228.JumpEnd(1894,-14044,4924) n28.JumpEnd(2118,-8082,4675) (STALE: this collision check ran before the volume bodies step of the sa; HOLD: WAIT (not a pull; the published 6c280fd02a2b stays up): new pak c9eef05741dd: walls and floors have the wrong material (author plain grey, ours grey tint over brown sandstone, 100 percent of the BSP). Waits for the pla; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Process",
    "status": "pending",
    "utcc_id": null
