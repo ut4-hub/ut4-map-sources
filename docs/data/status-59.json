@@ -6,11 +6,11 @@
   "pending": 89
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T12:21:25Z",
+ "generated_utc": "2027-01-01T12:54:32Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T11:34:55Z",
+   "built_utc": "2027-01-01T12:40:11Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -28,14 +28,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-171191-V3",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.20/0.08; build: FLOORNODE-CHECK FAIL 3 of 194 author path nodes have no pawn floor: n157.JumpEnd(2794,-1332,510) n163.JumpStart(-2794,1332,517) n163.JumpEnd(-2043,2326,292); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); FLOORNODE-CHECK FAIL 3 of 194 author path nodes have no pawn floor: n157.JumpEnd(2794,-1332,510) n163.JumpStart(-2794,1332,517) n163.JumpEnd(-2043,2326,292) (STALE: this collision check ran before the; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-171191-V3",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-181522-V8": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T11:52:06Z",
+   "built_utc": "2027-01-01T12:28:40Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -53,7 +53,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-181522-V8",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_RecoveredUnlitCube, dark max/mean=0.85/0.70; build: BAKE-CHECK FAIL bake stopped by the watchdog: hang: log silent for 916 s before Lightmass started, no shader worker runs; COOK-MATERIAL-CHECK FAIL 11 failing, 1 of them in the level (1 ours: FAIL, 0 stock: 5.9.1 list), 10 only loaded; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_RecoveredUnlitCube(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-181522-V8",
    "status": "pending",
    "utcc_id": null
@@ -262,7 +262,7 @@
   },
   "CTF-CheckMate-Beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-01T12:10:15Z",
+   "built_utc": "2027-01-01T12:41:31Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -287,7 +287,7 @@
   },
   "CTF-Church": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T10:32:40Z",
+   "built_utc": "2027-01-01T12:34:27Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -564,7 +564,7 @@
   },
   "CTF-FestivalOfFrag": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T12:09:05Z",
+   "built_utc": "2027-01-01T12:43:24Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -582,7 +582,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-FestivalOfFrag",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.14/0.04; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-FestivalOfFrag",
    "status": "pending",
    "utcc_id": null
@@ -764,7 +764,7 @@
   },
   "CTF-KyotoTower": {
    "author": "Danos",
-   "built_utc": "2027-01-01T09:29:34Z",
+   "built_utc": "2027-01-01T12:36:15Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -782,7 +782,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-KyotoTower",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.13/0.05; build: audit HARD: unhandled actor class SkeletalMeshActor x2; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-KyotoTower",
    "status": "pending",
    "utcc_id": null
@@ -1114,7 +1114,7 @@
   },
   "CTF-RsMagicalIceFortress2": {
    "author": "FrankTheTank",
-   "built_utc": "2027-01-01T10:40:25Z",
+   "built_utc": "2027-01-01T12:44:53Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -1132,7 +1132,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-RsMagicalIceFortress2",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); audit HARD: unhandled actor class FastSpeed_C x1; unhandled actor class UTPlus_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-RsMagicalIceFortress2",
    "status": "pending",
    "utcc_id": null
@@ -1164,7 +1164,7 @@
   },
   "CTF-Shadow-Textured": {
    "author": "phantaci",
-   "built_utc": "2027-01-01T11:26:39Z",
+   "built_utc": "2027-01-01T12:30:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1182,7 +1182,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Shadow-Textured",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Shadow-Textured",
    "status": "pending",
    "utcc_id": null
@@ -1364,7 +1364,7 @@
   },
   "CTF-Tutorial-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-01T09:54:18Z",
+   "built_utc": "2027-01-01T12:32:43Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1382,14 +1382,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Tutorial-UT99_metal-4",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 3632 of 3638 polys that name an author material (99.8%, limit 2.0%) fell back to M_MissingMaterialGrey: Mine_Base_MCMETL_Mat=1242 UTtech1_Misc_regbrick_Mat=765 UTtech1_Misc_UNR; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Tutorial-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-Utulek": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T10:00:38Z",
+   "built_utc": "2027-01-01T12:38:03Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1407,7 +1407,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Utulek",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Utulek__utcc1108",
    "status": "pending",
    "utcc_id": "1108"
@@ -1910,7 +1910,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T11:54:32Z",
+   "built_utc": "2027-01-01T12:52:15Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
