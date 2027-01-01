@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 115,
+  "cooked": 111,
   "failed": 5,
-  "pending": 117
+  "pending": 123
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T18:25:21Z",
+ "generated_utc": "2027-01-01T19:11:04Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -339,7 +339,7 @@
   },
   "CTF-BollWerK_UT4": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T10:49:49Z",
+   "built_utc": "2027-01-01T18:17:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1197,6 +1197,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-HillVille__utcc1067": {
+   "author": "MaksimY",
+   "built_utc": "2027-01-01T18:26:47Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "MaksimY",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-HillVille__utcc1067",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-HillVille__utcc1067",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-HillVille__utcc1076": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2027-01-01T09:44:52Z",
@@ -1289,7 +1314,8 @@
    "mapsrc_bundle": "sha256:6aa33404c762ad2efa9d752609c516aa12178c3c7afa08dd41907bda5ee9653a",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Incinerator-v01",
    "reason": "released: client check PASS 2027-01-01T08:29:06Z; client check of 2027-01-01T08:29:06Z on host-a, pictures batch59check-n3/CTF-Incinerator-v01/view/; drop al-Incineratorv01-0805 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 2 times, so both flag bases work",
@@ -1464,7 +1490,8 @@
    "mapsrc_bundle": "sha256:564c8d217c039f4205224c4440109456b2536cea496832c060c2c118788140b3",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Lucius",
    "reason": "released: client check PASS 2027-01-01T12:06:35Z; client check of 2027-01-01T12:06:35Z on host-a, pictures batch59check-n3/CTF-Lucius/view/; drop al-Lucius-0933 (host host-b), KillZ = -5000.000000; walks al-Lucius-0933; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
@@ -1839,7 +1866,8 @@
    "mapsrc_bundle": "sha256:5ff2ca93f2095c040b402cd7060bb4845a9b0516890df6645a9411983dcd9cfd",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Ranel-IV",
    "reason": "released: client check PASS 2027-01-01T09:39:34Z; client check of 2027-01-01T09:39:34Z on host-a, pictures batch59check-n3/CTF-Ranel-IV/view/; drop al-RanelIV-0755 (host host-b), KillZ = -800.000000; walks al-RanelIV-0755; bots PASS; killz-reach OK; volumes 0 dead",
@@ -1920,6 +1948,31 @@
    "reason": "released: client check PASS 2027-01-01T08:36:05Z; client check of 2027-01-01T08:36:05Z on host-a, pictures batch59check-n3/CTF-RavenBreak_SHELL/view/; drop al-RavenBreakSHEL-0815 (host host-b), KillZ = -1500.000000; walks al-RavenBreakSHEL-0815; bots PASS; killz-reach OK; volumes 0 dead",
    "source_name": "CTF-RavenBreak_SHELL",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Reflection-LE": {
+   "author": "cafe",
+   "built_utc": "2027-01-01T18:24:44Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=259",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "ported by cafe",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Reflection-LE",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Reflection-LE",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Relic_Final_Iteration2": {
@@ -2012,7 +2065,8 @@
    "mapsrc_bundle": "sha256:ab307f8198df3c4e4a641ba0b715dfe6cffef1608fdc3b2264379d95e4943f23",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-SANCTUM",
    "reason": "released: client check PASS 2027-01-01T10:16:47Z; client check of 2027-01-01T10:16:47Z on host-a, pictures batch59check-n3/CTF-SANCTUM/view/; drop al-SANCTUM-0942 (host host-b), KillZ = -7000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
@@ -2037,7 +2091,8 @@
    "mapsrc_bundle": "sha256:347fe2ea025ee9ec629bdc1a6596ea78748f462909d48a8a7e903b7de176301f",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Shadow-Textured",
    "reason": "released: client check PASS 2027-01-01T14:33:55Z; client check of 2027-01-01T14:33:55Z on host-a, pictures batch59check-n3/CTF-Shadow-Textured/view/; drop al-ShadowTextured-1128 (host host-b), KillZ = -5000.000000; walks al-ShadowTextured-1128; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 5 times, so both flag bases work",
@@ -3116,7 +3171,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T17:31:54Z",
+   "built_utc": "2027-01-01T18:40:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3555,7 +3610,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Coastal",
@@ -3619,7 +3674,7 @@
   },
   "FR-Decimatus-Beta005W": {
    "author": "bezy-boomsa",
-   "built_utc": "2026-12-26T05:50:24Z",
+   "built_utc": "2027-01-01T18:05:30Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3635,13 +3690,12 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Decimatus-Beta005W",
-   "reason": "released: client check PASS 2026-12-26T05:04:51Z; drop rl-DecimatusBeta0-0535, KillZ = -10000.000000; walks rl-DecimatusBeta0-0537; volumes 0 dead; looked at: contact sheet of exactly this pak viewed by the reviewer (host-b host-b check loop, client row 2026-12-26T05:04:51Z PASS dark 0.01/0.00, 9 shots + overview): snowy dam, textured concrete and metal, lit, starts/delivery point/flag spawner visible, sky ok; an earlier row of the same pak (04:22:36Z WARN dark 0.40/0.11) looked at by the other reviewer: authored night look outside, nothing missing; bots PASS for exactly this pak (headless, 60b6d61b8814); walk and drop run on host-d, provisional (repeat on host-b queued); warm point died (start inside a team-safe volume, not counted); walks: rl-DecimatusBeta0-0537 host-d provisional WALK-CHECK OK died=0 of 2 (BlockingVolume2_3 +Y alive, BoxBrush391_1 +X alive); warm entry died = start point (1000,13250,-267) in the attackers' team-safe volume, tool does not count warm",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Decimatus-Beta005W",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Diesel": {
@@ -3700,7 +3754,7 @@
   },
   "FR-District-CUP": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T22:03:54Z",
+   "built_utc": "2027-01-01T18:11:11Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3716,18 +3770,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-District-CUP",
-   "reason": "released: client check PASS 2026-12-25T21:24:25Z; drop rp-DistrictCUP-2145, KillZ = -1000.000000; volumes 0 dead",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-District-CUP",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-District-v5": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T08:38:33Z",
+   "built_utc": "2027-01-01T18:19:00Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3743,18 +3796,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-District-v5",
-   "reason": "released: client check PASS 2026-12-26T06:37:56Z; drop v1-host-a, KillZ = -819.749878; volumes 0 dead; looked at: Pak sha cc8cdd251cd1 = md5 e24e368d0d84. Contact sheet (check 06:37Z) viewed: clean, lit and readable; both starts, flag spawner and delivery visible, no black or checkerboard surfaces. Bots PASS 2/2 (6b, 8b). Drop v1-host-a of this pak alive at the low points, KillZ -819.7; walk: the lane made no spec (nothing to test: no volumes at risk). Kill height: source map has no KillZ (engine default); lowest walkable -699.7 (path node), margin 120 = -819.7. Static-mesh/BSP review below -819.7 from source data: all BSP vertices below are down- or side-facing, lowest up-facing BSP surface z -750; no bundle mesh reaches below; only engine Shape_Cylinder pipes (their underside caps face down, no standable surface) and 12 Shape_Cube pillars 11000+ uu outside the nav area; nothing standable below the kill height. Hand-off fresh by time only: STAGED 06:25:16Z after the pak 06:25:10Z, same build job (a42689414189ecf90), no checksums.; bot match: OK route=yes (kills=5 path=119/138)",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-District-v5",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-DormantCoast": {
    "author": "GenesisLozenge",
-   "built_utc": "2026-12-26T18:47:49Z",
+   "built_utc": "2027-01-01T18:28:02Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3806,7 +3858,7 @@
   },
   "FR-Downtown-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T00:11:40Z",
+   "built_utc": "2027-01-01T18:34:28Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3822,13 +3874,12 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Downtown-v01",
-   "reason": "released: client check PASS 2026-12-25T22:53:58Z; drop rp-Downtownv01-2318, KillZ = -1000.000000; walks wk-Downtownv01-2337; bots PASS; volumes 0 dead; looked at: client pictures of this pak looked at (22:53Z): no missing meshes, no black or checker surfaces, sky and lighting fine, not dark; no build finding in claims/buildwarn; drops at lowest nodes alive, KillZ -1000, walks of the old death places alive on host-b (wk-Downtownv01-2337)",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Downtown-v01",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Downtown-v02": {
