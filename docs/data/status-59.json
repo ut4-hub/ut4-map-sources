@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 92,
+  "cooked": 94,
   "failed": 4,
-  "pending": 62
+  "pending": 60
  },
  "engine": "5.9",
- "generated_utc": "2026-12-31T23:57:19Z",
+ "generated_utc": "2027-01-01T00:18:13Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -2542,7 +2542,7 @@
   },
   "FR-HornWood05": {
    "author": "tidu",
-   "built_utc": "2026-12-31T23:07:39Z",
+   "built_utc": "2027-01-01T00:02:30Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2552,17 +2552,17 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-HornWood05",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.06/0.03; build: PREP-CHECK FAIL zero_normal_meshes=1 HW_RallyPoint(100%); audit HARD: unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (51e9a1b2a3ce: (STUCK, 3 bots stood still >= 150 s (Get super pickup PowerupBase_C at -2390,-23963,-440)); set by coordinator because the look loop set such maps ready; lift when the verdict is there; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2026-12-31T23:07:39Z; client check of 2026-12-31T23:07:39Z on host-a, pictures batch59check-n3/FR-HornWood05/view/; drop al-HornWood05-2327 (host host-b), KillZ = -12000.000000; walks al-HornWood05-2327; gates PASS for this pak (db79ff5f8b8e); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 93 unresolved refs: 39 in the pak by name, 45 as renamed copies, 9 not found (horn cue, music, rain, 2 splash, brazier fire, waterfall mist, timer material, fall damage type): named in the release text; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet and red start 23:07Z (host-a): map lit and complete; wooden planks white with black streaks; HW_RallyPoint zero-normal mesh is a marker; BlitzThresholdAlarm x2 and HornActivate x1 stand without their script and sounds; editor plugin material gap has no effect; sentences: the warning horns are silent. the music and the rain, splash, brazier fire and waterfall mist effects are missing. some wooden floors look striped black and white.",
    "source_name": "FR-HornWood05",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Horus_WIP03": {
@@ -2647,7 +2647,7 @@
   },
   "FR-Kargo-V2": {
    "author": "unrealxtx",
-   "built_utc": "2026-12-26T19:55:30Z",
+   "built_utc": "2027-01-01T00:08:52Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2657,17 +2657,17 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Epic Games",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-Kargo-V2",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.65/0.31; build: FLOOR-CHECK FAIL fall=0 deep=4 high=0 of 4156 [nav:4]: NAV:nav1995(-3590,-21508,-419)deep2853 NAV:nav2012(-3590,-5530,-419)deep2852 NAV:nav2041(-3390,-21508,-423)deep2848 NAV:nav2097(-3190,-5530,-432); known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check WARN 2026-12-26T19:55:30Z; client check of 2026-12-26T19:55:30Z on host-a, pictures batch59check-n3/FR-Kargo-V2/view/; drop al-KargoV2-2313 (host host-b), KillZ = -4062.399902; walks al-KargoV2-2313; gates PASS for this pak (5533704f8541); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: 247 unresolved refs: 38 in the pak by name, 162 as renamed copies, 47 not found: 45 ambient sound cues, 1 music cue, the source map own package; sounds and music named in the release text; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed sheet 19:55Z (host-a): textured and lit as a harbour map, some rooms dark; stairs and deep nav points in claims/FR-Kargo-V2/stair-evidence.txt; sentences: the background sounds and the music are missing.",
    "source_name": "FR-Kargo-V2",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-Kingscoast01": {
@@ -3628,7 +3628,7 @@
   },
   "FR-RicSim_Bathroom-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-25T23:34:44Z",
+   "built_utc": "2027-01-01T00:05:49Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3646,7 +3646,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RicSim_Bathroom-v01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 10 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3849.JumpEnd(8212,-680,1000); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-RicSim_Bathroom-v01",
    "status": "pending",
    "utcc_id": null
