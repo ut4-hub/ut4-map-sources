@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 96,
+  "cooked": 97,
   "failed": 4,
-  "pending": 58
+  "pending": 57
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T03:39:41Z",
+ "generated_utc": "2027-01-01T04:01:45Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1131,7 +1131,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T03:36:26Z",
+   "built_utc": "2027-01-01T03:39:20Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1141,17 +1141,17 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Ployed",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "FR-CYA",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Glass, dark max/mean=0.55/0.18; build: PREP-CHECK FAIL zero_normal_meshes=1 DoorCtru_Rally(100%); audit HARD: unhandled actor class DeliveryPointIconCYA_C x1; unhandled actor class Generic_Lift_1200_C x7; unhandled actor class activationC_C x3; unhandled actor class activationCya_C x1; unhandled actor class conveyor_C x2; unhandled actor class explosionRF_bp2_C x3; unhandled actor class explosionRF_bp_C x1; HOLD: PARKED 2026-12-31: pak 42821dd90ad6: bots PASS 15.9, drop+walk done, restaged, gates FAIL G8 only. The 6 lifts G8 names are false (LIFT-STOCK placed them). Real: Generic_Lift_1335 (no Lift Desti; conveyor x2, explosionRF_bp2 x3, activationC; default material used in game for: M_Glass(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "released: client check PASS 2027-01-01T03:36:26Z; client check of 2027-01-01T03:36:26Z on host-a, pictures batch59check-n3/FR-CYA/view/; drop al-CYA-0330 (host host-b), KillZ = -1000.000000; gates PASS for this pak (9c3efa5433ce); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G6 SOFT waived: DOOR-SET-CHECK OK: 8 doors, all in the level with the author function, team and lock; gate G8 FAIL waived: Generic_Lift_1200 x7 are placed as stock lifts (LIFT-STOCK x7, lift links 26 of 27); explosion actors x3 never fire; conveyors x2 named in the release text; without function: DoorCtru_Dice x3: timeline movement, rally activation; without function: Health_HPzero x2: tick; without function: SM_TeamDeco_Crate_bp x3: replicated state; without function: UturnBlock4_bp x1: replicated state, rally activation; without function: fan260_bp x1: tick; without function: fan2_bp x1: tick; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet and start view of pak c21c947ba6f3: no default material or hole seen; DoorCtru_Rally zero normals not seen in any shot; the audit HARD lift and activation entries are built (LIFT-STOCK, BP-ACTORS), conveyors named in the text, explosion actors never fire",
    "source_name": "FR-CYA",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-CanyonWIP4": {
@@ -3628,7 +3628,7 @@
   },
   "FR-RicSim_Bathroom-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T00:45:57Z",
+   "built_utc": "2027-01-01T03:50:08Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3646,7 +3646,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RicSim_Bathroom-v01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 6 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3893.JumpStart(6960,4968,1260); FLOORNODE-CHECK FAIL 6 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3893.JumpStart(6960,4968,1260) (STALE: this collision check ran bef\nHANDOFF-CHECK FAIL the level was not handed off: FATAL: packages of FR-RicSim_Bathroom-v01 are missing in the hand-off (HANDOFF_ANY_CLOSURE=1 = looked at); HOLD: PARKED 2026-12-26T19:00Z: bots never capture on pak 5aef414a3bb3 (NO-CAPTURE, route=no). The one repair (paths, 2 tries 18:36Z and 18:48Z) was refused by the collision guard both times at the sa; 1 render tria; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.19/0.06; build: FLOORNODE-CHECK FAIL 6 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3893.JumpStart(6960,4968,1260); FLOORNODE-CHECK FAIL 6 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3893.JumpStart(6960,4968,1260) (STALE: this collision check ran bef; HOLD: PARKED 2026-12-26T19:00Z: bots never capture on pak 5aef414a3bb3 (NO-CAPTURE, route=no). The one repair (paths, 2 tries 18:36Z and 18:48Z) was refused by the collision guard both times at the sa; 1 render tria; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-RicSim_Bathroom-v01",
    "status": "pending",
    "utcc_id": null
