@@ -6,10 +6,10 @@
   "counts": {
    "ported": 48,
    "converted": 52,
-   "source": 98,
-   "todo": 1193,
-   "mapsrc": 152,
-   "extracted": 1096,
+   "source": 100,
+   "todo": 1191,
+   "mapsrc": 154,
+   "extracted": 1094,
    "original": 63
   },
   "converted_snapshot": "2026-12-23",
@@ -2485,13 +2485,26 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 1659,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1659",
    "preview": "previews/CTF-Archanastre-IV.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Archanastre-IV/mapsrc"
+   "variants": [
+    "CTF-Archanastre-IV"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Archanastre-IV/mapsrc",
+    "folder": "CTF",
+    "author": "KozAnd",
+    "title": "Archanastre-IV",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5966/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-archanastre-iv-v1",
+    "name": "CTF-Archanastre-IV"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 82189907
@@ -6901,13 +6914,27 @@
    "bucket": "utcc",
    "author": "DarkHell",
    "utcc": 392,
-   "status": "todo",
+   "status": "source",
    "category": "Instagib CTF (iCTF)",
    "id": "utcc-392",
    "preview": "previews/CTF-SpaceLego.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-SpaceLego-beta8/mapsrc"
+   "variants": [
+    "CTF-SpaceLego",
+    "CTF-SpaceLego-beta8"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-SpaceLego-beta8/mapsrc",
+    "folder": "CTF",
+    "author": "DarkHell",
+    "title": "SpaceLego B8",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/7276/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-spacelego-beta8-v1",
+    "name": "CTF-SpaceLego-beta8"
    },
    "preview_src": "utcc",
    "utcc_bytes": 42038922
