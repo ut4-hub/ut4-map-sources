@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 97,
   "failed": 4,
-  "pending": 59
+  "pending": 60
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T05:53:12Z",
+ "generated_utc": "2027-01-01T06:28:30Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -580,6 +580,31 @@
    "public_name": "CTF-SkyTemple4",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.38/0.17; build: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/14 navsys=True navdata=0 off: UTTeamPlayerStart10(-20573,8570,2304) UTTeamPlayerStart11(-21022,8142,2304) UTTeam; OBJECTIVE-CHECK FAIL red=1 blue=1 on_nav=0/2 (a flag base is off the nav mesh: bots cannot reach it); NAV-LINKS-CHECK FAIL doors=2 team_links=0 pads=11 pad_links=0 lifts=0 lift_links=0 nodes=0 the map has no path nodes; jump links: 0 of 0 nodes, pass reached 0 %; navmesh incomplete (bots cannot path); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "CTF-SkyTemple4",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-SpiderCrossings-v5": {
+   "author": "BloodK1nG",
+   "built_utc": "2027-01-01T06:25:36Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "BloodK1nG",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-SpiderCrossings-v5",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-SpiderCrossings-v5",
    "status": "pending",
    "utcc_id": null
   },
@@ -3421,7 +3446,7 @@
   },
   "FR-Nova_CUP": {
    "author": "RicSim",
-   "built_utc": "2026-12-26T11:20:49Z",
+   "built_utc": "2027-01-01T06:22:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3439,7 +3464,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Nova_CUP",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BAKE-CHECK FAIL UV-REGRESSION total 8 -> 12 (+4): SM_FR_Nova_CUP_BSP_1_N +2, SM_FR_Nova_CUP_BSP_0_N +2; audit HARD: unhandled actor class UTCustomPhysicsVolume x11; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Nova_CUP",
    "status": "pending",
    "utcc_id": null
