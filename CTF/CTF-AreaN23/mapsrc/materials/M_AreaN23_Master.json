@@ -1,0 +1,263 @@
+{
+  "name": "M_AreaN23_Master",
+  "target": "/Game/AreaN23/Materials/M_AreaN23_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Base_Color.UE4Brick_ScorchedBrick2_Base_Color",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Height.UE4Brick_ScorchedBrick2_Height",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Metallic.UE4Brick_ScorchedBrick2_Metallic",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Normal.UE4Brick_ScorchedBrick2_Normal",
+    "/Game/Cynosure/Textures/UE4Brick_ScorchedBrick2_Roughness.UE4Brick_ScorchedBrick2_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AreaN23_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 1056,
+      "EditorY": 336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AreaN23_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AreaN23_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AreaN23_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AreaN23_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_AreaN23_Master:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.17"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BB83AE34-489D02B5-BA6CFDAB-5831BC4F"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "MI_Floor02_Grey2",
+  "target": "/Game/scifi_kitbash/materials/MI_Floor02_Grey2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/scifi_kitbash/textures/T_Floor02_AO.T_Floor02_AO",
+    "/Game/scifi_kitbash/textures/T_Floor02_Grey_A.T_Floor02_Grey_A",
+    "/Game/scifi_kitbash/textures/T_Floor02_N.T_Floor02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Floor02_Grey2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Wall01'",
+        "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor02_Grey_A'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Floor02_Grey_A.0"
+          },
+          "ExpressionGUID": "B34A9E7C-4F66B7DE-60A3F999-5E950516"
+        },
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor02_AO'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Floor02_AO.0"
+          },
+          "ExpressionGUID": "E9877BC9-44362C60-D2D0A59A-5045584F"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor02_N'",
+            "ObjectPath": "UnrealTournament/Content/scifi_kitbash/textures/T_Floor02_N.0"
+          },
+          "ExpressionGUID": "90BB7001-4145C0B2-21FAD9AE-81A76CCC"
+        }
+      ]
+    }
+  }
+}

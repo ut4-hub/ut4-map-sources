@@ -1,0 +1,88 @@
+{
+  "name": "M_AreaN23_CleanCinderBlock",
+  "target": "/Game/AreaN23/Materials/M_AreaN23_CleanCinderBlock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/AreaN23/Textures/AreaN23_CleanCinderBlock_Base_Color.AreaN23_CleanCinderBlock_Base_Color",
+    "/Game/AreaN23/Textures/AreaN23_CleanCinderBlock_Height.AreaN23_CleanCinderBlock_Height",
+    "/Game/AreaN23/Textures/AreaN23_CleanCinderBlock_Normal.AreaN23_CleanCinderBlock_Normal",
+    "/Game/AreaN23/Textures/AreaN23_CleanCinderBlock_Roughness.AreaN23_CleanCinderBlock_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AreaN23_CleanCinderBlock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AreaN23_Master'",
+        "ObjectPath": "UnrealTournament/Content/AreaN23/Materials/M_AreaN23_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'AreaN23_CleanCinderBlock_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/AreaN23/Textures/AreaN23_CleanCinderBlock_Base_Color.0"
+          },
+          "ExpressionGUID": "0CCEBC40-4513F45C-888D6694-807C0D92"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'AreaN23_CleanCinderBlock_Normal'",
+            "ObjectPath": "UnrealTournament/Content/AreaN23/Textures/AreaN23_CleanCinderBlock_Normal.0"
+          },
+          "ExpressionGUID": "51611B13-46BE599E-0BC82680-DC6A5DFE"
+        },
+        {
+          "ParameterName": "ParalaxTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'AreaN23_CleanCinderBlock_Height'",
+            "ObjectPath": "UnrealTournament/Content/AreaN23/Textures/AreaN23_CleanCinderBlock_Height.0"
+          },
+          "ExpressionGUID": "50225DD0-4842BCBC-74DAB3B6-D3F07446"
+        },
+        {
+          "ParameterName": "RoughnessTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'AreaN23_CleanCinderBlock_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/AreaN23/Textures/AreaN23_CleanCinderBlock_Roughness.0"
+          },
+          "ExpressionGUID": "2351B913-435ECE19-3F829DB0-7CE2CC0D"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 0.18,
+            "G": 0.1629,
+            "B": 0.1629,
+            "A": 0.0,
+            "Hex": "767070"
+          },
+          "ExpressionGUID": "77058F35-4E0F8DCD-9570AFB7-0BDE319A"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "DiffuseTint",
+        "value": true,
+        "overridden": true,
+        "guid": "AE387CEC44B10206D9F510B7F3D7390A"
+      }
+    ],
+    "componentMasks": []
+  }
+}

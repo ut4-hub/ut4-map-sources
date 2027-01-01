@@ -1,0 +1,138 @@
+{
+  "name": "M_CynoDiamondPlate",
+  "target": "/Game/Cynosure/Materials/M_CynoDiamondPlate",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Base_Color",
+    "/Game/Azcanize/Textures/UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal.UE4_2_Floor_DiamondPlateFlat_2k_TGA_Normal",
+    "/Game/Azcanize/Textures/UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2.UE4floor_diamondplateflat_pro_Ambient_Occlusion-test2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CynoDiamondPlate",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CynoDiamondPlate:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynoDiamondPlate.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CynoDiamondPlate:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynoDiamondPlate.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CynoDiamondPlate:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynoDiamondPlate.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CynoDiamondPlate:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Cynosure/Materials/M_CynoDiamondPlate.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E36855D3-4F101683-B3F0D590-4E53AD6F",
+          "Function": {
+            "ObjectName": "MaterialFunction'3ColorBlend'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/3ColorBlend.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BECFB1FD-4862AA43-9E7BC081-A52BF8EF"
+    }
+  }
+}

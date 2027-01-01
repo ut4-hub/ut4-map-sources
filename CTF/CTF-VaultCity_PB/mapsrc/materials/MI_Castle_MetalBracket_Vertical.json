@@ -1,0 +1,159 @@
+{
+  "name": "MI_Castle_MetalBracket_Vertical",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Metal/MI_Castle_MetalBracket_Vertical",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D.T_Metal_Gray_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N.T_Metal_Gray_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_MetalTrim04_M.T_Castle_MetalTrim04_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_MetalTrim04_N.T_Castle_MetalTrim04_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_D.T_Metal_Rust_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_N.T_Metal_Rust_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Castle_MetalBracket_Vertical",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Metal_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Metal/M_Castle_Metal_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "616D460D-4D20F523-80B3EFA9-C3E187D5"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "81AAD2CB-485C5896-752FFDBC-5A367F27"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "B20DD153-40246B8D-271644B8-40B355FF"
+        },
+        {
+          "ParameterName": "Albedo2 Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "285F5AC8-4CA1CCA4-22EC6CA1-FA5CAAC1"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "EA2535E3-42332BA4-79DDE591-152FE946"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "E6CA9F04-47FF5EF7-C403B8A9-16880029"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C4F631FF-4697EA53-1254C9B0-4EE792CE"
+        },
+        {
+          "ParameterName": "DetailNormal Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "BB8F2976-47E47BFC-7A8FE299-1067ADC3"
+        },
+        {
+          "ParameterName": "DetailNormal2 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "B0B70BB3-442CFA41-258C38AA-6E9FC74E"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6C2B18FC-4A98966C-945A2DB1-46890458"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Rust_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_D"
+          },
+          "ExpressionGUID": "4C14F637-41037937-8FD1FF88-730AA2CC"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D"
+          },
+          "ExpressionGUID": "80B98624-43021C40-4325A9A7-808F91A2"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Rust_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Metal_Rust_N"
+          },
+          "ExpressionGUID": "7695FF6E-4475D78C-FAFB0C99-7760CC00"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N"
+          },
+          "ExpressionGUID": "48A9013A-4BD7A834-306CC782-9AB7DBA5"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_MetalTrim04_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_MetalTrim04_M"
+          },
+          "ExpressionGUID": "07D267A6-498080CF-F25E7998-25744B70"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_MetalTrim04_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_MetalTrim04_N"
+          },
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 1.5,
+            "B": 1.5,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "1CC8B3B2-440CC59F-631F3297-ADEB62D4"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "D07A41EB-406A2836-7E082696-82A09EF0"
+        }
+      ]
+    }
+  }
+}
