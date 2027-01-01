@@ -6,7 +6,7 @@
   "pending": 57
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T04:56:35Z",
+ "generated_utc": "2027-01-01T05:28:38Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1131,7 +1131,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T04:37:56Z",
+   "built_utc": "2027-01-01T05:04:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2724,27 +2724,26 @@
   },
   "FR-Library": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T06:14:09Z",
+   "built_utc": "2027-01-01T05:11:18Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=35",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Marloes de Graaf",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Library",
-   "reason": "released: client check PASS 2026-12-26T03:25:47Z; drop rl-Library-0545, KillZ = -1000.000000; walks rl-Library-0546; volumes 0 dead; looked at: contact sheet of this pak viewed by the reviewer: author walls M_Tut_Environment_Wall ~71% and WorldGrid 24% (author's own grid), no checker or black, author lights 29 vs ours 92; audit HARD only lists unhandled HeatMapDeployer_C/HeatMapLoader_C/HeatMapVisualizer_C (author analytics/debug heatmap actors, no gameplay); bots PASS; drop rl-Library-0545 3 points alive; walk rl-Library-0546 host-d provisional OK died=0 of 4 (warm step died: start-in-safe-volume class, not counted), volumes 23 OK, KillZ -1000",
+   "reason": "released: client check PASS 2027-01-01T05:06:46Z; client check of 2027-01-01T05:06:46Z on host-a, pictures batch59check-n3/FR-Library/view/; drop al-Library-0459 (host host-b), KillZ = -1000.000000; walks al-Library-0459; gates PASS for this pak (8efa94770d7c); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 FAIL waived: HeatMapDeployer and HeatMapLoader (no mesh) are the author's heatmap analytics; not-found refs are a screenshot, two heatmap assets and a copy of the tutorial wall material (named in the release text); the other refs are in the pak; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet of pak 96327b927bc3: author's grid look, no default checker material or hole seen; HeatMapDeployer/Loader/Visualizer are the author's analytics tools, no part of play",
    "source_name": "FR-Library",
    "status": "cooked",
    "utcc_id": null
@@ -3113,7 +3112,7 @@
   },
   "FR-MiddlePoint": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T06:48:06Z",
+   "built_utc": "2027-01-01T05:25:41Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -3128,11 +3127,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-MiddlePoint",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: Rock_LOH, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 147 of 856 author path nodes have no pawn floor: n10.JumpStart(-9421,8449,1603) n1007.JumpEnd(-47574,2028,2481) n102.JumpEnd(-25963,-6480,1671); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-MiddlePoint",
    "status": "pending",
    "utcc_id": null
