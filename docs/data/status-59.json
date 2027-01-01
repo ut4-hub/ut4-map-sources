@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 107,
   "failed": 5,
-  "pending": 154
+  "pending": 155
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T20:45:31Z",
+ "generated_utc": "2027-01-01T21:03:47Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -162,7 +162,7 @@
   },
   "CTF-Access-R3": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T17:53:36Z",
+   "built_utc": "2027-01-01T20:41:22Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -180,7 +180,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Access-R3",
-   "reason": "built; awaiting the client check",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.20/0.16; build: FLOORNODE-CHECK FAIL 1 of 129 author path nodes have no pawn floor: n135.JumpEnd(-2079,3802,-240) (placeholder z: 0, mid-air jump points: 0, inside the authors own solid: 2: counted apart, not tested ; FLOORNODE-CHECK FAIL 1 of 129 author path nodes have no pawn floor: n135.JumpEnd(-2079,3802,-240) (placeholder z: 0, mid-air jump points: 0, inside the authors own solid: 2: counted apart, not tested ; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-Access-R3",
    "status": "pending",
    "utcc_id": null
@@ -1901,7 +1901,7 @@
   },
   "CTF-Nix-Sup-v14": {
    "author": "supsun",
-   "built_utc": "2027-01-01T14:35:57Z",
+   "built_utc": "2027-01-01T20:58:02Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -3254,7 +3254,7 @@
   },
   "CTF-Utulek": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T12:38:03Z",
+   "built_utc": "2027-01-01T20:57:02Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3272,7 +3272,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Utulek",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.06/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Utulek__utcc1108",
    "status": "pending",
    "utcc_id": "1108"
@@ -3375,6 +3375,31 @@
    "public_name": "CTF-W00t-v9",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-W00t-v9",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Wabajack": {
+   "author": "JackKnife",
+   "built_utc": "2027-01-01T20:50:28Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=6 overlapping=24",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Epic Games",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Wabajack",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Wabajack",
    "status": "pending",
    "utcc_id": null
   },
@@ -5201,7 +5226,7 @@
   },
   "FR-Honeycomb": {
    "author": "Ployed",
-   "built_utc": "2026-12-26T19:26:09Z",
+   "built_utc": "2027-01-01T20:46:13Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -5253,7 +5278,7 @@
   },
   "FR-HornWood05": {
    "author": "tidu",
-   "built_utc": "2027-01-01T00:02:30Z",
+   "built_utc": "2027-01-01T20:51:42Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -5263,12 +5288,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "tidu",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-HornWood05",
@@ -5306,7 +5332,7 @@
   },
   "FR-Hydrodam": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T01:09:05Z",
+   "built_utc": "2027-01-01T20:56:28Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -5322,6 +5348,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Hydrodam",
