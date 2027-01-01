@@ -1,10 +1,8 @@
 {
   "name": "M_Glass",
-  "target": "/Game/RestrictedAssets/Materials/M_Glass",
+  "target": "/Game/PLME4/M_Glass",
   "type": "Material",
-  "textureRefs": [
-    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
-  ],
+  "textureRefs": [],
   "properties": {
     "Type": "Material",
     "Name": "M_Glass",
@@ -33,18 +31,18 @@
           "Hex": "808080"
         }
       },
-      "Metallic": {
+      "Specular": {
         "Expression": null,
         "OutputIndex": 0,
         "InputName": "",
-        "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
-        "MaskB": 1,
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
         "UseConstant": false,
-        "Constant": 0.0
+        "Constant": 0.5
       },
       "Roughness": {
         "Expression": null,
@@ -55,7 +53,7 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
         "UseConstant": false,
         "Constant": 0.5
       },
@@ -68,120 +66,32 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
         "UseConstant": false,
         "Constant": 1.0
       },
       "BlendMode": "BLEND_Translucent",
-      "Refraction": {
-        "Expression": null,
-        "OutputIndex": 0,
-        "InputName": "",
-        "Mask": 0,
-        "MaskR": 0,
-        "MaskG": 0,
-        "MaskB": 0,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
-        "UseConstant": false,
-        "Constant": 0.0
-      },
       "TranslucencyLightingMode": "TLM_Surface",
       "bUsedWithStaticLighting": true,
-      "bUsesDistortion": true,
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Glass:MaterialExpressionVectorParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Materials/M_Glass.3"
-        },
-        null,
-        null,
-        null,
-        {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Materials/M_Glass.1"
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Glass.4"
         },
         {
-          "ObjectName": "MaterialExpressionTextureObject'M_Glass:MaterialExpressionTextureObject_0'",
-          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Materials/M_Glass.2"
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "MaterialFunctionInfos": [
-        {
-          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
-          "Function": {
-            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
-          }
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Glass.1"
         },
         {
-          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
-          "Function": {
-            "ObjectName": "MaterialFunction'LinearGradient'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
-          }
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Glass.3"
         },
         {
-          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
-          "Function": {
-            "ObjectName": "MaterialFunction'CheapContrast'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
-          }
-        },
-        {
-          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
-          "Function": {
-            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
-          }
-        },
-        {
-          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
-          "Function": {
-            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
-          }
-        },
-        {
-          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
-          "Function": {
-            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
-          }
-        },
-        {
-          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
-          "Function": {
-            "ObjectName": "MaterialFunction'MakeFloat3'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
-          }
-        },
-        {
-          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
-          "Function": {
-            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
-          }
-        },
-        {
-          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
-          "Function": {
-            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
-          }
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/PLME4/M_Glass.2"
         }
       ],
-      "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "5502A879-421E869E-27D7F2B2-42530252"
+      "StateId": "A24EF7EC-426B3ABB-A1C6FCBE-2706DD8C"
     }
   }
 }
