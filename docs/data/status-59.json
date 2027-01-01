@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 97,
   "failed": 4,
-  "pending": 61
+  "pending": 65
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T07:34:45Z",
+ "generated_utc": "2027-01-01T08:08:01Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -362,6 +362,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Incinerator-v01": {
+   "author": "\u2014",
+   "built_utc": "2027-01-01T08:02:18Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Incinerator-v01",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Incinerator-v01",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-KyotoTower": {
    "author": "Danos",
    "built_utc": "2026-12-26T13:59:46Z",
@@ -437,6 +462,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-November-IV": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-01T08:06:28Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-November-IV",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-November-IV",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Paleo": {
    "author": "Criizp",
    "built_utc": "2026-12-26T07:28:51Z",
@@ -464,7 +514,7 @@
   },
   "CTF-Park2Version": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T07:25:33Z",
+   "built_utc": "2027-01-01T08:03:30Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -489,7 +539,7 @@
   },
   "CTF-Ranel": {
    "author": "cafe",
-   "built_utc": "2027-01-01T05:45:12Z",
+   "built_utc": "2027-01-01T07:34:11Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -507,8 +557,33 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Ranel",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 7142 of 7224 polys that name an author material (98.9%, limit 2.0%) fell back to M_MissingMaterialGrey: UTtech2_Wall_rClfWl7_Mat_Inst=1829 UTtech1_Wall_ClifCon7_Mat_Inst=799 UT; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Ranel",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Ranel-IV": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-01T07:52:15Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Ranel-IV",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Ranel-IV",
    "status": "pending",
    "utcc_id": null
   },
@@ -534,6 +609,31 @@
    "public_name": "CTF-Ranel-JE-v4",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 3601 of 3601 polys that name an author material (100.0%, limit 2.0%) fell back to M_Shell_Anc_DesertWall_A: UTtech1_Wall_ClifCon7_Mat=603 UTtech2_Wall_rClfWl3_Mat=484 UTtech2_W; NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/14 navsys=True navdata=0 off: UTTeamPlayerStart11(1842,-1665,-200) UTTeamPlayerStart12(-1368,-2349,399) UTTeamPl; OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); NAV-LINKS-CHECK FAIL doors=0 team_links=0 pads=0 pad_links=0 lifts=4 lift_links=0 nodes=0 the map has no path nodes; jump links: 0 of 0 nodes, pass reached 0 %; navmesh incomplete (bots cannot path); HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
    "source_name": "CTF-Ranel-JE-v4",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-RavenBreak_SHELL": {
+   "author": "BloodK1nG",
+   "built_utc": "2027-01-01T08:06:26Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "BloodK1nG",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-RavenBreak_SHELL",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-RavenBreak_SHELL",
    "status": "pending",
    "utcc_id": null
   },
@@ -610,7 +710,7 @@
   },
   "CTF-SpiderCrossings-v5": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T06:25:36Z",
+   "built_utc": "2027-01-01T07:38:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -628,7 +728,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-SpiderCrossings-v5",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-SpiderCrossings-v5",
    "status": "pending",
    "utcc_id": null
@@ -1231,7 +1331,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T07:20:46Z",
+   "built_utc": "2027-01-01T07:53:14Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2850,12 +2950,12 @@
   },
   "FR-Lifted01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T04:55:05Z",
+   "built_utc": "2027-01-01T08:03:30Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=100",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=106",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -2868,7 +2968,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Lifted01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.05; build: FLOORNODE-CHECK FAIL 3 of 174 author path nodes have no pawn floor: n1106.JumpStart(-1304,-1912,790) n883.JumpStart(800,-9808,1770) n974.JumpStart(-1643,-1045,847)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; audit HARD: unhandled actor class BP_RallyPointLifted_C x7; unhandled actor class BP_RobotArm02_C x1; unhandled actor class RailTracksSplineMesh_C x1; unhandled actor class RampSplineMesh_C x23; unhandled actor class SkeletalMeshActor x3; HOLD: auto hold 2026-12-26 04:05Z: no PASS/WEAK/DOOR bot verdict for exactly this pak (6dbc564f2233: None); set by coordinator because the look loop set such maps ready; lift when the verdict is there; default material used in game for: OrangeRubberCable ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Lifted01",
    "status": "pending",
    "utcc_id": null
