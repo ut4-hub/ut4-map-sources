@@ -1,0 +1,244 @@
+{
+  "name": "M_Chill_Snow_Dirty_MASTER_JM",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_A.T_Snow_Dirty_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_N.T_Snow_Dirty_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_N2.T_Snow_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_Snow_Dirty_MASTER_JM",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_65",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_95",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_96",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 16,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 384,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionVectorParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_184'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_185'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionVectorParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Snow_Dirty_MASTER_JM:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Snow_Dirty_MASTER_JM.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "33D4AF12-4932A02E-525D849B-C71B6C01"
+    }
+  }
+}

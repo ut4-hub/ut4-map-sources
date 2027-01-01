@@ -1,0 +1,196 @@
+{
+  "name": "RoofSnow",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofSnow",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_02_N.T_Castle_Plank_Tiling_02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A_Desat.T_Castle_Plank_Tiling_A_Desat",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N.T_Castle_Plank_Tiling_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofingTiles004_1K_Displacement.RoofingTiles004_1K_Displacement",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofingTiles004_1K_NormalDX.RoofingTiles004_1K_NormalDX",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofingTiles004_2K_Color.RoofingTiles004_2K_Color"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RoofSnow",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Wood_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Wood_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 0.653211,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "Leak Occlusion Mult",
+          "ParameterValue": 0.056617,
+          "ExpressionGUID": "BB153AB1-47A4EE72-1E1CEDB7-2F7D1578"
+        },
+        {
+          "ParameterName": "LeakValue",
+          "ParameterValue": 1.582991,
+          "ExpressionGUID": "9D2202C4-4EB717B8-848B36AC-0F5378CF"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 2.156857,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "ContactValue",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "34BA390C-4913E2FD-066EC3AD-E7D0162D"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "ABE0AC80-4BEEADCE-74C4B5AE-1F8DBFBE"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "716AE20D-47FF029F-07B0B799-A4656E0D"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "04DF1D50-4274C507-3E50EBA9-35005222"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "3B8D2A2F-41CB8A1D-79B57DA6-BCCD2EAC"
+        },
+        {
+          "ParameterName": "SnowBreakupHi",
+          "ParameterValue": 4.5,
+          "ExpressionGUID": "2DF938F9-4524F7E2-5603098A-A45F1F2A"
+        },
+        {
+          "ParameterName": "SnowBreakupLow",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "22524246-48FFF1DC-3217F899-7B9544BB"
+        },
+        {
+          "ParameterName": "SnowHi",
+          "ParameterValue": 0.763821,
+          "ExpressionGUID": "D99055D1-4F859CFD-39521B85-429CFA8A"
+        },
+        {
+          "ParameterName": "SnowLow",
+          "ParameterValue": -0.412844,
+          "ExpressionGUID": "7FFEF4F2-4684CF0C-39A2FD8B-A471264F"
+        },
+        {
+          "ParameterName": "UpVector Blend Bias",
+          "ParameterValue": -0.472477,
+          "ExpressionGUID": "31C2C4EC-44FB8F62-D0D191AF-DACFDB15"
+        },
+        {
+          "ParameterName": "UpVector Blend Sharpness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BE6A7C22-4139C34C-83A28FA2-681817F0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_A_Desat'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A_Desat"
+          },
+          "ExpressionGUID": "FCC62A3D-4B66467E-833CD18D-CFA2A612"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RoofingTiles004_2K_Color'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofingTiles004_2K_Color.0"
+          },
+          "ExpressionGUID": "3D1CDCAD-4519BD00-52858688-74A99853"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N"
+          },
+          "ExpressionGUID": "A060AA1D-485A0C61-2CE0F888-A6FD1184"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_02_N"
+          },
+          "ExpressionGUID": "C2D59749-4AB13B4A-C353A6BE-2C6DBEA8"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RoofingTiles004_1K_Displacement'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofingTiles004_1K_Displacement.0"
+          },
+          "ExpressionGUID": "F376B026-4BFBFD02-C8504885-14EF5529"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RoofingTiles004_1K_NormalDX'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Archanastre-IV/Roof/RoofingTiles004_1K_NormalDX.0"
+          },
+          "ExpressionGUID": "450E4073-4EA7F478-F4730A91-CAC1FBEE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.562,
+            "G": 0.413326,
+            "B": 0.254782,
+            "A": 1.0,
+            "Hex": "C6AC8A"
+          },
+          "ExpressionGUID": "599867D6-4FDF412F-53186291-70EF3C11"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.18,
+            "G": 0.18,
+            "B": 0.18,
+            "A": 1.0,
+            "Hex": "767676"
+          },
+          "ExpressionGUID": "4529DE77-4936D524-7E51F586-999A18F2"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Snow Up Vector",
+        "value": true,
+        "overridden": true,
+        "guid": "4082B86A42E49E4CB826F299D3106599"
+      }
+    ],
+    "componentMasks": []
+  }
+}

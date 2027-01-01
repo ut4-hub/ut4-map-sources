@@ -1,0 +1,65 @@
+{
+  "name": "MI_Chill_Metal_01SNOW_2",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/MI_Chill_Metal_01SNOW_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chill_Metal_01SNOW_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_Metal_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/M_Chill_Metal_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "3AA4E7C5-405B0696-6066F0B2-8B103170"
+        },
+        {
+          "ParameterName": "SnowBreakupHi",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "EB9A4751-412223BC-68F0F1A9-621E4F0A"
+        },
+        {
+          "ParameterName": "SnowBreakupLow",
+          "ParameterValue": 0.003359,
+          "ExpressionGUID": "9F80435E-4BDEDB85-B21A1BB0-B090AAF9"
+        },
+        {
+          "ParameterName": "SnowHi",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "5681AAEA-496B720D-C7DAC9BC-C151DC8D"
+        },
+        {
+          "ParameterName": "SnowLow",
+          "ParameterValue": -0.159206,
+          "ExpressionGUID": "07FF35FF-4ABB608F-0866BEAB-278AB3E5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Snow Up Vector",
+        "value": true,
+        "overridden": true,
+        "guid": "4082B86A42E49E4CB826F299D3106599"
+      }
+    ],
+    "componentMasks": []
+  }
+}
