@@ -6,7 +6,7 @@
   "pending": 57
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T04:28:38Z",
+ "generated_utc": "2027-01-01T04:56:35Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1131,7 +1131,7 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T04:09:37Z",
+   "built_utc": "2027-01-01T04:37:56Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2398,7 +2398,7 @@
   },
   "FR-Heist+": {
    "author": "Epic Games",
-   "built_utc": "2026-12-26T16:55:44Z",
+   "built_utc": "2027-01-01T04:33:56Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -2416,7 +2416,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Heist+",
-   "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_86D_Robot_Head, M_86D_Robot_Legs, M_86D_Robot_Visor, dark max/mean=0.82/0.26; build: audit HARD: unhandled actor class activationC_C x1; HOLD: WAIT build cache (not a pull; what is public stays up): pak built after 2026-12-26 03:29Z with the shared cache that returned wrong collision data; no release until the cook question is answered (order of main 13:15Z); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-Heist+",
    "status": "pending",
    "utcc_id": null
@@ -2516,13 +2516,13 @@
   },
   "FR-HornWood04": {
    "author": "tidu",
-   "built_utc": "2026-12-26T16:16:32Z",
+   "built_utc": "2027-01-01T04:53:19Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": "nav_incomplete",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=33",
+    "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
@@ -2534,7 +2534,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-HornWood04",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.50/0.17; build: FLOORNODE-CHECK FAIL 8 of 316 author path nodes have no pawn floor: n1000.JumpEnd(1404,-12402,380) n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93); PREP-CHECK FAIL zero_normal_meshes=1 HW_RallyPoint(100%); NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/22 navsys=True navdata=0 off: UTTeamPlayerStart10(-2500,-24600,-458) UTTeamPlayerStart11(4600,4050,742) UTTeamPl; NAV-LINKS-CHECK FAIL doors=4 team_links=0 pads=2 pad_links=0 lifts=1 lift_links=0 nodes=0 the map has no path nodes; jump links: 0 of 0 nodes, pass reached 0 %; FLOORNODE-CHECK FAIL 8 of 316 author path nodes have no pawn floor: n1000.JumpEnd(1404,-12402,380) n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93) (STALE: this collision check ran; navmesh incomplete (bots cannot path); audit HARD: unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; unhandled actor class RampSplineMesh_C x1; HOLD: WAIT (not a pull; the published version stays up): pak 14c65998dc3e has 87 percent of the BSP on a stand-in material (built 2026-12-26 11:06Z with the outdated material step); wait for the new full build.; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.06/0.03; build: FLOORNODE-CHECK FAIL 7 of 316 author path nodes have no pawn floor: n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93) n700.JumpStart(-2916,-14142,-157); PREP-CHECK FAIL zero_normal_meshes=1 HW_RallyPoint(100%); FLOORNODE-CHECK FAIL 7 of 316 author path nodes have no pawn floor: n1001.JumpStart(-2056,-13752,-102) n1028.JumpStart(-1674,-13614,-93) n700.JumpStart(-2916,-14142,-157) (STALE: this collision check ; audit HARD: unhandled actor class BlitzThresholdAlarm_C x2; unhandled actor class HornActivate_NoEffect_C x1; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; default material used in game for: ShellDirtWorldPosAO ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-HornWood04",
    "status": "pending",
    "utcc_id": null
