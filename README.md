@@ -154,11 +154,13 @@ These shipped in the retail pak under `EpicInternal/` but have **no uncooked sou
 
 ## Community maps — original source found (in this repo)
 
-Original **uncooked** UT4 editor source found publicly (2026-12-23 search) and preserved here for rebuilding on newer
+Original **uncooked** UT4 editor source found publicly (2026-12-23 search, with further finds on 2026-12-31) and preserved here for rebuilding on newer
 engines. Each folder has `provenance.json` (source URL, author, upstream commit, package versions, sha256 per file) and
 the author's notes. No licence was stated by any author; credit belongs to them and a folder is removed on request.
 If a later version of a map's source turns up, it is added as a new sibling folder. CTF-Castle (UTCC #1046) also has
 found source: `CTF/CTF-Castle/found-feikovandijk-github` (12 map versions, 4.15-era editor).
+DM-Grinder and DM-Pressure are the October 2016 A1 ports, earlier than the catalog/UTCC cooked releases. FR-Oudegracht
+is the 2020-10-01 GitHub source, earlier than UTCC 1.54.
 
 | Map | Gametype | Provenance | Status |
 |---|---|---|---|
@@ -166,6 +168,9 @@ found source: `CTF/CTF-Castle/found-feikovandijk-github` (12 map versions, 4.15-
 | DM-OrbitalDebris | DM | original uncooked alpha source (early-2015 editor) by Lord_Porksword — `Deathmatch/DM-OrbitalDebris/found-lordporksword-mediafire` | 📦 |
 | DM-Mik14b | DM | original uncooked layout prototype (early-2015 editor) by Lord_Porksword — `Deathmatch/DM-Mik14b/found-lordporksword-mediafire` | 📦 |
 | DM-EKPlayground | DM | original uncooked test map (early-2015 editor), author unclear (repo evan-kawa) by evan-kawa — `Deathmatch/DM-EKPlayground/found-evan-kawa-github` | 📦 |
+| DM-Grinder | DM | original uncooked A1 source (October 2016 umap + ported assets) by MoxNix — `Deathmatch/DM-Grinder/found-moxnix-mpf` | 📦 |
+| DM-Pressure | DM | original uncooked A1 source (October 2016 umap + ported assets) by MoxNix — `Deathmatch/DM-Pressure/found-moxnix-mpf` | 📦 |
+| FR-Oudegracht | FR | original uncooked source (umap + BuiltData, 2020-10-01) by Jordi van der Hulst — `FlagRun/FR-Oudegracht/found-jordi-github` | 📦 |
 
 ## Community maps — stevelois.com
 
