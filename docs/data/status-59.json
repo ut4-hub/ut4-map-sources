@@ -6,7 +6,7 @@
   "pending": 58
  },
  "engine": "5.9",
- "generated_utc": "2027-01-01T03:14:25Z",
+ "generated_utc": "2027-01-01T03:39:41Z",
  "maps": {
   "CTF-Beatitude-UT99_metal-4": {
    "author": "Metalfist",
@@ -1131,12 +1131,12 @@
   },
   "FR-CYA": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T03:06:43Z",
+   "built_utc": "2027-01-01T03:36:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -1149,7 +1149,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-CYA",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Glass, dark max/mean=0.55/0.18; build: PREP-CHECK FAIL zero_normal_meshes=1 DoorCtru_Rally(100%)\nHANDOFF-CHECK FAIL the level was not handed off: FATAL: packages of FR-CYA are missing in the hand-off (HANDOFF_ANY_CLOSURE=1 = looked at); audit HARD: unhandled actor class DeliveryPointIconCYA_C x1; unhandled actor class Generic_Lift_1200_C x7; unhandled actor class activationC_C x3; unhandled actor class activationCya_C x1; unhandled actor class conveyor_C x2; unhandled actor class explosionRF_bp2_C x3; unhandled actor class explosionRF_bp_C x1; HOLD: PARKED 2026-12-31: pak 42821dd90ad6: bots PASS 15.9, drop+walk done, restaged, gates FAIL G8 only. The 6 lifts G8 names are false (LIFT-STOCK placed them). Real: Generic_Lift_1335 (no Lift Desti; conveyor x2, explosionRF_bp2 x3, activationC; default material used in game for: M_Glass(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Glass, dark max/mean=0.55/0.18; build: PREP-CHECK FAIL zero_normal_meshes=1 DoorCtru_Rally(100%); audit HARD: unhandled actor class DeliveryPointIconCYA_C x1; unhandled actor class Generic_Lift_1200_C x7; unhandled actor class activationC_C x3; unhandled actor class activationCya_C x1; unhandled actor class conveyor_C x2; unhandled actor class explosionRF_bp2_C x3; unhandled actor class explosionRF_bp_C x1; HOLD: PARKED 2026-12-31: pak 42821dd90ad6: bots PASS 15.9, drop+walk done, restaged, gates FAIL G8 only. The 6 lifts G8 names are false (LIFT-STOCK placed them). Real: Generic_Lift_1335 (no Lift Desti; conveyor x2, explosionRF_bp2 x3, activationC; default material used in game for: M_Glass(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "FR-CYA",
    "status": "pending",
    "utcc_id": null
