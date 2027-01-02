@@ -6,7 +6,7 @@
   "pending": 229
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T13:34:57Z",
+ "generated_utc": "2027-01-02T14:03:41Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -5258,7 +5258,7 @@
   },
   "CTF-Runoff_shell_v1_2": {
    "author": "RadiclLarry",
-   "built_utc": "2027-01-02T12:35:01Z",
+   "built_utc": "2027-01-02T13:37:04Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -5276,7 +5276,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Runoff_shell_v1_2",
-   "reason": "built; awaiting the client check",
+   "reason": "look passed, waits for drop, bot verdict and the reviewer (release_map.py): bot match: judged by the headless server (pass), not played again in the client; checked with client exe:fb19c17a0e8e/manifest:7e39f78e8815 on host-a",
    "source_name": "CTF-Runoff_shell_v1_2",
    "status": "pending",
    "utcc_id": null
@@ -7216,12 +7216,12 @@
   },
   "FR-Ashes01": {
    "author": "tidu",
-   "built_utc": "2027-01-01T15:49:46Z",
+   "built_utc": "2027-01-02T13:35:08Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -7231,11 +7231,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-Ashes01",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.03/0.01; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "FR-Ashes01",
    "status": "pending",
    "utcc_id": null
@@ -7815,12 +7814,12 @@
   },
   "FR-City": {
    "author": "GSC",
-   "built_utc": "2027-01-01T17:33:17Z",
+   "built_utc": "2027-01-02T13:42:19Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=2 overlapping=33",
+    "lightmap_uv_warnings": "wrapping=3 overlapping=36",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -7830,11 +7829,10 @@
    "mapsrc_bundle": "sha256:ebf01d4e2d3dd2262d914be2b6b8e78f46d1700d41cc7db0cf4a80ebe56fb8b9",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-City",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.34/0.22; build: VOLUME-BODIES FAIL mode=staged volumes=135 samples=39 before=0 after_rebuildvolumes=38 after_maprebuild=38 after_reload=38 saved=True t=28s; audit HARD: unhandled actor class DigitalClock_C x1; unhandled actor class MatineeActor x1; unhandled actor class Mistic_C x1; unhandled actor class ShowLeaderName_C x1; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; default material used in game for: brushed_base ; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-City",
    "status": "pending",
    "utcc_id": null
@@ -7972,12 +7970,12 @@
   },
   "FR-Diesel": {
    "author": "Hwy645Hitman",
-   "built_utc": "2027-01-02T03:42:38Z",
+   "built_utc": "2027-01-02T13:34:25Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -7987,11 +7985,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-Diesel",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-Diesel",
    "status": "pending",
    "utcc_id": null
