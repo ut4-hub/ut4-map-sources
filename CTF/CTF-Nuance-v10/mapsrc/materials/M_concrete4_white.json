@@ -1,0 +1,99 @@
+{
+  "name": "M_concrete4_white",
+  "target": "/Game/EigeneDateien/Materials/concrete_4/M_concrete4_white",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EigeneDateien/Materials/concrete_4/T_concrete4_white.T_concrete4_white",
+    "/Game/EigeneDateien/Materials/concrete_4/T_concrete4_white_n.T_concrete4_white_n",
+    "/Game/EigeneDateien/Materials/concrete_4/T_concrete4white_s.T_concrete4white_s"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_concrete4_white",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 432,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_concrete4_white:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/concrete_4/M_concrete4_white.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_concrete4_white:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/concrete_4/M_concrete4_white.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_concrete4_white:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/concrete_4/M_concrete4_white.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FDD73A66-41ADD278-90CA7195-62F25E36"
+    }
+  }
+}

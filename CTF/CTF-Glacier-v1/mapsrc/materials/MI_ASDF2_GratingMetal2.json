@@ -1,0 +1,120 @@
+{
+  "name": "MI_ASDF2_GratingMetal2",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Misc/MI_ASDF2_GratingMetal2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1.T_Grating_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1_N.T_Grating_1_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF2_GratingMetal2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Masked_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/M_Masked_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Tiling - X",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "1CFA1218-4941EA74-B200CC9C-64CB4E9F"
+        },
+        {
+          "ParameterName": "Main Tiling - Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EE4BF437-44E06187-231B1FAB-7FCC6F51"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "B06BCB6A-445160CB-0C7C2796-23FA7ABA"
+        },
+        {
+          "ParameterName": "Rough",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "A5002DC0-4B30D074-CC03BE8D-4F728F32"
+        },
+        {
+          "ParameterName": "Rough Tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "616DF6A9-4A7404A5-7D0D559C-835C0ED7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Detail Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D"
+          },
+          "ExpressionGUID": "C45034B4-47947D26-3A1BF2AE-8BB93D39"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Grating_1'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1"
+          },
+          "ExpressionGUID": "BE6AF957-49CB3D73-D8F9828B-1A9FB3B2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Grating_1_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1_N"
+          },
+          "ExpressionGUID": "B8B78660-40665073-283F2AAB-3CE0E598"
+        },
+        {
+          "ParameterName": "Rough Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "41E2CA96-4F05EE8A-7A7ECE95-AE216C99"
+        },
+        {
+          "ParameterName": "Rough Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D"
+          },
+          "ExpressionGUID": "FD29EC60-4889E8C7-0B973B8A-0F2F263F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "3CF4AFB4-4DB72406-D152D299-8BC4B057"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.05,
+            "G": 0.045625,
+            "B": 0.037,
+            "A": 1.0,
+            "Hex": "3F3C36"
+          },
+          "ExpressionGUID": "47A17D6B-471099CB-6ACD929A-A9C97120"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "M_Add_Sprite_Master_DepthFade",
+  "target": "/Game/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_Master_DepthFade",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineResources/Black.Black"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Add_Sprite_Master_DepthFade",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Add_Sprite_Master_DepthFade:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_Master_DepthFade.1"
+        }
+      ],
+      "StateId": "F26C8F12-40644592-56F6C9A5-3D074636"
+    }
+  }
+}

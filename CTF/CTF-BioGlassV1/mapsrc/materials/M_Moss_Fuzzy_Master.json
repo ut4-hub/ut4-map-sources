@@ -1,0 +1,186 @@
+{
+  "name": "M_Moss_Fuzzy_Master",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_D.T_ThickMoss_01_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/T_TilingNoise06.T_TilingNoise06"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Moss_Fuzzy_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Grass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Grass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "bEnableCrackFreeDisplacement": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Moss_Fuzzy_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Moss_Fuzzy_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss_Fuzzy_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss_Fuzzy_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss_Fuzzy_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Moss_Fuzzy_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Moss_Fuzzy_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Moss_Fuzzy_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss_Fuzzy_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss_Fuzzy_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss_Fuzzy_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "82D6AAC8-4EA78249-19B8C3A0-EC51E304"
+    }
+  }
+}

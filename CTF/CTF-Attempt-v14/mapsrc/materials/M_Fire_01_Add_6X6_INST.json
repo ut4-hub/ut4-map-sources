@@ -1,0 +1,46 @@
+{
+  "name": "M_Fire_01_Add_6X6_INST",
+  "target": "/Game/InfinityBladeEffects/Effects/FX_Materials/Fire/M_Fire_01_Add_6X6_INST",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/InfinityBladeEffects/Effects/FX_Textures/Fire/T_Fire_subUV_6X6.T_Fire_subUV_6X6"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fire_01_Add_6X6_INST",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Add_Sprite_SubUV_Master'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_SubUV_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Intensity",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "EB8D8CF6-4841DF84-3149C092-14BA062D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DIFF",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fire_subUV_6X6'",
+            "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX_Textures/Fire/T_Fire_subUV_6X6.0"
+          },
+          "ExpressionGUID": "F24F8683-44BF2975-E7E56682-4CB75893"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Additive",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "M_ramp_plane_rk2_Inst_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_ramp_plane_rk2_Inst_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D.T_Metal_Gray_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ramp_plane_rk2_Inst_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_ramp_plane_rk_Inst'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_ramp_plane_rk_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Roughness Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C2A4B3D1-4BC21708-61349B85-BC6FA9EF"
+        },
+        {
+          "ParameterName": "Main Roughness Tiling",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "F6E6FD14-47EFDFA0-61DA2CB0-2A0B59F4"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7F69BE42-49F16740-FF7C1999-3245B533"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Rough Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_D"
+          },
+          "ExpressionGUID": "327E4CDA-41AADA56-597DDDB0-46D582A3"
+        }
+      ]
+    }
+  }
+}

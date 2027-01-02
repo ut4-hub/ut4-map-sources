@@ -1,0 +1,53 @@
+{
+  "name": "PurpleLightGlow1",
+  "target": "/Game/Laambo/Materials/PurpleLightGlow1",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "PurpleLightGlow1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PurpleLightGlow1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/PurpleLightGlow1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PurpleLightGlow1:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/PurpleLightGlow1.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PurpleLightGlow1:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/PurpleLightGlow1.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2B4BEA36-458DB827-F1AF92B9-591EDF7E"
+    }
+  }
+}

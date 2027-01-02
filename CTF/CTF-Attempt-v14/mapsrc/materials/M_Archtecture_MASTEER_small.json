@@ -1,0 +1,552 @@
+{
+  "name": "M_Archtecture_MASTEER_small",
+  "target": "/Game/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Effects/Fx_Magic/Materials/T_Pillar_Heat_01.T_Pillar_Heat_01",
+    "/Game/Elemental/Effects/Fx_Magic/Materials/T_Pillar_RuneLine_01.T_Pillar_RuneLine_01",
+    "/Game/Elemental/Environment/Throne_Interior/Texture/T_Pillar_D_small.T_Pillar_D_small",
+    "/Game/Elemental/Environment/Throne_Interior/Texture/T_ThroneRoom_PillarCracks_E.T_ThroneRoom_PillarCracks_E",
+    "/Game/Elemental/Environment/Throne_Interior/Texture/T_ThroneRoom_PillarCracks_Texture.T_ThroneRoom_PillarCracks_Texture",
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Pillar_M_small.T_Pillar_M_small",
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Pillar_N_small.T_Pillar_N_small",
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Pillar_S_small.T_Pillar_S_small",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces02/Textures/T_PillarCracks_D.T_PillarCracks_D",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces02/Textures/T_PillarCracks_H.T_PillarCracks_H",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces02/Textures/T_PillarCracks_N.T_PillarCracks_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Archtecture_MASTEER_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 1472,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.39"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Archtecture_MASTEER_small:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Archtecture_MASTEER_small:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Archtecture_MASTEER_small:MaterialExpressionTextureObjectParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.43"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Archtecture_MASTEER_small:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Archtecture_MASTEER_small:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.49"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Archtecture_MASTEER_small:MaterialExpressionTextureObjectParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.42"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Archtecture_MASTEER_small:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.50"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Archtecture_MASTEER_small:MaterialExpressionTextureObjectParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.41"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Archtecture_MASTEER_small:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.55"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Archtecture_MASTEER_small:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.48"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Archtecture_MASTEER_small:MaterialExpressionTextureObjectParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Archtecture_MASTEER_small:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.44"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Archtecture_MASTEER_small:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.47"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.54"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.56"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Archtecture_MASTEER_small:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.52"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Archtecture_MASTEER_small:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.53"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Archtecture_MASTEER_small:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.46"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Archtecture_MASTEER_small:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.45"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Archtecture_MASTEER_small:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.58"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticBoolParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Archtecture_MASTEER_small:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Archtecture_MASTEER_small:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER_small.22"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6BFDC901-4907E629-1042EDB2-EFB38420",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ThroneRoom_Ice_Ash_Layer'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/MF_ThroneRoom_Ice_Ash_Layer.14"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "590F8E4D-41E887DC-F83A35BD-2BA7E9CA",
+          "Function": {
+            "ObjectName": "MaterialFunction'SnowMask'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Ice_Assets/Materials/SnowMask.0"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "201493D3-40B71F02-624DA78A-7698CCCD",
+          "Function": {
+            "ObjectName": "MaterialFunction'SnowMaterial'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Ice_Assets/Materials/SnowMaterial.3"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "C1BC13D8-492565BD-82DD8890-76048625",
+          "Function": {
+            "ObjectName": "MaterialFunction'Throne_DamageBlend'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces02/Material/Throne_DamageBlend.5"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "64E082EF-4E30DF70-D46480B1-DA026B21"
+    }
+  }
+}

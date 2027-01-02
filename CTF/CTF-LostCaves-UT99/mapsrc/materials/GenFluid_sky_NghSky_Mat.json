@@ -1,0 +1,43 @@
+{
+  "name": "GenFluid_sky_NghSky_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/lgCTF-LostCaves-UT99/GenFluid_sky_NghSky_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/lgCTF-LostCaves-UT99/GenFluid_sky_NghSky.GenFluid_sky_NghSky"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenFluid_sky_NghSky_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenFluid_sky_NghSky_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/lgCTF-LostCaves-UT99/GenFluid_sky_NghSky_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3C33ACB0-4F5EFFCB-284809AC-02A8C2C0"
+    }
+  }
+}

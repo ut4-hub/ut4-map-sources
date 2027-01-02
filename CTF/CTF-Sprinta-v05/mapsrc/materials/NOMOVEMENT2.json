@@ -1,0 +1,93 @@
+{
+  "name": "NOMOVEMENT2",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Banners/NOMOVEMENT2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "NOMOVEMENT2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_BlowingBanner_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Banners/M_Chill_BlowingBanner_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Displace Amount",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6B728268-4A4D181B-FF79B6B8-26C85B6D"
+        },
+        {
+          "ParameterName": "Wind Displace Speed",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "EEDA8DBF-492D2AA5-B4F07991-0E35C56B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Cloth Color",
+          "ParameterValue": {
+            "R": 0.23,
+            "G": 0.23,
+            "B": 0.23,
+            "A": 0.0,
+            "Hex": "848484"
+          },
+          "ExpressionGUID": "63A2BAF7-472D8081-E9AB3EA5-82F6DB8B"
+        },
+        {
+          "ParameterName": "Design Color",
+          "ParameterValue": {
+            "R": 0.065,
+            "G": 0.034793,
+            "B": 0.00455,
+            "A": 0.0,
+            "Hex": "48340E"
+          },
+          "ExpressionGUID": "0E9BDC8A-413F398D-9E0D85B9-AEEEE55B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Alternate Direction",
+        "value": true,
+        "overridden": true,
+        "guid": "45851CE34D2BD6A197CD349B99F3A567"
+      }
+    ],
+    "componentMasks": [
+      {
+        "name": "Mask Gradient",
+        "r": false,
+        "g": true,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "84C5216040427F35E0EE638EE2CDD502"
+      },
+      {
+        "name": "Mask_RGB_Channel",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "FFB5C2184E452B1426BFABB36411832C"
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "name": "MarmolGris",
+  "target": "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/MarmolGris",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/gray-polished-granite_albedo.gray-polished-granite_albedo",
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/gray-polished-granite_metallic.gray-polished-granite_metallic",
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/gray-polished-granite_normal-dx.gray-polished-granite_normal-dx",
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/gray-polished-granite_roughness.gray-polished-granite_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MarmolGris",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_47",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_50",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_49",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_48",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": -160,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MarmolGris:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/MarmolGris.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MarmolGris:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/MarmolGris.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MarmolGris:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/MarmolGris.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MarmolGris:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/MarmolGris/MarmolGris.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0FBD0B69-4F4A3898-683A4AA6-555EF065"
+    }
+  }
+}

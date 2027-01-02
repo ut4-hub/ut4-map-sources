@@ -1,0 +1,83 @@
+{
+  "name": "MI_Liandri_Floor_Tiling_02_Darker",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Floors/MI_Liandri_Floor_Tiling_02_Darker",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_Floor_Tiling02_M.T_Liandri_Floor_Tiling02_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_N.T_Patina_Metal_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Floor_Tiling_02_Darker",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint01 Roughness Max",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "78A0E063-48048F99-878268BE-D7E93F5F"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Min",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C06ADCC6-468EB80F-0C0FABB4-F044121D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Patina_Metal_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Floor_Tiling02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_Floor_Tiling02_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.215,
+            "G": 0.215,
+            "B": 0.215,
+            "A": 1.0,
+            "Hex": "808080"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.25031,
+            "B": 0.1935,
+            "A": 1.0,
+            "Hex": "95897A"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        }
+      ]
+    }
+  }
+}

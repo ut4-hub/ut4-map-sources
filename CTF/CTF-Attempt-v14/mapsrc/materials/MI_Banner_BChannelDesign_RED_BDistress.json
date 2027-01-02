@@ -1,0 +1,120 @@
+{
+  "name": "MI_Banner_BChannelDesign_RED_BDistress",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Banners/Distressed/MI_Banner_BChannelDesign_RED_BDistress",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Banner_BChannelDesign_RED_BDistress",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chill_BlowingBanner_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Banners/M_Chill_BlowingBanner_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Displace Amount",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "6B728268-4A4D181B-FF79B6B8-26C85B6D"
+        },
+        {
+          "ParameterName": "DisplaceScaleX",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A84DA694-4D693283-BFCF79AD-730F307F"
+        },
+        {
+          "ParameterName": "DisplaceScaleY",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "6CA062A7-442D91E7-CD6DBBA4-9D91BA76"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Cloth Color",
+          "ParameterValue": {
+            "R": 0.207843,
+            "G": 0.020784,
+            "B": 0.026129,
+            "A": 0.0,
+            "Hex": "7E272D"
+          },
+          "ExpressionGUID": "63A2BAF7-472D8081-E9AB3EA5-82F6DB8B"
+        },
+        {
+          "ParameterName": "Design Color",
+          "ParameterValue": {
+            "R": 0.14,
+            "G": 0.14,
+            "B": 0.14,
+            "A": 0.0,
+            "Hex": "686868"
+          },
+          "ExpressionGUID": "0E9BDC8A-413F398D-9E0D85B9-AEEEE55B"
+        },
+        {
+          "ParameterName": "g",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": -5.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "C26E5B5D-4180EA3C-8C7118AE-783FEDB0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Alternate Direction",
+        "value": true,
+        "overridden": true,
+        "guid": "45851CE34D2BD6A197CD349B99F3A567"
+      },
+      {
+        "name": "UseDistressedAlphas",
+        "value": true,
+        "overridden": true,
+        "guid": "3F5A44CD46636E4E2A6803B0185967C5"
+      }
+    ],
+    "componentMasks": [
+      {
+        "name": "DistressedAlpha_RGB_Channel",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "6C8F2A2F4C2C1E6EFA36EC8F844D3AC7"
+      },
+      {
+        "name": "Mask Gradient",
+        "r": false,
+        "g": true,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "84C5216040427F35E0EE638EE2CDD502"
+      },
+      {
+        "name": "Mask_RGB_Channel",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "FFB5C2184E452B1426BFABB36411832C"
+      }
+    ]
+  }
+}

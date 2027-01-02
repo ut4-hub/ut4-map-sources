@@ -1,0 +1,78 @@
+{
+  "name": "DecalWet_Tuba_GreenMoss_03",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/DecalWet_Tuba_GreenMoss_03",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_CircularAlpha.T_Moss_CircularAlpha",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DecalWet_Tuba_GreenMoss_03",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 5000.0,
+          "ExpressionGUID": "CAB8893B-48806C99-D241E481-DB1CC249"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "A88E21F1-41ACD751-50E17C8E-C5D3DE3F"
+        },
+        {
+          "ParameterName": "Tr",
+          "ParameterValue": 0.644573,
+          "ExpressionGUID": "9EB4C082-4ACAFEBB-0ADEADA6-E906BAD6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D"
+          },
+          "ExpressionGUID": "81409EA8-4A34462A-B858DD82-90A048C7"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ThickMoss_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N"
+          },
+          "ExpressionGUID": "FB1A80FF-46101929-2207E99E-3839E3F1"
+        },
+        {
+          "ParameterName": "OpacityMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_CircularAlpha'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_CircularAlpha"
+          },
+          "ExpressionGUID": "9086EF35-44D1F81D-6D2CC5B6-FCBDCDB0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.307499,
+            "G": 0.375,
+            "B": 0.24,
+            "A": 0.0,
+            "Hex": "97A586"
+          },
+          "ExpressionGUID": "0111E9FA-4DB1D3A4-EFED9591-0EB6B872"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Concrete_Trim_A_Inst",
+  "target": "/Game/FactoryDistrict/Materials/Concrete_Trim_A_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Concrete_Trim_A.Concrete_Trim_A",
+    "/Game/FactoryDistrict/Textures/Concrete_Trim_C.Concrete_Trim_C",
+    "/Game/FactoryDistrict/Textures/Concrete_Trim_N.Concrete_Trim_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Concrete_Trim_A_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "14FB050C-46D79E9E-58CF0CA4-F36BFC20"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_Trim_A'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_Trim_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_Trim_C'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_Trim_C.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_Trim_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Concrete_Trim_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.465,
+            "G": 0.465,
+            "B": 0.465,
+            "A": 1.0,
+            "Hex": "B6B6B6"
+          },
+          "ExpressionGUID": "BF897DF3-42D8E4FB-D12DD2A3-54A15048"
+        }
+      ]
+    }
+  }
+}

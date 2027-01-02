@@ -1,0 +1,105 @@
+{
+  "name": "MI_Liandri_Jump_Pad02_RED",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Structured-UT2004/MI_Liandri_Jump_Pad02_RED",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_JumpPad_M.T_Liandri_JumpPad_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_JumpPad_N.T_Liandri_JumpPad_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Jump_Pad02_RED",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "EmissiveDirtMin",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "2743A139-45C90D9F-8C43D8BB-3EF07AF0"
+        },
+        {
+          "ParameterName": "ContactPower",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "B637EAD3-4294EE66-30EE6B9A-83E16F52"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "DirtLeak",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "F10E3109-452F8622-EEADDA9C-61D98B99"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_JumpPad_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_JumpPad_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_JumpPad_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Lift/T_Liandri_JumpPad_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SSSColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.069749,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF4A00"
+          },
+          "ExpressionGUID": "429CB7D4-4513E444-F33EDDB0-629DE880"
+        },
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Tiles_ages",
+  "target": "/Game/Maps/DarkHell/FLOORMATS/Tiles_ages",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Textures/T_Concrete_Tiles_D.T_Concrete_Tiles_D",
+    "/Game/Maps/DarkHell/Textures/T_Concrete_Tiles_N.T_Concrete_Tiles_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tiles_ages",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiles_ages:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/Tiles_ages.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiles_ages:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/FLOORMATS/Tiles_ages.2"
+        }
+      ],
+      "StateId": "B6EFF59E-45D70CE9-E8EE4DB2-C7F998F2"
+    }
+  }
+}
