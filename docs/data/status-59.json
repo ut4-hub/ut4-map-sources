@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 145,
   "failed": 13,
-  "pending": 172
+  "pending": 176
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T05:21:44Z",
+ "generated_utc": "2027-01-02T05:42:56Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -141,7 +141,7 @@
   },
   "CTF-AW-SkatePark_XL-v2": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T21:30:48Z",
+   "built_utc": "2027-01-02T05:21:25Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -151,12 +151,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "{AW}Laambo",
    "mapsrc_bundle": "sha256:e87036418f1be1b862affb26564974861f1a0407082cb9f5591a2e451fa2e03e",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-AW-SkatePark_XL-v2",
@@ -167,7 +168,7 @@
   },
   "CTF-Abreez-SE-UT99_metal-1": {
    "author": "MetalFist",
-   "built_utc": "2027-01-01T21:30:49Z",
+   "built_utc": "2027-01-02T05:26:25Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -177,18 +178,44 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "g3zo! - Modified by CrovaX",
    "mapsrc_bundle": "sha256:5bf1fdce35cafb488e30ac35e771ed0d44a7472cfdd896391e9c7085f44fddd6",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Abreez-SE-UT99_metal-1",
    "reason": "released: client check WARN 2027-01-01T21:12:23Z; client check of 2027-01-01T21:12:23Z on host-a, pictures batch59check-n3/CTF-Abreez-SE-UT99_metal-1/view/; drop al-AbreezSEUT99me-1909 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: lit bases with team signs, textured (white strands at screen centre are drawn by this client build on every map, not map content)",
    "source_name": "CTF-Abreez-SE-UT99_metal-1",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Abydoz-V2": {
+   "author": "Danos",
+   "built_utc": "2027-01-02T05:35:15Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Timofspades",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Abydoz-V2",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Abydoz-V2",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Access-R3": {
@@ -218,7 +245,7 @@
   },
   "CTF-Acrony-v09": {
    "author": "barsam2",
-   "built_utc": "2027-01-01T21:30:59Z",
+   "built_utc": "2027-01-02T05:31:35Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -228,12 +255,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "barsam2",
    "mapsrc_bundle": "sha256:7c3258077ae03c3853681b390cf6625b7da4f41c037c0187e19948b92983e614",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Acrony-v09",
@@ -418,6 +446,31 @@
    "public_name": "CTF-Aries",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.04/0.01; build: FLOORNODE-CHECK FAIL 5 of 168 author path nodes have no pawn floor: n100.JumpStart(-1692,-1732,660) n101.JumpEnd(-3103,-875,660) n104.JumpEnd(-1170,2292,660); FLOORNODE-CHECK FAIL 5 of 168 author path nodes have no pawn floor: n100.JumpStart(-1692,-1732,660) n101.JumpEnd(-3103,-875,660) n104.JumpEnd(-1170,2292,660) (STALE: this collision check ran before th; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Aries",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-BBurner": {
+   "author": "\u2014",
+   "built_utc": "2027-01-02T05:26:40Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=9",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "NickGravley aka Narayana",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-BBurner",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.58/0.36; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "source_name": "CTF-BBurner",
    "status": "pending",
    "utcc_id": null
   },
@@ -2587,6 +2640,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-LavaGiant-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-02T05:25:02Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Juan Pancho ' XceptOne ' Eekels",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-LavaGiant-UT99_metal-4",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.41/0.11; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-LavaGiant-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-LiandriDocks-UPUGs": {
    "author": "{SoW}DeathMask",
    "built_utc": "2027-01-02T00:51:57Z",
@@ -2994,6 +3072,31 @@
    "reason": "released: client check WARN 2027-01-01T20:12:08Z; client check of 2027-01-01T20:12:08Z on host-a, pictures batch59check-n3/CTF-NovemberCE-Xaer0__utcc1268/view/; drop al-NovemberCEXaer-1858 (host host-b), KillZ = -2009.999878; walks al-NovemberCEXaer-1858; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: team corridors and slime pit lit, textured (white strands at screen centre are drawn by this client build on every map, not map content)",
    "source_name": "CTF-NovemberCE-Xaer0__utcc1268",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-Noxion16-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-02T05:36:43Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=15",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Sidney 'Clawfist' Rauchberger",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Noxion16-UT99_metal-4",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Noxion16-UT99_metal-4",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Nucleus-UT99_metal-4": {
