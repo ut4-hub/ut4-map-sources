@@ -1,0 +1,81 @@
+{
+  "name": "HourIndus_woodtrim1_Mat_2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Cronomize/Trim/HourIndus_woodtrim1_Mat_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Cronomize/Trim/HourIndus_woodtrim1.HourIndus_woodtrim1",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Cronomize/Trim/HourIndus_woodtrim1_Normal.HourIndus_woodtrim1_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HourIndus_woodtrim1_Mat_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HourIndus_woodtrim1_Mat_2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Cronomize/Trim/HourIndus_woodtrim1_Mat_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HourIndus_woodtrim1_Mat_2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Cronomize/Trim/HourIndus_woodtrim1_Mat_2.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "05D664B9-4BD60F08-299FD7B2-B5C308CA"
+    }
+  }
+}

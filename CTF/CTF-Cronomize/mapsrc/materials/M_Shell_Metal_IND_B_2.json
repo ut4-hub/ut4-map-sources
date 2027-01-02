@@ -1,0 +1,113 @@
+{
+  "name": "M_Shell_Metal_IND_B_2",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_Metal_IND_B_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Metal_IND_B_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Metal_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_Metal_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic A",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "6DC5EB8B-4F8D4CC3-0F5244A8-AC6E8358"
+        },
+        {
+          "ParameterName": "Metallic B",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C66B99E9-46418603-D6EA4A88-136573F7"
+        },
+        {
+          "ParameterName": "Roughess A",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "7E093AA7-4ABA3A39-539018A9-F21EA3BE"
+        },
+        {
+          "ParameterName": "Roughness B",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C637743E-48CA79D1-1005D9B9-F615CE55"
+        },
+        {
+          "ParameterName": "Scale A",
+          "ParameterValue": 0.025,
+          "ExpressionGUID": "BB1EEC07-46D13E9E-A026699A-6D9A9EB7"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask A",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Cloudlayer'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer"
+          },
+          "ExpressionGUID": "4CCBA72F-4F9C2D90-6B5DF281-1F5C1535"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.12325,
+            "G": 0.135157,
+            "B": 0.145,
+            "A": 1.0,
+            "Hex": "62676A"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.105,
+            "G": 0.048448,
+            "B": 0.00915,
+            "A": 1.0,
+            "Hex": "5B3E18"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Mask Metallic",
+        "value": true,
+        "overridden": true,
+        "guid": "E2F62E09444069CFD5CB02B73B347407"
+      },
+      {
+        "name": "Mask Roughness",
+        "value": true,
+        "overridden": true,
+        "guid": "86524BFD4D2742214AA239ABA0FBAE69"
+      },
+      {
+        "name": "UseAdditionalMask",
+        "value": true,
+        "overridden": true,
+        "guid": "720EC270481044AD8F53C7A68B69C640"
+      }
+    ],
+    "componentMasks": []
+  }
+}

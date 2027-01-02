@@ -1,0 +1,99 @@
+{
+  "name": "M_Shell_ShipFloor_A",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_ShipFloor_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_panel_mask.shell_sci_panel_mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_ShipFloor_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Sci_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Tech/M_Shell_Sci_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "CDC70CEC-4BC15038-F296A182-02DF502A"
+        },
+        {
+          "ParameterName": "Metallic A",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "628EBC0A-4532BAA6-5155B992-67949EDC"
+        },
+        {
+          "ParameterName": "Metallic B",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6B54ADF4-49FE0889-B8E21599-EE3E52D8"
+        },
+        {
+          "ParameterName": "Roughness A",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "C32525F8-4B7F52E6-8D25E1B8-A7F0B305"
+        },
+        {
+          "ParameterName": "Roughness B",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B75EF6F4-41ADCDA8-48F9929E-75C08DCD"
+        },
+        {
+          "ParameterName": "Specular A",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "D0E3B556-49897798-321796BF-D5C7BF4E"
+        },
+        {
+          "ParameterName": "Specular B",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "2D01B459-4697C1AA-3333BE98-CB71467E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'shell_sci_panel_mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_panel_mask"
+          },
+          "ExpressionGUID": "27D7286B-46AE150D-3874D996-70EEF5B2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.23,
+            "G": 0.23,
+            "B": 0.23,
+            "A": 1.0,
+            "Hex": "848484"
+          },
+          "ExpressionGUID": "18CF4BFA-4319FC54-8A6685A8-0A4EBC53"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.213956,
+            "G": 0.215,
+            "B": 0.196725,
+            "A": 1.0,
+            "Hex": "7F807B"
+          },
+          "ExpressionGUID": "DEB0131F-425121A6-A1C6FD83-FFC92B55"
+        }
+      ]
+    }
+  }
+}

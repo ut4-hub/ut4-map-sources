@@ -1,0 +1,299 @@
+{
+  "name": "M_Water_Translucent",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_CaveWall_N.T_Cave_CaveWall_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_FlowMap_N.T_Cave_FlowMap_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_Water_Fluid01_N.T_Cave_Water_Fluid01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Water_Translucent",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_33",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_Translucent:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_Translucent:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Water_Translucent:MaterialExpressionTextureObject_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_Translucent:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Water_Translucent:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_Translucent:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_Translucent:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_Translucent:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_Translucent:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Translucent:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_Translucent:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Misc/M_Water_Translucent.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4904A280-402BE7DF-B065AABB-EAEC2EF2",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentSpaceFlow'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/TangentSpaceFlow.1"
+          }
+        },
+        {
+          "StateId": "4904A280-402BE7DF-B065AABB-EAEC2EF2",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentSpaceFlow'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/TangentSpaceFlow.1"
+          }
+        }
+      ],
+      "StateId": "5BB6ED20-470D5F74-580C18A5-519EC505"
+    }
+  }
+}

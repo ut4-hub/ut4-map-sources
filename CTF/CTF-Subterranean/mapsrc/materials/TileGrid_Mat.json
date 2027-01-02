@@ -1,0 +1,91 @@
+{
+  "name": "TileGrid_Mat",
+  "target": "/Game/RestrictedAssets/Mika170950/Materials/TileGrid_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_brick_mask.shell_brick_mask",
+    "/Game/RestrictedAssets/Mika170950/Materials/TileGrid.TileGrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TileGrid_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TileGrid_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Mika170950/Materials/TileGrid_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TileGrid_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Mika170950/Materials/TileGrid_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TileGrid_Mat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Mika170950/Materials/TileGrid_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TileGrid_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Mika170950/Materials/TileGrid_Mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TileGrid_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Mika170950/Materials/TileGrid_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "692431CD-4AF2CFDB-D8C266AD-5984447C"
+    }
+  }
+}

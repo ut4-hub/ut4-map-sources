@@ -1,0 +1,57 @@
+{
+  "name": "CTF-Azcanize-LE102_BSpruces_Mat",
+  "target": "/Game/UT99/CTF-Azcanize-LE102_BSpruces_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/CTF-Azcanize-LE102_BSpruces.CTF-Azcanize-LE102_BSpruces"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF-Azcanize-LE102_BSpruces_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-Azcanize-LE102_BSpruces_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/CTF-Azcanize-LE102_BSpruces_Mat.1"
+        }
+      ],
+      "StateId": "528034F7-4D59B568-1C5B6F9D-B90164BA"
+    }
+  }
+}

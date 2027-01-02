@@ -1,0 +1,175 @@
+{
+  "name": "M_shock_wave_01",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Tilling_Distortion_Map_01.T_Tilling_Distortion_Map_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Tilling_Distortion_Map_01_n.T_Tilling_Distortion_Map_01_n",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_flames_01.T_tilling_flames_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_shock_wave_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_75",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_76",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithMeshParticles": true,
+      "bUsesDistortion": true,
+      "EditorX": 560,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_shock_wave_01:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_wave_01:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_wave_01:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_wave_01:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_wave_01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_wave_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_shock_wave_01:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_wave_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "StateId": "025DAF66-4BD60C9D-62DED9A3-1D4EBE0A"
+    }
+  }
+}

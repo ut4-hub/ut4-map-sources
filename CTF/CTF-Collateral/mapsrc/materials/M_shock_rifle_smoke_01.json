@@ -1,0 +1,150 @@
+{
+  "name": "M_shock_rifle_smoke_01",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_ShockRifle_Smoke_01.T_ShockRifle_Smoke_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Tilling_Distortion_Map_01.T_Tilling_Distortion_Map_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_flames_01.T_tilling_flames_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_shock_rifle_smoke_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_77",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_78",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithMeshParticles": true,
+      "EditorX": 288,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_rifle_smoke_01:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_rifle_smoke_01:MaterialExpressionTextureSample_51'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_shock_rifle_smoke_01:MaterialExpressionDynamicParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_rifle_smoke_01:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_shock_rifle_smoke_01:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_rifle_smoke_01:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_shock_rifle_smoke_01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_shock_rifle_smoke_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "StateId": "F6C3ACCA-43A54724-F6B493A2-A8CDD37F"
+    }
+  }
+}

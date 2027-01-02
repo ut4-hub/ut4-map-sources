@@ -1,0 +1,162 @@
+{
+  "name": "iconmaster",
+  "target": "/Game/PWH/iconmaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/UI/MiniMap/minimap_atlas.minimap_atlas"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "iconmaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "DecalBlendMode": "DBM_DBuffer_Color",
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'iconmaster:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'iconmaster:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'iconmaster:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'iconmaster:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'iconmaster:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'iconmaster:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'iconmaster:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'iconmaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/PWH/iconmaster.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3EC98812-4B817666-6F844B81-CF861D94"
+    }
+  }
+}

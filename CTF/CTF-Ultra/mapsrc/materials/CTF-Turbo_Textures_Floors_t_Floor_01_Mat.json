@@ -1,0 +1,99 @@
+{
+  "name": "CTF-Turbo_Textures_Floors_t_Floor_01_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Turbo-UT3/CTF-Turbo_Textures_Floors_t_Floor_01_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Turbo-UT3/CTF-Turbo_Textures_Floors_t_Floor_01.CTF-Turbo_Textures_Floors_t_Floor_01",
+    "/Game/StarterContent/Textures/T_Concrete_Tiles_N.T_Concrete_Tiles_N",
+    "/Game/StarterContent/Textures/T_Metal_Steel_N.T_Metal_Steel_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CTF-Turbo_Textures_Floors_t_Floor_01_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-Turbo_Textures_Floors_t_Floor_01_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Turbo-UT3/CTF-Turbo_Textures_Floors_t_Floor_01_Mat.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-Turbo_Textures_Floors_t_Floor_01_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Turbo-UT3/CTF-Turbo_Textures_Floors_t_Floor_01_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CTF-Turbo_Textures_Floors_t_Floor_01_Mat:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Turbo-UT3/CTF-Turbo_Textures_Floors_t_Floor_01_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F6154083-42BF9BD5-3B1690BC-9D2BF1E7"
+    }
+  }
+}

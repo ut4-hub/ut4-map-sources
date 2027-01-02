@@ -1,0 +1,82 @@
+{
+  "name": "HourIndus_floor1antislip_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Cronomize/Floor/HourIndus_floor1antislip_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Cronomize/Floor/HourIndus_floor1antislip.HourIndus_floor1antislip",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Cronomize/Floor/HourIndus_floor1antislip_Normal.HourIndus_floor1antislip_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HourIndus_floor1antislip_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HourIndus_floor1antislip_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Cronomize/Floor/HourIndus_floor1antislip_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HourIndus_floor1antislip_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Cronomize/Floor/HourIndus_floor1antislip_Mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "30755D7E-4355447A-CDCE738D-2CD6447A"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "name": "Ground",
+  "target": "/Game/StarterContent/MyMaterial/Ground",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ground",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Ground:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Ground:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Ground:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Ground:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Ground:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Ground:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Ground:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Ground:MaterialExpressionTextureObjectParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Ground:MaterialExpressionTextureObjectParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ground:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/MyMaterial/Ground.7"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "975F4F09-45A5CDA1-6C82C4B7-98C8784E"
+    }
+  }
+}
