@@ -1,0 +1,82 @@
+{
+  "name": "BenTropical01_Texture_Leaf01_Mat_Inst",
+  "target": "/Game/Signify/BenTropical01_Texture_Leaf01_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Signify/BenTropical01_Texture_Leaf01.BenTropical01_Texture_Leaf01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "BenTropical01_Texture_Leaf01_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BSPMASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-FP-Anfractuous2-UT2004/BSPMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "U",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "CD0F7FA5-4E6FE6D8-32F64294-45CD3B01"
+        },
+        {
+          "ParameterName": "V",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "C2B84DA9-459E4CA6-4BD536BD-6601BEF6"
+        },
+        {
+          "ParameterName": "X",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C5AEBE8A-45394594-E8969589-C8057F97"
+        },
+        {
+          "ParameterName": "Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DC5129A8-4F2A4A63-8F5146B8-43FD5590"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Opacity Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BenTropical01_Texture_Leaf01'",
+            "ObjectPath": "UnrealTournament/Content/Signify/BenTropical01_Texture_Leaf01.0"
+          },
+          "ExpressionGUID": "A75456B0-44E5682A-FDF83FB7-3357E410"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BenTropical01_Texture_Leaf01'",
+            "ObjectPath": "UnrealTournament/Content/Signify/BenTropical01_Texture_Leaf01.0"
+          },
+          "ExpressionGUID": "D0352E4B-42252753-92671F98-262D03FD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseOpacityTexture",
+        "value": true,
+        "overridden": true,
+        "guid": "6F2172E849C407951E763C9162CAEA67"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "M_AtmosphereGlow_Inst2",
+  "target": "/Game/RestrictedAssets/Environments/Space/Materials/M_AtmosphereGlow_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AtmosphereGlow_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_AtmosphereGlow'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_AtmosphereGlow.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FalloffExponent",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7501D945-4B30B2BB-EB8298A9-897B1173"
+        },
+        {
+          "ParameterName": "FalloffExponent2",
+          "ParameterValue": 6.03203,
+          "ExpressionGUID": "03FA8083-4085B3AD-13037EA5-7B2B007B"
+        },
+        {
+          "ParameterName": "FesnelBaseRflFrac",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "05C79E12-4DCC352B-A5AC8C80-0ADE8FCA"
+        },
+        {
+          "ParameterName": "FesnelBrightness",
+          "ParameterValue": 189.09465,
+          "ExpressionGUID": "B983B9A1-4F3B6158-F747378E-827FC795"
+        },
+        {
+          "ParameterName": "FesnelExponent",
+          "ParameterValue": 3.078309,
+          "ExpressionGUID": "14F7DDC9-46949C2B-5F80848F-5D28AC87"
+        },
+        {
+          "ParameterName": "DotProductPower",
+          "ParameterValue": 1.81389,
+          "ExpressionGUID": "1D352815-47862AF2-CD8260A6-26A50036"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FresnelColor",
+          "ParameterValue": {
+            "R": 0.295,
+            "G": 0.512178,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "94BEFF"
+          },
+          "ExpressionGUID": "2EAE49A6-4124A6C9-0E6C99BA-01BCFC0E"
+        },
+        {
+          "ParameterName": "SunDirection",
+          "ParameterValue": {
+            "R": 1.558368,
+            "G": -0.933839,
+            "B": -1.033461,
+            "A": 4.04895,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "9625B77A-4833C2EE-F87A3A9F-013DEFC6"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

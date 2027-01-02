@@ -1,0 +1,70 @@
+{
+  "name": "MI_Hologram_2D_BT_9",
+  "target": "/Game/RestrictedAssets/Environments/BioTower/Materials/MI_Hologram_2D_BT_9",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Danger.T_Decal_Danger"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Hologram_2D_BT_9",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Hologram_2D_BT'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/BioTower/Materials/M_Hologram_2D_BT"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "761883EA-4F28E0C7-685BAAAA-C925C0DD"
+        },
+        {
+          "ParameterName": "ScanlineExposureMultiplier",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "71F2E6D9-41980C5B-B46C9685-5AF2FE1D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_0",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Danger'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Danger"
+          },
+          "ExpressionGUID": "09FD27B9-472584B2-C8C1BCAE-D4C79D56"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 12.0,
+            "B": 25.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B9AB2C7B-432C882F-FAF68389-5B98BE51"
+        },
+        {
+          "ParameterName": "HexScale",
+          "ParameterValue": {
+            "R": 64.0,
+            "G": 64.0,
+            "B": 64.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "FACB9E8B-4D061C74-79712FA9-D4D2DA79"
+        }
+      ]
+    }
+  }
+}

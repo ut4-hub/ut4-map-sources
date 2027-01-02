@@ -1,0 +1,83 @@
+{
+  "name": "MI_Liandri_Pipes_PipeB_ML_2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Pipes/MI_Liandri_Pipes_PipeB_ML_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01.T_Liandri_PipeB_M_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01.T_Liandri_PipeB_N_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Pipes_PipeB_ML_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Brightness",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "CE2ED416-4EE60FD1-182AFBA7-97B3846D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeB_N_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeB_M_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.137812,
+            "G": 0.133436,
+            "B": 0.14,
+            "A": 0.85,
+            "Hex": "D9686668"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.187032,
+            "G": 0.181093,
+            "B": 0.19,
+            "A": 0.85,
+            "Hex": "D9787679"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        }
+      ]
+    }
+  }
+}

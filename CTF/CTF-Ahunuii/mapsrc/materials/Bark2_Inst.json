@@ -1,0 +1,41 @@
+{
+  "name": "Bark2_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Foliage/Ivy/Bark2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Bark2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'Bark2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Ivy/Bark2.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.1,
+            "B": 0.1,
+            "A": 1.0,
+            "Hex": "595959"
+          },
+          "ExpressionGUID": "E57881BE-4246AA13-BBEE58BB-69BA4D93"
+        }
+      ]
+    }
+  }
+}

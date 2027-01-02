@@ -1,0 +1,104 @@
+{
+  "name": "M_CloudTwirl",
+  "target": "/Game/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CloudTwirl",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CloudTwirl:MaterialExpressionVectorParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_CloudTwirl:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CloudTwirl:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CloudTwirl:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CloudTwirl:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CloudTwirl:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CloudTwirl:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CloudTwirl:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CloudTwirl:MaterialExpressionVectorParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Space/Materials/M_CloudTwirl.9"
+        }
+      ],
+      "StateId": "D5E746F4-40A0AED0-BA0DD8A6-A8A374F7"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "name": "M_HangingBanner_01",
+  "target": "/Game/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Lava_Assets/Anims/T_HangingBanner_01_D.T_HangingBanner_01_D",
+    "/Game/Elemental/Environment/Lava_Assets/Anims/T_HangingBanner_01_M.T_HangingBanner_01_M",
+    "/Game/Elemental/Environment/Throne_Warspoils/Texture/T_damagetile01.T_damagetile01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HangingBanner_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HangingBanner_01:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HangingBanner_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HangingBanner_01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HangingBanner_01:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HangingBanner_01:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HangingBanner_01:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HangingBanner_01:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HangingBanner_01:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Lava_Assets/Anims/M_HangingBanner_01.4"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "StateId": "70FCFDB3-4DF7DA71-79735A8B-26F131AE"
+    }
+  }
+}

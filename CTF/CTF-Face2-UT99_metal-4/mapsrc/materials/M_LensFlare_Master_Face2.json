@@ -1,0 +1,123 @@
+{
+  "name": "M_LensFlare_Master_Face2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Flares/Textures/T_Flare_Round.T_Flare_Round",
+    "/Game/RestrictedAssets/Effects/Atmos/Flares/Textures/T_Flare_Soft.T_Flare_Soft",
+    "/Game/RestrictedAssets/Effects/Atmos/Flares/Textures/T_Round_Soft_01.T_Round_Soft_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LensFlare_Master_Face2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 1600,
+      "EditorY": -224,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LensFlare_Master_Face2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LensFlare_Master_Face2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LensFlare_Master_Face2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LensFlare_Master_Face2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LensFlare_Master_Face2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LensFlare_Master_Face2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LensFlare_Master_Face2:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LensFlare_Master_Face2:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LensFlare_Master_Face2:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Face-UT99/M_LensFlare_Master_Face2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F0F19DA2-49A617A3-4059AA80-DA32226C"
+    }
+  }
+}
