@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 151,
-  "failed": 6,
-  "pending": 138
+  "failed": 7,
+  "pending": 140
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T03:06:06Z",
+ "generated_utc": "2027-01-02T03:36:49Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -491,6 +491,31 @@
    "reason": "client check: ut4view WARN, missing=0, unbuilt=7, dark max/mean=0.78/0.60; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-BlackRiver_metal-1",
    "status": "failed",
+   "utcc_id": null
+  },
+  "CTF-Bleak-R3M2": {
+   "author": "UnrealBattles",
+   "built_utc": "2027-01-02T03:16:51Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "R3M",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Bleak-R3M2",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Bleak-R3M2",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Bleak-V": {
@@ -1911,6 +1936,31 @@
    "status": "cooked",
    "utcc_id": null
   },
+  "CTF-HoleArena": {
+   "author": "\u2014",
+   "built_utc": "2027-01-02T03:20:10Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "SamuMG",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-HoleArena",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.29/0.10; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-HoleArena",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-HolyOak_001b": {
    "author": "tidu",
    "built_utc": "2027-01-02T00:27:38Z",
@@ -2366,6 +2416,29 @@
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: FLOORNODE-CHECK FAIL 7 of 141 author path nodes have no pawn floor: n737.JumpStart(-3180,5796,-3370) n738.JumpStart(-3150,5751,-3370) n739.JumpStart(-3114,5697,-3370); FLOORNODE-CHECK FAIL 7 of 141 author path nodes have no pawn floor: n737.JumpStart(-3180,5796,-3370) n738.JumpStart(-3150,5751,-3370) n739.JumpStart(-3114,5697,-3370) (STALE: this collision check ran ; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-Maul-CE",
    "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Mesmerize-R3M": {
+   "author": "UnrealBattles",
+   "built_utc": "2027-01-02T03:16:23Z",
+   "checks": {
+    "collision": null,
+    "convert": null,
+    "lighting": null,
+    "lightmap_uv_warnings": null,
+    "nav": null,
+    "qa_gate": null,
+    "self_audit": null
+   },
+   "engine": "5.9",
+   "level_author": "Loque",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {},
+   "public_name": "CTF-Mesmerize-R3M",
+   "reason": "build incomplete: convert_rc=2 lighting=- cook=- pak=- ",
+   "source_name": "CTF-Mesmerize-R3M",
+   "status": "failed",
    "utcc_id": null
   },
   "CTF-MiniArena-Beta8": {
@@ -3773,7 +3846,7 @@
   },
   "CTF-UnrealDrunklet-beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-02T02:42:43Z",
+   "built_utc": "2027-01-02T02:47:13Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -3791,7 +3864,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-UnrealDrunklet-beta9",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.01/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-UnrealDrunklet-beta9",
    "status": "pending",
    "utcc_id": null
@@ -4007,7 +4080,7 @@
   },
   "CTF-VaultCity_jd2004": {
    "author": "JamesDong2004",
-   "built_utc": "2027-01-01T15:36:52Z",
+   "built_utc": "2027-01-02T02:46:43Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4017,12 +4090,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "JamesDong2004",
    "mapsrc_bundle": "sha256:07d6c3603d3e2ff9525ddf355acbba6bf46d1183446649cfedcb37d0c67b3dba",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-VaultCity_jd2004",
@@ -4760,12 +4834,12 @@
   },
   "FR-CaveAssault": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T16:37:07Z",
+   "built_utc": "2027-01-02T03:20:26Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
-    "lighting": null,
-    "lightmap_uv_warnings": null,
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -4775,11 +4849,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-CaveAssault",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "built; awaiting the client check",
    "source_name": "FR-CaveAssault",
    "status": "pending",
    "utcc_id": null
@@ -6739,7 +6812,7 @@
   },
   "FR-NecrisLohBeta": {
    "author": "krogtomarka",
-   "built_utc": "2027-01-02T02:31:32Z",
+   "built_utc": "2027-01-02T03:02:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -6757,7 +6830,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-NecrisLohBeta",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; default material used in game for: M_TempleWall_Gray1_Rebuilt ; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-NecrisLohBeta",
    "status": "pending",
    "utcc_id": null
@@ -7122,7 +7195,7 @@
   },
   "FR-RicSim_Bathroom-v01": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T03:50:08Z",
+   "built_utc": "2027-01-02T03:19:08Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -7140,7 +7213,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-RicSim_Bathroom-v01",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.19/0.06; build: FLOORNODE-CHECK FAIL 6 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3893.JumpStart(6960,4968,1260); FLOORNODE-CHECK FAIL 6 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3507.JumpStart(-4741,28037,4486) n3893.JumpStart(6960,4968,1260) (STALE: this collision check ran bef; HOLD: PARKED 2026-12-26T19:00Z: bots never capture on pak 5aef414a3bb3 (NO-CAPTURE, route=no). The one repair (paths, 2 tries 18:36Z and 18:48Z) was refused by the collision guard both times at the sa; 1 render tria; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_BlowingFlag, dark max/mean=0.19/0.06; build: FLOORNODE-CHECK FAIL 5 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3893.JumpStart(6960,4968,1260) n3979.JumpStart(7031,3521,1260); FLOORNODE-CHECK FAIL 5 of 557 author path nodes have no pawn floor: n3352.JumpEnd(5562,4410,1260) n3893.JumpStart(6960,4968,1260) n3979.JumpStart(7031,3521,1260) (STALE: this collision check ran befor; HOLD: PARKED 2026-12-31: pak 9ff7e11f994e bots PASS 11.6, but gate G4 FAIL (6 of 557 author nodes without floor). Pawn drops: 5 stand; at UTPathNode_3507 (-4741,28037,4486), which has walk links in the author map, the pawn falls and dies (ric-n3507-1231). A surface is missing there; converter fix needed.; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-RicSim_Bathroom-v01",
    "status": "pending",
    "utcc_id": null
