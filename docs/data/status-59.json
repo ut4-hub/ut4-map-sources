@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 171,
   "failed": 13,
-  "pending": 186
+  "pending": 192
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T07:51:35Z",
+ "generated_utc": "2027-01-02T08:18:33Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -110,6 +110,31 @@
    "reason": "released: client check PASS 2027-01-01T15:36:19Z; client check of 2027-01-01T15:36:19Z on host-a, pictures batch59check-n3/CTF-2on2-SpaceLego-Beta8/view/; drop al-2on2SpaceLegoB-1427 (host host-b), KillZ = -1048575.000000; walks al-2on2SpaceLegoB-1427; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: lit, textured, team colours and flags on bases",
    "source_name": "CTF-2on2-SpaceLego-Beta8",
    "status": "cooked",
+   "utcc_id": null
+  },
+  "CTF-ATH-BR": {
+   "author": "UnrealPUGs",
+   "built_utc": "2027-01-02T08:07:50Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=7",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Supsun",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-ATH-BR",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: audit HARD: unhandled actor class Music_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-ATH-BR",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-ATH-LG": {
@@ -261,7 +286,8 @@
    "mapsrc_bundle": "sha256:cb22c2874e381847087f91f18b6925d8f4c4ad21e56bec549a1e2395f6d74bd2",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Access-R3",
    "reason": "released: client check WARN 2027-01-01T20:41:22Z; client check of 2027-01-01T20:41:22Z on host-a, pictures batch59check-n3/CTF-Access-R3/view/; drop al-AccessR3-1800 (host host-b), KillZ = -2300.000000; walks al-AccessR3-1800; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: dim industrial base, textured; path node n135 drop-tested alive (white strands at screen centre are drawn by this client build on every map, not map content)",
@@ -653,6 +679,31 @@
    "public_name": "CTF-Bedrooms2_metal-1",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.38/0.08; build: FLOORNODE-CHECK FAIL 2 of 240 author path nodes have no pawn floor: n479.JumpEnd(947,-6080,-52) n598.JumpEnd(279,-6466,-50); AUTHORHULL-CHECK FAIL 1 author collision hull(s) of recovered meshes not hit, e.g. SM_WhiteboardStuffed3 SM_WhiteboardStuffed rise=904 at (10767 2923 1623); DOOR-SET-CHECK FAIL 5 problem(s) in 5 doors: BP_DoorClosetA2: author class BP_DoorClosetA_C, ours a plain Actor: no door function, no stock class stands in; BP_DoorClosetA3: author class BP_DoorClosetA_C, ours a plain Actor: no door function, no stock class stands in; SM_Window_narrow14 (BP_DoorGara; FLOORNODE-CHECK FAIL 2 of 240 author path nodes have no pawn floor: n479.JumpEnd(947,-6080,-52) n598.JumpEnd(279,-6466,-50) (STALE: this collision check ran before the volume bodies step of the same r; audit HARD: unhandled actor class BP_DoorGarage_C x2; unhandled actor class BP_DoorMain_C x1; unhandled actor class SkeletalMeshActor x1; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: LetterBGMaterial ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Bedrooms2_metal-1",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-BioGlassV1": {
+   "author": "Genesislozenge",
+   "built_utc": "2027-01-02T07:58:19Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=3",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-BioGlassV1",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.11/0.03; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-BioGlassV1",
    "status": "pending",
    "utcc_id": null
   },
@@ -1167,6 +1218,31 @@
    "public_name": "CTF-Central-Point",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.23/0.12; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
    "source_name": "CTF-Central-Point",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-CharonV2": {
+   "author": "Genesislozenge",
+   "built_utc": "2027-01-02T08:09:16Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=209 overlapping=224",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Genesislozenge",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-CharonV2",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 7 of 215 author path nodes have no pawn floor: n16.JumpEnd(-4461,1536,-32) n194.JumpEnd(276,1020,-1299) n319.JumpEnd(-4756,1472,-1169); FLOORNODE-CHECK FAIL 7 of 215 author path nodes have no pawn floor: n16.JumpEnd(-4461,1536,-32) n194.JumpEnd(276,1020,-1299) n319.JumpEnd(-4756,1472,-1169) (STALE: this collision check ran before the ; HOLD: PULL 2026-12-26T12:58Z not before the server has the guard against the flag loop in damage volumes (author volume with damage at the flag home): picking up the flag would end in an endless loop ; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-CharonV2",
    "status": "pending",
    "utcc_id": null
   },
@@ -1828,7 +1904,8 @@
    "mapsrc_bundle": "sha256:4e4578a6582302674effde134be44c4ac47346e94af1d632fe21d77500c82b6f",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-DiamondSwordCE-UT99_metal-1",
    "reason": "released: client check PASS 2027-01-01T17:38:28Z; client check of 2027-01-01T17:38:28Z on host-a, pictures batch59check-n3/CTF-DiamondSwordCE-UT99_metal-1/view/; drop al-DiamondSwordCE-1013 (host host-b), KillZ = -10000.000000; walks al-DiamondSwordCE-1013; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: textured space map. 8 BP_DiamondMovingLight (rotating spot lights) and 2 ScrollingText2 (scrolling wall text) are missing. Decoration only (checked in the author's data); accepted 2027-01-01, listed in docs/decorative-gaps.md.",
@@ -2110,7 +2187,8 @@
    "mapsrc_bundle": "sha256:26330d71ba13110b155f73a205e08c8f06b4971b30ee42d7af13373b464384d5",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-FP-Anfractous2-PRO",
    "reason": "released: client check PASS 2027-01-01T16:32:26Z; client check of 2027-01-01T16:32:26Z on host-a, pictures batch59check-n3/CTF-FP-Anfractous2-PRO/view/; drop al-FPAnfractous2P-1526 (host host-b), KillZ = -2000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: torch-lit interior, materials textured, bases lit",
@@ -2246,6 +2324,31 @@
    "public_name": "CTF-FestivalOfFrag",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.14/0.04; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-FestivalOfFrag",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-FestiveWorlds-wip": {
+   "author": "Narayana",
+   "built_utc": "2027-01-02T08:10:25Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=26",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Paul \"Sharpfish\" Timson",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-FestiveWorlds-wip",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-FestiveWorlds-wip",
    "status": "pending",
    "utcc_id": null
   },
@@ -2495,7 +2598,8 @@
    "mapsrc_bundle": "sha256:966574c8065004a904c3e5dee9289fed623fad905f740182318b1004d86db566",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Grendel",
    "reason": "released: client check PASS 2027-01-01T15:18:54Z; client check of 2027-01-01T15:18:54Z on host-a, pictures batch59check-n3/CTF-Grendel/view/; drop al-Grendel-1443 (host host-b), KillZ = -1048575.000000; walks al-Grendel-1443; bots PASS; killz-reach OK; volumes 0 dead",
@@ -2780,7 +2884,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-HoleArena",
    "reason": "released: client check PASS 2027-01-02T03:20:10Z; client check of 2027-01-02T03:20:10Z on host-b, pictures batch59check/CTF-HoleArena/view/; drop al-HoleArena-0314 (host host-b), KillZ = -6000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: dim night arena with torches and team banners, readable",
@@ -2962,7 +3067,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Iztac-v10",
    "reason": "released: client check PASS 2027-01-01T20:25:52Z; client check of 2027-01-01T20:25:52Z on host-a, pictures batch59check-n3/CTF-Iztac-v10/view/; drop al-Iztacv10-1650 (host host-b), KillZ = -1048575.000000; walks al-Iztacv10-1650; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: lit temple arena, textured (white strands at screen centre are drawn by this client build on every map, not map content)",
@@ -3018,6 +3124,31 @@
    "public_name": "CTF-Keystonee",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 132 of 188 author path nodes have no pawn floor: n232.JumpStart(-1883,3377,348) n232.JumpEnd(-2416,2790,948) n233.JumpStart(2041,-3359,348); NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/14 navsys=True navdata=1 off: BlueTeam1(-2200,4249,412) BlueTeam2(-2000,4279,412) BlueTeam3(-2100,4240,-248) Blu; after the proxies: NAV-CHECK FAIL (navigation tiles missing from the saved map: bots cannot path) on_nav=0/14 navsys=True navdata=1 off: BlueTeam1(-2200,4249,412) BlueTeam2(-2000,4279,412) BlueTeam3(-; FLOOR-CHECK FAIL fall=14 deep=0 high=0 of 904 [start:12 obj:2]: START:BlueTeam1(-2200,4249,412) START:BlueTeam2(-2000,4279,412) START:BlueTeam3(-2100,4240,-248) START:BlueTeam4(-2250,4210,-248) START:; OBJECTIVE-CHECK FAIL red=1 blue=1 on_nav=0/2 (a flag base is off the nav mesh: bots cannot reach it); FLOORNODE-CHECK FAIL 132 of 188 author path nodes have no pawn floor: n232.JumpStart(-1883,3377,348) n232.JumpEnd(-2416,2790,948) n233.JumpStart(2041,-3359,348) (STALE: this collision check ran before; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Keystonee",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Klondike-v08": {
+   "author": "barsam2",
+   "built_utc": "2027-01-02T07:59:19Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=29",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "barsam2",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Klondike-v08",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.06; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "source_name": "CTF-Klondike-v08",
    "status": "pending",
    "utcc_id": null
   },
@@ -3094,6 +3225,31 @@
    "reason": "client check: ut4view PASS, missing=0, unbuilt=2, dark max/mean=0.18/0.06; build: VOLUME-PROPS-CHECK FAIL volumes=50 with_author_props=6 props=17 differ_before=8 set=8 still_different=0 unreadable=3 critical_unreadable=0 missing_in_level=2 missing: UTWaterVolume12,UTWaterVolume7; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-Lance",
    "status": "failed",
+   "utcc_id": null
+  },
+  "CTF-LaunchSiteVersion4": {
+   "author": "Danos",
+   "built_utc": "2027-01-02T08:07:48Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Devon Gritton",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-LaunchSiteVersion4",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-LaunchSiteVersion4",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-LavaFury": {
@@ -3523,7 +3679,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-November-UT99_metal-4",
    "reason": "released: client check PASS 2027-01-01T23:40:24Z; client check of 2027-01-01T23:40:24Z on host-b, pictures batch59check/CTF-November-UT99_metal-4/view/; drop al-NovemberUT99me-2032 (host host-b), KillZ = -1048575.000000; walks al-NovemberUT99me-2032; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: bright textured stone and water map. BP_NovMovingLight (1 rotating spot light) is missing. Decoration only (checked in the author's data); accepted 2027-01-01, listed in docs/decorative-gaps.md.",
@@ -4086,7 +4243,8 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)"
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-PythonTass",
    "reason": "released: client check PASS 2027-01-01T20:13:29Z; client check of 2027-01-01T20:13:29Z on host-a, pictures batch59check-n3/CTF-PythonTass/view/; drop al-PythonTass-1029 (host host-b), KillZ = -2000.000000; walks al-PythonTass-1029; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: author's prototype grid arena, sky and bases visible (white strands at screen centre are drawn by this client build on every map, not map content)",
@@ -4196,7 +4354,7 @@
   },
   "CTF-Rankin-PRO": {
    "author": "garuDa",
-   "built_utc": "2027-01-02T01:09:18Z",
+   "built_utc": "2027-01-02T07:45:15Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -4206,12 +4364,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "garuDa",
    "mapsrc_bundle": "sha256:31d4e791c664140ac54e1ba85ea3e65f2fb87a0bec60e205fcf33c73104d808f",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Rankin-PRO",
@@ -4249,7 +4408,7 @@
   },
   "CTF-RavenBreak_SHELL": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T15:26:25Z",
+   "built_utc": "2027-01-02T07:50:16Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4259,12 +4418,14 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "BloodK1nG",
    "mapsrc_bundle": "sha256:841386f0b220e653e39607ec4d2316fb48c2bbf7a0039d79ee5a3819bda07e86",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-RavenBreak_SHELL",
    "reason": "released: client check PASS 2027-01-01T08:36:05Z; client check of 2027-01-01T08:36:05Z on host-a, pictures batch59check-n3/CTF-RavenBreak_SHELL/view/; drop al-RavenBreakSHEL-0815 (host host-b), KillZ = -1500.000000; walks al-RavenBreakSHEL-0815; bots PASS; killz-reach OK; volumes 0 dead",
@@ -4497,7 +4658,7 @@
   },
   "CTF-Runoff_shell_v1_2": {
    "author": "RadiclLarry",
-   "built_utc": "2027-01-01T21:30:43Z",
+   "built_utc": "2027-01-02T07:55:20Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4507,12 +4668,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "RadicalLarry",
    "mapsrc_bundle": "sha256:d93a88dc42de08ab6591d811f4384a85cd270d671da1898bcdaef9063fe68352",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)"
    },
    "public_name": "CTF-Runoff_shell_v1_2",
    "reason": "released: client check PASS 2027-01-01T20:32:28Z; client check of 2027-01-01T20:32:28Z on host-a, pictures batch59check-n3/CTF-Runoff_shell_v1_2/view/; drop al-Runoffshellv12-1911 (host host-b), KillZ = -1048575.000000; walks al-Runoffshellv12-1911; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: shell map, lit corridors and bases (white strands at screen centre are drawn by this client build on every map, not map content)",
@@ -4626,7 +4788,7 @@
   },
   "CTF-ShoppingCentre": {
    "author": "Danos",
-   "built_utc": "2027-01-02T01:13:20Z",
+   "built_utc": "2027-01-02T08:00:10Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4636,12 +4798,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Conor Lewis",
    "mapsrc_bundle": "sha256:248d98602b8f51f042b7c1de7edbfac27f70426524206fc210e287e5838b2a77",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-ShoppingCentre",
@@ -4731,7 +4894,7 @@
   },
   "CTF-Sprinta-R3M2": {
    "author": "UnrealPUGs",
-   "built_utc": "2027-01-02T01:12:42Z",
+   "built_utc": "2027-01-02T08:05:21Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4741,12 +4904,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Loque",
    "mapsrc_bundle": "sha256:bae411612b94523edd1a7c4d37ad97022995b939de4cd78e5ff15c690455fe07",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)"
    },
    "public_name": "CTF-Sprinta-R3M2",
    "reason": "released: client check WARN 2027-01-01T23:41:23Z; client check of 2027-01-01T23:41:23Z on host-a, pictures batch59check-n3/CTF-Sprinta-R3M2/view/; drop al-SprintaR3M2-1945 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: bright textured arena; the outside overview is black (enclosed map)",
@@ -4832,7 +4996,7 @@
   },
   "CTF-SubwayShenanigans_v2": {
    "author": "Danos",
-   "built_utc": "2027-01-01T15:36:51Z",
+   "built_utc": "2027-01-02T08:10:12Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4842,12 +5006,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": null,
    "mapsrc_bundle": "sha256:a12ab321d333f1a384687d406ebe0d2d979b1867c8d66aea50a8b3a9b54f004f",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "mac": "published+archived (not client-tested)"
    },
    "public_name": "CTF-SubwayShenanigans_v2",
    "reason": "released: client check WARN 2027-01-01T14:15:28Z; client check of 2027-01-01T14:15:28Z on host-a, pictures batch59check-n3/CTF-SubwayShenanigans_v2/view/; drop al-SubwayShenanig-1342-r2 (host host-b), KillZ = -1000.000000; walks al-SubwayShenanig-1342-r2; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders, flag areas normal; OBJECTIVE-CHECK red=0 blue=0 was the checker not counting BP_CTFFlagBase (fixed in the converter); bot match on this pak captured the flag 1 times, so both flag bases work",
