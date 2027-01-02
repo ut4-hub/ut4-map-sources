@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 164,
-  "failed": 9,
+  "failed": 10,
   "pending": 231
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T14:24:46Z",
+ "generated_utc": "2027-01-02T15:10:23Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -726,6 +726,29 @@
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.08/0.04; build: FLOORNODE-CHECK FAIL 9 of 140 author path nodes have no pawn floor: n244.JumpEnd(2282,5170,-100) n255.JumpStart(-3066,-5616,-160) n259.JumpStart(-2475,-5535,-400); FLOORNODE-CHECK FAIL 9 of 140 author path nodes have no pawn floor: n244.JumpEnd(2282,5170,-100) n255.JumpStart(-3066,-5616,-160) n259.JumpStart(-2475,-5535,-400) (STALE: this collision check ran befo; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Azcanice",
    "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Azcanize": {
+   "author": "cafe",
+   "built_utc": "2027-01-02T14:26:20Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "FAILED",
+    "lightmap_uv_warnings": null,
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "remake: cafe original: Xsjado & HumaK",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {},
+   "public_name": "CTF-Azcanize",
+   "reason": "build incomplete: convert_rc=10 lighting=FAILED cook=- pak=- KILLED-LOWMEM again rc=137: [path]",
+   "source_name": "CTF-Azcanize",
+   "status": "failed",
    "utcc_id": null
   },
   "CTF-Azcanize-LE102-UT99-V2": {
@@ -7268,9 +7291,9 @@
   },
   "FR-Aycombohon": {
    "author": "Ployed",
-   "built_utc": "2027-01-01T16:00:36Z",
+   "built_utc": "2027-01-02T14:34:19Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=2",
@@ -7283,11 +7306,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-Aycombohon",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.39/0.13; build: DOOR-SET-CHECK FAIL 2 problem(s) in 2 doors: deliverydoor1_bp2_293: author class deliverydoor1_bp_C, ours a plain Actor: no door function, no stock class stands in; deliverydoor1_bp_44: author class deliverydoor1_bp_C, ours a plain Actor: no door function, no stock class stands in; audit HARD: unhandled actor class Beacon_bp_C x4; unhandled actor class activationC_C x2; unhandled actor class explosion2_bp_C x1; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-Aycombohon",
    "status": "pending",
    "utcc_id": null
@@ -7603,7 +7625,7 @@
   },
   "FR-CelticCavesV14": {
    "author": "Greynick",
-   "built_utc": "2027-01-01T16:45:02Z",
+   "built_utc": "2027-01-02T14:27:37Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -7618,11 +7640,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-CelticCavesV14",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.26/0.11; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-CelticCavesV14",
    "status": "pending",
    "utcc_id": null
@@ -7995,7 +8016,7 @@
   },
   "FR-Diofra": {
    "author": "2d-chris, blitzified by Ployed",
-   "built_utc": "2027-01-02T14:07:09Z",
+   "built_utc": "2027-01-02T14:26:34Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -8005,18 +8026,19 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "2d-chris, blitzified by Ployed",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked",
-    "mac": "cooked"
+    "linux": "published+archived",
+    "mac": "cooked",
+    "win": "published (not client-tested)"
    },
    "public_name": "FR-Diofra",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "released: client check PASS 2027-01-02T14:02:54Z; client check of 2027-01-02T14:02:54Z on host-a, pictures batch59check-n3/FR-Diofra/view/; drop al-Diofra-1406 (host host-b), KillZ = -1000.000000; walks al-Diofra-1406; gates PASS for this pak (265f21f594fa); gate G10 could not be verified (soft, no refusal): no headless server binary (MAPPORT_G10_SERVER unset/missing); the map is uncooked so the behavioural bot-carry gate is d; gate G8 SOFT waived: activationC x1 is a lamp plus announcer sound switched by the level script, no part of play (decorative only); lamp placed, named in the release text; JumpPad1color is built as a stock jump pad; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet of pak a9ce628ffade: no default material or hole seen; KILLZ-CHECK note covered by KILLZ-REACH OK (author -1000, ours -1000) and drop/walk al-Diofra-1406",
    "source_name": "FR-Diofra",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "FR-District-CUP": {
@@ -9091,7 +9113,7 @@
   },
   "FR-Loh-IV": {
    "author": "Stuart Fitzsimmons (Materials added by Shaddycat",
-   "built_utc": "2026-12-26T08:22:29Z",
+   "built_utc": "2027-01-02T14:33:10Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -9109,7 +9131,7 @@
     "linux": "cooked"
    },
    "public_name": "FR-Loh-IV",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: PPV-CHECK FAIL the leg did not finish (see [path]); client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.07/0.03; build: BAKE-CHECK FAIL UV-REGRESSION total 4 -> 4 (+0): Statue02_5dbb508c +4; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-Loh-IV",
    "status": "pending",
    "utcc_id": null
@@ -9333,29 +9355,27 @@
   },
   "FR-MeltDownpdv2019mai24": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T08:00:26Z",
+   "built_utc": "2027-01-02T14:38:58Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=279",
-    "nav": "nav_incomplete",
+    "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Sidney Rauchberger",
    "mapsrc_bundle": "sha256:a629ed61dfd43dd115d2821debb014dee7a1aa7b061b7f3d880128a104e93170",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-MeltDownpdv2019mai24",
-   "reason": "released: client check WARN 2026-12-26T07:28:50Z; drop rl-MeltDownpdv201-0712, KillZ = -500.000000; walks al-MeltDownpdv201-0653; bots PASS; volumes 0 dead; looked at: Look of exactly this pak (client check WARN 07:28Z, dark max/mean 0.07/0.02, newer than the pak): fully textured industrial and desert scenes, starts, flag room and delivery area clearly visible, sky ok. The white curved lines in the camera shots are a client effect (as on other maps). CORRECTION 2026-12-26T07:30:54Z (phase3, checked from the source): the black area in spectator camera 14 (loc 876,8015,1422, looking -X) is NOT open sky. Above that point the author level has BSP ceiling surfaces facing down at z 1500-1750 and about 40 SM_WallConcrete wall pieces, a hangar wall, pipes and clamps toward -X; the surfaces exist and are only rendered dark from that camera (an overhead part of a hall, lit parts of the same hall are visible below). The author lightmaps of this level are normal (mean 207 against 202 for references), the rest of the sheet is lit (dark max/mean 0.07/0.02). It is a spectator camera in the hall at z 1422, the floors at z 750 and 2250 are normal. Judged a minor look fault (a somewhat dark overhead area), the map stays released. FLOORNODE-CHECK FAIL 4 of 402 author path nodes (n192 JumpStart, n247 JumpStart, n33 JumpEnd, and n389): all four were dropped in the client on this pak (al-MeltDownpdv201-0653 on host-b): alive and standing, so air jump nodes above floors. PPV-CHECK: the log ends after PPV-CHECK OK, the FAIL line is the build script false alarm. Kill height -500 is the author's own value (source=yes, KILLZ-CHECK OK, below=0 of 1137 nodes). Drop rl-MeltDownpdv201-0712 (host-d) and walk al-MeltDownpdv201-0653 (host-b): WALK-CHECK OK died=0 of 6, VOLUME-CLIENT OK volumes=233 dead=0. Bots PASS. Hand-off: no HANDOFF error in the build warnings of this pak.",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.07/0.02; build: VOLUME-PROPS-CHECK FAIL volumes=240 with_author_props=15 props=43 differ_before=7 set=7 still_different=0 unreadable=4 critical_unreadable=0 missing_in_level=1 missing: BoxBrush74_1; BAKE-CHECK FAIL UV-REGRESSION total 279 -> 279 (+0): SM_Underground_Pipe_Clamp06_892654bf +15; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "FR-MeltDownpdv2019mai24",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-MeltNite": {
