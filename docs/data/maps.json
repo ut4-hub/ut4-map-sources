@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "readme_updated": "2026-12-25",
-  "total": 1405,
+  "total": 1406,
   "counts": {
    "ported": 48,
    "converted": 52,
-   "source": 126,
-   "todo": 1179,
-   "mapsrc": 180,
-   "extracted": 1082,
+   "source": 129,
+   "todo": 1177,
+   "mapsrc": 183,
+   "extracted": 1080,
    "original": 63
   },
   "converted_snapshot": "2026-12-23",
@@ -38,6 +38,7 @@
   "mapsrc_unmatched": [],
   "mapsrc_added": [
    "CTF-171191-V3",
+   "CTF-ATH-LG",
    "CTF-Abreez-SE-UT99_metal-1",
    "CTF-Access-R3",
    "CTF-Beatitude-UT99_metal-4",
@@ -2597,13 +2598,26 @@
    "bucket": "utcc",
    "author": "cafe",
    "utcc": 80,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-80",
    "preview": "previews/CTF-AreaN23.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-AreaN23/mapsrc"
+   "variants": [
+    "CTF-AreaN23"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-AreaN23/mapsrc",
+    "folder": "CTF",
+    "author": "cafe",
+    "title": "AreaN23",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/419/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-arean23-v1",
+    "name": "CTF-AreaN23"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 89901709
@@ -2713,6 +2727,31 @@
    },
    "preview_src": "map-overview",
    "utcc_bytes": 75719701
+  },
+  {
+   "name": "CTF-ATH-LG",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-ath-lg",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-ATH-LG/mapsrc",
+    "folder": "CTF",
+    "author": "supsun",
+    "title": "CTF-ATH-LG",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/2949/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-ath-lg-v1",
+    "name": "CTF-ATH-LG"
+   },
+   "author": "supsun",
+   "note": "mapsrc reconstructed from the cooked pak"
   },
   {
    "name": "CTF-Attempt",
@@ -8398,13 +8437,26 @@
    "bucket": "utcc",
    "author": "pblol",
    "utcc": 1322,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1322",
    "preview": "previews/CTF-VaultCity_PB.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-VaultCity_PB/mapsrc"
+   "variants": [
+    "CTF-VaultCity_PB"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-VaultCity_PB/mapsrc",
+    "folder": "CTF",
+    "author": "pblol",
+    "title": "VaultCity_PB",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/4563/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-vaultcity_pb-v1",
+    "name": "CTF-VaultCity_PB"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 105961424
