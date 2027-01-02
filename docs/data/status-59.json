@@ -2,11 +2,11 @@
  "counts": {
   "converted": 5,
   "cooked": 171,
-  "failed": 14,
-  "pending": 197
+  "failed": 15,
+  "pending": 199
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T08:49:08Z",
+ "generated_utc": "2027-01-02T09:12:42Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -245,7 +245,7 @@
   },
   "CTF-Abydoz-V2": {
    "author": "Danos",
-   "built_utc": "2027-01-02T06:35:47Z",
+   "built_utc": "2027-01-02T08:54:29Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -255,12 +255,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Timofspades",
    "mapsrc_bundle": "sha256:141df550c154a5648015f7533d6c8618a241dbecb0a8451ab912f852de420421",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Abydoz-V2",
@@ -271,7 +272,7 @@
   },
   "CTF-Access-R3": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T21:30:58Z",
+   "built_utc": "2027-01-02T08:59:32Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -281,12 +282,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Deaod (Port)",
    "mapsrc_bundle": "sha256:cb22c2874e381847087f91f18b6925d8f4c4ad21e56bec549a1e2395f6d74bd2",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Access-R3",
@@ -397,6 +399,29 @@
    "reason": "ut4view WARN, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_86D_Robot_Head, M_86D_Robot_Legs, M_86D_Robot_Visor, dark max/mean=0.50/0.24; build: audit HARD: unhandled actor class Location_audio_C x3; unhandled actor class UTCustomPhysicsVolume x1; HOLD: auto pipeline: first build, release only by hand after the test; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Alienist",
    "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Anfractuous-v6": {
+   "author": "garuDa",
+   "built_utc": "2027-01-02T08:56:24Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=20",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "garuDa",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {},
+   "public_name": "CTF-Anfractuous-v6",
+   "reason": "client check: ut4view PASS, missing=0, unbuilt=34, dark max/mean=0.03/0.02; build: FLOORNODE-CHECK FAIL 6 of 223 author path nodes have no pawn floor: n100.JumpStart(-2511,-7506,739) n100.JumpEnd(-1638,-8442,999) n105.JumpStart(-1062,-6003,679); FLOORNODE-CHECK FAIL 6 of 223 author path nodes have no pawn floor: n100.JumpStart(-2511,-7506,739) n100.JumpEnd(-1638,-8442,999) n105.JumpStart(-1062,-6003,679) (STALE: this collision check ran befor; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Anfractuous-v6",
+   "status": "failed",
    "utcc_id": null
   },
   "CTF-Anfractuous2": {
@@ -555,7 +580,7 @@
   },
   "CTF-Azcanize-LE102-UT99-V2": {
    "author": "unrealxtx",
-   "built_utc": "2027-01-02T06:35:28Z",
+   "built_utc": "2027-01-02T09:04:29Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -565,12 +590,13 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Xsjado & HumaK",
    "mapsrc_bundle": "sha256:eddd22c2658943b0acf5f96608f1af63f9d6b6bde35cf991ebfee12e8a3657a3",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Azcanize-LE102-UT99-V2",
@@ -3632,6 +3658,31 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Mirage-Beta5": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-02T08:48:58Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Darkhell",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Mirage-Beta5",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "source_name": "CTF-Mirage-Beta5",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Niven-UT99_metal-4": {
    "author": "Metalfist",
    "built_utc": "2027-01-02T04:53:57Z",
@@ -6265,6 +6316,31 @@
    "public_name": "CTF-Wabajack",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_Industrial_Metal_MASTER_JM, dark max/mean=0.47/0.29; build: audit HARD: unhandled actor class Wabajack_Rotator_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-Wabajack",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-WickedX-Beta10": {
+   "author": "DarkHell",
+   "built_utc": "2027-01-02T08:50:23Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=2 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "DarkHell A.K.A Maykel",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-WickedX-Beta10",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=1 blue=1 on_nav=1/2 (a flag base is off the nav mesh: bots cannot reach it); HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-WickedX-Beta10",
    "status": "pending",
    "utcc_id": null
   },
