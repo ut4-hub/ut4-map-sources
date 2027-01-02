@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 149,
+  "cooked": 146,
   "failed": 13,
-  "pending": 147
+  "pending": 158
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T04:06:16Z",
+ "generated_utc": "2027-01-02T04:35:03Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -1009,6 +1009,31 @@
    "status": "cooked",
    "utcc_id": null
   },
+  "CTF-Cliff-WIP11": {
+   "author": "NATO",
+   "built_utc": "2027-01-02T04:20:49Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "NATO_chrisjm",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Cliff-WIP11",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.03; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "source_name": "CTF-Cliff-WIP11",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Colosseum": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2027-01-01T14:07:56Z",
@@ -1063,7 +1088,7 @@
   },
   "CTF-Command-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-02T03:59:18Z",
+   "built_utc": "2027-01-02T04:01:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1081,7 +1106,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Command-UT99_metal-4",
-   "reason": "built; awaiting the client check",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Command-UT99_metal-4",
    "status": "pending",
    "utcc_id": null
@@ -1238,6 +1263,56 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-CrazyLadysLilPets": {
+   "author": "Narayana",
+   "built_utc": "2027-01-02T04:04:23Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=15",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": null,
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-CrazyLadysLilPets",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: audit HARD: unhandled actor class BallSpawnDummy_C x1; unhandled actor class BlueGoalDummy_C x1; unhandled actor class RedGoalDummy_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-CrazyLadysLilPets",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Cronomize": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-02T04:29:25Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Cronomize",
+   "reason": "built; awaiting the client check",
+   "source_name": "CTF-Cronomize",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Cybrosis2-UT99_metal-4": {
    "author": "Metalfist",
    "built_utc": "2027-01-01T15:47:14Z",
@@ -1310,6 +1385,31 @@
    "public_name": "CTF-DarkCastle_vI",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_RecoveredUnlitCube, dark max/mean=0.15/0.11; build: COOK-MATERIAL-CHECK FAIL 11 failing, 1 of them in the level (1 ours: FAIL, 0 stock: 5.9.1 list), 10 only loaded; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_RecoveredUnlitCube(compile failed) ; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-DarkCastle_vI",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Deonize": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-02T04:12:47Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Deonize",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.04/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Deonize",
    "status": "pending",
    "utcc_id": null
   },
@@ -1669,6 +1769,31 @@
    "public_name": "CTF-FestivalOfFrag",
    "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.14/0.04; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-FestivalOfFrag",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Frosty": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-02T04:17:23Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Frosty",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: M_ChocolateFlow ; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "source_name": "CTF-Frosty",
    "status": "pending",
    "utcc_id": null
   },
@@ -2768,6 +2893,31 @@
    "status": "cooked",
    "utcc_id": null
   },
+  "CTF-Nucleus-UT99_metal-4": {
+   "author": "Metalfist",
+   "built_utc": "2027-01-02T04:09:28Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Cedric 'Inoxx' Fiorentino",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Nucleus-UT99_metal-4",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: BSP-MATERIAL-CHECK FAIL 16425 of 16485 polys that name an author material (99.6%, limit 2.0%) fell back to M_MissingMaterialGrey: UTtech2_Base_rClfBsG2_Mat=2476 UTtech2_Base_rClClgbas1x_Mat=2174 UTtec; audit HARD: unhandled actor class BP_NucleusButton_C x4; unhandled actor class BP_NucleusTrap_Blue_C x1; unhandled actor class BP_NucleusTrap_Red_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "source_name": "CTF-Nucleus-UT99_metal-4",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-OVERPASS": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2027-01-01T23:37:58Z",
@@ -2840,6 +2990,31 @@
    "public_name": "CTF-ObsidianRuins",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: FLOORNODE-CHECK FAIL 2 of 186 author path nodes have no pawn floor: n1902.JumpStart(5337,-2826,496) n1946.JumpStart(1125,2754,496); FLOORNODE-CHECK FAIL 2 of 186 author path nodes have no pawn floor: n1902.JumpStart(5337,-2826,496) n1946.JumpStart(1125,2754,496) (STALE: this collision check ran before the volume bodies step of the; HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-ObsidianRuins",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-OldBridge": {
+   "author": "BUAS Y2 D&P",
+   "built_utc": "2027-01-02T04:14:36Z",
+   "checks": {
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Ellemijn Bulthuis",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-OldBridge",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.33/0.11; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-OldBridge",
    "status": "pending",
    "utcc_id": null
   },
@@ -2942,6 +3117,31 @@
    "public_name": "CTF-Park2Version",
    "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
    "source_name": "CTF-Park2Version",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Polaris_Shellv2": {
+   "author": "\u2014",
+   "built_utc": "2027-01-02T04:03:48Z",
+   "checks": {
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
+   },
+   "engine": "5.9",
+   "level_author": "Jason \"PayBack\" Baker",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Polaris_Shellv2",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.18/0.16; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Polaris_Shellv2",
    "status": "pending",
    "utcc_id": null
   },
@@ -7611,7 +7811,7 @@
   },
   "FR-Scrapyard": {
    "author": "GSC",
-   "built_utc": "2026-12-26T02:35:14Z",
+   "built_utc": "2027-01-02T04:03:45Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -7627,18 +7827,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Scrapyard",
-   "reason": "dark scene accepted: dark as authored: night scene, author PPV scene tint and vignette, same lights as source (converter files, not the saved level) | walk outstanding: the first p3spec said nothing to test because the floor-check table was missing on host-a; with the table it gives 13 steps, the walk is ordered and its result is not in yet",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Scrapyard",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Serenity_UT4": {
    "author": "madandy",
-   "built_utc": "2026-12-26T13:10:54Z",
+   "built_utc": "2027-01-02T04:09:51Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -7654,7 +7853,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Serenity_UT4",
@@ -7665,7 +7864,7 @@
   },
   "FR-SleepyHoIIow": {
    "author": "Luuk Sieberichs",
-   "built_utc": "2026-12-26T12:36:22Z",
+   "built_utc": "2027-01-02T04:14:52Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -7692,7 +7891,7 @@
   },
   "FR-Spacecadet_01": {
    "author": "tidu",
-   "built_utc": "2026-12-26T02:55:07Z",
+   "built_utc": "2027-01-02T04:19:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -7708,18 +7907,17 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-Spacecadet_01",
-   "reason": "4 conveyor belts in the spawn area do not move players; walkable",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Spacecadet_01",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Sprint": {
    "author": "UnrealPUGs",
-   "built_utc": "2026-12-26T09:40:17Z",
+   "built_utc": "2027-01-02T04:24:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -7746,7 +7944,7 @@
   },
   "FR-Station": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T12:38:16Z",
+   "built_utc": "2027-01-02T04:29:46Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -7762,13 +7960,12 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "published+archived (not client-tested)"
    },
    "public_name": "FR-Station",
-   "reason": "released: client check PASS 2026-12-26T10:37:07Z; client check of 2026-12-26T10:37:07Z on host-b, pictures batch59check/FR-Station/view/; drop al-Station-1004 (host host-b, provisional), KillZ = -1000.000000; bots PASS; volumes 0 dead; looked at: host-b client look Stationnew 2026-12-26 of exactly pak 965c15839c84 (sha256 checked, mounted): bright author tutorial-material map (mean luma 95 to 149), red and blue doors, flag base and delivery beam visible. The platform under the delivery point is pure black: a black baked lightmap (a93a56392836dabc9 fullbright test: normal grey surface, material is the author's M_Tut_Environment_Wall), not a material fault; sentence goes in. Flag guard for the PULL (two red flag spawners in public pak cc92cd2dcc4a): OBJECTIVE-CHECK OK spawner=1 delivery=1 from=source in this build, bots PASS 2/2 with exactly one flag object in all 294 samples; drop: st_d (a593c8a897a01a338, three low nodes z 652 stand, health 100) and lane drop al-Station-1004 alive; KillZ -1000 = author, FLOORNODE-CHECK 0 of 140; volumes confirmed OK by the coordinator (SET-CHECK 1/1, BOX-CHECK OK, EXTENT-CHECK OK); walks: p3spec walk: nothing to test with the floor-check table present (0 findings, 0 NODE-FAIL); not a passed walk",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Station",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-SteakIsland": {
