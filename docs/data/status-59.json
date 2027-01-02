@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 167,
-  "failed": 8,
+  "cooked": 166,
+  "failed": 9,
   "pending": 229
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T12:56:09Z",
+ "generated_utc": "2027-01-02T13:16:26Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -5308,7 +5308,7 @@
   },
   "CTF-SANCTUM": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T23:36:49Z",
+   "built_utc": "2027-01-02T12:58:04Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -5323,14 +5323,12 @@
    "mapsrc_bundle": "sha256:ab307f8198df3c4e4a641ba0b715dfe6cffef1608fdc3b2264379d95e4943f23",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "CTF-SANCTUM",
-   "reason": "released: client check PASS 2027-01-01T10:16:47Z; client check of 2027-01-01T10:16:47Z on host-a, pictures batch59check-n3/CTF-SANCTUM/view/; drop al-SANCTUM-0942 (host host-b), KillZ = -7000.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.12/0.04; build: FLOOR-CHECK FAIL fall=0 deep=30 high=0 of 2411 [nav:30]: NAV:nav408(-4651,-4826,2715)deep1463 NAV:nav409(-4651,-4716,2715)deep1463 NAV:nav410(-4651,-4516,2715)deep1463 NAV:nav440(-4648,548,2715)deep14; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-SANCTUM",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Sanctum2": {
@@ -8053,7 +8051,7 @@
   },
   "FR-District-v5": {
    "author": "BloodK1nG",
-   "built_utc": "2027-01-01T18:19:00Z",
+   "built_utc": "2027-01-02T12:53:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -8068,11 +8066,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-District-v5",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-District-v5",
    "status": "pending",
    "utcc_id": null
@@ -8743,7 +8740,7 @@
   },
   "FR-HighRoad-UC": {
    "author": "\u2014",
-   "built_utc": "2027-01-01T20:41:06Z",
+   "built_utc": "2027-01-02T12:53:49Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -8757,14 +8754,11 @@
    "level_author": "David Spalinski",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
-   },
+   "platforms": {},
    "public_name": "FR-HighRoad-UC",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "client check: ut4view PASS, missing=0, unbuilt=1, dark max/mean=0.00/0.00; build: HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "FR-HighRoad-UC",
-   "status": "pending",
+   "status": "failed",
    "utcc_id": null
   },
   "FR-Hill": {
