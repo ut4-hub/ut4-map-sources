@@ -1,0 +1,74 @@
+{
+  "name": "MI_ASDF_CastleStone_Battlement",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Cncrt_Stn/MI_ASDF_CastleStone_Battlement",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Battlement/T_Castle_Metal_Battlement_M.T_Castle_Metal_Battlement_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Battlement/T_Castle_Metal_Battlement_N.T_Castle_Metal_Battlement_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF_CastleStone_Battlement",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "B12E080D-49F91813-0E20D09D-28165FD0"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C3BABD56-466E8641-4422A9A2-EAEEB0EA"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "64073C7F-4A330E7F-CB4D9A89-6009D783"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "F772ABFF-46933046-D5BD078D-91BBFB0D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Metal_Battlement_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Battlement/T_Castle_Metal_Battlement_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Metal_Battlement_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Battlement/T_Castle_Metal_Battlement_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 2.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "90A0D2CF-4EA0FC54-74AD24A1-0DE9A675"
+        }
+      ]
+    }
+  }
+}
