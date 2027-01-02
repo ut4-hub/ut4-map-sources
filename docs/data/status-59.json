@@ -6,7 +6,7 @@
   "pending": 141
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T00:43:34Z",
+ "generated_utc": "2027-01-02T01:06:11Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -1601,7 +1601,8 @@
    "mapsrc_bundle": "sha256:fa02836952e3ae735d46f0da62701d5236d5fd1a7d259cbe1ca3cd0612f786b3",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-GreenCause",
    "reason": "released: client check PASS 2027-01-01T23:58:15Z; client check of 2027-01-01T23:58:15Z on host-a, pictures batch59check-n3/CTF-GreenCause/view/; drop al-GreenCause-2349 (host host-b), KillZ = 500.000000; walks al-GreenCause-2349; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: detailed stone map, textured and lit",
@@ -1626,7 +1627,8 @@
    "mapsrc_bundle": "sha256:0aad7ce4d7857cabe76b2d32aef0cc84edfbd6e4744bff8737a671cc64988f55",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-GreenCause_SHELL",
    "reason": "released: client check PASS 2027-01-02T00:00:29Z; client check of 2027-01-02T00:00:29Z on host-b, pictures batch59check/CTF-GreenCause_SHELL/view/; drop al-GreenCauseSHEL-2252 (host host-b), KillZ = 500.000000; walks al-GreenCauseSHEL-2252; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: shell layout version, textured and lit",
@@ -1894,7 +1896,7 @@
   },
   "CTF-Hypothermia": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-02T00:09:20Z",
+   "built_utc": "2027-01-02T00:39:08Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1912,7 +1914,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Hypothermia",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.13/0.04; build: audit HARD: unhandled actor class HeatMapDeployer_C x1; unhandled actor class HeatMapLoader_C x1; unhandled actor class HeatMapVisualizer_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.13/0.04; build: audit HARD: unhandled actor class HeatMapDeployer_C x1; unhandled actor class HeatMapLoader_C x1; unhandled actor class HeatMapVisualizer_C x1; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Hypothermia",
    "status": "pending",
    "utcc_id": null
@@ -2094,7 +2096,7 @@
   },
   "CTF-LiandriDocks-UPUGs": {
    "author": "{SoW}DeathMask",
-   "built_utc": "2027-01-02T00:26:12Z",
+   "built_utc": "2027-01-02T00:51:57Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -2104,17 +2106,17 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "Seth Dakam",
-   "mapsrc_bundle": null,
+   "mapsrc_bundle": "sha256:cb7d7053a511f1c203029cf5a41c229951d53b56e40e0dce948b61612b3598cd",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "cooked"
+    "linux": "published+archived"
    },
    "public_name": "CTF-LiandriDocks-UPUGs",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "reason": "released: client check PASS 2027-01-02T00:26:12Z; client check of 2027-01-02T00:26:12Z on host-a, pictures batch59check-n3/CTF-LiandriDocks-UPUGs/view/; drop al-LiandriDocksUP-0029 (host host-b), KillZ = 0.000000; walks al-LiandriDocksUP-0029; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: lit Liandri arena with team colours, textured",
    "source_name": "CTF-LiandriDocks-UPUGs",
-   "status": "pending",
+   "status": "cooked",
    "utcc_id": null
   },
   "CTF-LostCaves-UT99": {
@@ -2144,7 +2146,7 @@
   },
   "CTF-LostTomb-RG": {
    "author": "\u2014",
-   "built_utc": "2027-01-02T00:28:14Z",
+   "built_utc": "2027-01-02T00:57:38Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -2154,12 +2156,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "Chris \"2dchris\" Kay",
    "mapsrc_bundle": "sha256:a3b06755bab2f09159ed34b19c56293dda9f89f2138a27f8eef00530eeaa9eb0",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-LostTomb-RG",
    "reason": "released: client check PASS 2027-01-02T00:24:05Z; client check of 2027-01-02T00:24:05Z on host-a, pictures batch59check-n3/CTF-LostTomb-RG/view/; drop al-LostTombRG-0023 (host host-b), KillZ = -2650.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: hazy temple blockout, textured, readable",
@@ -2261,7 +2264,8 @@
    "mapsrc_bundle": "sha256:2942b6b34941084edb72bb89ffa85892d550896bbf1daef46f2ea3cd9e2da535",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-MiniArena-Beta8",
    "reason": "released: client check PASS 2027-01-01T23:55:25Z; client check of 2027-01-01T23:55:25Z on host-b, pictures batch59check/CTF-MiniArena-Beta8/view/; drop al-MiniArenaBeta8-1024 (host host-b), KillZ = -1048575.000000; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: textured stone arena in team tints; the two outside/overview cameras are dark",
@@ -3060,7 +3064,7 @@
   },
   "CTF-ShoppingCentre": {
    "author": "Danos",
-   "built_utc": "2027-01-01T10:35:52Z",
+   "built_utc": "2027-01-02T00:45:59Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3078,7 +3082,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-ShoppingCentre",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.90/0.37; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.90/0.37; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
    "source_name": "CTF-ShoppingCentre",
    "status": "pending",
    "utcc_id": null
@@ -3814,7 +3818,8 @@
    "mapsrc_bundle": "sha256:2e15e475b6f0ee6b001d7feb1c4fcbe8ad2e75dedfb92c1a331f234c92a6abbe",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived"
+    "linux": "published+archived",
+    "win": "published (not client-tested)"
    },
    "public_name": "CTF-Utulek__utcc1108",
    "reason": "released: client check PASS 2027-01-01T23:53:29Z; client check of 2027-01-01T23:53:29Z on host-b, pictures batch59check/CTF-Utulek__utcc1108/view/; drop al-Utulekutcc1108-2120 (host host-b), KillZ = -162.816071; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: grid prototype materials as authored, team banners",
@@ -6400,7 +6405,7 @@
   },
   "FR-Meltup": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T20:08:38Z",
+   "built_utc": "2027-01-02T00:42:15Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -6416,7 +6421,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Meltup",
@@ -6452,7 +6457,7 @@
   },
   "FR-MoonPatrol": {
    "author": "GSC",
-   "built_utc": "2026-12-26T12:30:28Z",
+   "built_utc": "2027-01-02T00:48:03Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -6462,24 +6467,23 @@
     "qa_gate": "PASS",
     "self_audit": "FAIL"
    },
-   "engine": "5.9",
+   "engine": "",
    "level_author": "GSC",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "mac": "cooked"
    },
    "public_name": "FR-MoonPatrol",
-   "reason": "released: client check PASS 2026-12-26T09:57:48Z; client check of 2026-12-26T09:57:48Z on host-b, pictures batch59check/FR-MoonPatrol/view/; drop rx-MoonPatrol-1125 (host host-d, provisional), KillZ = -1650.000000; walks rx-MPwalk-1128; bots PASS; volumes 0 dead; looked at: host-b client looks of exactly pak 55f43ff01732 (mpnew seams, mpnosw, loop sheet 09:57Z, mpstand close views): terrain continuous at corners A,B,C,F in old and new pak, no gap or colour break; new pak darker than the old washed-out sheet (blue start dark but readable); streaks in shots 07 to 09 come from the check script's weapon switch, not the map (mpnosw). Stand-in: drop ship hull and drop pod windows look different, lamps not judged; ground uses stock gravel. MatineeActor Cinematic_Finish missing, trigger not read (it moves a drop pod and a trail for 6 s, nothing on a route). DayNight_C missing: the sun stays at its start angle. FLOORNODE-CHECK n220 stands on the author pillar, n266 lies inside the terrain (surface 1356); drop: host-d drops on md5 ba9f808d7bc9: rx-MoonPatrol-1120/1121/1122 (falls at n266, n290 A, n411 A were placement inside the ground, proven by rx-MoonPatrol-1125: stands at -94, -142, 1484; n437, n220, n290 B, n411 B stand); Sphere2 hold from run rp-MoonPatrol-0610 was for the old pak 2f238b9e6905, new pak drops stand; walks: rx-MPwalk-1128 on md5 ba9f808d7bc9: 8 of 9 steps stand; n220 FELL 430 uu and stands alive at z 841 on the author pillar (checker counts a fall over 300 as FELL), VOLUME-CLIENT OK 27/27",
+   "reason": "pak changed after its check (mac): awaiting re-check",
    "source_name": "FR-MoonPatrol",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-Morbias": {
    "author": "BloodK1nG",
-   "built_utc": "2026-12-26T17:13:30Z",
+   "built_utc": "2027-01-02T00:53:15Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -6495,6 +6499,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Morbias",
@@ -6530,7 +6535,7 @@
   },
   "FR-Morphine-Beta006": {
    "author": "EnticingBanana",
-   "built_utc": "2026-12-26T14:26:10Z",
+   "built_utc": "2027-01-02T00:58:27Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -6546,6 +6551,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "FR-Morphine-Beta006",
