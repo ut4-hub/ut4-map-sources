@@ -3,10 +3,10 @@
   "converted": 5,
   "cooked": 171,
   "failed": 15,
-  "pending": 199
+  "pending": 201
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T09:12:42Z",
+ "generated_utc": "2027-01-02T10:08:29Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -578,6 +578,56 @@
    "status": "pending",
    "utcc_id": null
   },
+  "CTF-Attempt-v14": {
+   "author": "barsam2",
+   "built_utc": "2027-01-02T09:27:12Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=16",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "barsam2",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Attempt-v14",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Attempt-v14",
+   "status": "pending",
+   "utcc_id": null
+  },
+  "CTF-Azcanice": {
+   "author": "KozAnd",
+   "built_utc": "2027-01-02T09:26:22Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=44 overlapping=3",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "KozAnd",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Azcanice",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.08/0.04; build: FLOORNODE-CHECK FAIL 9 of 140 author path nodes have no pawn floor: n244.JumpEnd(2282,5170,-100) n255.JumpStart(-3066,-5616,-160) n259.JumpStart(-2475,-5535,-400); FLOORNODE-CHECK FAIL 9 of 140 author path nodes have no pawn floor: n244.JumpEnd(2282,5170,-100) n255.JumpStart(-3066,-5616,-160) n259.JumpStart(-2475,-5535,-400) (STALE: this collision check ran befo; HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Azcanice",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-Azcanize-LE102-UT99-V2": {
    "author": "unrealxtx",
    "built_utc": "2027-01-02T09:04:29Z",
@@ -607,7 +657,7 @@
   },
   "CTF-BBurner": {
    "author": "\u2014",
-   "built_utc": "2027-01-02T06:35:29Z",
+   "built_utc": "2027-01-02T09:09:21Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -617,12 +667,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "NickGravley aka Narayana",
    "mapsrc_bundle": "sha256:9f41e20960915f23694bc93f488584df81e55ac5bf4b88305a138c404c313a38",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-BBurner",
@@ -783,7 +834,7 @@
   },
   "CTF-Bleak-IV": {
    "author": "KozAnd",
-   "built_utc": "2027-01-02T06:35:29Z",
+   "built_utc": "2027-01-02T09:14:34Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -793,12 +844,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "KozAnd",
    "mapsrc_bundle": "sha256:9d373d59a3a19eb593110655dc9de39534411fa38741f623bf5d28b434896551",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Bleak-IV",
@@ -1119,7 +1171,7 @@
   },
   "CTF-Canyon": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-02T06:35:30Z",
+   "built_utc": "2027-01-02T09:19:30Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1129,12 +1181,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "MauriceVK",
    "mapsrc_bundle": "sha256:d2df81217871682d71b6bef728c7ba81d587aba630c461486ccc8b4cddf702e0",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Canyon",
@@ -1428,7 +1481,7 @@
   },
   "CTF-Cliff-WIP11": {
    "author": "NATO",
-   "built_utc": "2027-01-02T06:35:31Z",
+   "built_utc": "2027-01-02T09:24:20Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1438,12 +1491,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "NATO_chrisjm",
    "mapsrc_bundle": "sha256:7bbf1f655b139a2c77c28d66513c44aabe9dec15437e6c1f576a83cd9f8ef899",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "cooked",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Cliff-WIP11",
@@ -3660,7 +3714,7 @@
   },
   "CTF-Mirage-Beta5": {
    "author": "DarkHell",
-   "built_utc": "2027-01-02T08:48:58Z",
+   "built_utc": "2027-01-02T09:22:19Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -3678,7 +3732,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Mirage-Beta5",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Mirage-Beta5",
    "status": "pending",
    "utcc_id": null
