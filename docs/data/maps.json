@@ -2,14 +2,14 @@
  "meta": {
   "generated": "2027-01-02",
   "readme_updated": "2026-12-25",
-  "total": 1415,
+  "total": 1424,
   "counts": {
    "ported": 48,
    "converted": 52,
-   "source": 152,
-   "todo": 1163,
-   "mapsrc": 206,
-   "extracted": 1067,
+   "source": 178,
+   "todo": 1146,
+   "mapsrc": 232,
+   "extracted": 1050,
    "original": 63
   },
   "converted_snapshot": "2026-12-23",
@@ -47,17 +47,24 @@
    "CTF-CardCastle",
    "CTF-Clarion_metal-1",
    "CTF-Command-R3M2",
+   "CTF-Command-UT99_metal-4",
+   "CTF-CrazyLadysLilPets",
    "CTF-DiamondSwordCE-UT99_metal-1",
    "CTF-Dreary-UT99_metal-4",
+   "CTF-EpicBoy-UT99_metal-4",
    "CTF-Face-SE-UT99_metal-4",
    "CTF-Face2-UT99_metal-4",
+   "CTF-Grudge-R3M",
    "CTF-HillVille__utcc1067",
    "CTF-HillVille__utcc1076",
+   "CTF-KeplarHoldWkSeven",
+   "CTF-LavaGiant-UT99_metal-4",
    "CTF-LiandriDocks-UPUGs",
    "CTF-Nix-Sup-v14",
    "CTF-November-UT99_metal-4",
    "CTF-NovemberCE-Xaer0__utcc1237",
    "CTF-NovemberCE-Xaer0__utcc1268",
+   "CTF-Noxion16-UT99_metal-4",
    "CTF-OverFlow-R3M6",
    "CTF-PryXon-by-WK-G",
    "CTF-Ratchet-UT99_metal-4",
@@ -65,8 +72,10 @@
    "CTF-Shadow-Textured",
    "CTF-Sprinta-R3M2",
    "CTF-ThornsClassic-UNG",
+   "CTF-Ultra",
    "CTF-Utulek__utcc1108",
    "CTF-VaultCity_jd2004",
+   "CTF-andAction-UT99",
    "FR-Aycombohon",
    "FR-CYA",
    "FR-CanyonWIP4",
@@ -2290,13 +2299,26 @@
    "bucket": "utcc",
    "author": "Danos",
    "utcc": 1413,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1413",
    "preview": "previews/CTF-Abydoz-V2.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Abydoz-V2/mapsrc"
+   "variants": [
+    "CTF-Abydoz-V2"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Abydoz-V2/mapsrc",
+    "folder": "CTF",
+    "author": "Danos",
+    "title": "CTF-Abydoz",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5046/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-abydoz-v2-v1",
+    "name": "CTF-Abydoz-V2"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 25215227
@@ -2488,6 +2510,31 @@
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 17858020
+  },
+  {
+   "name": "CTF-andAction-UT99",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-andaction-ut99",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-andAction-UT99/mapsrc",
+    "folder": "CTF",
+    "author": "KozAnd",
+    "title": "CTF-andAction-NE",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3959/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-andaction-ut99-v1",
+    "name": "CTF-andAction-UT99"
+   },
+   "author": "KozAnd",
+   "note": "mapsrc reconstructed from the cooked pak"
   },
   {
    "name": "CTF-Anfractuous",
@@ -2899,13 +2946,27 @@
    "bucket": "utcc",
    "author": "unrealxtx",
    "utcc": 1480,
-   "status": "todo",
+   "status": "source",
    "category": "Instagib CTF (iCTF)",
    "id": "utcc-1480",
    "preview": "previews/CTF-Azcanize-LE102-UT99.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Azcanize-LE102-UT99-V2/mapsrc"
+   "variants": [
+    "CTF-Azcanize-LE102-UT99",
+    "CTF-Azcanize-LE102-UT99-V2"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Azcanize-LE102-UT99-V2/mapsrc",
+    "folder": "CTF",
+    "author": "unrealxtx",
+    "title": "Azcanize-LE102-V2",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5250/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-azcanize-le102-ut99-v2-v1",
+    "name": "CTF-Azcanize-LE102-UT99-V2"
    },
    "preview_src": "utcc",
    "utcc_bytes": 27941894
@@ -2958,13 +3019,26 @@
    "bucket": "utcc",
    "author": "—",
    "utcc": 1750,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1750",
    "preview": "previews/CTF-BBurner.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-BBurner/mapsrc"
+   "variants": [
+    "CTF-BBurner"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-BBurner/mapsrc",
+    "folder": "CTF",
+    "author": "—",
+    "title": "CTF-BBurner",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/6326/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-bburner-v1",
+    "name": "CTF-BBurner"
    },
    "preview_src": "map-overview",
    "utcc_bytes": 12950101
@@ -3175,13 +3249,26 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 1104,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1104",
    "preview": "previews/CTF-Bleak-IV.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Bleak-IV/mapsrc"
+   "variants": [
+    "CTF-Bleak-IV"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Bleak-IV/mapsrc",
+    "folder": "CTF",
+    "author": "KozAnd",
+    "title": "CTF-Bleak-IV",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/4170/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-bleak-iv-v1",
+    "name": "CTF-Bleak-IV"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 21438005
@@ -3488,13 +3575,26 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1088,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1088",
    "preview": "previews/CTF-Canyon.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Canyon/mapsrc"
+   "variants": [
+    "CTF-Canyon"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Canyon/mapsrc",
+    "folder": "CTF",
+    "author": "BUAS Y2 D&P",
+    "title": "CTF-Canyon",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3802/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-canyon-v1",
+    "name": "CTF-Canyon"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 13610931
@@ -3803,13 +3903,27 @@
    "bucket": "utcc",
    "author": "NATO",
    "utcc": 324,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-324",
    "preview": "previews/CTF-Cliff.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Cliff-WIP11/mapsrc"
+   "variants": [
+    "CTF-Cliff",
+    "CTF-Cliff-WIP11"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Cliff-WIP11/mapsrc",
+    "folder": "CTF",
+    "author": "NATO",
+    "title": "Cliff [WIP11]",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/670/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-cliff-wip11-v1",
+    "name": "CTF-Cliff-WIP11"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 21621150
@@ -3822,13 +3936,26 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1083,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1083",
    "preview": "previews/CTF-Clockwork.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Clockwork/mapsrc"
+   "variants": [
+    "CTF-Clockwork"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Clockwork/mapsrc",
+    "folder": "CTF",
+    "author": "BUAS Y2 D&P",
+    "title": "CTF-Clockwork",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3812/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-clockwork-v1",
+    "name": "CTF-Clockwork"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 20518298
@@ -3841,13 +3968,26 @@
    "bucket": "utcc",
    "author": "supsun",
    "utcc": 929,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-929",
    "preview": "previews/CTF-Collateral.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Collateral/mapsrc"
+   "variants": [
+    "CTF-Collateral"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Collateral/mapsrc",
+    "folder": "CTF",
+    "author": "supsun",
+    "title": "CTF-Collateral",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/2926/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-collateral-v1",
+    "name": "CTF-Collateral"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 17458414
@@ -3935,6 +4075,31 @@
    },
    "preview_src": "utcc",
    "utcc_bytes": 18432569
+  },
+  {
+   "name": "CTF-Command-UT99_metal-4",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-command-ut99_metal-4",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Command-UT99_metal-4/mapsrc",
+    "folder": "CTF",
+    "author": "Metalfist",
+    "title": null,
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/1245/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-command-ut99_metal-4-v1",
+    "name": "CTF-Command-UT99_metal-4"
+   },
+   "author": "Metalfist",
+   "note": "mapsrc reconstructed from the cooked pak"
   },
   {
    "name": "CTF-ConcreteCanyon",
@@ -4154,6 +4319,31 @@
    "preview_src": "author-screenshot"
   },
   {
+   "name": "CTF-CrazyLadysLilPets",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-crazyladyslilpets",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-CrazyLadysLilPets/mapsrc",
+    "folder": "CTF",
+    "author": "Narayana",
+    "title": "CrazyLadysLilPets",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3700/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-crazyladyslilpets-v1",
+    "name": "CTF-CrazyLadysLilPets"
+   },
+   "author": "Narayana",
+   "note": "mapsrc reconstructed from the cooked pak"
+  },
+  {
    "name": "CTF-Cronomize",
    "gametypes": [
     "CTF"
@@ -4161,13 +4351,26 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 1435,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1435",
    "preview": "previews/CTF-Cronomize.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Cronomize/mapsrc"
+   "variants": [
+    "CTF-Cronomize"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Cronomize/mapsrc",
+    "folder": "CTF",
+    "author": "KozAnd",
+    "title": "Cronomize",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5230/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-cronomize-v1",
+    "name": "CTF-Cronomize"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 12860906
@@ -4337,13 +4540,26 @@
    "bucket": "utcc",
    "author": "Danos",
    "utcc": 1405,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1405",
    "preview": "previews/CTF-DeepForestOutpost2.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-DeepForestOutpost2/mapsrc"
+   "variants": [
+    "CTF-DeepForestOutpost2"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-DeepForestOutpost2/mapsrc",
+    "folder": "CTF",
+    "author": "Danos",
+    "title": "DeepForestOutpost",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5037/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-deepforestoutpost2-v1",
+    "name": "CTF-DeepForestOutpost2"
    },
    "preview_src": "map-overview",
    "utcc_bytes": 31936838
@@ -4356,13 +4572,26 @@
    "bucket": "utcc",
    "author": "KozAnd",
    "utcc": 1563,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1563",
    "preview": "previews/CTF-Deonize.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Deonize/mapsrc"
+   "variants": [
+    "CTF-Deonize"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Deonize/mapsrc",
+    "folder": "CTF",
+    "author": "KozAnd",
+    "title": "Deonize",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/5546/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-deonize-v1",
+    "name": "CTF-Deonize"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 22474422
@@ -4619,6 +4848,31 @@
    },
    "preview_src": "utcc",
    "utcc_bytes": 34688861
+  },
+  {
+   "name": "CTF-EpicBoy-UT99_metal-4",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-epicboy-ut99_metal-4",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-EpicBoy-UT99_metal-4/mapsrc",
+    "folder": "CTF",
+    "author": "Metalfist",
+    "title": null,
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/1250/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-epicboy-ut99_metal-4-v1",
+    "name": "CTF-EpicBoy-UT99_metal-4"
+   },
+   "author": "Metalfist",
+   "note": "mapsrc reconstructed from the cooked pak"
   },
   {
    "name": "CTF-EternalCave-UT99",
@@ -5339,6 +5593,31 @@
    "utcc_bytes": 19137419
   },
   {
+   "name": "CTF-Grudge-R3M",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-grudge-r3m",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Grudge-R3M/mapsrc",
+    "folder": "CTF",
+    "author": "UnrealBattles",
+    "title": "iCTF-Grudge by \"Loque\"",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/1705/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-grudge-r3m-v1",
+    "name": "CTF-Grudge-R3M"
+   },
+   "author": "UnrealBattles",
+   "note": "mapsrc reconstructed from the cooked pak"
+  },
+  {
    "name": "CTF-Hackscanize",
    "gametypes": [
     "CTF"
@@ -5805,6 +6084,31 @@
    "utcc_bytes": 155747558
   },
   {
+   "name": "CTF-KeplarHoldWkSeven",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-keplarholdwkseven",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-KeplarHoldWkSeven/mapsrc",
+    "folder": "CTF",
+    "author": "BUAS Y2 D&P",
+    "title": null,
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3909/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-keplarholdwkseven-v1",
+    "name": "CTF-KeplarHoldWkSeven"
+   },
+   "author": "BUAS Y2 D&P",
+   "note": "mapsrc reconstructed from the cooked pak"
+  },
+  {
    "name": "CTF-KeplerHold",
    "gametypes": [
     "CTF"
@@ -6078,6 +6382,31 @@
    },
    "preview_src": "utcc",
    "utcc_bytes": 39213312
+  },
+  {
+   "name": "CTF-LavaGiant-UT99_metal-4",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-lavagiant-ut99_metal-4",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-LavaGiant-UT99_metal-4/mapsrc",
+    "folder": "CTF",
+    "author": "Metalfist",
+    "title": null,
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/1259/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-lavagiant-ut99_metal-4-v1",
+    "name": "CTF-LavaGiant-UT99_metal-4"
+   },
+   "author": "Metalfist",
+   "note": "mapsrc reconstructed from the cooked pak"
   },
   {
    "name": "CTF-LiandriDocks-UnrealPUGs",
@@ -6696,6 +7025,31 @@
    "utcc_bytes": 23782854
   },
   {
+   "name": "CTF-Noxion16-UT99_metal-4",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-noxion16-ut99_metal-4",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Noxion16-UT99_metal-4/mapsrc",
+    "folder": "CTF",
+    "author": "Metalfist",
+    "title": null,
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/1262/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-noxion16-ut99_metal-4-v1",
+    "name": "CTF-Noxion16-UT99_metal-4"
+   },
+   "author": "Metalfist",
+   "note": "mapsrc reconstructed from the cooked pak"
+  },
+  {
    "name": "CTF-Nuance",
    "gametypes": [
     "CTF"
@@ -6758,13 +7112,26 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1092,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1092",
    "preview": "previews/CTF-OldBridge.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-OldBridge/mapsrc"
+   "variants": [
+    "CTF-OldBridge"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-OldBridge/mapsrc",
+    "folder": "CTF",
+    "author": "BUAS Y2 D&P",
+    "title": "CTF-OldBridge",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3877/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-oldbridge-v1",
+    "name": "CTF-OldBridge"
    },
    "preview_src": "utcc",
    "utcc_bytes": 16332086
@@ -6834,12 +7201,26 @@
    "bucket": "utcc",
    "author": "UnrealBattles",
    "utcc": 743,
-   "status": "todo",
+   "status": "source",
    "category": "Instagib CTF (iCTF)",
    "id": "utcc-743",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-OverFlow-R3M6/mapsrc"
+   "variants": [
+    "CTF-OverFlow",
+    "CTF-Overflow-v06"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Overflow-v06/mapsrc",
+    "folder": "CTF",
+    "author": "Nitro",
+    "title": "CTF-Overflow-v06",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/8065/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-overflow-v06-v1",
+    "name": "CTF-Overflow-v06"
    },
    "utcc_bytes": 24719112
   },
@@ -7024,13 +7405,27 @@
    "bucket": "utcc",
    "author": "—",
    "utcc": 895,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-895",
    "preview": "previews/CTF-Polaris_Shell.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Polaris_Shellv2/mapsrc"
+   "variants": [
+    "CTF-Polaris_Shell",
+    "CTF-Polaris_Shellv2"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Polaris_Shellv2/mapsrc",
+    "folder": "CTF",
+    "author": "—",
+    "title": "Polaris_ShellV2",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/2810/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-polaris_shellv2-v1",
+    "name": "CTF-Polaris_Shellv2"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 22927022
@@ -7975,13 +8370,26 @@
    "bucket": "utcc",
    "author": "BUAS Y2 D&P",
    "utcc": 1069,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-1069",
    "preview": "previews/CTF-Subterranean.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-Subterranean/mapsrc"
+   "variants": [
+    "CTF-Subterranean"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Subterranean/mapsrc",
+    "folder": "CTF",
+    "author": "BUAS Y2 D&P",
+    "title": "CTF-Subterranean",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/3992/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-subterranean-v1",
+    "name": "CTF-Subterranean"
    },
    "preview_src": "author-screenshot",
    "utcc_bytes": 19317935
@@ -8506,6 +8914,31 @@
    "utcc_bytes": 61561111
   },
   {
+   "name": "CTF-Ultra",
+   "gametypes": [
+    "CTF"
+   ],
+   "bucket": "repo",
+   "status": "source",
+   "id": "ctf-ultra",
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-Ultra/mapsrc",
+    "folder": "CTF",
+    "author": "garuDa",
+    "title": "CTF-Ultra",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/7414/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-ultra-v1",
+    "name": "CTF-Ultra"
+   },
+   "author": "garuDa",
+   "note": "mapsrc reconstructed from the cooked pak"
+  },
+  {
    "name": "CTF-UnrealAges",
    "gametypes": [
     "CTF"
@@ -8565,13 +8998,27 @@
    "bucket": "utcc",
    "author": "DarkHell",
    "utcc": 396,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-396",
    "preview": "previews/CTF-UnrealAndAction-pro.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-UnrealAndAction-pro-beta9/mapsrc"
+   "variants": [
+    "CTF-UnrealAndAction-pro",
+    "CTF-UnrealAndAction-pro-beta9"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-UnrealAndAction-pro-beta9/mapsrc",
+    "folder": "CTF",
+    "author": "DarkHell",
+    "title": "CTF-UnrealAndAction-pro",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/808/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-unrealandaction-pro-beta9-v1",
+    "name": "CTF-UnrealAndAction-pro-beta9"
    },
    "preview_src": "utcc",
    "utcc_bytes": 10414074
@@ -8584,13 +9031,27 @@
    "bucket": "utcc",
    "author": "DarkHell",
    "utcc": 404,
-   "status": "todo",
+   "status": "source",
    "category": "Capture the Flag (CTF)",
    "id": "utcc-404",
    "preview": "previews/CTF-UnrealDrunklet.jpg",
-   "extracted": {
-    "repo": "ut4-hub/ut4-mapsrc-ctf",
-    "url": "https://github.com/ut4-hub/ut4-mapsrc-ctf/tree/main/CTF/CTF-UnrealDrunklet-beta9/mapsrc"
+   "variants": [
+    "CTF-UnrealDrunklet",
+    "CTF-UnrealDrunklet-beta9"
+   ],
+   "mapsrc": {
+    "version": 1,
+    "origin": "cooked-pak",
+    "path": "CTF/CTF-UnrealDrunklet-beta9/mapsrc",
+    "folder": "CTF",
+    "author": "DarkHell",
+    "title": "CTF-UnrealDunklet",
+    "lossless": true,
+    "source_url": "https://utcustomcontent.com/version/816/file",
+    "oracle_score": null,
+    "self_audit": null,
+    "bundle": "ghcr.io/ut4-hub/mapsrc:ctf-unrealdrunklet-beta9-v1",
+    "name": "CTF-UnrealDrunklet-beta9"
    },
    "preview_src": "utcc",
    "utcc_bytes": 9167910
