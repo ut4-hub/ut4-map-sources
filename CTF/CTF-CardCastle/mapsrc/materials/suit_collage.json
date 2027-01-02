@@ -1,0 +1,73 @@
+{
+  "name": "suit_collage",
+  "target": "/Game/suit_collage",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/dc48KGLxi.dc48KGLxi"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "suit_collage",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "EditorX": -384,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'suit_collage:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/suit_collage.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "4BBA820A-4F96CC9B-425988A2-688C699D"
+    }
+  }
+}

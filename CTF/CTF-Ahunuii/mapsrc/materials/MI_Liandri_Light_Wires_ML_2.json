@@ -1,0 +1,62 @@
+{
+  "name": "MI_Liandri_Light_Wires_ML_2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Lights/MI_Liandri_Light_Wires_ML_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_M_01.T_Liandri_PipeA_M_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_N_01.T_Liandri_PipeA_N_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Light_Wires_ML_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeA_N_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_N_01"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeA_M_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_M_01"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.123046,
+            "G": 0.119142,
+            "B": 0.125,
+            "A": 0.85,
+            "Hex": "D9626163"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "name": "M_Fort_Wall_Test",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D",
+    "/Game/RestrictedAssets/Materials/Gradient_4.Gradient_4"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fort_Wall_Test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 8,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 24,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_Wall_Test:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fort_Wall_Test:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_Wall_Test:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_Wall_Test:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_Wall_Test:MaterialExpressionMaterialFunctionCall_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_Wall_Test:MaterialExpressionMaterialFunctionCall_40'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fort_Wall_Test:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_Wall_Test:MaterialExpressionMaterialFunctionCall_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fort_Wall_Test:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_Wall_Test.9"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "1F49F319-47BF778B-9F724A9B-C92595C8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_GradientMapping'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MF_GradientMapping"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "F79D192A-4182B44F-90B38AAC-D95B2198",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fort_BrickWall_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/MaterialFunctions/Fort_BrickWall_01.8"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "D23A8776-4CC62022-E28C908B-7305A8CD",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fort_Stucco_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/MaterialFunctions/Fort_Stucco_01.11"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "1F49F319-47BF778B-9F724A9B-C92595C8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_GradientMapping'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MF_GradientMapping"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9165473D-4F8095E8-84B6489A-02C10DE3"
+    }
+  }
+}

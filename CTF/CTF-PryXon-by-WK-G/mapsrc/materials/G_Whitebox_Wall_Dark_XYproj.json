@@ -1,0 +1,171 @@
+{
+  "name": "G_Whitebox_Wall_Dark_XYproj",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N.T_MetalBare_N",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/Vortex/G_Whitebox_DarkGrey_T.G_Whitebox_DarkGrey_T"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "G_Whitebox_Wall_Dark_XYproj",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 896,
+      "EditorY": -112,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_Wall_Dark_XYproj:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_Wall_Dark_XYproj:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_Wall_Dark_XYproj:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_Wall_Dark_XYproj:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'G_Whitebox_Wall_Dark_XYproj:MaterialExpressionTextureObject_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'G_Whitebox_Wall_Dark_XYproj:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ShellResources/Materials/Vortex/G_Whitebox_Wall_Dark_XYproj.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "147DE11A-4CD3F740-3832BFBB-BA43EA5D",
+      "LightmassSettings": {
+        "DiffuseBoost": 2.5
+      }
+    }
+  }
+}

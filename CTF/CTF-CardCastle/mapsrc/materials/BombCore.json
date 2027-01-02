@@ -1,0 +1,50 @@
+{
+  "name": "BombCore",
+  "target": "/Game/XGame/BombCore",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4BombingRun/Ball/BRBall.BRBall"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BombCore",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BombCore:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombCore.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BombCore:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/XGame/BombCore.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FEEBFD9A-4FF008AC-277F8C8C-258D70E7"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Planks004_2K_Color_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_PaintedMetal_N.T_PaintedMetal_N",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_AmbientOcclusion.Planks004_2K_AmbientOcclusion",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color.Planks004_2K_Color",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_NormalDX.Planks004_2K_NormalDX",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Roughness.Planks004_2K_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Planks004_2K_Color_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Planks004_2K_Color_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Planks004_2K_Color_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Planks004_2K_Color_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Planks004_2K_Color_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Planks004_2K_Color_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Planks004_2K_Color_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/Planks004_2K_Color_Mat.6"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'CombineNormal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/CombineNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "954436C3-473DF961-719EA9A8-E27E2D6F"
+    }
+  }
+}

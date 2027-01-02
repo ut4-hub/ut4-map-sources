@@ -1,0 +1,83 @@
+{
+  "name": "blackbackq_Mat",
+  "target": "/Game/blackbackq_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/blackbackq.blackbackq",
+    "/Game/Bump.Bump"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "blackbackq_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 512,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'blackbackq_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/blackbackq_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'blackbackq_Mat:MaterialExpressionTextureSample_57'",
+          "ObjectPath": "UnrealTournament/Content/blackbackq_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'blackbackq_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/blackbackq_Mat.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blackbackq_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/blackbackq_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'blackbackq_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/blackbackq_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "30A85FBF-47A1154B-0EEABABA-39C1C834"
+    }
+  }
+}

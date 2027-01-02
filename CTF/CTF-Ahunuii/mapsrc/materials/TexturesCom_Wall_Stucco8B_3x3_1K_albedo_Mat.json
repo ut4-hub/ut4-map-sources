@@ -1,0 +1,101 @@
+{
+  "name": "TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_albedo.TexturesCom_Wall_Stucco8B_3x3_1K_albedo",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_ao.TexturesCom_Wall_Stucco8B_3x3_1K_ao",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_normal.TexturesCom_Wall_Stucco8B_3x3_1K_normal",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_roughness.TexturesCom_Wall_Stucco8B_3x3_1K_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Ahunuii/Mats/TexturesCom_Wall_Stucco8B_3x3_1K_albedo_Mat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "17F83FD1-49B18682-83BDD09C-DEB69970"
+    }
+  }
+}

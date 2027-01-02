@@ -1,0 +1,78 @@
+{
+  "name": "suitleaves",
+  "target": "/Game/suitleaves",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/BR-AceInTheHole_Card_Suit_Leaves_on_White_repeat_preview.BR-AceInTheHole_Card_Suit_Leaves_on_White_repeat_preview"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "suitleaves",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "EditorX": 304,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'suitleaves:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/suitleaves.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'suitleaves:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/suitleaves.1"
+        },
+        null,
+        null
+      ],
+      "StateId": "ECB21FAA-4EABD94A-43A8D681-3EC5BB1A"
+    }
+  }
+}

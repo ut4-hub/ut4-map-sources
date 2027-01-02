@@ -1,0 +1,95 @@
+{
+  "name": "Myblue",
+  "target": "/Game/Myblue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Lava_Assets/Anims/T_HangingBanner_01_D.T_HangingBanner_01_D",
+    "/Game/Elemental/Environment/Throne_Warspoils/Texture/T_damagetile01.T_damagetile01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Myblue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Myblue:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Myblue.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Myblue:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Myblue.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "12DD9CD2-417D5CD7-DE50099C-619D2E03"
+    }
+  }
+}

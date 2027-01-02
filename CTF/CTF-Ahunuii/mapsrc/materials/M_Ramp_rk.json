@@ -1,0 +1,49 @@
+{
+  "name": "M_Ramp_rk",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Ramp_rk",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp2_D.T_Ramp2_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp2_N.T_Ramp2_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ramp_rk",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Pipe_master_rk'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Pipe_master_rk"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ramp2_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp2_D.0"
+          },
+          "ExpressionGUID": "77067935-4EFB96C0-85B793BF-E34E7CFF"
+        },
+        {
+          "ParameterName": "Main Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ramp2_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/RK/T_Ramp2_N.0"
+          },
+          "ExpressionGUID": "98F58A5E-41870910-E1C8A1A4-7B7EC88A"
+        }
+      ]
+    }
+  }
+}
