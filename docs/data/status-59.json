@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 166,
+  "cooked": 164,
   "failed": 9,
-  "pending": 229
+  "pending": 231
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T14:03:41Z",
+ "generated_utc": "2027-01-02T14:24:46Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -7995,12 +7995,12 @@
   },
   "FR-Diofra": {
    "author": "2d-chris, blitzified by Ployed",
-   "built_utc": "2026-12-26T08:36:34Z",
+   "built_utc": "2027-01-02T14:07:09Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "FAIL",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "FAIL"
@@ -8010,14 +8010,13 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked",
+    "mac": "cooked"
    },
    "public_name": "FR-Diofra",
-   "reason": "released: client check PASS 2026-12-26T06:31:47Z; client check of 2026-12-26T06:31:47Z on host-a, pictures batch59check-n3/FR-Diofra/view/; drop rl-Diofra-0726 (host host-d, provisional), KillZ = -1000.000000; walks dn5-0822; bots PASS; killz-reach OK; volumes 0 dead; looked at: viewed host-a sheet 06:31Z: starts dark teal but readable; activationC_C (light + announcer sound) is cosmetic; hand-off proof 06:43:09Z md5 b09dade4bfb6; the mkdir note in the loop row is from the older run. Walks: dn1 and dn5 ok; straight probes dn0/dn2/dn4 walk off the high start platform and land alive at z -105/-118 above kill -1000 (not a route test; bots captured); dn3 not judged",
+   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
    "source_name": "FR-Diofra",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-District-CUP": {
@@ -9309,29 +9308,27 @@
   },
   "FR-MeltDown_wip2": {
    "author": "Sidney Rauchberger",
-   "built_utc": "2026-12-26T07:39:06Z",
+   "built_utc": "2027-01-02T14:19:15Z",
    "checks": {
-    "collision": "FAIL",
+    "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=35",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Sidney Rauchberger",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "FR-MeltDown_wip2",
-   "reason": "released: client check WARN 2026-12-26T07:18:58Z; drop v1-host-a, KillZ = -500.000000; walks rl-MeltDownwip2-0715; bots PASS; volumes 0 dead; looked at: Look of exactly this pak (check WARN, dark max/mean 0.18/0.03, sheet newer than the pak): textured concrete, wood and rock, grass and sky ok, starts and flag area clearly visible, nothing black. KILLZ-CHECK: killz -500 is the author's own value, coordinator added the killz_ok line. PPV-CHECK: the log ends with after PPV-CHECK OK, the FAIL line is the known false alarm of the build script. Author's grid (WorldGridMaterial) on 16 percent of the BSP surfaces. Drop rl-MeltDownwip2-0714 and walk rl-MeltDownwip2-0715 on host-d, clean (WALK-CHECK OK died=0 of 2, VOLUME-CLIENT OK volumes=141 dead=0). Bots PASS. Hand-off: no HANDOFF error in the build warnings of this pak.",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.16/0.06; build: VOLUME-PROPS-CHECK FAIL volumes=143 with_author_props=15 props=43 differ_before=7 set=7 still_different=0 unreadable=4 critical_unreadable=0 missing_in_level=1 missing: BoxBrush74_1; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-MeltDown_wip2",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "FR-MeltDownpdv2019mai24": {
@@ -10085,7 +10082,7 @@
   },
   "FR-Scrapyard": {
    "author": "GSC",
-   "built_utc": "2027-01-02T04:03:45Z",
+   "built_utc": "2027-01-02T14:02:20Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -10100,11 +10097,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-Scrapyard",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.57/0.28; build: FLOORNODE-CHECK FAIL 3 of 103 author path nodes have no pawn floor: n134.JumpStart(1485,3820,6540) n44.JumpEnd(2385,3987,6415) n48.JumpEnd(-1485,3987,7175); FLOORNODE-CHECK FAIL 3 of 103 author path nodes have no pawn floor: n134.JumpStart(1485,3820,6540) n44.JumpEnd(2385,3987,6415) n48.JumpEnd(-1485,3987,7175) (STALE: this collision check ran before the ; audit HARD: unhandled actor class DigitalClock_C x1; unhandled actor class Electric_Sparx_C x3; unhandled actor class ShowLeaderName_C x1; unhandled actor class ShowPlayerName_C x2; unhandled actor class SkeletalMeshActor x2; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; known client gap: editor plugin material (not in the base pak, no effect in game); client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-Scrapyard",
    "status": "pending",
    "utcc_id": null
