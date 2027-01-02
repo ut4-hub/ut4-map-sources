@@ -1,0 +1,118 @@
+{
+  "name": "UE4Metal_HangarDirty1",
+  "target": "/Game/Azcanize/Materials/UE4Metal_HangarDirty1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Azcanize/Textures/UE4Metal_HangarDirty1_pbr_Base_Color.UE4Metal_HangarDirty1_pbr_Base_Color",
+    "/Game/Azcanize/Textures/UE4Metal_HangarDirty1_pbr_Metallic.UE4Metal_HangarDirty1_pbr_Metallic",
+    "/Game/Azcanize/Textures/UE4Metal_HangarDirty1_pbr_Normal.UE4Metal_HangarDirty1_pbr_Normal",
+    "/Game/Azcanize/Textures/UE4Metal_HangarDirty1_pbr_Roughness.UE4Metal_HangarDirty1_pbr_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UE4Metal_HangarDirty1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_118",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_119",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_121",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_120",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_HangarDirty1:MaterialExpressionTextureSample_118'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_HangarDirty1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_HangarDirty1:MaterialExpressionTextureSample_119'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_HangarDirty1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_HangarDirty1:MaterialExpressionTextureSample_121'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_HangarDirty1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UE4Metal_HangarDirty1:MaterialExpressionTextureSample_120'",
+          "ObjectPath": "UnrealTournament/Content/Azcanize/Materials/UE4Metal_HangarDirty1.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9FB81B92-464C9A8D-5119F397-A9319E45"
+    }
+  }
+}

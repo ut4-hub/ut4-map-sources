@@ -1,0 +1,203 @@
+{
+  "name": "M_Wall01",
+  "target": "/Game/scifi_kitbash/materials/M_Wall01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/noise01_N.noise01_N",
+    "/Game/scifi_kitbash/textures/T_Wall01_AO.T_Wall01_AO",
+    "/Game/scifi_kitbash/textures/T_Wall01_BC.T_Wall01_BC",
+    "/Game/scifi_kitbash/textures/T_Wall01_MT.T_Wall01_MT",
+    "/Game/scifi_kitbash/textures/T_Wall01_N.T_Wall01_N",
+    "/Game/scifi_kitbash/textures/T_Wall01_R.T_Wall01_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wall01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall01:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall01:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall01:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall01:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall01:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall01:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall01:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/scifi_kitbash/materials/M_Wall01.5"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        },
+        {
+          "StateId": "9CA24D41-4C162B26-E46777B6-3BFC4B9C",
+          "Function": {
+            "ObjectName": "MaterialFunction'SmoothCurve'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Gradients/SmoothCurve.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "325447A8-4391721C-E32F2D90-D8E9B4AA"
+    }
+  }
+}
