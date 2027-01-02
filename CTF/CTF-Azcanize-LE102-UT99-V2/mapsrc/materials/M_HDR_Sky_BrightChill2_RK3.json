@@ -1,0 +1,64 @@
+{
+  "name": "M_HDR_Sky_BrightChill2_RK3",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Brighter/M_HDR_Sky_BrightChill2_RK3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/DS360_0122_2048.DS360_0122_2048"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_HDR_Sky_BrightChill2_RK3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HDR_Sky_CTF_Outside'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_HDR_Sky_CTF_Outside"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": 2.899644,
+          "ExpressionGUID": "7277A157-4EB88916-E8EEFF9A-2179AB82"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5BB0A357-47A7FEF3-B3167CAC-996D5854"
+        },
+        {
+          "ParameterName": "SkyBrightness",
+          "ParameterValue": 27.647835,
+          "ExpressionGUID": "848A8F74-47A26811-9807DE84-F35AF5AB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HDR",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DS360_0122_2048'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Skies/DS360_0122_2048"
+          },
+          "ExpressionGUID": "4F46966C-4831FFF2-F146FABE-3C0CCE59"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.029021,
+            "G": 0.475984,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "2FB8FF"
+          },
+          "ExpressionGUID": "3000A4E6-4ECB98C0-237D43BC-4C3D4527"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "M_Shell_Grate_Scale_4",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Grate_Scale_4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Grate_Scale_4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Grate'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Castle/M_Shell_Grate"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "44DCB1FD-4E14BE03-9B3249A1-A922EAF6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Base_Rifle_Panini",
+  "target": "/Game/RestrictedAssets/Weapons/Base_Rifle/Materials/Base_Rifle_Panini",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Base_Rifle/Textures/T_ShockRifle_AO.T_ShockRifle_AO",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_M.T_ShockRifle_M",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_N.T_ShockRifle_N",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/textures_old/T_ShockRifle_M2.T_ShockRifle_M2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Base_Rifle_Panini",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MasterWeaponShader'",
+        "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MasterWeaponShader"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Push Max",
+          "ParameterValue": -90.0,
+          "ExpressionGUID": "BA70382D-44A11B8C-D3292D89-78FC4FF4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Ambient Occlusion Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_AO'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Base_Rifle/Textures/T_ShockRifle_AO.0"
+          },
+          "ExpressionGUID": "0C0356A2-488073FA-4EA85495-E7090661"
+        },
+        {
+          "ParameterName": "Weapon Mask 1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_M"
+          },
+          "ExpressionGUID": "A1B07FCB-48C568B5-707EAE8F-9D77D9FE"
+        },
+        {
+          "ParameterName": "Weapon Mask 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_M2'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/textures_old/T_ShockRifle_M2"
+          },
+          "ExpressionGUID": "8E3B20C6-421D789B-D529B6AE-0DBFB5E5"
+        },
+        {
+          "ParameterName": "Weapon Mask 3",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_AO'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Base_Rifle/Textures/T_ShockRifle_AO.0"
+          },
+          "ExpressionGUID": "54C345A9-4BEB032E-6E10C0B3-F29F32FD"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ShockRifle_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/T_ShockRifle_N"
+          },
+          "ExpressionGUID": "8672A00F-40454BEB-1243A286-9FD586B0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Panini Projection",
+        "value": true,
+        "overridden": true,
+        "guid": "7C0DC9214868E66FE8678FAA4E408E88"
+      }
+    ],
+    "componentMasks": []
+  }
+}

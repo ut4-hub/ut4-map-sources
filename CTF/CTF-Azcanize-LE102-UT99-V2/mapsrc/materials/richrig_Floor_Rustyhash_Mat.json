@@ -1,0 +1,97 @@
+{
+  "name": "richrig_Floor_Rustyhash_Mat",
+  "target": "/Game/UT99/richrig_Floor_Rustyhash_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/Ascanize/richrig_Floor_Rustyhash_m.richrig_Floor_Rustyhash_m",
+    "/Game/UT99/Ascanize/richrig_Floor_Rustyhash_n.richrig_Floor_Rustyhash_n",
+    "/Game/UT99/richrig_Floor_Rustyhash.richrig_Floor_Rustyhash"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "richrig_Floor_Rustyhash_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'richrig_Floor_Rustyhash_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/UT99/richrig_Floor_Rustyhash_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'richrig_Floor_Rustyhash_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/UT99/richrig_Floor_Rustyhash_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'richrig_Floor_Rustyhash_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/UT99/richrig_Floor_Rustyhash_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1779A45-44C592C7-10476190-A45DDFC3"
+    }
+  }
+}

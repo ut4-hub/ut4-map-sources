@@ -1,0 +1,57 @@
+{
+  "name": "countryflagsmat",
+  "target": "/Game/countryflagsmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/UI/Textures/CountryFlags.CountryFlags"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "countryflagsmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EditorX": -336,
+      "EditorY": -112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'countryflagsmat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/countryflagsmat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'countryflagsmat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/countryflagsmat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'countryflagsmat:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/countryflagsmat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FD7F5398-470C9B40-36DDABAF-044B58C2"
+    }
+  }
+}

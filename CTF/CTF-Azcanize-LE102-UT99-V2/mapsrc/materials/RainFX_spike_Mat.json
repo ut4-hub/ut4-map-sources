@@ -1,0 +1,57 @@
+{
+  "name": "RainFX_spike_Mat",
+  "target": "/Game/UT99/RainFX_spike_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/RainFX_spike.RainFX_spike"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RainFX_spike_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RainFX_spike_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/RainFX_spike_Mat.1"
+        }
+      ],
+      "StateId": "15E9C02F-489DFDAE-F07CA9BF-2956A1B7"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "name": "M_Liandri_Ramp_Dark",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Ramp_Dark",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_M.T_Liandri_Ramp_Plane_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_N.T_Liandri_Ramp_Plane_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Ramp_Dark",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Leak Occlusion Mult",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "BB153AB1-47A4EE72-1E1CEDB7-2F7D1578"
+        },
+        {
+          "ParameterName": "DiffuseBoost",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "FCC5684D-4077DF22-473EFFB1-662BBD19"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "851CF543-45992692-878F7F83-DF2B8FB8"
+        },
+        {
+          "ParameterName": "Metal01 Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5092BDD7-48524DD3-475B2285-D95A9E50"
+        },
+        {
+          "ParameterName": "Paint01 Normal/Roughness Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "85DF6C08-4F4D8154-D14FCC98-33EDEA53"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Max",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "78A0E063-48048F99-878268BE-D7E93F5F"
+        },
+        {
+          "ParameterName": "Paint01 Roughness Min",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "C06ADCC6-468EB80F-0C0FABB4-F044121D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Ramp_Plane_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Ramp_Plane_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Plane_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.205,
+            "G": 0.171045,
+            "B": 0.132225,
+            "A": 1.0,
+            "Hex": "7D7366"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        }
+      ]
+    }
+  }
+}
