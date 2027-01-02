@@ -1,0 +1,54 @@
+{
+  "name": "MI_Decal_Drips01R",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/MI_Decal_Drips01R",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01.T_Drip_Decal_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_Drips01R",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_RGB_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_RGB_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Drip_Decal_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01"
+          },
+          "ExpressionGUID": "B1A5D90B-42BA3ADF-6DD34499-CB32DDEF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.21,
+            "G": 0.208407,
+            "B": 0.175049,
+            "A": 1.0,
+            "Hex": "7E7E74"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  }
+}

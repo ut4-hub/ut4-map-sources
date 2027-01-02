@@ -1,0 +1,49 @@
+{
+  "name": "M_Pulse_Emissive_Red_Markings_Arrow_Blue",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Red_Markings_Arrow_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Markings_Arrow.T_Markings_Arrow"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Pulse_Emissive_Red_Markings_Arrow_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Pulse_Emissive_Red_Markings'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Pulse_Emissive_Red_Markings"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse/Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Markings_Arrow'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Markings_Arrow"
+          },
+          "ExpressionGUID": "1B316DD2-491931BC-8B9F8191-97A94DC3"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.083015,
+            "G": 0.182527,
+            "B": 0.445,
+            "A": 1.0,
+            "Hex": "5176B2"
+          },
+          "ExpressionGUID": "91A373CB-4E96885B-6F85F3AC-E61638FC"
+        }
+      ]
+    }
+  }
+}
