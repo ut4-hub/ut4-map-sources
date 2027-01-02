@@ -1,12 +1,12 @@
 {
  "counts": {
   "converted": 5,
-  "cooked": 171,
-  "failed": 13,
-  "pending": 219
+  "cooked": 167,
+  "failed": 8,
+  "pending": 229
  },
  "engine": "5.9",
- "generated_utc": "2027-01-02T12:27:20Z",
+ "generated_utc": "2027-01-02T12:56:09Z",
  "maps": {
   "CTF-171191-V3": {
    "author": "BUAS Y2 D&P",
@@ -1011,15 +1011,15 @@
   },
   "CTF-Bleak-R3M2": {
    "author": "UnrealBattles",
-   "built_utc": "2027-01-02T03:16:51Z",
+   "built_utc": "2027-01-02T12:04:19Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "PASS-WITH-GAPS"
+    "self_audit": "FAIL"
    },
    "engine": "5.9",
    "level_author": "R3M",
@@ -1454,12 +1454,12 @@
   },
   "CTF-Central-Point": {
    "author": "Danos",
-   "built_utc": "2026-12-26T06:53:53Z",
+   "built_utc": "2027-01-02T11:25:42Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
     "lighting": "OK",
-    "lightmap_uv_warnings": "wrapping=0 overlapping=1",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
@@ -1472,7 +1472,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Central-Point",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.23/0.12; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.28/0.12; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=2 blue=0, as the source); HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Central-Point",
    "status": "pending",
    "utcc_id": null
@@ -1556,7 +1556,7 @@
   },
   "CTF-Church": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T16:17:46Z",
+   "built_utc": "2027-01-02T12:16:06Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1574,14 +1574,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Church",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.69/0.52; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.69/0.52; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Church",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-Citadel__v-1_1c": {
    "author": "Narayana",
-   "built_utc": "2026-12-26T08:50:00Z",
+   "built_utc": "2027-01-02T11:36:33Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -1599,7 +1599,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Citadel__v-1_1c",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Citadel__v-1_1c",
    "status": "pending",
    "utcc_id": null
@@ -1970,7 +1970,7 @@
   },
   "CTF-Crab": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T08:32:05Z",
+   "built_utc": "2027-01-02T11:47:48Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -1988,7 +1988,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Crab",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Crab",
    "status": "pending",
    "utcc_id": null
@@ -2846,25 +2846,27 @@
   },
   "CTF-Glacier-v1": {
    "author": "cafe",
-   "built_utc": "2027-01-02T03:34:55Z",
+   "built_utc": "2027-01-02T11:28:21Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=4",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "fartfe",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "CTF-Glacier-v1",
-   "reason": "build incomplete: convert_rc=2 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.14/0.07; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Glacier-v1",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-GrBr": {
@@ -3158,25 +3160,27 @@
   },
   "CTF-High-UT99_metal-4": {
    "author": "Metalfist",
-   "built_utc": "2027-01-02T03:28:05Z",
+   "built_utc": "2027-01-02T11:14:14Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=5",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
    },
    "engine": "5.9",
    "level_author": "Cedric \"Inoxx\" Fiorentino",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "CTF-High-UT99_metal-4",
-   "reason": "build incomplete: convert_rc=2 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.14/0.10; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-High-UT99_metal-4",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-HighScraper-V01": {
@@ -3416,6 +3420,31 @@
    "status": "cooked",
    "utcc_id": null
   },
+  "CTF-Infiltrate": {
+   "author": "Stevelois",
+   "built_utc": "2027-01-02T11:15:05Z",
+   "checks": {
+    "collision": "FAIL",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=269",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "FAIL"
+   },
+   "engine": "5.9",
+   "level_author": "Stevelois",
+   "mapsrc_bundle": null,
+   "origin": "mapsrc",
+   "platforms": {
+    "linux": "cooked"
+   },
+   "public_name": "CTF-Infiltrate",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.05/0.02; build: FLOORNODE-CHECK FAIL 1 of 237 author path nodes have no pawn floor: n249.JumpEnd(-729,-194,2580); SPLINEBODY-CHECK FAIL 135 spline body check(s) failed: SPLINE-BODIES 0 actors 0 hulls, check failures=135; FLOORNODE-CHECK FAIL 1 of 237 author path nodes have no pawn floor: n249.JumpEnd(-729,-194,2580) (STALE: this collision check ran before the volume bodies step of the same repair, repeat it: rebake.sh; HOLD: auto pipeline: first build, release only by hand after the test; default material used in game for: MI_Pipes M_Pipe ; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
+   "source_name": "CTF-Infiltrate",
+   "status": "pending",
+   "utcc_id": null
+  },
   "CTF-InterArma": {
    "author": "BUAS Y2 D&P",
    "built_utc": "2027-01-02T00:37:25Z",
@@ -3443,7 +3472,7 @@
   },
   "CTF-Iztac-v10": {
    "author": "barsam2",
-   "built_utc": "2027-01-02T07:04:47Z",
+   "built_utc": "2027-01-02T12:16:50Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3458,14 +3487,12 @@
    "mapsrc_bundle": "sha256:a939285030607d447f278defbadb5ee8028ced695596a46a88031c418ba13df5",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "CTF-Iztac-v10",
-   "reason": "released: client check PASS 2027-01-01T20:25:52Z; client check of 2027-01-01T20:25:52Z on host-a, pictures batch59check-n3/CTF-Iztac-v10/view/; drop al-Iztacv10-1650 (host host-b), KillZ = -1048575.000000; walks al-Iztacv10-1650; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: lit temple arena, textured (white strands at screen centre are drawn by this client build on every map, not map content)",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.21/0.11; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Iztac-v10",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Joust-v18": {
@@ -3776,9 +3803,9 @@
   },
   "CTF-LostCaves-UT99": {
    "author": "UnrealPUGs",
-   "built_utc": "2026-12-26T07:26:37Z",
+   "built_utc": "2027-01-02T12:32:27Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "NOT",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=0",
@@ -3794,7 +3821,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-LostCaves-UT99",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: PPV-CHECK FAIL the leg did not finish (see [path]); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-LostCaves-UT99",
    "status": "pending",
    "utcc_id": null
@@ -3828,7 +3855,7 @@
   },
   "CTF-Lucius": {
    "author": "Hanzo48",
-   "built_utc": "2027-01-01T23:01:51Z",
+   "built_utc": "2027-01-02T12:24:03Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -3836,21 +3863,19 @@
     "lightmap_uv_warnings": "wrapping=0 overlapping=2",
     "nav": "nav_complete",
     "qa_gate": "PASS",
-    "self_audit": "FAIL"
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "",
    "mapsrc_bundle": "sha256:564c8d217c039f4205224c4440109456b2536cea496832c060c2c118788140b3",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "CTF-Lucius",
-   "reason": "released: client check PASS 2027-01-01T12:06:35Z; client check of 2027-01-01T12:06:35Z on host-a, pictures batch59check-n3/CTF-Lucius/view/; drop al-Lucius-0933 (host host-b), KillZ = -5000.000000; walks al-Lucius-0933; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet looked at: map renders; OBJECTIVE-CHECK red=0 blue=0 where present was the checker not counting BP_CTFFlagBase; bot match captured the flag",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.01/0.00; build: audit HARD: unhandled actor class UTCustomPhysicsVolume x1; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Lucius",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Lucius-HD-UT99-V3": {
@@ -4231,7 +4256,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-Noxion16-UT99_metal-4",
@@ -4383,7 +4408,7 @@
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
-    "mac": "cooked",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-OldBridge",
@@ -4523,7 +4548,7 @@
   },
   "CTF-Paleo": {
    "author": "Criizp",
-   "built_utc": "2026-12-26T07:28:51Z",
+   "built_utc": "2027-01-02T12:30:55Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4541,14 +4566,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Paleo",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.10/0.05; build: PPV-CHECK FAIL the leg did not finish (see [path])\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.10/0.05; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Paleo",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-Park2Version": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-01T09:32:55Z",
+   "built_utc": "2027-01-02T12:00:45Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4566,7 +4591,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-Park2Version",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1); HOLD: auto pipeline: first build, release only by hand after the test; client exe:a546b4fa30cd/manifest:a6a6acd2a683; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Park2Version",
    "status": "pending",
    "utcc_id": null
@@ -4727,7 +4752,7 @@
   },
   "CTF-PythonTass": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-02T07:39:33Z",
+   "built_utc": "2027-01-02T12:25:41Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -4742,37 +4767,37 @@
    "mapsrc_bundle": "sha256:1be56ce2c3f2931aed3ec848d8e83257883728cc3a7c5ec016a253e0d2972d8d",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "CTF-PythonTass",
-   "reason": "released: client check PASS 2027-01-01T20:13:29Z; client check of 2027-01-01T20:13:29Z on host-a, pictures batch59check-n3/CTF-PythonTass/view/; drop al-PythonTass-1029 (host host-b), KillZ = -2000.000000; walks al-PythonTass-1029; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: author's prototype grid arena, sky and bases visible (white strands at screen centre are drawn by this client build on every map, not map content)",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-PythonTass",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Quick-UPUGs": {
    "author": "{SoW}DeathMask",
-   "built_utc": "2027-01-02T03:24:17Z",
+   "built_utc": "2027-01-02T11:22:01Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Seth Dakam (Original: Stuman)",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "CTF-Quick-UPUGs",
-   "reason": "build incomplete: convert_rc=2 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Quick-UPUGs",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Ranel": {
@@ -5233,7 +5258,7 @@
   },
   "CTF-Runoff_shell_v1_2": {
    "author": "RadiclLarry",
-   "built_utc": "2027-01-02T07:55:20Z",
+   "built_utc": "2027-01-02T12:35:01Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -5248,14 +5273,12 @@
    "mapsrc_bundle": "sha256:d93a88dc42de08ab6591d811f4384a85cd270d671da1898bcdaef9063fe68352",
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "published+archived (not client-tested)",
-    "win": "published (not client-tested)"
+    "linux": "cooked"
    },
    "public_name": "CTF-Runoff_shell_v1_2",
-   "reason": "released: client check PASS 2027-01-01T20:32:28Z; client check of 2027-01-01T20:32:28Z on host-a, pictures batch59check-n3/CTF-Runoff_shell_v1_2/view/; drop al-Runoffshellv12-1911 (host host-b), KillZ = -1048575.000000; walks al-Runoffshellv12-1911; bots PASS; killz-reach OK; volumes 0 dead; looked at: contact sheet: shell map, lit corridors and bases (white strands at screen centre are drawn by this client build on every map, not map content)",
+   "reason": "built; awaiting the client check",
    "source_name": "CTF-Runoff_shell_v1_2",
-   "status": "cooked",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-Rush-v02": {
@@ -5829,9 +5852,9 @@
   },
   "CTF-TestCY": {
    "author": "\u2014",
-   "built_utc": "2026-12-26T07:52:22Z",
+   "built_utc": "2027-01-02T11:48:58Z",
    "checks": {
-    "collision": "PASS",
+    "collision": "NOT",
     "convert": "OK",
     "lighting": "OK",
     "lightmap_uv_warnings": "wrapping=0 overlapping=0",
@@ -5847,14 +5870,14 @@
     "linux": "cooked"
    },
    "public_name": "CTF-TestCY",
-   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.18/0.08; build: PPV-CHECK FAIL the leg did not finish (see [path]); OBJECTIVE-CHECK FAIL red=0 blue=0 on_nav=0/0 (want red=1 blue=1)\nHANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-a",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.18/0.08; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-TestCY",
    "status": "pending",
    "utcc_id": null
   },
   "CTF-TestingGround-02": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T06:25:37Z",
+   "built_utc": "2027-01-02T11:50:14Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -5872,7 +5895,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF-TestingGround-02",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-TestingGround-02",
    "status": "pending",
    "utcc_id": null
@@ -5981,25 +6004,27 @@
   },
   "CTF-Tower_Heist_Itteration_E2": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2027-01-02T03:40:47Z",
+   "built_utc": "2027-01-02T12:36:03Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "PASS",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=2",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "Amilius ",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "CTF-Tower_Heist_Itteration_E2",
-   "reason": "build incomplete: convert_rc=2 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.02/0.01; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-Tower_Heist_Itteration_E2",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-TropicalIsland-v2": {
@@ -6210,25 +6235,27 @@
   },
   "CTF-UnrealAndAction-beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-02T03:31:56Z",
+   "built_utc": "2027-01-02T11:18:53Z",
    "checks": {
-    "collision": null,
-    "convert": null,
-    "lighting": null,
-    "lightmap_uv_warnings": null,
-    "nav": null,
-    "qa_gate": null,
-    "self_audit": null
+    "collision": "NOT",
+    "convert": "OK",
+    "lighting": "OK",
+    "lightmap_uv_warnings": "wrapping=0 overlapping=0",
+    "nav": "nav_complete",
+    "qa_gate": "PASS",
+    "self_audit": "PASS-WITH-GAPS"
    },
    "engine": "5.9",
    "level_author": "DarkHell",
    "mapsrc_bundle": null,
    "origin": "mapsrc",
-   "platforms": {},
+   "platforms": {
+    "linux": "cooked"
+   },
    "public_name": "CTF-UnrealAndAction-beta9",
-   "reason": "build incomplete: convert_rc=2 lighting=- cook=- pak=- ",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0; CLIENT-LOG WARN grey materials: M_TubaWater, dark max/mean=0.00/0.00; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF-UnrealAndAction-beta9",
-   "status": "failed",
+   "status": "pending",
    "utcc_id": null
   },
   "CTF-UnrealAndAction-pro-beta9": {
@@ -6260,7 +6287,7 @@
   },
   "CTF-UnrealDrunklet-beta9": {
    "author": "DarkHell",
-   "built_utc": "2027-01-02T06:35:44Z",
+   "built_utc": "2027-01-02T11:13:16Z",
    "checks": {
     "collision": "NOT",
     "convert": "OK",
@@ -6270,12 +6297,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "DsrkHell",
    "mapsrc_bundle": "sha256:61244b3db34258c69dd464a6aa376481c73c2526ae4f9385c068d49f4feae02e",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-UnrealDrunklet-beta9",
@@ -6825,7 +6853,7 @@
   },
   "CTF-andAction-UT99": {
    "author": "KozAnd",
-   "built_utc": "2027-01-02T06:35:45Z",
+   "built_utc": "2027-01-02T11:18:02Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -6835,12 +6863,13 @@
     "qa_gate": "PASS",
     "self_audit": "PASS-WITH-GAPS"
    },
-   "engine": "",
+   "engine": "5.9",
    "level_author": "KozAnd",
    "mapsrc_bundle": "sha256:12e6a545428b9d9fa005176dc4f1fdeb45899ad38a7a8cd5692e61ccda6ab707",
    "origin": "mapsrc",
    "platforms": {
     "linux": "published+archived",
+    "mac": "published+archived (not client-tested)",
     "win": "published (not client-tested)"
    },
    "public_name": "CTF-andAction-UT99",
@@ -6976,7 +7005,7 @@
   },
   "CTF_CastleClash": {
    "author": "BUAS Y2 D&P",
-   "built_utc": "2026-12-26T08:04:55Z",
+   "built_utc": "2027-01-02T11:52:35Z",
    "checks": {
     "collision": "PASS",
     "convert": "OK",
@@ -6994,7 +7023,7 @@
     "linux": "cooked"
    },
    "public_name": "CTF_CastleClash",
-   "reason": "ut4view WARN, missing=0, unbuilt=0, dark max/mean=0.70/0.29; build: HANDOFF-CHECK FAIL the level was not handed off: mkdir: cannot create directory \u2018[path] Permission denied; HOLD: auto pipeline: first build, release only by hand after the test; client exe:56d6281c89f9/manifest:7c89db55dbc5; report host-b",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.34/0.11; build: HOLD: auto pipeline: first build, release only by hand after the test; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "CTF_CastleClash",
    "status": "pending",
    "utcc_id": null
@@ -8480,7 +8509,7 @@
   },
   "FR-FudgeFactory": {
    "author": "BrokenOnion",
-   "built_utc": "2027-01-01T20:15:43Z",
+   "built_utc": "2027-01-02T12:42:12Z",
    "checks": {
     "collision": "FAIL",
     "convert": "OK",
@@ -8495,11 +8524,10 @@
    "mapsrc_bundle": null,
    "origin": "mapsrc",
    "platforms": {
-    "linux": "published+archived",
-    "mac": "cooked"
+    "linux": "cooked"
    },
    "public_name": "FR-FudgeFactory",
-   "reason": "HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]",
+   "reason": "needs a look (too dark or a build-time finding): ut4view PASS, missing=0, unbuilt=0, dark max/mean=0.17/0.04; build: LIGHT-ROTATION-CHECK FAIL lights=8 matched=8 wrong=6 missing=0 first: SpotLight2_3 expected(p-90.0,y0.0) level(p0.0,y0.0) dev 90.0; SpotLight3 expected(p-90.0,y0.0) level(p0.0,y0.0) dev 90.0; SpotLight4 expected(p-90.0,y0.0) level(p0.0,y0.0) dev 90.0; SpotLight5 expected(p-90.0,y0.0) level(p0.0,y0.0; audit HARD: unhandled actor class BP_ConveyorVolume_C x4; unhandled actor class BP_PowerupSwitcher_C x1; unhandled actor class ShootThroughableShield_C x2; unhandled actor class TheSmor_C x1; HOLD: WAIT rebuild: release through release_map.py only; public version stays up (waiting for its checks) [2026-12-31 sweep]; client exe:fb19c17a0e8e/manifest:7e39f78e8815; report host-b",
    "source_name": "FR-FudgeFactory",
    "status": "pending",
    "utcc_id": null
