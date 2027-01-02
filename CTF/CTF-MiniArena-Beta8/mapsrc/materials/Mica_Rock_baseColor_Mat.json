@@ -1,0 +1,119 @@
+{
+  "name": "Mica_Rock_baseColor_Mat",
+  "target": "/Game/Materials/Substance/Rock_mica/Mica_Rock_baseColor_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Materials/Substance/Rock_mica/Mica_Rock_ambientOcclusion.Mica_Rock_ambientOcclusion",
+    "/Game/Materials/Substance/Rock_mica/Mica_Rock_baseColor.Mica_Rock_baseColor",
+    "/Game/Materials/Substance/Rock_mica/Mica_Rock_metallic.Mica_Rock_metallic",
+    "/Game/Materials/Substance/Rock_mica/Mica_Rock_normal.Mica_Rock_normal",
+    "/Game/Materials/Substance/Rock_mica/Mica_Rock_roughness.Mica_Rock_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mica_Rock_baseColor_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mica_Rock_baseColor_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Rock_mica/Mica_Rock_baseColor_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mica_Rock_baseColor_Mat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Rock_mica/Mica_Rock_baseColor_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mica_Rock_baseColor_Mat:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Rock_mica/Mica_Rock_baseColor_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mica_Rock_baseColor_Mat:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Rock_mica/Mica_Rock_baseColor_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mica_Rock_baseColor_Mat:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Materials/Substance/Rock_mica/Mica_Rock_baseColor_Mat.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "61DE1401-4DC9DF77-E101A08B-54859354"
+    }
+  }
+}

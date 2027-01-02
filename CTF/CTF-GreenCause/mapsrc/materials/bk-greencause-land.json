@@ -1,0 +1,158 @@
+{
+  "name": "bk-greencause-land",
+  "target": "/Game/maps/CTF-Greencause/Landscape/bk-greencause-land",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_AlpinePatch001_D_R.T_AlpinePatch001_D_R",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_AlpinePatch001_N.T_AlpinePatch001_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D.T_ET_Dirt_Gravel_2_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Base_Gravel.T_Base_Gravel",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_Base_Gravel_N.T_Base_Gravel_N",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bk-greencause-land",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-greencause-land:MaterialExpressionLandscapeLayerBlend_4'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'bk-greencause-land:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-greencause-land:MaterialExpressionLandscapeLayerCoords_10'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-greencause-land:MaterialExpressionLandscapeLayerCoords_4'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-greencause-land:MaterialExpressionLandscapeLayerCoords_5'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'bk-greencause-land:MaterialExpressionLandscapeLayerCoords_11'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bk-greencause-land:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/maps/CTF-Greencause/Landscape/bk-greencause-land.15"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3AF349BA-4F9D74B6-1EBCB8B5-8BEC19B3"
+    }
+  }
+}

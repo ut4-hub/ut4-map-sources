@@ -1,0 +1,89 @@
+{
+  "name": "bk-MI_CastleWall3",
+  "target": "/Game/maps/CTF-Greencause/Materials/bk-MI_CastleWall3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "bk-MI_CastleWall3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_CastleWall_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Roughness1",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "F00CDE09-4F93E2CD-2CBB9597-94E5791A"
+        },
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 1.038199,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtTint",
+          "ParameterValue": {
+            "R": 0.185,
+            "G": 0.103147,
+            "B": 0.024975,
+            "A": 0.0,
+            "Hex": "775A2B"
+          },
+          "ExpressionGUID": "EB5189F6-470DAD9F-DC6A2783-5E0FAB07"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt Leak",
+        "value": true,
+        "overridden": true,
+        "guid": "D4ED8E6541295AF26EDEF9AB1AAEF2A7"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": true,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}
