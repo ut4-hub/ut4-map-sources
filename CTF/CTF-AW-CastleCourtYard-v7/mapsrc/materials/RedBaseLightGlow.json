@@ -1,0 +1,53 @@
+{
+  "name": "RedBaseLightGlow",
+  "target": "/Game/Laambo/Materials/RedBaseLightGlow",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "RedBaseLightGlow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RedBaseLightGlow:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/RedBaseLightGlow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RedBaseLightGlow:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/RedBaseLightGlow.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RedBaseLightGlow:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/RedBaseLightGlow.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E194D492-48160802-0C1C8190-58004CA4"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "M_Liandri_FloorHatch01_Tut_B_2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Liandri_FloorHatch01_Tut_B_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_M.T_Liandri_Floor_Hatch_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_N.T_Liandri_Floor_Hatch_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_FloorHatch01_Tut_B_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Tutorial_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Liandri_Tutorial_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughMin",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "E8D07593-4319A116-7DC0C5B7-D7434125"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Floor_Hatch_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_M"
+          },
+          "ExpressionGUID": "A406C294-41439257-0FAD478A-2DD7A291"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Floor_Hatch_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/FloorHatch/T_Liandri_Floor_Hatch_N"
+          },
+          "ExpressionGUID": "DE88E3AF-454C1FD9-0C896E90-9B900ED9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.43,
+            "G": 0.246688,
+            "B": 0.129,
+            "A": 1.0,
+            "Hex": "AF8864"
+          },
+          "ExpressionGUID": "E682A5DE-4593798E-14B6749E-5AF347D4"
+        }
+      ]
+    }
+  }
+}

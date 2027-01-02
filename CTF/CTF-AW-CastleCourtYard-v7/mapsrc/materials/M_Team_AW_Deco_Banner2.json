@@ -1,0 +1,169 @@
+{
+  "name": "M_Team_AW_Deco_Banner2",
+  "target": "/Game/Laambo/Materials/M_Team_AW_Deco_Banner2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Laambo/Textures/NewAWBannerImg03smaller.NewAWBannerImg03smaller",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Cloudmask.TeamDeco_Cloudmask",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient.TeamDeco_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Team_AW_Deco_Banner2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -144,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Team_AW_Deco_Banner2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Team_AW_Deco_Banner2:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Team_AW_Deco_Banner2:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Team_AW_Deco_Banner2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Team_AW_Deco_Banner2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Team_AW_Deco_Banner2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Team_AW_Deco_Banner2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Laambo/Materials/M_Team_AW_Deco_Banner2.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2BA3A9AF-4D070069-8D9B5B8B-12CC22D7"
+    }
+  }
+}

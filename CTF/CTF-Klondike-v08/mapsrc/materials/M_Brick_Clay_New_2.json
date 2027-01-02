@@ -1,0 +1,147 @@
+{
+  "name": "M_Brick_Clay_New_2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Brick_Clay_New_D.T_Brick_Clay_New_D",
+    "/Game/StarterContent/Textures/T_Brick_Clay_New_M.T_Brick_Clay_New_M",
+    "/Game/StarterContent/Textures/T_Brick_Clay_New_N.T_Brick_Clay_New_N",
+    "/Game/StarterContent/Textures/T_Detail_Rocky_N.T_Detail_Rocky_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Brick_Clay_New_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": 480,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Brick_Clay_New_2:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Brick_Clay_New_2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Klondike-IV/M_Brick_Clay_New_2.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "69B7E4C7-40A19486-38864A8C-5D5074F9"
+    }
+  }
+}

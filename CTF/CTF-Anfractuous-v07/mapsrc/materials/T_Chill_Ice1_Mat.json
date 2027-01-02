@@ -1,0 +1,82 @@
+{
+  "name": "T_Chill_Ice1_Mat",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_D.T_Chill_Ice1_D",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_N.T_Chill_Ice1_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_S.T_Chill_Ice1_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "T_Chill_Ice1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Chill_Ice1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Chill_Ice1_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'T_Chill_Ice1_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Ice1_Mat.3"
+        }
+      ],
+      "StateId": "5FB6E20D-40630698-081E6DB0-F90C4CCB"
+    }
+  }
+}

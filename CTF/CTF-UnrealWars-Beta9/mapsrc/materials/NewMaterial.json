@@ -1,0 +1,116 @@
+{
+  "name": "NewMaterial",
+  "target": "/Game/Maps/DarkHell/Materials/concrete_blocks/NewMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DarkHell/Materials/concrete_blocks/concrete_blocks_COLOR.concrete_blocks_COLOR",
+    "/Game/Maps/DarkHell/Materials/concrete_blocks/concrete_blocks_NRM.concrete_blocks_NRM",
+    "/Game/Maps/DarkHell/Materials/concrete_blocks/concrete_blocks_OCC.concrete_blocks_OCC",
+    "/Game/Maps/DarkHell/Materials/concrete_blocks/concrete_blocks_SPEC.concrete_blocks_SPEC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NewMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/concrete_blocks/NewMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/concrete_blocks/NewMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/concrete_blocks/NewMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/concrete_blocks/NewMaterial.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NewMaterial:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DarkHell/Materials/concrete_blocks/NewMaterial.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D19AA263-4737DB8D-1927D39A-AA6DF5D9"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "MI_Liandri_Proto_red",
+  "target": "/Game/RestrictedAssets/Tutorials/Materials/MI_Liandri_Proto_red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorC_01_M.T_Proto_FloorC_01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorC_01_N.T_Proto_FloorC_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Proto_red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Tutorial_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Liandri_Tutorial_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_FloorC_01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorC_01_M"
+          },
+          "ExpressionGUID": "A406C294-41439257-0FAD478A-2DD7A291"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_FloorC_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorC_01_N"
+          },
+          "ExpressionGUID": "DE88E3AF-454C1FD9-0C896E90-9B900ED9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.042311,
+            "B": 0.042311,
+            "A": 1.0,
+            "Hex": "FF3A3A"
+          },
+          "ExpressionGUID": "E682A5DE-4593798E-14B6749E-5AF347D4"
+        }
+      ]
+    }
+  }
+}

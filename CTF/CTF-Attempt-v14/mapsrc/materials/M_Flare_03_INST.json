@@ -1,0 +1,41 @@
+{
+  "name": "M_Flare_03_INST",
+  "target": "/Game/InfinityBladeEffects/Effects/FX_Materials/Gradient/M_Flare_03_INST",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/InfinityBladeEffects/Effects/FX_Textures/Gradient/T_SoftFallOff.T_SoftFallOff"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Flare_03_INST",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Add_Sprite_Master_DepthFade'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_Master_DepthFade.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DIFF",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SoftFallOff'",
+            "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX_Textures/Gradient/T_SoftFallOff.0"
+          },
+          "ExpressionGUID": "CF5F0B54-4E27A678-8CBC7396-A71DBF97"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Additive",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "MI_Moss_Fuzzy_Master_Green",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/MI_Moss_Fuzzy_Master_Green",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_H.T_Moss_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Moss_Fuzzy_Master_Green",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Grass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Grass"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Moss_Fuzzy_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Foliage/Moss/M_Moss_Fuzzy_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "EFEE8E93-480792D0-16AAC7BE-6762063C"
+        },
+        {
+          "ParameterName": "Displacement",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "8D1078F4-4A0ABE39-C0738491-289546A9"
+        },
+        {
+          "ParameterName": "RoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4EC97541-477313CB-586C6EB4-58B7035F"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "440DED1B-4C4E1571-2C6C5494-9CB46CFA"
+        },
+        {
+          "ParameterName": "TesselationMultiplier",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "5EA2A78B-4606F7AD-734D2FB2-6DC3BC36"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "3E3828D0-4F203AAE-B721CE84-EB5F6F56"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D"
+          },
+          "ExpressionGUID": "8FFCFEEE-4A2326AD-A9F7008B-7AFCB923"
+        },
+        {
+          "ParameterName": "DisplacementMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_H.0"
+          },
+          "ExpressionGUID": "568BAE1D-4A02236A-B9A59CAF-448A881E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N"
+          },
+          "ExpressionGUID": "9092F219-40A34997-BF5FF5AF-8A3D1BBA"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NormalFresnelMultiplier",
+          "ParameterValue": {
+            "R": 0.25,
+            "G": 0.25,
+            "B": 0.25,
+            "A": 1.0,
+            "Hex": "898989"
+          },
+          "ExpressionGUID": "41F3015E-4976251F-79548A85-1A62C108"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.31185,
+            "G": 0.405,
+            "B": 0.368774,
+            "A": 1.0,
+            "Hex": "98ABA4"
+          },
+          "ExpressionGUID": "12E761ED-40773567-A665DEBB-37A2608F"
+        }
+      ]
+    }
+  }
+}

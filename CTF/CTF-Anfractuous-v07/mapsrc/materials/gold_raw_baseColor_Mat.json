@@ -1,0 +1,133 @@
+{
+  "name": "gold_raw_baseColor_Mat",
+  "target": "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_baseColor_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_baseColor.gold_raw_baseColor",
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_normal.gold_raw_normal",
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_roughness.gold_raw_roughness",
+    "/Game/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_specularLevel.gold_raw_specularLevel"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "gold_raw_baseColor_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_63",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_61",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_62",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'gold_raw_baseColor_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_baseColor_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'gold_raw_baseColor_Mat:MaterialExpressionTextureSample_61'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_baseColor_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'gold_raw_baseColor_Mat:MaterialExpressionTextureSample_62'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_baseColor_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'gold_raw_baseColor_Mat:MaterialExpressionTextureSample_63'",
+          "ObjectPath": "UnrealTournament/Content/Converted/CTF-Anfractuous-PG1-UT99/Texture/GoldTextures/gold_raw_baseColor_Mat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "199930A8-4D5DBA6D-C6930FA6-C010F041"
+    }
+  }
+}

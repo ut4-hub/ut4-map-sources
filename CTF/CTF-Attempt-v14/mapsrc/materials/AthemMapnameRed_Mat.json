@@ -1,0 +1,70 @@
+{
+  "name": "AthemMapnameRed_Mat",
+  "target": "/Game/EigeneDateien/Materials/ScrollingMats/AthemMapnameRed_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EigeneDateien/Materials/ScrollingMats/AthemMapNameRed4.AthemMapNameRed4"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AthemMapnameRed_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AthemMapnameRed_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/ScrollingMats/AthemMapnameRed_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AthemMapnameRed_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/EigeneDateien/Materials/ScrollingMats/AthemMapnameRed_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B2693FCA-400D0C3E-7A3D498A-D4DE346F"
+    }
+  }
+}

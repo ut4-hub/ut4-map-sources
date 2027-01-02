@@ -1,0 +1,151 @@
+{
+  "name": "M_Door_4_Custom",
+  "target": "/Game/SciFi_Doors/Materials/Custom/M_Door_4_Custom",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Doors/Textures/Door_4_a.Door_4_a",
+    "/Game/SciFi_Doors/Textures/Door_4_AO.Door_4_AO",
+    "/Game/SciFi_Doors/Textures/Door_4_e.Door_4_e",
+    "/Game/SciFi_Doors/Textures/Door_4_m.Door_4_m",
+    "/Game/SciFi_Doors/Textures/Door_4_n.Door_4_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Door_4_Custom",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_27",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_30",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 288,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door_4_Custom:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door_4_Custom:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door_4_Custom:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door_4_Custom:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door_4_Custom:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door_4_Custom:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Door_4_Custom:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Doors/Materials/Custom/M_Door_4_Custom.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CB6BE35E-40D8D11F-A1F4FC9C-61725977"
+    }
+  }
+}

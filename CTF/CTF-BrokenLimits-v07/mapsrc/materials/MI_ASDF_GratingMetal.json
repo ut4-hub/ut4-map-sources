@@ -1,0 +1,84 @@
+{
+  "name": "MI_ASDF_GratingMetal",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Mtl/MI_ASDF_GratingMetal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1.T_Grating_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1_N.T_Grating_1_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ASDF_GratingMetal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Masked_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/M_Masked_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Tiling - X",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "1CFA1218-4941EA74-B200CC9C-64CB4E9F"
+        },
+        {
+          "ParameterName": "Main Tiling - Y",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EE4BF437-44E06187-231B1FAB-7FCC6F51"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "B06BCB6A-445160CB-0C7C2796-23FA7ABA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Grating_1'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1"
+          },
+          "ExpressionGUID": "BE6AF957-49CB3D73-D8F9828B-1A9FB3B2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Grating_1_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Grating_1_N"
+          },
+          "ExpressionGUID": "B8B78660-40665073-283F2AAB-3CE0E598"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "3CF4AFB4-4DB72406-D152D299-8BC4B057"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.755,
+            "G": 0.755,
+            "B": 0.755,
+            "A": 1.0,
+            "Hex": "E2E2E2"
+          },
+          "ExpressionGUID": "47A17D6B-471099CB-6ACD929A-A9C97120"
+        }
+      ]
+    }
+  }
+}

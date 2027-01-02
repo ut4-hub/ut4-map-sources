@@ -1,0 +1,125 @@
+{
+  "name": "Master_Emissive_Panner",
+  "target": "/Game/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4Maps/CTF-Mirage/Customs/Emesivebanner-mirage.Emesivebanner-mirage"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Emissive_Panner",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Emissive_Panner:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Emissive_Panner:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Emissive_Panner:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Emissive_Panner:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Emissive_Panner:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Master_Emissive_Panner:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4Maps/CTF-Mirage/Customs/Master_Emissive_Panner.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8FB2A071-4709E52A-5D71F089-8B24C403"
+    }
+  }
+}

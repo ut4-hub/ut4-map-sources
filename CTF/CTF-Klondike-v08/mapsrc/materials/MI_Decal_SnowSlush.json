@@ -1,0 +1,84 @@
+{
+  "name": "MI_Decal_SnowSlush",
+  "target": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/MI_Decal_SnowSlush",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_SnowMound_01_N.T_Chill_SnowMound_01_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_A.T_Snow_Dirty_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_SnowSlush",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Moss'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Moss"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaskStrength",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "DE279574-4D92B187-275D0385-111F5DFA"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "3EBFECA2-46BDBE27-772DF991-65F7B4AE"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "DB024320-48397E5D-CEDA549C-D5E8AA8D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MossAlbedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Snow_Dirty_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_A"
+          },
+          "ExpressionGUID": "9F8B0AFD-42E1ACD7-B1F129A4-C631F426"
+        },
+        {
+          "ParameterName": "MossNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chill_SnowMound_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_SnowMound_01_N"
+          },
+          "ExpressionGUID": "26348ADE-4E0A5A69-719C9CB8-3E1A6760"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Moss Tint",
+          "ParameterValue": {
+            "R": 0.690825,
+            "G": 0.755,
+            "B": 0.730042,
+            "A": 1.0,
+            "Hex": "D9E2DE"
+          },
+          "ExpressionGUID": "1E8734BB-4D39E581-7C6BCCB3-E9448AA8"
+        },
+        {
+          "ParameterName": "MossNormalStrength",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 2.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "CC5DAFE5-42497FEF-5CED2CB6-E6449964"
+        }
+      ]
+    }
+  }
+}

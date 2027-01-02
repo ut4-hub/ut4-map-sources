@@ -1,0 +1,67 @@
+{
+  "name": "M_Add_Sprite_SubUV_Master",
+  "target": "/Game/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_SubUV_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineResources/Black.Black"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Add_Sprite_SubUV_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Add_Sprite_SubUV_Master:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_SubUV_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Add_Sprite_SubUV_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_SubUV_Master.1"
+        }
+      ],
+      "StateId": "81EB65EF-4BC6A35A-8D1FDF8B-501FB5C2"
+    }
+  }
+}
